@@ -4,7 +4,7 @@
 
 ## Hito 1. Objetivos SMART y KPIs
 
-Parto de que ModaViva convierte bien en conjunto (2,5 %) pero depende de un canal de pago con coste desconocido por canal y de una fidelización baja (18 %). Los tres objetivos siguen el criterio SMART de Doran (1981) y se miden en el trimestre siguiente (90 días) respecto al actual.
+**Punto de partida:** ModaViva convierte bien (**2,5 %**), pero depende de un SEM caro y fideliza poco (**18 %**). Los tres objetivos siguen el criterio SMART de Doran (1981) y se miden en los próximos **90 días**.
 
 | Objetivo SMART | S (específico) | M (medible) | A (alcanzable) | R (relevante) | T (temporal) | KPI |
 |---|---|---|---|---|---|---|
@@ -12,13 +12,27 @@ Parto de que ModaViva convierte bien en conjunto (2,5 %) pero depende de un cana
 | **O2. Eficiencia:** abaratar la adquisición | Optimizar SEM (palabras negativas, audiencias, pujas) | CPA SEM de 20 € a ≤ 16 € sin perder conversiones SEM | −20 % sobre un CPA que hoy es 3,3 veces el global | Libera presupuesto | 90 días | **K2** CPA (global y por canal) |
 | **O3. Fidelización:** más clientes habituales | Email posventa y microconversiones | % repetidores de 18 % a ≥ 21 % | +3 pp con recompra del 5 % de primerizos | Un cliente repetidor no paga CAC | 90 días | **K3** % repetidores · **K4** VMP (mantener ≥ 120 €) |
 
-**Fórmulas de los KPIs.** K1 = conversiones ÷ visitas × 100. K2 = inversión del canal ÷ conversiones del canal. K3 = clientes que repiten ÷ clientes totales × 100. K4 (VMP) = facturación ÷ nº de pedidos (Kaushik, 2010; Chaffey y Ellis-Chadwick, 2019).
+**Fórmulas de los KPIs** (Kaushik, 2010; Chaffey y Ellis-Chadwick, 2019):
+
+- **K1 Conversión** = conversiones ÷ visitas × 100
+- **K2 CPA** = inversión del canal ÷ conversiones del canal
+- **K3 % repetidores** = clientes que repiten ÷ clientes totales × 100
+- **K4 VMP** = facturación ÷ nº de pedidos
 
 ## Hito 2. KPIs y análisis por canal
 
-**Globales.** Tasa de conversión = 4.500 ÷ 180.000 = **2,50 %** (3,33 % sobre los 135.000 únicos, porque cada visitante visita 1,33 veces: 180.000 ÷ 135.000). VMP real = 540.000 ÷ 4.500 = **120 €**, igual al histórico (desviación 0 %). CPA global = 27.000 ÷ 4.500 = **6 €**; ROAS global = 540.000 ÷ 27.000 = 20.
+**KPIs globales:**
 
-**Supuestos por canal.** El enunciado no da conversiones ni facturación por canal. Declaro dos supuestos: **(A)** conversión idéntica en todos los canales (2,5 %), y **(B)** un escenario *ilustrativo, no basado en datos*, con conversión distinta (directo 5 %, social 1 %, SEM 2 % y orgánico 2,82 %, que cuadra el total en 4.500). Atribuyo el **100 % de la inversión (27.000 €) al SEM**, como indica el enunciado; por tanto el coste de orgánico, social y directo es 0 € de publicidad (no 0 € de coste real: contenido, SEO y equipo no están imputados).
+- **Tasa de conversión** = 4.500 ÷ 180.000 = **2,50 %** (3,33 % sobre los 135.000 únicos; cada visitante visita 1,33 veces)
+- **VMP real** = 540.000 ÷ 4.500 = **120 €**, igual al histórico (desviación 0 %)
+- **CPA global** = 27.000 ÷ 4.500 = **6 €**
+- **ROAS global** = 540.000 ÷ 27.000 = **20**
+
+**Supuestos por canal.** El enunciado no da conversiones ni facturación por canal, así que declaro:
+
+- **(A)** conversión idéntica en todos los canales (2,5 %).
+- **(B)** escenario *ilustrativo, no basado en datos*: directo 5 %, social 1 %, SEM 2 % y orgánico 2,82 % (cuadra el total en 4.500).
+- **100 % de la inversión (27.000 €) al SEM**, como indica el enunciado. Orgánico, social y directo tienen 0 € de publicidad, no 0 € de coste real.
 
 | Canal | Visitas | Conv. A | Ingresos A | CPA A | Conv. B | CPA B | ROAS A / B |
 |---|---|---|---|---|---|---|---|
@@ -30,17 +44,42 @@ Parto de que ModaViva convierte bien en conjunto (2,5 %) pero depende de un cana
 
 *Cálculo SEM (A):* CPA = 27.000 ÷ (54.000 × 0,025) = 27.000 ÷ 1.350 = 20 €; ROAS = 1.350 × 120 ÷ 27.000 = 6,0. *(B):* 27.000 ÷ 1.080 = 25 €; ROAS = 1.080 × 120 ÷ 27.000 = 4,8.
 
-**Rentabilidad.** El SEM es el único canal con coste directo y su CPA (20-25 €) es entre 3,3 y 4,2 veces el CPA global de 6 €, que queda artificialmente bajo por mezclar tráfico gratuito. Un CPA de 20 € es el 16,7 % del VMP, así que el SEM compensa solo si el margen bruto por pedido supera el 16,7 % (A) o el 20,8 % (B), dato que el caso no da. El orgánico concentra el 55 % de los ingresos sin coste publicitario: es el canal más rentable por euro invertido, pero depende del SEO. En B, el directo (5 %) y el orgánico superan la media y el social (1 %) no justifica esfuerzo de captación, pero sí de marca.
+**¿Qué canal es más rentable?**
 
-**Contraste con referencias.** El VMP coincide con el histórico de 120 €. Para la conversión, las cifras de sector que encontré son **contradictorias y de calidad desigual**: un 0,76 % para moda en España (Emprendedores.es, 2025, sin metodología), un 2,9 % para el e-commerce español general (Modelos de Planes de Negocio, s. f., sin fuente primaria) y un 2,7 % para moda en una tabla sin fuente clara (InMotion Hosting, s. f.). **No he podido verificar ninguna en su fuente original**; por eso concluyo con prudencia que el 2,5 % de ModaViva está en la parte alta del rango, y propongo contrastarlo con el estudio anual de Flat101.
+- El **orgánico**: concentra el 55 % de los ingresos sin coste publicitario, aunque depende del SEO.
+- El **SEM** es el único con coste directo: su CPA (**20-25 €**) es 3,3-4,2 veces el global de 6 €, que queda bajo por mezclar tráfico gratuito.
+- Un CPA de 20 € es el 16,7 % del VMP: el SEM compensa solo si el **margen bruto** por pedido supera el **16,7 %** (A) o el **20,8 %** (B). El caso no da el margen.
+- En B, directo y orgánico superan la media; el social (1 %) no justifica captación, pero sí marca.
+
+**Contraste con referencias.** El VMP coincide con el histórico (120 €). Las cifras de sector que encontré son **contradictorias y de calidad desigual**:
+
+- 0,76 % para moda en España (Emprendedores.es, 2025; sin metodología).
+- 2,9 % para el e-commerce español en general (Modelos de Planes de Negocio, s. f.; sin fuente primaria).
+- 2,7 % para moda (InMotion Hosting, s. f.; fuente poco clara).
+
+**No he podido verificar ninguna en su fuente original.** Concluyo con prudencia que el 2,5 % está en la parte alta del rango y propongo contrastarlo con el estudio anual de Flat101.
 
 ## Hito 3. Comportamiento de los usuarios
 
-**Repetidores.** 4.500 × 18 % = **810** repetidores y 3.690 de primera compra (supuesto: cada conversión es un pedido y una persona; un cliente puede haber comprado varias veces, así que es una aproximación). Si cada repetidor compró una vez al VMP: 810 × 120 = **97.200 €, el 18 % de la facturación**. La fidelidad es baja para una marca joven con 1,9 visitas mensuales por cliente: hay interés (los clientes vuelven a navegar casi dos veces al mes), pero no se traduce en recompra. El 25 % de las visitas ya son de retorno (180.000 − 135.000 = 45.000).
+**Repetidores:**
 
-**Rebote calibrado.** Rebote 42 % → 180.000 × 0,42 = 75.600 visitas de una página; 104.400 visitas navegan. Páginas totales = 180.000 × 3,6 = 648.000; descontando 75.600 de rebote: (648.000 − 75.600) ÷ 104.400 = **5,48 páginas por visita no rebotada**. Es una navegación profunda: el rebote no es un problema de calidad del tráfico sino de la primera impresión. La conversión sobre visitas con navegación es 4.500 ÷ 104.400 = 4,31 %. Como referencia, el rebote del 42 % coincide con el del sector *apparel* en 2020 (Contentsquare, 2020); es un dato antiguo y no lo uso como prueba actual. No hay rebote por canal, que sería el análisis ideal (el social suele rebotar más, pero no puedo afirmarlo con estos datos).
+- 4.500 × 18 % = **810** repetidores y 3.690 de primera compra (supuesto: cada conversión es un pedido y una persona; es una aproximación).
+- 810 × 120 € = **97.200 €**, el **18 %** de la facturación.
+- Los clientes vuelven a navegar casi 2 veces al mes (1,9) y el **25 %** de las visitas son de retorno (180.000 − 135.000 = 45.000), pero eso no se traduce en recompra.
 
-**Diagnóstico.** *Fortalezas:* conversión sólida, VMP estable, navegación profunda, 25 % de visitas de retorno. *Problemas:* recompra del 18 %, dependencia de un SEM caro y falta de datos por canal. **Microconversiones** que implementaría (Kaushik, 2010): crear cuenta, añadir a la lista de deseos, suscribirse a la newsletter, guía de tallas, valorar la compra y guardar el carrito; cada una crea un motivo de contacto posventa.
+**Rebote calibrado:**
+
+- 180.000 × 0,42 = **75.600** visitas de una página; **104.400** visitas navegan.
+- Páginas totales = 180.000 × 3,6 = 648.000. Descontando el rebote: (648.000 − 75.600) ÷ 104.400 = **5,48 páginas** por visita no rebotada.
+- Conclusión: navegación profunda; el rebote es un problema de **primera impresión**, no de calidad del tráfico.
+- Conversión sobre visitas con navegación: 4.500 ÷ 104.400 = **4,31 %**.
+- El 42 % coincide con el del sector *apparel* en 2020 (Contentsquare, 2020), dato antiguo que no uso como prueba. No hay rebote por canal.
+
+**Diagnóstico:**
+
+- **Fortalezas:** conversión sólida, VMP estable, navegación profunda y 25 % de visitas de retorno.
+- **Problemas:** recompra del 18 %, dependencia de un SEM caro y falta de datos por canal.
+- **Microconversiones** que implementaría (Kaushik, 2010): **crear cuenta, lista de deseos, newsletter, guía de tallas, guardar carrito y valorar la compra**. Cada una crea un motivo de contacto posventa.
 
 ![](grafico1_retencion.png){width=8.2cm} ![](grafico2_embudo_rebote.png){width=8.2cm}
 
@@ -63,15 +102,29 @@ Sigo las cuatro perspectivas del Cuadro de Mando Integral (Kaplan y Norton, 1992
 
 **Recomendaciones cuantitativas para el próximo trimestre** (escenario A; el tráfico se mantiene en 180.000 visitas y el VMP en 120 €).
 
-1. **Optimizar el SEM.** Supuesto: bajar el CPA SEM de 20 € a 16 € con palabras negativas y audiencias, manteniendo 1.350 conversiones. Inversión: 1.350 × 16 = 21.600 €; ahorro de **5.400 €**; CPA global 21.600 ÷ 4.500 = **4,80 €**.
-2. **Reducir el rebote del 42 % al 38 %** (velocidad y landings). Supuesto: la conversión de las visitas con navegación se mantiene en 4,31 % y hay un coste puntual de CRO de 3.000 €. Visitas con navegación: 180.000 × 0,62 = 111.600 → 4.810 compras (**+310**); ingresos **+37.241 €**; conversión global 2,67 %.
-3. **Programa de recompra por email y microconversiones.** Supuesto: el 5 % de los 3.690 primerizos compra de nuevo (+184 pedidos) con un coste de 1.500 €. Ingresos **+22.080 €**, CPA 1.500 ÷ 184 = **8,2 €** (frente a 20 € del SEM); repetidores = (810 + 184) ÷ 4.684 = **21,2 %**.
+**1. Optimizar el SEM**
 
-*Conjunto (sin solapamientos, que habría):* 4.994 pedidos, ingresos ≈ 599.300 € (+59.300 €), inversión 26.100 € (21.600 + 1.500 + 3.000), CPA ≈ **5,23 €** y conversión ≈ **2,77 %**, que cumple el objetivo O1 (≥ 2,75 %). Los costes de CRO y email (3.000 € y 1.500 €) son supuestos míos, no datos del caso.
+- **Supuesto:** el CPA SEM baja de 20 € a 16 € (palabras negativas, audiencias) con las mismas 1.350 conversiones.
+- **Impacto:** inversión 1.350 × 16 = 21.600 € → ahorro de **5.400 €** y CPA global 21.600 ÷ 4.500 = **4,80 €**.
+**2. Reducir el rebote del 42 % al 38 %** (velocidad y landings)
+
+- **Supuesto:** la conversión de las visitas con navegación sigue en 4,31 % y hay un coste puntual de CRO de 3.000 €.
+- **Impacto:** 180.000 × 0,62 = 111.600 visitas con navegación → 4.810 compras (**+310**), **+37.241 €** y conversión global **2,67 %**.
+**3. Recompra por email y microconversiones**
+
+- **Supuesto:** el 5 % de los 3.690 primerizos compra de nuevo (+184 pedidos) con un coste de 1.500 €.
+- **Impacto:** **+22.080 €**, CPA 1.500 ÷ 184 = **8,2 €** (frente a 20 € del SEM) y repetidores (810 + 184) ÷ 4.684 = **21,2 %**.
+
+**En conjunto** (sin solapamientos, que habría): **4.994 pedidos**, ingresos ≈ **599.300 €** (+59.300 €), inversión 26.100 €, CPA ≈ **5,23 €** y conversión ≈ **2,77 %**, que cumple el objetivo O1 (≥ 2,75 %). Los costes de CRO y email (3.000 € y 1.500 €) son **supuestos míos**, no datos del caso.
 
 ## Reflexión crítica
 
-Los datos no incluyen conversiones ni facturación por canal, así que el análisis por canal depende de supuestos (A y B), y el CPA de orgánico, social y directo (0 €) ignora costes reales. La atribución al SEM del 100 % de la inversión es una simplificación: un modelo de último clic infravalora el social y el orgánico. No hay datos de margen, devoluciones ni cancelaciones, imprescindibles para la rentabilidad real. Un trimestre no refleja la estacionalidad de la moda (rebajas, Black Friday). Hay una ambigüedad en «visitas repetidas mensuales por cliente» (1,9), que he leído como frecuencia de navegación, y en «clientes que repiten», que he aplicado a las 4.500 conversiones. Por último, las herramientas analíticas muestrean, miden cookies (y no personas) y dependen del consentimiento, por lo que las cifras son estimaciones.
+- **Sin datos por canal:** el análisis depende de supuestos (A y B) y el CPA de 0 € ignora costes reales.
+- **Atribución:** imputar el 100 % de la inversión al SEM simplifica; el último clic infravalora social y orgánico.
+- **Faltan margen, devoluciones y cancelaciones**, imprescindibles para medir la rentabilidad real.
+- **Estacionalidad:** un trimestre no refleja rebajas ni Black Friday.
+- **Ambigüedades:** «1,9 visitas mensuales por cliente» se lee como frecuencia de navegación, y el 18 % se aplica a las 4.500 conversiones.
+- **Herramientas:** miden cookies (no personas), muestrean y dependen del consentimiento; son estimaciones.
 
 ## IA Cognición
 
