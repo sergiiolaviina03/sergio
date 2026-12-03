@@ -102,4 +102,36 @@ ax.set_xticks([0, 100_000, 200_000]); ax.set_xticklabels(["0", "100.000", "200.0
 ax.spines[["top", "right"]].set_visible(False)
 ax.set_title("Gráfico 2. Embudo y calibración del rebote (42 % con 3,6 págs/visita)", fontsize=10)
 fig.tight_layout(); fig.savefig("grafico2_embudo_rebote.png", dpi=200); plt.close(fig)
-print("\nGráficos guardados: grafico1_retencion.png, grafico2_embudo_rebote.png")
+
+# ---------- GRÁFICOS EXTRA PARA EL INFORME VISUAL ----------
+fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.9))
+canales = list(mix); xA = [r[3] for r in A]; xB = [r[3] for r in B]
+import numpy as np
+x = np.arange(4); w = .38
+ax[0].bar(x - w/2, xA, w, color=gris, label="Supuesto A (2,5 % en todos)")
+ax[0].bar(x + w/2, xB, w, color=verde, label="Escenario B (ilustrativo)")
+ax[0].set_xticks(x); ax[0].set_xticklabels(canales, fontsize=8.5); ax[0].set_title("Conversiones por canal", fontsize=10)
+ax[0].legend(fontsize=7.5, frameon=False); ax[0].spines[["top", "right"]].set_visible(False)
+ax[1].bar(["CPA global", "CPA SEM (A)", "CPA SEM (B)"], [cpa, A[1][6], B[1][6]], color=[verde, naranja, naranja])
+for i, v in enumerate([cpa, A[1][6], B[1][6]]): ax[1].text(i, v + .6, f"{v:.0f} €", ha="center", fontweight="bold")
+ax[1].set_title("El CPA global (6 €) oculta el SEM", fontsize=10); ax[1].set_ylim(0, 30); ax[1].spines[["top", "right"]].set_visible(False)
+ax[1].tick_params(axis="x", labelsize=8.5)
+fig.tight_layout(); fig.savefig("grafico3_canales.png", dpi=200); plt.close(fig)
+
+fig, ax = plt.subplots(figsize=(7.2, 2.9))
+pasos = ["Hoy", "+ SEM más\neficiente", "+ Menos\nrebote", "+ Recompra\nemail", "Próximo\ntrimestre"]
+inc = [0, 0, (conv2 - conversiones) * vmp / 1000, extra * vmp / 1000]
+base = facturacion / 1000
+vals = [base, 0, inc[2], inc[3]]
+ax.bar(0, base, color=gris); ax.text(0, base + 4, "540 mil €", ha="center", fontweight="bold")
+ax.bar(1, 5.4, bottom=0, color=verde, alpha=0); ax.text(1, base + 4, "ahorra 5,4 mil €\nde inversión", ha="center", fontsize=8.5, color=verde)
+ax.bar(1, 0.001)
+ax.bar(2, inc[2], bottom=base, color=verde); ax.text(2, base + inc[2] + 4, f"+{inc[2]:.1f} mil €", ha="center", fontweight="bold")
+ax.bar(3, inc[3], bottom=base + inc[2], color=verde); ax.text(3, base + inc[2] + inc[3] + 4, f"+{inc[3]:.1f} mil €", ha="center", fontweight="bold")
+ax.bar(4, base + inc[2] + inc[3], color=naranja); ax.text(4, base + inc[2] + inc[3] + 4, f"{base+inc[2]+inc[3]:.0f} mil €", ha="center", fontweight="bold")
+ax.set_xticks(range(5)); ax.set_xticklabels(pasos, fontsize=8.5); ax.set_ylim(480, 640)
+ax.set_title("Impacto estimado en ingresos (sin solapamientos; eje desde 480 mil €)", fontsize=10)
+ax.spines[["top", "right"]].set_visible(False)
+fig.tight_layout(); fig.savefig("grafico4_impacto.png", dpi=200); plt.close(fig)
+
+print("\nGráficos guardados: grafico1_retencion.png, grafico2_embudo_rebote.png, grafico3_canales.png, grafico4_impacto.png")
