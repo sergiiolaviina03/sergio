@@ -1,0 +1,26 @@
+Estoy logueado en el aula virtual de UNIR en esta pestaña. Necesito que SOLO LEAS y COPIES texto; no entregues ni envíes nada, no subas archivos, no pulses «Enviar», «Entregar» ni nada que modifique mi cuenta, y no compartas ninguna de mis credenciales.
+
+TAREA
+Para cada una de estas actividades de mis asignaturas, abre la actividad y copia, literal y completo, en un único documento de texto:
+1. El enunciado completo (objetivos, pautas, hitos, extensión y formato).
+2. La rúbrica de evaluación completa (criterios, puntos y descripción de cada nivel). La rúbrica suele estar en el apartado de calificación de la actividad.
+3. Cualquier material adjunto que sea texto (briefing, caso, datos). Si es un archivo (Word, PDF), dime su nombre y descárgalo a mi carpeta de Descargas, pero no lo modifiques.
+
+ACTIVIDADES A REVISAR
+- Marketing móvil: actividad «Momento móvil» (anota la MARCA que me toca).
+- Comercio electrónico: actividad de Nörm Skincare (copia el briefing completo).
+- Métricas y analíticas digitales: actividad de ModaViva (analítica web).
+- Cualquier otra actividad pendiente en las asignaturas de esta página (lista solo su nombre y fecha de entrega).
+
+FORMATO DE LA RESPUESTA
+Devuélveme un único bloque de texto por actividad con este esquema, para pegarlo tal cual en otro chat:
+
+## [Asignatura] · [Nombre de la actividad]
+**Fecha de entrega:** …
+**Marca / caso:** …
+**Enunciado:** (texto literal)
+**Rúbrica:** (texto literal, con puntos por criterio)
+**Extensión y formato exigidos:** …
+**Entregable:** (informe, presentación, vídeo, enlace a conversación con IA…)
+
+Si algo no se puede ver o no tienes permiso, dímelo en vez de inventarlo. Al terminar, resume en una línea qué actividades has podido leer y cuáles no.
