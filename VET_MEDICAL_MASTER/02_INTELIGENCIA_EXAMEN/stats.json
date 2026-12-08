@@ -1,0 +1,1217 @@
+{
+ "total_items": 488,
+ "items_A": 364,
+ "items_B": 124,
+ "conceptos_unicos": 404,
+ "clusters_repetidos": 77,
+ "por_tema": {
+  "D01": {
+   "items": 3,
+   "unicos": 2,
+   "A": 2,
+   "B": 1,
+   "tier_evidencia": "D",
+   "titulo": "Afecciones orofaríngeas. Aproximación al paciente con disfagia"
+  },
+  "D02": {
+   "items": 4,
+   "unicos": 3,
+   "A": 3,
+   "B": 1,
+   "tier_evidencia": "D",
+   "titulo": "Esófago: regurgitación, megaesófago, esofagitis, obstrucción y cuerpo extraño"
+  },
+  "D03": {
+   "items": 21,
+   "unicos": 18,
+   "A": 16,
+   "B": 5,
+   "tier_evidencia": "A",
+   "titulo": "Estómago: vómito, gastritis, úlcera, dilatación-torsión gástrica, motilidad"
+  },
+  "D04": {
+   "items": 11,
+   "unicos": 9,
+   "A": 7,
+   "B": 4,
+   "tier_evidencia": "C",
+   "titulo": "Intestino I: aproximación a la diarrea y diarrea aguda"
+  },
+  "D05": {
+   "items": 20,
+   "unicos": 20,
+   "A": 16,
+   "B": 4,
+   "tier_evidencia": "A",
+   "titulo": "Intestino II: diarrea crónica, enteropatías crónicas, intestino grueso y estreñimiento"
+  },
+  "D06": {
+   "items": 9,
+   "unicos": 8,
+   "A": 8,
+   "B": 1,
+   "tier_evidencia": "C",
+   "titulo": "Hígado I: aproximación al paciente hepatobiliar e interpretación laboratorial"
+  },
+  "D07": {
+   "items": 22,
+   "unicos": 17,
+   "A": 17,
+   "B": 5,
+   "tier_evidencia": "A",
+   "titulo": "Hígado II: hepatopatías caninas y felinas (hepatitis crónica, cobre, shunt, lipidosis, colangitis)"
+  },
+  "D08": {
+   "items": 19,
+   "unicos": 13,
+   "A": 14,
+   "B": 5,
+   "tier_evidencia": "B",
+   "titulo": "Páncreas exocrino: pancreatitis e insuficiencia pancreática exocrina"
+  },
+  "R01": {
+   "items": 33,
+   "unicos": 30,
+   "A": 33,
+   "B": 0,
+   "tier_evidencia": "S",
+   "titulo": "Reticulorumen I: alteraciones motoras y de la pared (timpanismo, RPT, indigestión vagal)"
+  },
+  "R02": {
+   "items": 24,
+   "unicos": 22,
+   "A": 24,
+   "B": 0,
+   "tier_evidencia": "A",
+   "titulo": "Reticulorumen II: alteraciones fermentativas (indigestión simple, alcalosis, acidosis)"
+  },
+  "R03": {
+   "items": 33,
+   "unicos": 28,
+   "A": 28,
+   "B": 5,
+   "tier_evidencia": "S",
+   "titulo": "Abomaso y ciego: desplazamientos, vólvulo, úlcera, impactación, dilatación-torsión de ciego"
+  },
+  "R04": {
+   "items": 23,
+   "unicos": 18,
+   "A": 18,
+   "B": 5,
+   "tier_evidencia": "A",
+   "titulo": "Patología digestiva del ternero lactante: diarrea neonatal, ruminal drinking, abomasitis, destete"
+  },
+  "E01": {
+   "items": 13,
+   "unicos": 13,
+   "A": 10,
+   "B": 3,
+   "tier_evidencia": "B",
+   "titulo": "Síndrome cólico en équidos"
+  },
+  "P01": {
+   "items": 48,
+   "unicos": 39,
+   "A": 35,
+   "B": 13,
+   "tier_evidencia": "S",
+   "titulo": "Vías altas: cavidad nasal y laringe (secreción nasal, estridor/estertor, BOAS, parálisis laríngea)"
+  },
+  "P02": {
+   "items": 42,
+   "unicos": 35,
+   "A": 36,
+   "B": 6,
+   "tier_evidencia": "S",
+   "titulo": "Vías bajas: tráquea y bronquios (tos, colapso traqueal, CIRDC, bronquitis crónica, asma felina)"
+  },
+  "P03": {
+   "items": 30,
+   "unicos": 26,
+   "A": 23,
+   "B": 7,
+   "tier_evidencia": "S",
+   "titulo": "Parénquima pulmonar: dificultad respiratoria, neumonías, edema, enfermedad vascular pulmonar"
+  },
+  "P04": {
+   "items": 25,
+   "unicos": 22,
+   "A": 15,
+   "B": 10,
+   "tier_evidencia": "A",
+   "titulo": "Cavidad pleural: derrame pleural, quilotórax, piotórax, neumotórax"
+  },
+  "C01": {
+   "items": 23,
+   "unicos": 18,
+   "A": 9,
+   "B": 14,
+   "tier_evidencia": "A",
+   "titulo": "Insuficiencia cardiaca: fisiopatología, mecanismos compensadores y manejo general"
+  },
+  "C02": {
+   "items": 21,
+   "unicos": 16,
+   "A": 12,
+   "B": 9,
+   "tier_evidencia": "A",
+   "titulo": "Endocardio: degeneración valvular mitral crónica (endocardiosis) y endocarditis infecciosa"
+  },
+  "C03": {
+   "items": 28,
+   "unicos": 19,
+   "A": 18,
+   "B": 10,
+   "tier_evidencia": "A",
+   "titulo": "Miocardio: CMD canina, CMH felina, CMR, miocarditis"
+  },
+  "C04": {
+   "items": 12,
+   "unicos": 8,
+   "A": 7,
+   "B": 5,
+   "tier_evidencia": "C",
+   "titulo": "Pericardio: derrame pericárdico y pericarditis traumática en rumiantes"
+  },
+  "C05": {
+   "items": 16,
+   "unicos": 12,
+   "A": 11,
+   "B": 5,
+   "tier_evidencia": "B",
+   "titulo": "Cardiopatías congénitas: malformaciones valvulares y derivaciones (CAP, EA, EP, CIV, tetralogía)"
+  },
+  "C06": {
+   "items": 8,
+   "unicos": 8,
+   "A": 2,
+   "B": 6,
+   "tier_evidencia": "C",
+   "titulo": "Arritmias y ECG: bradiarritmias, taquiarritmias supraventriculares y ventriculares"
+  }
+ },
+ "por_bloque": {
+  "I Digestivo monogástricos": {
+   "items": 109,
+   "unicos": 90
+  },
+  "II Digestivo grandes animales": {
+   "items": 126,
+   "unicos": 111
+  },
+  "III Respiratorio": {
+   "items": 145,
+   "unicos": 122
+  },
+  "IV Cardiovascular": {
+   "items": 108,
+   "unicos": 81
+  }
+ },
+ "tipos": {
+  "caso clínico": 70,
+  "multirrespuesta": 116,
+  "respuesta única": 224,
+  "emparejar/completar": 20,
+  "negativa (FALSA/NO)": 29,
+  "imagen": 11,
+  "verdadero/falso": 18
+ },
+ "competencias": {
+  "fisiopatología": 21,
+  "clínica": 35,
+  "conceptos generales": 261,
+  "diagnóstico": 74,
+  "etiología/epidemiología": 38,
+  "tratamiento": 59
+ },
+ "enfermedades": {
+  "Insuficiencia cardiaca / mecanismos compensadores": {
+   "items": 40,
+   "conceptos_unicos": 32
+  },
+  "Degeneración valvular mitral (DVC)": {
+   "items": 19,
+   "conceptos_unicos": 15
+  },
+  "Endocarditis infecciosa": {
+   "items": 10,
+   "conceptos_unicos": 7
+  },
+  "Cardiomiopatía hipertrófica felina": {
+   "items": 15,
+   "conceptos_unicos": 11
+  },
+  "Cardiomiopatía dilatada canina": {
+   "items": 24,
+   "conceptos_unicos": 18
+  },
+  "Derrame pericárdico": {
+   "items": 21,
+   "conceptos_unicos": 16
+  },
+  "Congénitas (CAP, EA, EP, Fallot)": {
+   "items": 29,
+   "conceptos_unicos": 23
+  },
+  "Arritmias / ECG": {
+   "items": 30,
+   "conceptos_unicos": 25
+  },
+  "Secreción nasal / epistaxis": {
+   "items": 41,
+   "conceptos_unicos": 37
+  },
+  "Aspergilosis / criptococosis": {
+   "items": 9,
+   "conceptos_unicos": 7
+  },
+  "Parálisis laríngea": {
+   "items": 17,
+   "conceptos_unicos": 14
+  },
+  "Síndrome braquicefálico": {
+   "items": 7,
+   "conceptos_unicos": 5
+  },
+  "Colapso traqueal": {
+   "items": 18,
+   "conceptos_unicos": 15
+  },
+  "CIRDC (tos de las perreras)": {
+   "items": 7,
+   "conceptos_unicos": 7
+  },
+  "Bronquitis crónica canina": {
+   "items": 14,
+   "conceptos_unicos": 12
+  },
+  "Asma felina": {
+   "items": 23,
+   "conceptos_unicos": 21
+  },
+  "Neumonía bacteriana": {
+   "items": 20,
+   "conceptos_unicos": 17
+  },
+  "Neumonía / bronconeumopatía eosinofílica": {
+   "items": 6,
+   "conceptos_unicos": 5
+  },
+  "Edema pulmonar": {
+   "items": 31,
+   "conceptos_unicos": 27
+  },
+  "Derrame pleural / quilotórax / piotórax": {
+   "items": 32,
+   "conceptos_unicos": 26
+  },
+  "Neumotórax": {
+   "items": 8,
+   "conceptos_unicos": 8
+  },
+  "Disfagia": {
+   "items": 5,
+   "conceptos_unicos": 4
+  },
+  "Megaesófago / esofagitis / CE esofágico": {
+   "items": 38,
+   "conceptos_unicos": 29
+  },
+  "Gastritis": {
+   "items": 8,
+   "conceptos_unicos": 6
+  },
+  "Úlcera gástrica (pequeños animales)": {
+   "items": 2,
+   "conceptos_unicos": 2
+  },
+  "Dilatación-vólvulo gástrico": {
+   "items": 5,
+   "conceptos_unicos": 5
+  },
+  "Diarrea aguda (SDHA, parvovirus)": {
+   "items": 11,
+   "conceptos_unicos": 11
+  },
+  "Diarrea crónica / enteropatías crónicas": {
+   "items": 27,
+   "conceptos_unicos": 25
+  },
+  "Colitis / megacolon / estreñimiento": {
+   "items": 12,
+   "conceptos_unicos": 12
+  },
+  "Pancreatitis": {
+   "items": 13,
+   "conceptos_unicos": 8
+  },
+  "Insuficiencia pancreática exocrina": {
+   "items": 18,
+   "conceptos_unicos": 15
+  },
+  "Diagnóstico laboratorial hepático": {
+   "items": 12,
+   "conceptos_unicos": 10
+  },
+  "Encefalopatía / insuficiencia hepática": {
+   "items": 15,
+   "conceptos_unicos": 12
+  },
+  "Shunt portosistémico": {
+   "items": 19,
+   "conceptos_unicos": 15
+  },
+  "Lipidosis hepática felina": {
+   "items": 6,
+   "conceptos_unicos": 6
+  },
+  "Colangitis": {
+   "items": 8,
+   "conceptos_unicos": 7
+  },
+  "Hepatitis por cobre": {
+   "items": 4,
+   "conceptos_unicos": 4
+  },
+  "Timpanismo / meteorismo": {
+   "items": 26,
+   "conceptos_unicos": 24
+  },
+  "Motilidad ruminal: rumia / eructo": {
+   "items": 9,
+   "conceptos_unicos": 7
+  },
+  "Reticulitis / RPT": {
+   "items": 18,
+   "conceptos_unicos": 16
+  },
+  "Indigestión vagal": {
+   "items": 17,
+   "conceptos_unicos": 14
+  },
+  "Indigestión simple": {
+   "items": 15,
+   "conceptos_unicos": 14
+  },
+  "Acidosis ruminal": {
+   "items": 38,
+   "conceptos_unicos": 34
+  },
+  "Alcalosis ruminal": {
+   "items": 20,
+   "conceptos_unicos": 17
+  },
+  "Desplazamiento / vólvulo de abomaso": {
+   "items": 31,
+   "conceptos_unicos": 29
+  },
+  "Úlcera de abomaso": {
+   "items": 13,
+   "conceptos_unicos": 10
+  },
+  "Impactación de abomaso": {
+   "items": 6,
+   "conceptos_unicos": 6
+  },
+  "Dilatación de ciego": {
+   "items": 10,
+   "conceptos_unicos": 10
+  },
+  "Diarrea neonatal del ternero": {
+   "items": 16,
+   "conceptos_unicos": 15
+  },
+  "Ruminal drinking": {
+   "items": 6,
+   "conceptos_unicos": 4
+  },
+  "Abomasitis / indigestión de destete": {
+   "items": 7,
+   "conceptos_unicos": 6
+  },
+  "Cólico equino": {
+   "items": 18,
+   "conceptos_unicos": 18
+  }
+ },
+ "repetidas_mas_veces": [
+  {
+   "cluster": "K203",
+   "tema": "D08",
+   "n": 4,
+   "ids": [
+    "A0220",
+    "A0225",
+    "A0226",
+    "B0456"
+   ],
+   "enunciado": "Señala la/s respuesta/s correcta/s (pancreatitis):"
+  },
+  {
+   "cluster": "K041",
+   "tema": "C05",
+   "n": 3,
+   "ids": [
+    "A0046",
+    "B0427",
+    "B0430"
+   ],
+   "enunciado": "Cual o cuales de las siguientes afirmaciones es correcta en relación con la estenosis aórtica"
+  },
+  {
+   "cluster": "K128",
+   "tema": "P03",
+   "n": 3,
+   "ids": [
+    "A0140",
+    "A0141",
+    "B0420"
+   ],
+   "enunciado": "En relación con la neumonía bacteriana (NB) podemos afirmar que:"
+  },
+  {
+   "cluster": "K290",
+   "tema": "R03",
+   "n": 3,
+   "ids": [
+    "A0317",
+    "A0319",
+    "A0322"
+   ],
+   "enunciado": "En relación a las úlceras de abomaso podemos afirmar que:"
+  },
+  {
+   "cluster": "K293",
+   "tema": "R03",
+   "n": 3,
+   "ids": [
+    "A0323",
+    "A0324",
+    "A0326"
+   ],
+   "enunciado": "Señala la respuesta correcta acerca de la úlcera de abomaso:"
+  },
+  {
+   "cluster": "K312",
+   "tema": "R04",
+   "n": 3,
+   "ids": [
+    "A0344",
+    "B0468",
+    "B0470"
+   ],
+   "enunciado": "Ruminal drinking. Respecto a esta patología podemos afirmar:"
+  },
+  {
+   "cluster": "K001",
+   "tema": "C01",
+   "n": 2,
+   "ids": [
+    "A0000",
+    "B0391"
+   ],
+   "enunciado": "La Insuficiencia cardiaca o fallo cardiaco es el síndrome clínico que se produce cuando una enfermedad cardíaca provoca una disfunción lo suficientemente severa como para desbordar los mecanismos comp"
+  },
+  {
+   "cluster": "K002",
+   "tema": "C01",
+   "n": 2,
+   "ids": [
+    "A0001",
+    "B0389"
+   ],
+   "enunciado": "La manifestación de una insuficiencia cardíaca congestiva derecha en las diferentes especies animales se caracteriza por:"
+  },
+  {
+   "cluster": "K003",
+   "tema": "C01",
+   "n": 2,
+   "ids": [
+    "A0002",
+    "A0004"
+   ],
+   "enunciado": "Señala la respuesta CORRECTA en relación con la insuficiencia cardíaca:"
+  },
+  {
+   "cluster": "K006",
+   "tema": "C01",
+   "n": 2,
+   "ids": [
+    "A0006",
+    "B0393"
+   ],
+   "enunciado": "En relación con los Mecanismos del fallo cardíaco señala las respuestas verdaderas"
+  },
+  {
+   "cluster": "K008",
+   "tema": "C01",
+   "n": 2,
+   "ids": [
+    "A0008",
+    "B0388"
+   ],
+   "enunciado": "Indica las respuestas correctas en relación con los pépticos natriuréticos"
+  },
+  {
+   "cluster": "K009",
+   "tema": "C02",
+   "n": 2,
+   "ids": [
+    "A0009",
+    "B0401"
+   ],
+   "enunciado": "El estadio B2 de la degeneración valvular crónica engloba a perros con regurgitación mitral sin signos clínicos, pero con agrandamiento del corazón izquierdo, evidenciado por resultados radiográficos "
+  },
+  {
+   "cluster": "K013",
+   "tema": "C02",
+   "n": 2,
+   "ids": [
+    "A0013",
+    "B0400"
+   ],
+   "enunciado": "Señala las respuestas verdaderas en relación con los estadios clínicos de la degeneración valvular crónica (DVC)"
+  },
+  {
+   "cluster": "K016",
+   "tema": "C02",
+   "n": 2,
+   "ids": [
+    "A0016",
+    "B0395"
+   ],
+   "enunciado": "Indica que afirmaciones te parecen correctas en relación con las manifestaciones clínicas y diagnóstico de las endocarditis bacterianas en perros"
+  },
+  {
+   "cluster": "K018",
+   "tema": "C02",
+   "n": 2,
+   "ids": [
+    "A0018",
+    "A0020"
+   ],
+   "enunciado": "Señala la respuesta verdadera en relación a las endocarditis bacterianas:"
+  },
+  {
+   "cluster": "K019",
+   "tema": "C02",
+   "n": 2,
+   "ids": [
+    "A0019",
+    "B0398"
+   ],
+   "enunciado": "Señala las respuestas correctas en relación con la etiología de las endocarditis bacterianas en las diferentes especies."
+  },
+  {
+   "cluster": "K020",
+   "tema": "C03",
+   "n": 2,
+   "ids": [
+    "A0021",
+    "B0405"
+   ],
+   "enunciado": "A un gato con cardiomiopatía hipertrófica felina con agrandamientos severo del atrio izquierdo pero sin síntomas (Estadío B2) y presencia de signos de estasis sanguíneo le administraríamos aspirina co"
+  },
+  {
+   "cluster": "K022",
+   "tema": "C03",
+   "n": 2,
+   "ids": [
+    "A0023",
+    "B0406"
+   ],
+   "enunciado": "Empareja adecuadamente las definiciones con la enfermedad miocárdica felina correspondiente"
+  },
+  {
+   "cluster": "K024",
+   "tema": "C03",
+   "n": 2,
+   "ids": [
+    "A0025",
+    "A0027"
+   ],
+   "enunciado": "Que afirmación es verdadera en relación a las cardiomiopatías felinas:"
+  },
+  {
+   "cluster": "K025",
+   "tema": "C03",
+   "n": 2,
+   "ids": [
+    "A0026",
+    "B0414"
+   ],
+   "enunciado": "Señala las sentencias verdaderas en relación con las manifestaciones clínicas de la cardiomiopatía hipertrófica felina"
+  },
+  {
+   "cluster": "K029",
+   "tema": "C03",
+   "n": 2,
+   "ids": [
+    "A0031",
+    "A0032"
+   ],
+   "enunciado": "En relación con las Cardiopatías dilatadas caninas que afirmación es verdadera:"
+  },
+  {
+   "cluster": "K030",
+   "tema": "C03",
+   "n": 2,
+   "ids": [
+    "A0033",
+    "B0409"
+   ],
+   "enunciado": "La fisiopatología de la cardiomiopatía dilatada canina (CMD) se caracteriza por las siguientes circunstancias. Señala aquellas que consideres ciertas"
+  },
+  {
+   "cluster": "K031",
+   "tema": "C03",
+   "n": 2,
+   "ids": [
+    "A0034",
+    "B0412"
+   ],
+   "enunciado": "Qué es el NT-ProBNP y cómo se comporta en la cardiomiopatía dilatada canina"
+  },
+  {
+   "cluster": "K033",
+   "tema": "C03",
+   "n": 2,
+   "ids": [
+    "A0036",
+    "A0037"
+   ],
+   "enunciado": "Señala la respuesta correcta en relación con la CMD canina:"
+  },
+  {
+   "cluster": "K035",
+   "tema": "C04",
+   "n": 2,
+   "ids": [
+    "A0039",
+    "B0417"
+   ],
+   "enunciado": "Asocia cada especie a una causa frecuente de derrame pericárdico que consideres le puede afectar"
+  },
+  {
+   "cluster": "K037",
+   "tema": "C04",
+   "n": 2,
+   "ids": [
+    "A0041",
+    "B0419"
+   ],
+   "enunciado": "Qué características electrocardiográficas son compatibles con la presencia de un derrame pericárdico"
+  },
+  {
+   "cluster": "K039",
+   "tema": "C04",
+   "n": 2,
+   "ids": [
+    "A0043",
+    "B0415"
+   ],
+   "enunciado": "Señala cuales de las siguientes afirmaciones es correcta en relación con la fisiopatología y manifestaciones clínicas del derrame pericárdico en perros"
+  },
+  {
+   "cluster": "K040",
+   "tema": "C04",
+   "n": 2,
+   "ids": [
+    "A0044",
+    "A0045"
+   ],
+   "enunciado": "Señala la respuesta correcta al hablar de derrame pericárdico:"
+  },
+  {
+   "cluster": "K045",
+   "tema": "C05",
+   "n": 2,
+   "ids": [
+    "A0050",
+    "B0428"
+   ],
+   "enunciado": "Cuál o cuáles de los siguientes hallazgos NO se corresponde con una Tetralogía de Fallot"
+  },
+  {
+   "cluster": "K047",
+   "tema": "C05",
+   "n": 2,
+   "ids": [
+    "A0052",
+    "A0053"
+   ],
+   "enunciado": "Que afirmación es verdadera en relación con el conducto arterioso persistente (CAP):"
+  },
+  {
+   "cluster": "K053",
+   "tema": "P01",
+   "n": 2,
+   "ids": [
+    "A0059",
+    "B0371"
+   ],
+   "enunciado": "Se presenta en consulta un Bulldog Francés de 5 meses con estertores, ronquidos, marcado estridor, tos, aumento del esfuerzo respiratorio y marcada estenosis de los orificios nasales. El propietario r"
+  },
+  {
+   "cluster": "K056",
+   "tema": "P01",
+   "n": 2,
+   "ids": [
+    "A0062",
+    "A0064"
+   ],
+   "enunciado": "Un gato macho común europeo de 5 años se presenta en consulta con signos de dificultad respiratoria. Dos días antes había comenzado a mostrar menos apetito y menor actividad física. La exploración mue"
+  },
+  {
+   "cluster": "K062",
+   "tema": "P02",
+   "n": 2,
+   "ids": [
+    "A0069",
+    "A0070"
+   ],
+   "enunciado": "Un perro mestizo macho de 5 años se presenta en consulta debido a una tos seca no productiva que apareció de manera repentina hace 24h. Más allá de su tos el paciente se muestra alerta, activo y con b"
+  },
+  {
+   "cluster": "K064",
+   "tema": "P01",
+   "n": 2,
+   "ids": [
+    "A0072",
+    "B0442"
+   ],
+   "enunciado": "Una gata Persa de 12 años de edad se presenta en consulta con signos de dificultad respiratoria. Una semana antes había comenzado a mostrar menos apetito y menor actividad física. La exploración físic"
+  },
+  {
+   "cluster": "K068",
+   "tema": "P01",
+   "n": 2,
+   "ids": [
+    "A0076",
+    "B0364"
+   ],
+   "enunciado": "El diagnóstico diferencial de SANGRADO NASAL debe incluir procesos como leishmaniosis, ehrlichiosis, hipertensión sistémica y coagulopatías."
+  },
+  {
+   "cluster": "K074",
+   "tema": "P01",
+   "n": 2,
+   "ids": [
+    "A0082",
+    "B0365"
+   ],
+   "enunciado": "Señala el enunciado verdadero en relación con las afecciones de la CAVIDAD NASAL en la especie felina:"
+  },
+  {
+   "cluster": "K076",
+   "tema": "P01",
+   "n": 2,
+   "ids": [
+    "A0084",
+    "A0086"
+   ],
+   "enunciado": "Enunciado verdadero en relación con las siguientes afecciones de VÍAS RESPIRATORIAS ALTAS:"
+  },
+  {
+   "cluster": "K082",
+   "tema": "P01",
+   "n": 2,
+   "ids": [
+    "A0091",
+    "B0369"
+   ],
+   "enunciado": "Cuál de entre los siguientes registros sitúa a la PARÁLISIS LARÍNGEA como unos de los principales diagnósticos diferenciales"
+  },
+  {
+   "cluster": "K086",
+   "tema": "P01",
+   "n": 2,
+   "ids": [
+    "A0095",
+    "A0096"
+   ],
+   "enunciado": "En relación con parálisis laríngea en perros podemos afirmar que:"
+  },
+  {
+   "cluster": "K087",
+   "tema": "P01",
+   "n": 2,
+   "ids": [
+    "A0097",
+    "B0372"
+   ],
+   "enunciado": "Cuál de las siguientes anormalidades se describen en pacientes BRAQUICÉFALOS que provocan la coexistencia de sintomatología digestiva junto con la respiratoria:"
+  },
+  {
+   "cluster": "K095",
+   "tema": "P02",
+   "n": 2,
+   "ids": [
+    "A0105",
+    "A0126"
+   ],
+   "enunciado": "Cuál de los siguientes registros sitúa al COLAPSO TRAQUEAL como uno de los principales diagnósticos diferenciales"
+  },
+  {
+   "cluster": "K100",
+   "tema": "P02",
+   "n": 2,
+   "ids": [
+    "A0110",
+    "B0378"
+   ],
+   "enunciado": "Señala el enunciado correcto en relación con el colapso traqueal:"
+  },
+  {
+   "cluster": "K103",
+   "tema": "P02",
+   "n": 2,
+   "ids": [
+    "A0113",
+    "B0379"
+   ],
+   "enunciado": "Señala la respuesta o respuestas correctas en relación con la broncomalacia."
+  },
+  {
+   "cluster": "K112",
+   "tema": "P02",
+   "n": 2,
+   "ids": [
+    "A0122",
+    "B0380"
+   ],
+   "enunciado": "En relación con la Bronquitis Crónica Canina:"
+  },
+  {
+   "cluster": "K119",
+   "tema": "P02",
+   "n": 2,
+   "ids": [
+    "A0130",
+    "B0382"
+   ],
+   "enunciado": "Indica los enunciados verdaderos en relación con el tratamiento del asma felina"
+  },
+  {
+   "cluster": "K121",
+   "tema": "P02",
+   "n": 2,
+   "ids": [
+    "A0132",
+    "A0133"
+   ],
+   "enunciado": "Que sentencia es cierta con respecto al asma felina:"
+  },
+  {
+   "cluster": "K126",
+   "tema": "P03",
+   "n": 2,
+   "ids": [
+    "A0138",
+    "B0421"
+   ],
+   "enunciado": "Cuál de los siguientes son medidas terapéuticas obligadas en caso de neumonía bacteriana"
+  },
+  {
+   "cluster": "K136",
+   "tema": "P03",
+   "n": 2,
+   "ids": [
+    "A0149",
+    "B0422"
+   ],
+   "enunciado": "Señala la respuesta FALSA en relación con la neumonía eosinofílica canina."
+  },
+  {
+   "cluster": "K146",
+   "tema": "P04",
+   "n": 2,
+   "ids": [
+    "A0159",
+    "B0438"
+   ],
+   "enunciado": "Indica el porcentaje de cada una de estas causas de derrame pleural en la especie felina:"
+  },
+  {
+   "cluster": "K150",
+   "tema": "P04",
+   "n": 2,
+   "ids": [
+    "A0163",
+    "B0440"
+   ],
+   "enunciado": "En qué situaciones el estudio del líquido pleural mediante toracocentesis NO es una prueba complementaria de utilidad para la gestión del caso"
+  },
+  {
+   "cluster": "K152",
+   "tema": "P04",
+   "n": 2,
+   "ids": [
+    "A0165",
+    "B0443"
+   ],
+   "enunciado": "Señala las respuestas verdaderas en relación con el quilotórax."
+  },
+  {
+   "cluster": "K156",
+   "tema": "D02",
+   "n": 2,
+   "ids": [
+    "A0169",
+    "B0450"
+   ],
+   "enunciado": "Buster es un Golden Retriever de 4 años que se presenta en consulta con un cuadro de regurgitación desde hace 3 meses. En la radiografía de tórax se confirma la presencia de una dilatación generalizad"
+  },
+  {
+   "cluster": "K157",
+   "tema": "D07",
+   "n": 2,
+   "ids": [
+    "A0170",
+    "A0182"
+   ],
+   "enunciado": "Fresita es una Yorkshire de 4 meses que llegó a consulta con signos de encefalopatía hepática y un cuadro compatible con shunt Portosistémico. ¿Qué parámetro/s sería interesante valorar?"
+  },
+  {
+   "cluster": "K160",
+   "tema": "D04",
+   "n": 2,
+   "ids": [
+    "A0173",
+    "B0483"
+   ],
+   "enunciado": "Lola es una cachorra de 6 meses y 1.5 kg de peso que acude a consulta con un cuadro de vómitos y diarrea desde hace 2 días; vacunaciones y desparasitaciones están al día. En el examen físico general, "
+  },
+  {
+   "cluster": "K161",
+   "tema": "D04",
+   "n": 2,
+   "ids": [
+    "A0174",
+    "B0486"
+   ],
+   "enunciado": "Milú, es un gato siamés de 13 años, que acude a consulta con un cuadro de pérdida de peso y diarrea desde hace unos 2 meses. Señala cuál de las siguientes afirmaciones es VERDADERA:"
+  },
+  {
+   "cluster": "K171",
+   "tema": "D01",
+   "n": 2,
+   "ids": [
+    "A0185",
+    "A0186"
+   ],
+   "enunciado": "En relación a la disfagia indica cuál de las siguientes afirmaciones es VERDADERA:"
+  },
+  {
+   "cluster": "K178",
+   "tema": "D03",
+   "n": 2,
+   "ids": [
+    "A0193",
+    "A0194"
+   ],
+   "enunciado": "En relación a la gastritis aguda podemos afirmar:"
+  },
+  {
+   "cluster": "K179",
+   "tema": "D03",
+   "n": 2,
+   "ids": [
+    "A0195",
+    "A0196"
+   ],
+   "enunciado": "En relación a las úlceras gástricas, señala cuál de las siguientes afirmaciones es VERDADERA:"
+  },
+  {
+   "cluster": "K206",
+   "tema": "D08",
+   "n": 2,
+   "ids": [
+    "A0223",
+    "B0459"
+   ],
+   "enunciado": "En relación a las alteraciones pancreáticas podemos afirmar que:"
+  },
+  {
+   "cluster": "K207",
+   "tema": "D08",
+   "n": 2,
+   "ids": [
+    "A0224",
+    "B0457"
+   ],
+   "enunciado": "Respecto a la pancreatitis en el perro podemos afirmar"
+  },
+  {
+   "cluster": "K208",
+   "tema": "D08",
+   "n": 2,
+   "ids": [
+    "A0227",
+    "B0460"
+   ],
+   "enunciado": "Respecto a la insuficiencia pancreática exocrina (IPE) podemos afirmar que:"
+  },
+  {
+   "cluster": "K213",
+   "tema": "D06",
+   "n": 2,
+   "ids": [
+    "A0232",
+    "A0234"
+   ],
+   "enunciado": "En relación al diagnóstico de la enfermedad hepática, señala la respuesta FALSA:"
+  },
+  {
+   "cluster": "K216",
+   "tema": "D07",
+   "n": 2,
+   "ids": [
+    "A0236",
+    "B0461"
+   ],
+   "enunciado": "Cuál es el signo más característico de encefalopatía hepática en gatos. Seleccione una:"
+  },
+  {
+   "cluster": "K220",
+   "tema": "D07",
+   "n": 2,
+   "ids": [
+    "A0240",
+    "A0241"
+   ],
+   "enunciado": "Señala la respuesta correcta en relación a la colangitis o enfermedad hepatobiliar inflamatoria:"
+  },
+  {
+   "cluster": "K225",
+   "tema": "D07",
+   "n": 2,
+   "ids": [
+    "A0246",
+    "B0465"
+   ],
+   "enunciado": "Los shunt intrahepáticos son más comunes en perros de raza grande"
+  },
+  {
+   "cluster": "K226",
+   "tema": "D07",
+   "n": 2,
+   "ids": [
+    "A0247",
+    "A0248"
+   ],
+   "enunciado": "Señala la respuesta FALSA acerca del shunt portosistémico:"
+  },
+  {
+   "cluster": "K234",
+   "tema": "R01",
+   "n": 2,
+   "ids": [
+    "A0256",
+    "A0258"
+   ],
+   "enunciado": "Señala la respuesta correcta en relación al timpanismo:"
+  },
+  {
+   "cluster": "K237",
+   "tema": "R01",
+   "n": 2,
+   "ids": [
+    "A0260",
+    "A0261"
+   ],
+   "enunciado": "Respecto a la rumia, marque las respuestas correctas."
+  },
+  {
+   "cluster": "K239",
+   "tema": "R02",
+   "n": 2,
+   "ids": [
+    "A0263",
+    "A0277"
+   ],
+   "enunciado": "La indigestión ruminal con acidosis, desde el punto de vista fisiopatológico, se considera y clasifica como:"
+  },
+  {
+   "cluster": "K259",
+   "tema": "R02",
+   "n": 2,
+   "ids": [
+    "A0284",
+    "A0286"
+   ],
+   "enunciado": "Con respecto a la indigestión ruminal con alcalosis:"
+  },
+  {
+   "cluster": "K280",
+   "tema": "R01",
+   "n": 2,
+   "ids": [
+    "A0306",
+    "A0307"
+   ],
+   "enunciado": "Señala la respuesta correcta acerca de la retículo-peritonitis traumática (RPT):"
+  },
+  {
+   "cluster": "K291",
+   "tema": "R03",
+   "n": 2,
+   "ids": [
+    "A0318",
+    "A0320"
+   ],
+   "enunciado": "En relación al desplazamiento de abomaso marca la cierta:"
+  },
+  {
+   "cluster": "K314",
+   "tema": "R04",
+   "n": 2,
+   "ids": [
+    "A0346",
+    "A0347"
+   ],
+   "enunciado": "Señala la respuesta correcta acerca de la diarrea neonatal (infecciosa) en terneros:"
+  },
+  {
+   "cluster": "K317",
+   "tema": "R04",
+   "n": 2,
+   "ids": [
+    "A0350",
+    "B0467"
+   ],
+   "enunciado": "Terneros que no maman de sus madres pueden desarrollar abomasitis por:"
+  },
+  {
+   "cluster": "K319",
+   "tema": "R04",
+   "n": 2,
+   "ids": [
+    "A0352",
+    "A0353"
+   ],
+   "enunciado": "En relación a la evaluación con el examen físico del grado de acidosis podemos afirmar:"
+  },
+  {
+   "cluster": "K354",
+   "tema": "C03",
+   "n": 2,
+   "ids": [
+    "B0407",
+    "B0410"
+   ],
+   "enunciado": "Señala la respuesta o respuestas verdaderas en relación con la cardiomiopatía dilatada canina."
+  },
+  {
+   "cluster": "K377",
+   "tema": "D03",
+   "n": 2,
+   "ids": [
+    "B0447",
+    "B0452"
+   ],
+   "enunciado": "Completa las siguientes afirmaciones para que la resultante sea VERDADERA:"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+  "fuente": "Guía docente oficial USC, Clínica Médica Veterinaria II (código 14108-13653-2-84913), curso 2025/2026, consultada 2026-12-08 en https://www.usc.gal/es/plan/690/course/76/subject/14108-13653-2-84913. La página 2026/2027 del mismo código existe pero aparece como 'Sin docencia (Extinguida)' y sin programa: el programa 2026/2027 NO está confirmado.",
+  "bloques": [
+    {"id": "D", "nombre": "Bloque I — Aparato digestivo de monogástricos y glándulas anejas", "horas": 10, "temas": [
+      {"id": "D01", "titulo": "Afecciones orofaríngeas. Aproximación al paciente con disfagia", "oficial": "Afecciones orofaríngeas. Aproximación al paciente con disfagia y problemas de deglución."},
+      {"id": "D02", "titulo": "Esófago: regurgitación, megaesófago, esofagitis, obstrucción y cuerpo extraño", "oficial": "Afecciones del esófago. Aproximación al paciente con regurgitación. Megaesófago. Esofagitis. Obstrucción y cuerpo extraño."},
+      {"id": "D03", "titulo": "Estómago: vómito, gastritis, úlcera, dilatación-torsión gástrica, motilidad", "oficial": "Afecciones del estómago. Aproximación al paciente con vómito. Gastritis: aguda y crónica. Úlcera gástrica. Dilatación-torsión gástrica. Alteraciones de la motilidad."},
+      {"id": "D04", "titulo": "Intestino I: aproximación a la diarrea y diarrea aguda", "oficial": "Afecciones del intestino. Estudio clínico de la diarrea aguda y crónica. Aproximación al paciente con diarrea/estreñimiento."},
+      {"id": "D05", "titulo": "Intestino II: diarrea crónica, enteropatías crónicas, intestino grueso y estreñimiento", "oficial": "Enfermedades del intestino delgado. Enfermedades del intestino grueso."},
+      {"id": "D06", "titulo": "Hígado I: aproximación al paciente hepatobiliar e interpretación laboratorial", "oficial": "Afecciones hepatobiliares. Aproximación al paciente con afección hepatobiliar."},
+      {"id": "D07", "titulo": "Hígado II: hepatopatías caninas y felinas (hepatitis crónica, cobre, shunt, lipidosis, colangitis)", "oficial": "Hepatopatías caninas. Hepatopatías felinas."},
+      {"id": "D08", "titulo": "Páncreas exocrino: pancreatitis e insuficiencia pancreática exocrina", "oficial": "Afecciones del páncreas exocrino. Pancreatitis. Insuficiencia pancreática exocrina."}
+    ]},
+    {"id": "R", "nombre": "Bloque II — Aparato digestivo de grandes animales", "horas": 10, "temas": [
+      {"id": "R01", "titulo": "Reticulorumen I: alteraciones motoras y de la pared (timpanismo, RPT, indigestión vagal)", "oficial": "Alteraciones reticuloruminales motoras y de la pared. Timpanismo espumoso. Timpanismo gaseoso. Reticuloperitonitis traumática. Indigestión vagal."},
+      {"id": "R02", "titulo": "Reticulorumen II: alteraciones fermentativas (indigestión simple, alcalosis, acidosis)", "oficial": "Alteraciones reticuloruminales fermentativas. Indigestión simple, alcalosis ruminal. Acidosis ruminal aguda y crónica."},
+      {"id": "R03", "titulo": "Abomaso y ciego: desplazamientos, vólvulo, úlcera, impactación, dilatación-torsión de ciego", "oficial": "Afecciones abomaso. Desplazamientos y torsión de abomaso. Dilatación y torsión de ciego en rumiantes. Úlcera de abomaso. Impactación de abomaso."},
+      {"id": "R04", "titulo": "Patología digestiva del ternero lactante: diarrea neonatal, ruminal drinking, abomasitis, destete", "oficial": "Patología digestiva en lactantes. Indigestión en el periodo de destete. Abomasitis de los terneros lactantes. Acumulación leche en rumen. Diarrea neonatal."},
+      {"id": "E01", "titulo": "Síndrome cólico en équidos", "oficial": "Estudio clínico del síndrome cólico en équidos."}
+    ]},
+    {"id": "P", "nombre": "Bloque III — Aparato respiratorio", "horas": 8, "temas": [
+      {"id": "P01", "titulo": "Vías altas: cavidad nasal y laringe (secreción nasal, estridor/estertor, BOAS, parálisis laríngea)", "oficial": "Afecciones de las vías respiratorias altas (cavidad nasal y laringe). Aproximación clínica al paciente con secreción nasal y aproximación diagnóstica al paciente con estridor/estertor respiratorio."},
+      {"id": "P02", "titulo": "Vías bajas: tráquea y bronquios (tos, colapso traqueal, CIRDC, bronquitis crónica, asma felina)", "oficial": "Afecciones de las vías respiratorias bajas (tráquea y bronquios). Aproximación clínica al paciente con tos."},
+      {"id": "P03", "titulo": "Parénquima pulmonar: dificultad respiratoria, neumonías, edema, enfermedad vascular pulmonar", "oficial": "Afecciones del parénquima pulmonar. Aproximación clínica al paciente con dificultad respiratoria."},
+      {"id": "P04", "titulo": "Cavidad pleural: derrame pleural, quilotórax, piotórax, neumotórax", "oficial": "Afecciones de la cavidad pleural. Aproximación clínica al paciente con derrame pleural."}
+    ]},
+    {"id": "C", "nombre": "Bloque IV — Sistema cardiovascular", "horas": 8, "temas": [
+      {"id": "C01", "titulo": "Insuficiencia cardiaca: fisiopatología, mecanismos compensadores y manejo general", "oficial": "Estudio clínico de la insuficiencia cardíaca."},
+      {"id": "C02", "titulo": "Endocardio: degeneración valvular mitral crónica (endocardiosis) y endocarditis infecciosa", "oficial": "Afecciones del endocardio. Endocardiosis valvular. Endocarditis infecciosa."},
+      {"id": "C03", "titulo": "Miocardio: CMD canina, CMH felina, CMR, miocarditis", "oficial": "Afecciones del miocardio. Cardiomiopatía dilatada. Cardiomiopatía hipertrófica. Cardiomiopatía restrictiva. Miocarditis."},
+      {"id": "C04", "titulo": "Pericardio: derrame pericárdico y pericarditis traumática en rumiantes", "oficial": "Afecciones del pericardio. Derrame pericárdico. Pericarditis en rumiantes."},
+      {"id": "C05", "titulo": "Cardiopatías congénitas: malformaciones valvulares y derivaciones (CAP, EA, EP, CIV, tetralogía)", "oficial": "Enfermedades cardíacas congénitas. Malformaciones valvulares. Malformaciones cardiovasculares que causan derivación sanguínea."},
+      {"id": "C06", "titulo": "Arritmias y ECG: bradiarritmias, taquiarritmias supraventriculares y ventriculares", "oficial": "Estudio clínico de las arritmias cardíacas. Bradiarritmias, taquiarritmias supraventriculares y arritmias ventriculares."}
+    ]}
+  ],
+  "evaluacion_2025_26": {
+    "examen_final": "80% (test 60% + razonamiento clínico 40%); hay que aprobar ambas pruebas por separado",
+    "test": "Preguntas de respuesta única. Acierto +1; error −0,50; en blanco 0. Dividido por bloques temáticos que deben superarse de forma independiente: ≥50% de la puntuación total y ≥50% de preguntas correctas en cada bloque.",
+    "razonamiento_clinico": "10 preguntas de desarrollo corto, 1 punto cada una; mínimo 5/10.",
+    "evaluacion_continua": "20% (60% pruebas de contenidos teóricos en Campus Virtual + 40% sesión de diagnóstico diferencial y tratamiento). Se conserva un curso si >7,5/10.",
+    "practicas": "28 h clínicas obligatorias (HVU Rof Codina y Granja Gayoso Castro).",
+    "no_confirmado": "Número de preguntas del test, duración, reparto por bloques: no publicados en la guía."
+  },
+  "profesorado_2025_26": ["Germán Santamarina Pernas (coordinador)", "Marta Inés Miranda Castañón", "María Luisa Suárez Rey", "Luis Eusebio Fidalgo Álvarez", "Lucas Rigueira Rey", "Daniel Castro Castro", "Luciano Espino López", "Inmaculada Orjales Galdo"]
+}
