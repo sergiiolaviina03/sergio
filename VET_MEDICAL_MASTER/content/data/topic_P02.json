@@ -1,0 +1,2893 @@
+{
+ "topic": "P02",
+ "title": "Vías respiratorias bajas: tráquea y bronquios. El paciente con tos",
+ "tier": "S",
+ "tier_reason": "frecuencia histórica observada (42 preguntas en los recopilatorios, de las más altas del temario) + peso curricular (tema oficial del bloque respiratorio) + casos clínicos de tos recurrentes",
+ "subtopics": [
+  {
+   "id": "P02-tos",
+   "name": "Aproximación al paciente con tos (cardiaca vs respiratoria)",
+   "tier": "S"
+  },
+  {
+   "id": "P02-cirdc",
+   "name": "Complejo respiratorio infeccioso canino (CIRDC)",
+   "tier": "S"
+  },
+  {
+   "id": "P02-colapso",
+   "name": "Colapso traqueal y broncomalacia",
+   "tier": "S"
+  },
+  {
+   "id": "P02-bc",
+   "name": "Bronquitis crónica canina",
+   "tier": "S"
+  },
+  {
+   "id": "P02-asma",
+   "name": "Asma felina / enfermedad bronquial felina",
+   "tier": "S"
+  }
+ ],
+ "questions": [
+  {
+   "id": "P02-Q001",
+   "subtopic": "P02-tos",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "¿Por qué una neumonía alveolar suele toser menos que una traqueobronquitis?",
+   "options": [
+    "Porque los alvéolos carecen de receptores de la tos, que se concentran en laringe, tráquea y bronquios grandes",
+    "Porque la fiebre inhibe el centro de la tos",
+    "Porque la neumonía solo afecta a gatos",
+    "Porque el exudado alveolar anestesia la mucosa"
+   ],
+   "answer": 0,
+   "explanation": "Los receptores de adaptación rápida y las fibras C están en vías grandes; el alvéolo no los tiene.",
+   "why_wrong": [
+    "Correcta.",
+    "La fiebre no inhibe la tos.",
+    "La neumonía afecta a ambas especies.",
+    "No existe tal efecto anestésico."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0103"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q002",
+   "subtopic": "P02-tos",
+   "species": "gato",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Un gato de 6 años tose a diario desde hace un mes. ¿Qué origen es MENOS probable?",
+   "options": [
+    "Aelurostrongylus abstrusus",
+    "Insuficiencia cardiaca congestiva",
+    "Asma felina",
+    "Bronquitis crónica felina"
+   ],
+   "answer": 1,
+   "explanation": "La ICC felina da disnea y derrame pleural, rara vez tos; la tos felina apunta a vías bajas o parásitos.",
+   "why_wrong": [
+    "Parásito pulmonar que causa tos.",
+    "Correcta.",
+    "Causa típica de tos.",
+    "Causa típica de tos."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0103"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q003",
+   "subtopic": "P02-tos",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "DD",
+   "type": "mcq",
+   "stem": "Perro caniche de 11 años con soplo mitral 3/6 y tos. ¿Qué hallazgo apoya más una tos RESPIRATORIA que una ICC?",
+   "options": [
+    "Patrón intersticial perihiliar con venas dilatadas",
+    "Taquicardia de 180 lpm",
+    "Arritmia sinusal respiratoria marcada",
+    "FR en sueño de 50 rpm"
+   ],
+   "answer": 2,
+   "explanation": "La arritmia sinusal marcada indica tono vagal alto, incompatible con la activación simpática de la ICC.",
+   "why_wrong": [
+    "Es el patrón del edema cardiogénico.",
+    "La taquicardia acompaña a la ICC.",
+    "Correcta.",
+    "Taquipnea en reposo sugiere edema."
+   ],
+   "ref": "ACVIM 2019 DVM (Keene et al.); Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [],
+   "priority": "A"
+  },
+  {
+   "id": "P02-Q004",
+   "subtopic": "P02-tos",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "lab",
+   "stem": "Citología de lavado endotraqueal: células escamosas y bacilos grandes en fila sobre ellas (Simonsiella/Conchiformibius). Interpretación:",
+   "options": [
+    "Muestra perfecta para cultivo",
+    "Metaplasia escamosa por colapso traqueal",
+    "Neumonía por Simonsiella",
+    "Contaminación orofaríngea: cultivo no válido"
+   ],
+   "answer": 3,
+   "explanation": "El epitelio traqueal es cilíndrico ciliado; escamosas + flora oral = contaminación orofaríngea por mala técnica.",
+   "why_wrong": [
+    "La contaminación invalida el cultivo.",
+    "La metaplasia no explica la flora oral.",
+    "Simonsiella es comensal oral, no patógeno pulmonar.",
+    "Correcta."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "B0381"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q005",
+   "subtopic": "P02-tos",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "¿En qué caso está CONTRAINDICADO un antitusígeno?",
+   "options": [
+    "Bronconeumonía con tos productiva",
+    "Colapso traqueal cervical",
+    "Bronquitis crónica controlada con corticoide",
+    "CIRDC no complicado con tos seca agotadora"
+   ],
+   "answer": 0,
+   "explanation": "Suprimir una tos productiva retiene exudado en la vía aérea.",
+   "why_wrong": [
+    "Correcta.",
+    "Indicado.",
+    "Puede usarse asociado al corticoide.",
+    "Indicado si tos seca."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0122"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q006",
+   "subtopic": "P02-tos",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Respecto a la auscultación en enfermedad bronquial, señale la correcta:",
+   "options": [
+    "Los sonidos pulmonares están abolidos ventralmente",
+    "Suelen oírse sibilancias espiratorias, aumento de sonidos broncovesiculares y a veces crepitaciones",
+    "La auscultación siempre es normal",
+    "Las sibilancias son típicamente inspiratorias y de origen laríngeo"
+   ],
+   "answer": 1,
+   "explanation": "El aire pasando por bronquios estrechos genera sibilancias, más en espiración.",
+   "why_wrong": [
+    "Es típico de derrame pleural.",
+    "Correcta.",
+    "Es frecuente que esté alterada.",
+    "Eso es estridor laríngeo."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0103"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q007",
+   "subtopic": "P02-cirdc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "case",
+   "stem": "Perro mestizo de 5 años, tos seca súbita hace 24 h, alerta, come, auscultación normal, reflejo traqueal + con arcada final. Diagnóstico más probable:",
+   "options": [
+    "Edema pulmonar",
+    "Bronquitis crónica",
+    "Traqueobronquitis infecciosa canina",
+    "Colapso traqueal"
+   ],
+   "answer": 2,
+   "explanation": "Inicio agudo, buen estado general, tos con arcada y reflejo traqueal + son el cuadro típico del CIRDC.",
+   "why_wrong": [
+    "Daría disnea, taquipnea y crepitaciones.",
+    "Exige ≥ 2 meses de tos.",
+    "Correcta.",
+    "Crónico y en razas toy."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0069",
+    "A0070"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q008",
+   "subtopic": "P02-cirdc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "¿Qué trío de agentes del CIRDC dispone de vacunas habituales?",
+   "options": [
+    "Streptococcus zooepidemicus, CAV-1 y Pasteurella",
+    "Pneumovirus, influenza y Pasteurella",
+    "Herpesvirus canino, coronavirus respiratorio y Mycoplasma",
+    "CAV-2, parainfluenza canina y Bordetella bronchiseptica"
+   ],
+   "answer": 3,
+   "explanation": "Las vacunas clásicas (parenteral/intranasal) cubren CAV-2, CPIV y B. bronchiseptica.",
+   "why_wrong": [
+    "Sin vacuna para el CIRDC.",
+    "No tienen vacuna habitual.",
+    "Sin vacuna disponible.",
+    "Correcta."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0116",
+    "A0117"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q009",
+   "subtopic": "P02-cirdc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Las bacterias más implicadas en la traqueobronquitis infecciosa canina son:",
+   "options": [
+    "Bordetella y Mycoplasma",
+    "Pasteurella y E. coli",
+    "Klebsiella y Mycobacterium",
+    "Staphylococcus y Pseudomonas"
+   ],
+   "answer": 0,
+   "explanation": "B. bronchiseptica y Mycoplasma (M. cynos) son los agentes bacterianos principales.",
+   "why_wrong": [
+    "Correcta.",
+    "Secundarias ocasionales.",
+    "Mycobacterium no participa.",
+    "No son agentes primarios."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0114"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q010",
+   "subtopic": "P02-cirdc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "diagnóstico",
+   "type": "tf",
+   "stem": "El diagnóstico de la traqueobronquitis infecciosa canina se basa habitualmente en los signos, la presentación aguda y la historia de contagio.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0,
+   "explanation": "En el caso no complicado no se necesitan pruebas: es un diagnóstico clínico.",
+   "why_wrong": [
+    "Correcta.",
+    "La rx no es obligatoria."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0116",
+    "A0117"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q011",
+   "subtopic": "P02-cirdc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Según ISCAID 2017, el antimicrobiano de primera elección cuando está indicado en el CIRDC es:",
+   "options": [
+    "Amikacina",
+    "Azitromicina 5–7 días",
+    "Doxiciclina 7–10 días",
+    "Enrofloxacino"
+   ],
+   "answer": 2,
+   "explanation": "La doxiciclina cubre Bordetella y Mycoplasma (sin pared) y alcanza buenas concentraciones en vía aérea.",
+   "why_wrong": [
+    "Nefrotóxica, reservada.",
+    "No es primera línea.",
+    "Correcta.",
+    "Reservado a infecciones graves/cultivo."
+   ],
+   "ref": "Lappin MR et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats (ISCAID). J Vet Intern Med 2017",
+   "historical": [
+    "A0116",
+    "A0117"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q012",
+   "subtopic": "P02-cirdc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "¿Cuándo se recomienda antibiótico en un perro con CIRDC (ISCAID 2017)?",
+   "options": [
+    "Siempre, para evitar contagio",
+    "Si la PCR es positiva a Bordetella aunque esté asintomático",
+    "Si la tos dura más de 3 días",
+    "Si hay fiebre, letargo o anorexia con secreción mucopurulenta, o neumonía"
+   ],
+   "answer": 3,
+   "explanation": "El CIRDC no complicado es autolimitante; el antibiótico se reserva a signos sistémicos/neumonía.",
+   "why_wrong": [
+    "Contrario a la gestión de antimicrobianos.",
+    "La PCR + en sanos no indica tratamiento.",
+    "La tos puede durar 1–3 semanas sin infección bacteriana.",
+    "Correcta."
+   ],
+   "ref": "Lappin MR et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats (ISCAID). J Vet Intern Med 2017",
+   "historical": [
+    "B0377"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q013",
+   "subtopic": "P02-cirdc",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "tratamiento",
+   "type": "case",
+   "stem": "Brote en refugio: PCR + a CPIV y B. bronchiseptica; perros leves y graves (fiebre, taquipnea). Plan adecuado:",
+   "options": [
+    "Doxiciclina a los perros con signos de neumonía; apoyo y vigilancia a los leves",
+    "Ningún antibiótico; solo apoyo",
+    "Doxiciclina a todos los perros con signos",
+    "Enrofloxacino a todo el refugio como profilaxis"
+   ],
+   "answer": 0,
+   "explanation": "Coincide con ISCAID: antibiótico solo con neumonía/signos sistémicos; ajustar con antibiograma.",
+   "why_wrong": [
+    "Correcta.",
+    "Los graves con neumonía bacteriana sí lo necesitan.",
+    "Uso indiscriminado.",
+    "Profilaxis masiva no indicada."
+   ],
+   "ref": "Lappin MR et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats (ISCAID). J Vet Intern Med 2017",
+   "historical": [
+    "B0377"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q014",
+   "subtopic": "P02-cirdc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Señale la afirmación FALSA sobre la traqueobronquitis infecciosa:",
+   "options": [
+    "Es autolimitante en la mayoría",
+    "Suele cursar con tos productiva y signos sistémicos intensos",
+    "Muchos dueños creen que su perro tiene un cuerpo extraño",
+    "El reflejo traqueal suele ser positivo"
+   ],
+   "answer": 1,
+   "explanation": "El CIRDC no complicado da tos seca y buen estado general; los signos sistémicos indican complicación.",
+   "why_wrong": [
+    "Cierto.",
+    "Correcta (es falsa).",
+    "Cierto: por la arcada.",
+    "Cierto."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0116",
+    "A0117"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q015",
+   "subtopic": "P02-cirdc",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "diagnóstico",
+   "type": "trap",
+   "stem": "En un brote, ¿qué afirmación sobre la PCR de Bordetella es correcta?",
+   "options": [
+    "Una PCR positiva demuestra que Bordetella causa la enfermedad",
+    "Solo es útil tras 2 semanas de antibiótico",
+    "Puede ser positiva en perros sanos y tras vacuna intranasal viva",
+    "No detecta Bordetella"
+   ],
+   "answer": 2,
+   "explanation": "Hay portadores sanos y detección de cepa vacunal; interpretar con clínica y citología.",
+   "why_wrong": [
+    "No prueba causalidad.",
+    "Debe tomarse precoz y antes del antibiótico.",
+    "Correcta.",
+    "Sí la detecta."
+   ],
+   "ref": "Lappin MR et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats (ISCAID). J Vet Intern Med 2017",
+   "historical": [
+    "B0377"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q016",
+   "subtopic": "P02-cirdc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Sobre el control de un brote de CIRDC en residencia, señale la correcta:",
+   "options": [
+    "Los glucocorticoides reducen el contagio",
+    "La ventilación no influye",
+    "La vacuna intranasal tarda 3 meses en proteger",
+    "El adenovirus, sin envoltura, es más resistente a desinfectantes que el parainfluenza"
+   ],
+   "answer": 3,
+   "explanation": "Los virus con envoltura (CPIV, influenza) son lábiles; CAV-2 resiste más.",
+   "why_wrong": [
+    "Inmunodeprimen.",
+    "La ventilación es clave.",
+    "La inmunidad local intranasal es rápida.",
+    "Correcta."
+   ],
+   "ref": "Ettinger & Feldman, Textbook of Veterinary Internal Medicine 8ª ed., capítulos de enfermedad traqueal y bronquial",
+   "historical": [],
+   "priority": "A"
+  },
+  {
+   "id": "P02-Q017",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "¿Qué paciente encaja con colapso traqueal?",
+   "options": [
+    "Yorkshire de mediana edad, obeso, tos crónica en graznido que empeora con el collar",
+    "Bóxer con disnea abdominal y crepitaciones",
+    "Labrador de 10 años con estridor inspiratorio y cambio de ladrido",
+    "Caniche con fiebre, anorexia y secreción purulenta"
+   ],
+   "answer": 0,
+   "explanation": "Raza toy, obesidad y tos crónica en graznido desencadenada por collar/excitación.",
+   "why_wrong": [
+    "Correcta.",
+    "Parénquima/edema.",
+    "Parálisis laríngea.",
+    "Infección."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0105",
+    "A0106"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q018",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "El colapso traqueal se caracteriza por:",
+   "options": [
+    "Hipertrofia del músculo traqueal",
+    "Estrechamiento dorsoventral por cartílago aplanado y membrana dorsal laxa",
+    "Estenosis fija por fibrosis",
+    "Aproximación de las paredes laterales"
+   ],
+   "answer": 1,
+   "explanation": "La condromalacia aplana los anillos en C y la membrana dorsal se invagina.",
+   "why_wrong": [
+    "El músculo se elonga, no hipertrofia.",
+    "Correcta.",
+    "Es dinámico, no fijo.",
+    "Error frecuente."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0114",
+    "A0108"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q019",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "¿En qué fase colapsa la tráquea INTRATORÁCICA?",
+   "options": [
+    "No varía con la respiración",
+    "Solo durante el sueño",
+    "Espiración forzada y tos, por presión pleural positiva",
+    "Inspiración, por presión luminal negativa"
+   ],
+   "answer": 2,
+   "explanation": "En espiración/tos la presión pleural supera la luminal y comprime la tráquea intratorácica.",
+   "why_wrong": [
+    "Es dinámica.",
+    "No es la explicación.",
+    "Correcta.",
+    "Eso ocurre en la cervical."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0114",
+    "A0109"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q020",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "diagnóstico",
+   "type": "tf",
+   "stem": "El colapso traqueal cervical se identifica radiográficamente mejor durante la inspiración.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0,
+   "explanation": "En inspiración la presión luminal es negativa frente a la atmosférica del cuello.",
+   "why_wrong": [
+    "Correcta.",
+    "La espiración muestra el intratorácico."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0109"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q021",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Sobre el diagnóstico del colapso traqueal, señale la correcta:",
+   "options": [
+    "La radiografía puede ser normal; fluoroscopia y traqueoscopia son a menudo necesarias",
+    "La ecografía abdominal lo confirma",
+    "Una lateral en inspiración basta para descartarlo",
+    "La VD es la proyección de elección"
+   ],
+   "answer": 0,
+   "explanation": "Es dinámico; la rx estática da falsos negativos. La traqueoscopia gradúa.",
+   "why_wrong": [
+    "Correcta.",
+    "No.",
+    "Insuficiente.",
+    "Superposición vertebral/esternal."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0107",
+    "A0108",
+    "A0110"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q022",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "La prueba que permite graduar (I–IV) el colapso y valorar broncomalacia es:",
+   "options": [
+    "Hemograma",
+    "Traqueobroncoscopia",
+    "NT-proBNP",
+    "Radiografía lateral"
+   ],
+   "answer": 1,
+   "explanation": "Visualiza la luz y su reducción porcentual, y los bronquios.",
+   "why_wrong": [
+    "Irrelevante.",
+    "Correcta.",
+    "Cardiaco.",
+    "Infravalora."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0111"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q023",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "tf",
+   "stem": "El tratamiento de primera elección del colapso traqueal es colocar un stent, mejor en fases precoces.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1,
+   "explanation": "Primero tratamiento médico; stent solo si refractario por sus complicaciones (granulación, fractura, migración).",
+   "why_wrong": [
+    "Error típico.",
+    "Correcta."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0104",
+    "A0112"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q024",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "¿Qué medida tiene mayor impacto en un yorkshire obeso con colapso traqueal?",
+   "options": [
+    "Antibióticos de forma continua",
+    "Prótesis extraluminal de inmediato",
+    "Condroprotectores",
+    "Pérdida de peso y arnés"
+   ],
+   "answer": 3,
+   "explanation": "La obesidad agrava; el collar comprime. Base del manejo médico.",
+   "why_wrong": [
+    "Solo con infección documentada.",
+    "Último recurso.",
+    "Sin eficacia demostrada.",
+    "Correcta."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0108"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q025",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Hallazgo frecuente, de causa no aclarada, en perros con colapso traqueal:",
+   "options": [
+    "Hepatomegalia",
+    "Hidrocefalia",
+    "Esplenomegalia",
+    "Nefromegalia"
+   ],
+   "answer": 0,
+   "explanation": "Se describe hepatomegalia con frecuencia (obesidad, hipoxia, disfunción hepática).",
+   "why_wrong": [
+    "Correcta.",
+    "No.",
+    "No.",
+    "No."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0110",
+    "B0378"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q026",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Señale la VERDADERA sobre el colapso traqueal:",
+   "options": [
+    "Predomina en razas medianas",
+    "Muchos pacientes solo muestran signos cuando coexiste obesidad, enfermedad respiratoria o DVM con cardiomegalia",
+    "Se resuelve en 3–4 semanas",
+    "Afecta igual a perros y gatos"
+   ],
+   "answer": 1,
+   "explanation": "Los agravantes descompensan un colapso subclínico.",
+   "why_wrong": [
+    "Razas toy.",
+    "Correcta.",
+    "Es crónico, no curable.",
+    "En gato es excepcional."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0112",
+    "A0111",
+    "A0114"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q027",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Sobre la broncomalacia, señale la correcta:",
+   "options": [
+    "Se corrige con anillos extraluminales",
+    "Solo afecta a perros toy con colapso intratorácico",
+    "Puede verse en razas grandes sin colapso traqueal",
+    "La causa Bordetella"
+   ],
+   "answer": 2,
+   "explanation": "Se describe en razas grandes y braquicéfalos; acompaña a la mayoría de colapsos traqueales.",
+   "why_wrong": [
+    "No la corrigen.",
+    "Falso.",
+    "Correcta.",
+    "Sin relación."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0113",
+    "B0379"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q028",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "¿Por qué el antitusígeno mejora el colapso traqueal además de dar confort?",
+   "options": [
+    "Fortalece el cartílago",
+    "Reduce la hepatomegalia",
+    "Es broncodilatador",
+    "Rompe el círculo tos → presión positiva → más colapso → más irritación"
+   ],
+   "answer": 3,
+   "explanation": "Cada golpe de tos colapsa e irrita más la vía.",
+   "why_wrong": [
+    "No actúa sobre el cartílago.",
+    "No.",
+    "No.",
+    "Correcta."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [],
+   "priority": "A"
+  },
+  {
+   "id": "P02-Q029",
+   "subtopic": "P02-colapso",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "DD",
+   "type": "mcq",
+   "stem": "Componente clásico del síndrome braquicefálico que NO debe confundirse con colapso traqueal:",
+   "options": [
+    "Hipoplasia traqueal",
+    "Oslerus osleri",
+    "Broncomalacia de razas grandes",
+    "Condromalacia"
+   ],
+   "answer": 0,
+   "explanation": "BOAS incluye hipoplasia traqueal; el colapso traqueal no es componente clásico.",
+   "why_wrong": [
+    "Correcta.",
+    "Parásito.",
+    "No es BOAS.",
+    "Mecanismo del colapso."
+   ],
+   "ref": "Tema P01; Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0099"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q030",
+   "subtopic": "P02-bc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Criterio temporal de la bronquitis crónica canina:",
+   "options": [
+    "Tos ≥ 10 días",
+    "Tos casi diaria ≥ 2 meses en el año previo",
+    "Tos ≥ 1 año continuo",
+    "Tos ≥ 2 semanas"
+   ],
+   "answer": 1,
+   "explanation": "Definición clásica, con exceso de moco y exclusión de otras causas.",
+   "why_wrong": [
+    "Demasiado corto.",
+    "Correcta.",
+    "No se exige.",
+    "Corto."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0122",
+    "A0124"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q031",
+   "subtopic": "P02-bc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "diagnóstico",
+   "type": "lab",
+   "stem": "Citología característica del lavado en bronquitis crónica canina:",
+   "options": [
+    "Linfocitos neoplásicos",
+    "Eosinófilos abundantes",
+    "Neutrófilos no degenerados y moco, sin bacterias",
+    "Neutrófilos degenerados con bacterias intracelulares"
+   ],
+   "answer": 2,
+   "explanation": "Inflamación neutrofílica no séptica con hipersecreción.",
+   "why_wrong": [
+    "Linfoma.",
+    "Asma felina/bronconeumopatía eosinofílica.",
+    "Correcta.",
+    "Neumonía bacteriana."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0120",
+    "A0123"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q032",
+   "subtopic": "P02-bc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Base del tratamiento de la bronquitis crónica canina:",
+   "options": [
+    "Antitusígeno solo",
+    "Antibiótico 2 meses",
+    "Teofilina sola",
+    "Glucocorticoides a largo plazo con reducción a la mínima eficaz"
+   ],
+   "answer": 3,
+   "explanation": "La inflamación es el motor; el corticoide la controla.",
+   "why_wrong": [
+    "Nunca solo.",
+    "No es infecciosa.",
+    "Coadyuvante.",
+    "Correcta."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0121",
+    "A0124"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q033",
+   "subtopic": "P02-bc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "trap",
+   "stem": "En la bronquitis crónica canina, la broncoconstricción por hipersensibilidad tipo I:",
+   "options": [
+    "No forma parte de la patogenia en la gran mayoría",
+    "Es la causa de la tos",
+    "Está en casi todos los pacientes",
+    "Se demuestra con terbutalina"
+   ],
+   "answer": 0,
+   "explanation": "La obstrucción se debe a moco, engrosamiento y fibrosis.",
+   "why_wrong": [
+    "Correcta.",
+    "No.",
+    "Falso.",
+    "Eso es del asma felina."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0122",
+    "B0380"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q034",
+   "subtopic": "P02-bc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Sobre la radiografía en la bronquitis crónica canina:",
+   "options": [
+    "Siempre muestra patrón alveolar",
+    "Puede ser normal, pero a menudo hay engrosamiento de paredes bronquiales",
+    "Diagnóstica por sí sola",
+    "Es obligatoria una masa"
+   ],
+   "answer": 1,
+   "explanation": "Patrón bronquial frecuente; normal no excluye.",
+   "why_wrong": [
+    "Sería neumonía/edema.",
+    "Correcta.",
+    "Es por exclusión.",
+    "No."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0122",
+    "B0380"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q035",
+   "subtopic": "P02-bc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "¿Qué dato NO es compatible con bronquitis crónica canina?",
+   "options": [
+    "Raza pequeña-mediana",
+    "Mediana edad",
+    "Fiebre y anorexia marcada",
+    "Sibilancias"
+   ],
+   "answer": 2,
+   "explanation": "Sin signos sistémicos; si aparecen, buscar neumonía.",
+   "why_wrong": [
+    "Compatible.",
+    "Compatible.",
+    "Correcta.",
+    "Compatible."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0123"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q036",
+   "subtopic": "P02-bc",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Perro con bronquitis crónica que desarrolla PU/PD, jadeo y obesidad con prednisolona oral. Mejor alternativa:",
+   "options": [
+    "Suspender todo",
+    "Dextrometorfano",
+    "Doxiciclina a largo plazo",
+    "Fluticasona inhalada con cámara espaciadora"
+   ],
+   "answer": 3,
+   "explanation": "Corticoide inhalado: potencia local con poca acción sistémica.",
+   "why_wrong": [
+    "Recaería.",
+    "Poco eficaz y no antiinflamatorio.",
+    "No es infecciosa.",
+    "Correcta."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [],
+   "priority": "A"
+  },
+  {
+   "id": "P02-Q037",
+   "subtopic": "P02-bc",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Interacción relevante de la teofilina:",
+   "options": [
+    "Las fluoroquinolonas aumentan su concentración",
+    "Potencia la doxiciclina",
+    "Ninguna",
+    "Los corticoides la inactivan"
+   ],
+   "answer": 0,
+   "explanation": "Enrofloxacino inhibe su metabolismo hepático → toxicidad.",
+   "why_wrong": [
+    "Correcta.",
+    "No.",
+    "Margen estrecho con interacciones.",
+    "No."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [],
+   "priority": "A"
+  },
+  {
+   "id": "P02-Q038",
+   "subtopic": "P02-asma",
+   "species": "gato",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Manifestaciones más frecuentes del asma felina:",
+   "options": [
+    "Tos súbita, fiebre, secreción nasal y anorexia",
+    "Tos, sibilancias y menor actividad sin signos sistémicos",
+    "Sibilancias sin tos nunca",
+    "Vómitos y diarrea"
+   ],
+   "answer": 1,
+   "explanation": "Enfermedad bronquial sin afectación sistémica.",
+   "why_wrong": [
+    "Infección de vías altas.",
+    "Correcta.",
+    "La tos es predominante.",
+    "No."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0129",
+    "A0128"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q039",
+   "subtopic": "P02-asma",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Señale la FALSA sobre la enfermedad bronquial:",
+   "options": [
+    "El asma implica broncoconstricción reversible",
+    "Bronquitis crónica canina: tos crónica, engrosamiento bronquial, moco y exclusión de otras causas",
+    "En gatos, los eosinófilos en el BAL diferencian inequívocamente asma de bronquitis crónica",
+    "El tratamiento en ambas especies se basa en corticoides"
+   ],
+   "answer": 2,
+   "explanation": "Los gatos sanos pueden tener muchos eosinófilos en el BAL y los parásitos también los aumentan.",
+   "why_wrong": [
+    "Cierto.",
+    "Cierto.",
+    "Correcta (es falsa).",
+    "Cierto."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0115"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q040",
+   "subtopic": "P02-asma",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Gato asmático en crisis con disnea grave. Señale la FALSA:",
+   "options": [
+    "Puede usarse corticoide de acción rápida",
+    "La respuesta a terbutalina apoya el diagnóstico presuntivo",
+    "La terbutalina es útil",
+    "El oxígeno está contraindicado porque agrava la broncoconstricción"
+   ],
+   "answer": 3,
+   "explanation": "El oxígeno está siempre indicado en la crisis.",
+   "why_wrong": [
+    "Cierto.",
+    "Cierto.",
+    "Cierto.",
+    "Correcta (es falsa)."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0133",
+    "A0134"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q041",
+   "subtopic": "P02-asma",
+   "species": "gato",
+   "difficulty": 1,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Fluticasona y budesonida son:",
+   "options": [
+    "Corticoides inhalados",
+    "Anticolinérgicos",
+    "Metilxantinas",
+    "Agonistas β2 inhalados"
+   ],
+   "answer": 0,
+   "explanation": "Corticoides tópicos de mantenimiento.",
+   "why_wrong": [
+    "Correcta.",
+    "No.",
+    "Teofilina.",
+    "Eso es salbutamol."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0130",
+    "B0382"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q042",
+   "subtopic": "P02-asma",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Base del tratamiento a largo plazo del asma felina:",
+   "options": [
+    "Broncodilatadores orales/inhalados; corticoides solo en crisis",
+    "Prednisolona diaria hasta control y reducción a la mínima dosis eficaz",
+    "Antihistamínicos",
+    "Teofilina transdérmica"
+   ],
+   "answer": 1,
+   "explanation": "Controla la inflamación eosinofílica; los broncodilatadores no la tratan.",
+   "why_wrong": [
+    "Al revés.",
+    "Correcta.",
+    "Ineficaces en gato.",
+    "Absorción errática, no primera línea."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0132",
+    "A0131"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q043",
+   "subtopic": "P02-asma",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Efectos adversos esperables del salbutamol:",
+   "options": [
+    "Retención urinaria y estreñimiento (anticolinérgico)",
+    "Bradicardia e hipotensión",
+    "Taquicardia, excitabilidad, temblor (agonista β2)",
+    "Hiperglucemia por acción corticoide"
+   ],
+   "answer": 2,
+   "explanation": "Agonista β2; en el examen se acepta también 'hipertensión' (ver discrepancia).",
+   "why_wrong": [
+    "No es anticolinérgico.",
+    "Opuesto.",
+    "Correcta.",
+    "No es corticoide."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0156"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q044",
+   "subtopic": "P02-asma",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "DD",
+   "type": "mcq",
+   "stem": "DD obligado antes de diagnosticar asma felina en zona endémica:",
+   "options": [
+    "Lipidosis hepática",
+    "Diabetes",
+    "Hipertiroidismo",
+    "Dirofilariosis (HARD) y vermes pulmonares"
+   ],
+   "answer": 3,
+   "explanation": "HARD y Aelurostrongylus causan inflamación eosinofílica bronquial similar.",
+   "why_wrong": [
+    "No.",
+    "No.",
+    "No da patrón bronquial.",
+    "Correcta."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0127"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q045",
+   "subtopic": "P02-asma",
+   "species": "gato",
+   "difficulty": 3,
+   "competence": "interpretación",
+   "type": "image_text",
+   "stem": "Rx lateral de gato: anillos y líneas paralelas, diafragma plano y caudal, opacidad triangular en tórax craneoventral. Interpretación:",
+   "options": [
+    "Patrón bronquial con hiperinsuflación y atelectasia del lóbulo medio derecho",
+    "Derrame pleural",
+    "Neumonía lobar",
+    "Edema cardiogénico"
+   ],
+   "answer": 0,
+   "explanation": "Donuts y raíles + atrapamiento aéreo + tapón de moco en LMD = asma.",
+   "why_wrong": [
+    "Correcta.",
+    "Borraría siluetas.",
+    "Patrón alveolar.",
+    "Perihiliar/venoso."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0126"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "P02-Q046",
+   "subtopic": "P02-asma",
+   "species": "gato",
+   "difficulty": 3,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "¿Qué terapia ha mostrado posible beneficio a largo plazo en asma felina (modelos experimentales)?",
+   "options": [
+    "N-acetilcisteína nebulizada",
+    "Inmunoterapia específica de alérgenos",
+    "Butorfanol",
+    "Antihistamínicos"
+   ],
+   "answer": 1,
+   "explanation": "La inmunoterapia redujo la inflamación eosinofílica en modelos; la NAC nebulizada es irritante.",
+   "why_wrong": [
+    "Puede causar broncoespasmo.",
+    "Correcta.",
+    "Antitusígeno, no trata asma.",
+    "Eficacia pobre."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de tráquea y bronquios",
+   "historical": [
+    "A0125"
+   ],
+   "priority": "S"
+  }
+ ],
+ "short_questions": [
+  {
+   "id": "P02-SQ01",
+   "q": "Explica por qué la tráquea cervical colapsa en inspiración y la intratorácica en espiración, y qué implica para la radiografía.",
+   "model_answer": "Un segmento colapsable se cierra cuando la presión exterior supera a la luminal. En inspiración la luz es subatmosférica: el cuello, rodeado de presión atmosférica, colapsa; en el tórax la presión pleural es aún más negativa y dilata la tráquea. En espiración forzada/tos la presión pleural es positiva y supera la luminal: colapsa la intratorácica y los bronquios; la cervical se dilata. Por ello se radiografía el cuello en inspiración y el tórax en espiración; al ser dinámico, la rx puede ser normal y se recurre a fluoroscopia o traqueoscopia.",
+   "rubric": [
+    "Presión transmural (0,25)",
+    "Cervical-inspiración (0,25)",
+    "Intratorácico-espiración/tos (0,25)",
+    "Consecuencia radiográfica y limitación (0,25)"
+   ]
+  },
+  {
+   "id": "P02-SQ02",
+   "q": "Perro de 5 años con tos seca súbita de 24 h tras una residencia canina. Diagnóstico, agentes y manejo.",
+   "model_answer": "Traqueobronquitis infecciosa (CIRDC): tos aguda con arcada, reflejo traqueal +, buen estado general y contagio. Agentes: CPIV, CAV-2, B. bronchiseptica (vacunables), Mycoplasma cynos, CRCoV, influenza, pneumovirus. Diagnóstico clínico, sin rx de rutina. Manejo: apoyo, arnés, aislamiento, antitusígeno si tos seca agotadora. Antibiótico solo si fiebre, letargo o anorexia con secreción mucopurulenta o neumonía: doxiciclina 7–10 días (ISCAID 2017). Reevaluar con rx si empeora.",
+   "rubric": [
+    "Diagnóstico justificado (0,25)",
+    "Agentes (0,25)",
+    "Dx clínico/no rx (0,2)",
+    "Apoyo vs antibiótico con criterio ISCAID (0,3)"
+   ]
+  },
+  {
+   "id": "P02-SQ03",
+   "q": "¿Cuál es el tratamiento de primera elección del colapso traqueal y cuándo se indica un stent?",
+   "model_answer": "Médico: pérdida de peso, arnés, evitar irritantes y calor, antitusígenos opioides para romper el círculo tos-colapso, corticoides en ciclos cortos o inhalados para la inflamación, broncodilatadores si hay componente bronquial, antibiótico solo con infección documentada, tratar agravantes (cardiopatía). El stent intraluminal se reserva para colapso grave refractario (sobre todo intratorácico) por sus complicaciones (granulación, fractura, migración); las prótesis extraluminales solo en cervical. No es curativo y el tratamiento médico continúa.",
+   "rubric": [
+    "Medidas generales (0,25)",
+    "Fármacos con mecanismo (0,25)",
+    "Indicación del stent (0,25)",
+    "Complicaciones/no curativo (0,25)"
+   ]
+  },
+  {
+   "id": "P02-SQ04",
+   "q": "Define bronquitis crónica canina y describe su diagnóstico y tratamiento.",
+   "model_answer": "Inflamación crónica y progresiva de los bronquios con tos casi diaria ≥ 2 meses en el año previo, exceso de moco y engrosamiento bronquial, tras excluir otras causas. Perro pequeño-mediano de mediana edad, afebril, sibilancias/crepitaciones. Rx normal o patrón bronquial; lavado con neutrófilos no degenerados y moco sin bacterias; broncoscopia; descartar parásitos y cardiopatía. Tratamiento: corticoides a largo plazo reducidos a la mínima eficaz (o inhalados), broncodilatador de apoyo, antitusígeno solo junto al corticoide, pérdida de peso y evitar humo.",
+   "rubric": [
+    "Definición/criterio temporal (0,25)",
+    "Pruebas y citología (0,25)",
+    "Corticoide base (0,3)",
+    "Medidas complementarias (0,2)"
+   ]
+  },
+  {
+   "id": "P02-SQ05",
+   "q": "Gato de 3 años en crisis de disnea espiratoria con boca abierta. ¿Qué haces y cómo confirmas asma?",
+   "model_answer": "Estabilizar: oxígeno con mínimo estrés, terbutalina 0,01 mg/kg SC/IM/IV o salbutamol inhalado, corticoide de acción rápida. La mejoría tras el broncodilatador apoya un diagnóstico presuntivo. Una vez estable: rx (patrón bronquial, hiperinsuflación, colapso LMD), lavado (eosinófilos, cultivo), descartar Dirofilaria (antígeno+anticuerpo), Aelurostrongylus (Baermann). Mantenimiento: prednisolona con reducción a mínima dosis y paso a fluticasona inhalada; control ambiental.",
+   "rubric": [
+    "O2 indicado (0,25)",
+    "Broncodilatador y corticoide (0,25)",
+    "Pruebas confirmatorias (0,25)",
+    "DD parasitario (0,25)"
+   ]
+  },
+  {
+   "id": "P02-SQ06",
+   "q": "Diferencia la tos cardiaca de la respiratoria en un perro pequeño con soplo mitral.",
+   "model_answer": "La ICC izquierda produce tos con taquipnea en reposo/sueño, taquicardia y pérdida de arritmia sinusal, crepitaciones, rx con AI dilatada, venas congestivas e infiltrado perihiliar/caudodorsal, NT-proBNP alto y respuesta a furosemida. La respiratoria (colapso, bronquitis, broncomalacia) cursa con FC normal y arritmia sinusal marcada, FR normal entre accesos, rx con tráquea estrecha o patrón bronquial y sin edema. Con cardiomegalia sin edema, la tos no se trata con diuréticos: se investiga la vía aérea.",
+   "rubric": [
+    "FC/arritmia sinusal (0,25)",
+    "FR en reposo (0,25)",
+    "Radiografía (0,25)",
+    "Conducta (0,25)"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "P02-F001",
+   "type": "basic",
+   "front": "¿Dónde se concentran los receptores de la tos?",
+   "back": "Laringe, tráquea, carina y bronquios grandes; ausentes en alvéolos.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F002",
+   "type": "basic",
+   "front": "¿Por qué un gato que tose rara vez es cardiópata?",
+   "back": "La ICC felina da disnea/derrame, casi nunca tos; la tos felina = vías bajas o parásitos.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F003",
+   "type": "dd",
+   "front": "Tos cardiaca vs respiratoria: pista de la FC",
+   "back": "ICC: taquicardia sin arritmia sinusal. Respiratoria: arritmia sinusal marcada.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F004",
+   "type": "basic",
+   "front": "Células escamosas + Simonsiella en lavado traqueal",
+   "back": "Contaminación orofaríngea: cultivo no válido.",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F005",
+   "type": "cloze",
+   "front": "El CIRDC se diagnostica por {{c1::signos clínicos}}, presentación {{c2::aguda}} e historia de {{c3::contagio}}.",
+   "back": "Diagnóstico clínico.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F006",
+   "type": "basic",
+   "front": "Agentes del CIRDC con vacuna",
+   "back": "CPIV, CAV-2 y Bordetella bronchiseptica (influenza en algunos países).",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F007",
+   "type": "basic",
+   "front": "Bacterias principales del CIRDC",
+   "back": "Bordetella bronchiseptica y Mycoplasma (M. cynos).",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F008",
+   "type": "cloze",
+   "front": "Antibiótico de 1ª elección en CIRDC (ISCAID 2017): {{c1::doxiciclina}} durante {{c2::7–10}} días.",
+   "back": "5 mg/kg PO c/12 h o 10 mg/kg c/24 h.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F009",
+   "type": "reasoning",
+   "front": "¿Por qué doxiciclina y no amoxicilina en CIRDC?",
+   "back": "Cubre Mycoplasma (sin pared, resistente a betalactámicos) y Bordetella; buena penetración bronquial.",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F010",
+   "type": "basic",
+   "front": "¿Cuándo dar antibiótico en CIRDC?",
+   "back": "Fiebre, letargo o anorexia con secreción mucopurulenta, o neumonía.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F011",
+   "type": "basic",
+   "front": "Tos típica del CIRDC",
+   "back": "Aguda, seca, paroxística, en graznido, con arcada final; animal alegre; reflejo traqueal +.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F012",
+   "type": "basic",
+   "front": "¿PCR + a Bordetella en perro sano?",
+   "back": "Puede ocurrir (portador, vacuna intranasal): no indica tratar.",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F013",
+   "type": "basic",
+   "front": "Agente de neumonía hemorrágica hiperaguda en refugios",
+   "back": "Streptococcus equi subsp. zooepidemicus.",
+   "tags": [
+    "P02",
+    "B"
+   ]
+  },
+  {
+   "id": "P02-F014",
+   "type": "basic",
+   "front": "Razas con colapso traqueal",
+   "back": "Toy: yorkshire, pomerania, caniche toy, chihuahua, maltés.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F015",
+   "type": "basic",
+   "front": "Mecanismo del colapso traqueal",
+   "back": "Condromalacia (cartílago hipocelular, ↓ GAG y condroitín sulfato) + membrana dorsal laxa → estrechamiento dorsoventral.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F016",
+   "type": "cloze",
+   "front": "Colapso cervical en {{c1::inspiración}}; intratorácico en {{c2::espiración}} y tos.",
+   "back": "Presión transmural.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F017",
+   "type": "reasoning",
+   "front": "¿Por qué colapsa la tráquea cervical en inspiración?",
+   "back": "Presión luminal negativa < presión atmosférica externa.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F018",
+   "type": "basic",
+   "front": "Tos característica del colapso traqueal",
+   "back": "Graznido de ganso, crónica, seca; collar, excitación, comer/beber.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F019",
+   "type": "basic",
+   "front": "Grados de colapso traqueal",
+   "back": "I 25 %, II 50 %, III 75 %, IV ~100 % de reducción de luz.",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F020",
+   "type": "basic",
+   "front": "Prueba de referencia para graduar el colapso",
+   "back": "Traqueobroncoscopia (± BAL).",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F021",
+   "type": "basic",
+   "front": "¿Basta una rx lateral en inspiración para descartar colapso?",
+   "back": "No: es dinámico; inspiración y espiración, fluoroscopia o endoscopia.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F022",
+   "type": "basic",
+   "front": "Tratamiento de 1ª elección del colapso traqueal",
+   "back": "Médico: peso, arnés, antitusígeno, corticoide corto; stent si refractario.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F023",
+   "type": "basic",
+   "front": "Hallazgo abdominal frecuente en colapso traqueal",
+   "back": "Hepatomegalia (causa no aclarada).",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F024",
+   "type": "basic",
+   "front": "Factores agravantes del colapso",
+   "back": "Obesidad, cardiomegalia/DVM, enfermedad respiratoria, humo, collar, calor.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F025",
+   "type": "basic",
+   "front": "Broncomalacia con colapso traqueal",
+   "back": "En la mayoría (hasta ~80 %); también en razas grandes sin colapso.",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F026",
+   "type": "basic",
+   "front": "Complicaciones del stent traqueal",
+   "back": "Tejido de granulación, fractura, migración, infección, tos persistente.",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F027",
+   "type": "dd",
+   "front": "Hipoplasia traqueal vs colapso traqueal",
+   "back": "Hipoplasia: congénita, braquicéfalos (BOAS). Colapso: condromalacia, toy.",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F028",
+   "type": "cloze",
+   "front": "Bronquitis crónica: tos ≥ {{c1::2 meses}} en el año previo + exceso de {{c2::moco}} + exclusión.",
+   "back": "Criterios.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F029",
+   "type": "basic",
+   "front": "Citología de bronquitis crónica canina",
+   "back": "Neutrófilos no degenerados, moco, sin bacterias.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F030",
+   "type": "basic",
+   "front": "Base del tratamiento de la bronquitis crónica",
+   "back": "Corticoides a largo plazo con reducción a mínima eficaz.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F031",
+   "type": "basic",
+   "front": "Antitusígeno en bronquitis crónica",
+   "back": "Solo asociado a corticoide.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F032",
+   "type": "basic",
+   "front": "Rx en bronquitis crónica",
+   "back": "Normal o patrón bronquial (donuts y raíles).",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F033",
+   "type": "sequence",
+   "front": "Bronquitis crónica: secuencia",
+   "back": "Agresión → inflamación neutrofílica → hipersecreción + fibrosis → obstrucción irreversible → tos.",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F034",
+   "type": "basic",
+   "front": "Mecanismo de la teofilina",
+   "back": "Inhibe fosfodiesterasa (↑ AMPc), antagoniza adenosina, mejora diafragma.",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F035",
+   "type": "basic",
+   "front": "Asma felina: célula clave",
+   "back": "Eosinófilo (hipersensibilidad tipo I, Th2).",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F036",
+   "type": "basic",
+   "front": "Rx del asma felina",
+   "back": "Patrón bronquial, hiperinsuflación, colapso del lóbulo medio derecho.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F037",
+   "type": "basic",
+   "front": "¿Eosinofilia en BAL = asma inequívoca?",
+   "back": "No: gatos sanos y parasitosis también la presentan.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F038",
+   "type": "cloze",
+   "front": "Crisis asmática felina: {{c1::oxígeno}} + {{c2::terbutalina}} 0,01 mg/kg SC/IM/IV + corticoide rápido.",
+   "back": "Nelson & Couto.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F039",
+   "type": "basic",
+   "front": "Salbutamol vs fluticasona",
+   "back": "Salbutamol: agonista β2 broncodilatador. Fluticasona: corticoide inhalado.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  },
+  {
+   "id": "P02-F040",
+   "type": "basic",
+   "front": "¿Teofilina transdérmica como 1ª línea en asma felina?",
+   "back": "No: absorción errática.",
+   "tags": [
+    "P02",
+    "A"
+   ]
+  },
+  {
+   "id": "P02-F041",
+   "type": "basic",
+   "front": "DD parasitario del asma felina",
+   "back": "Dirofilaria (HARD), Aelurostrongylus, Toxocara, Eucoleus.",
+   "tags": [
+    "P02",
+    "S"
+   ]
+  }
+ ],
+ "postits": [
+  {
+   "id": "P02-PI01",
+   "title": "TOS DE LAS PERRERAS",
+   "body": "24–72 h, seca, arcada, alegre → apoyo; fiebre/anorexia → doxiciclina 7–10 d.",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI02",
+   "title": "VACUNAS CIRDC",
+   "body": "CPIV + CAV-2 + Bordetella.",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI03",
+   "title": "CUELLO VS TÓRAX",
+   "body": "Cervical colapsa en INSPIRACIÓN; intratorácico en ESPIRACIÓN/tos.",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI04",
+   "title": "RX NO BASTA",
+   "body": "Colapso dinámico → fluoroscopia / traqueoscopia (grados I–IV).",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI05",
+   "title": "STENT = ÚLTIMO",
+   "body": "Peso, arnés, antitusígeno, corticoide corto → stent si refractario.",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI06",
+   "title": "COLAPSO = TOY",
+   "body": "Yorkshire obeso, graznido, collar, hepatomegalia.",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI07",
+   "title": "BRONQUITIS CRÓNICA",
+   "body": "≥ 2 meses/año → moco → neutrófilos sin bacterias → corticoide de por vida.",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI08",
+   "title": "ASMA FELINA",
+   "body": "Eosinófilos → broncoconstricción reversible → donuts y raíles + hiperinsuflación.",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI09",
+   "title": "CRISIS ASMÁTICA",
+   "body": "O2 + terbutalina + corticoide rápido. ¡El O2 nunca está contraindicado!",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI10",
+   "title": "β2 VS CORTICOIDE",
+   "body": "Salbutamol/terbutalina = β2. Fluticasona/budesonida = corticoides.",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI11",
+   "title": "GATO TOSE",
+   "body": "No es el corazón → vías bajas o parásitos (Dirofilaria, Aelurostrongylus).",
+   "tier": "S"
+  },
+  {
+   "id": "P02-PI12",
+   "title": "MUESTRA CONTAMINADA",
+   "body": "Escamosas + Simonsiella = orofaringe → cultivo no válido.",
+   "tier": "A"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Reflejo traqueal",
+   "simple": "Toser al presionar la tráquea",
+   "academic": "Tos inducida por palpación de la tráquea cervical; indica hipersensibilidad traqueal",
+   "context": "CIRDC, colapso, bronquitis",
+   "example": "Positivo en tos de las perreras",
+   "related": [
+    "tos"
+   ]
+  },
+  {
+   "term": "Condromalacia",
+   "simple": "Cartílago blando",
+   "academic": "Pérdida de GAG, condroitín sulfato y celularidad del cartílago traqueal",
+   "context": "Colapso traqueal",
+   "example": "Yorkshire con anillos aplanados",
+   "related": [
+    "colapso traqueal"
+   ]
+  },
+  {
+   "term": "Broncomalacia",
+   "simple": "Bronquios que se aplastan",
+   "academic": "Debilidad del cartílago bronquial con colapso espiratorio",
+   "context": "Acompaña al colapso traqueal",
+   "example": "Perro con DVM y tos",
+   "related": [
+    "colapso"
+   ]
+  },
+  {
+   "term": "Membrana traqueal dorsal",
+   "simple": "Techo blando de la tráquea",
+   "academic": "Músculo traqueal y ligamento que cierran los anillos en C",
+   "context": "Se invagina en el colapso",
+   "example": "Grado IV: toca el cartílago",
+   "related": [
+    "condromalacia"
+   ]
+  },
+  {
+   "term": "Fluoroscopia",
+   "simple": "Rx en vídeo",
+   "academic": "Imagen radiográfica dinámica en tiempo real",
+   "context": "Colapso dinámico",
+   "example": "Ver colapso durante la tos",
+   "related": [
+    "traqueoscopia"
+   ]
+  },
+  {
+   "term": "BAL",
+   "simple": "Lavado del pulmón",
+   "academic": "Lavado broncoalveolar para citología y cultivo",
+   "context": "Bronquitis, asma, neumonía",
+   "example": "Eosinófilos en gato asmático",
+   "related": [
+    "lavado transtraqueal"
+   ]
+  },
+  {
+   "term": "Simonsiella (Conchiformibius)",
+   "simple": "Bacteria de la boca",
+   "academic": "Bacilos orales en fila sobre células escamosas",
+   "context": "Contaminación de muestras",
+   "example": "Invalida el cultivo",
+   "related": [
+    "BAL"
+   ]
+  },
+  {
+   "term": "Sibilancia",
+   "simple": "Pitido al respirar",
+   "academic": "Sonido continuo musical por estrechamiento bronquial, sobre todo espiratorio",
+   "context": "Asma, bronquitis",
+   "example": "Gato asmático",
+   "related": [
+    "crepitación"
+   ]
+  },
+  {
+   "term": "Patrón bronquial",
+   "simple": "Bronquios muy visibles en rx",
+   "academic": "Paredes engrosadas vistas como donuts y raíles",
+   "context": "Bronquitis, asma",
+   "example": "Gato con hiperinsuflación",
+   "related": [
+    "hiperinsuflación"
+   ]
+  },
+  {
+   "term": "Hiperinsuflación",
+   "simple": "Pulmón demasiado lleno",
+   "academic": "Atrapamiento aéreo espiratorio con diafragma aplanado",
+   "context": "Asma felina",
+   "example": "Pulmón hiperlúcido y largo",
+   "related": [
+    "patrón bronquial"
+   ]
+  },
+  {
+   "term": "CIRDC",
+   "simple": "Tos de las perreras",
+   "academic": "Canine infectious respiratory disease complex, síndrome multiagente",
+   "context": "Refugios, residencias",
+   "example": "Brote por CPIV y Bordetella",
+   "related": [
+    "traqueobronquitis"
+   ]
+  },
+  {
+   "term": "HARD",
+   "simple": "Asma por dirofilaria",
+   "academic": "Heartworm-associated respiratory disease en gatos",
+   "context": "DD del asma",
+   "example": "Antígeno + anticuerpo",
+   "related": [
+    "Dirofilaria"
+   ]
+  },
+  {
+   "term": "Agonista β2",
+   "simple": "Broncodilatador",
+   "academic": "Fármaco que ↑ AMPc en músculo liso bronquial",
+   "context": "Crisis asmática",
+   "example": "Terbutalina, salbutamol",
+   "related": [
+    "teofilina"
+   ]
+  },
+  {
+   "term": "Cámara espaciadora",
+   "simple": "Tubo para inhalador",
+   "academic": "Dispositivo con mascarilla para administrar aerosoles a animales",
+   "context": "Fluticasona, salbutamol",
+   "example": "Gato con asma crónica",
+   "related": [
+    "corticoide inhalado"
+   ]
+  },
+  {
+   "term": "Bronquiectasia",
+   "simple": "Bronquio dilatado para siempre",
+   "academic": "Dilatación irreversible por destrucción de la pared",
+   "context": "Bronquitis crónica avanzada",
+   "example": "Tubos anchos en rx",
+   "related": [
+    "bronquitis crónica"
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "title": "Colapso cervical vs intratorácico",
+   "columns": [
+    "Rasgo",
+    "Cervical",
+    "Intratorácico",
+    "La pista que me permite distinguirlas en un examen"
+   ],
+   "rows": [
+    [
+     "Fase",
+     "Inspiración",
+     "Espiración y tos",
+     "Cuello-inspira, tórax-espira"
+    ],
+    [
+     "Ruido",
+     "Inspiratorio",
+     "Esfuerzo espiratorio",
+     "Fase del esfuerzo"
+    ],
+    [
+     "Rx",
+     "Cervical en inspiración",
+     "Torácica en espiración",
+     "Momento del disparo"
+    ],
+    [
+     "Cirugía",
+     "Prótesis extraluminal posible",
+     "Stent intraluminal",
+     "Extraluminal solo cervical"
+    ]
+   ]
+  },
+  {
+   "title": "Bronquitis crónica canina vs asma felina",
+   "columns": [
+    "Rasgo",
+    "Bronquitis crónica",
+    "Asma felina",
+    "La pista que me permite distinguirlas en un examen"
+   ],
+   "rows": [
+    [
+     "Célula",
+     "Neutrófilo no degenerado",
+     "Eosinófilo",
+     "Tipo de célula del lavado"
+    ],
+    [
+     "Broncoconstricción",
+     "No relevante",
+     "Reversible",
+     "Respuesta a terbutalina"
+    ],
+    [
+     "Paciente",
+     "Perro pequeño, mayor",
+     "Gato joven-adulto, siamés",
+     "Especie y edad"
+    ],
+    [
+     "Tratamiento",
+     "Corticoide ± teofilina",
+     "Corticoide + β2 a demanda",
+     "Ambos corticoide de base"
+    ]
+   ]
+  },
+  {
+   "title": "CIRDC vs colapso traqueal vs tos cardiaca",
+   "columns": [
+    "Rasgo",
+    "CIRDC",
+    "Colapso traqueal",
+    "Tos cardiaca",
+    "La pista que me permite distinguirlas en un examen"
+   ],
+   "rows": [
+    [
+     "Curso",
+     "Agudo",
+     "Crónico",
+     "Subagudo",
+     "Duración"
+    ],
+    [
+     "Reseña",
+     "Cualquiera, contagio",
+     "Toy obeso",
+     "Pequeño mayor con soplo",
+     "Reseña"
+    ],
+    [
+     "FR/FC",
+     "Normales",
+     "Normales",
+     "Taquipnea y taquicardia",
+     "FR en sueño"
+    ]
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "P02-CASE1",
+   "title": "Tos en graznido en una yorkshire con soplo",
+   "species": "perro",
+   "difficulty": 2,
+   "steps": [
+    {
+     "title": "Llega el paciente",
+     "text": "Yorkshire terrier hembra esterilizada, 8 años, 4,6 kg (CC 7/9). Tos desde hace 6 meses, ahora diaria."
+    },
+    {
+     "title": "Anamnesis",
+     "text": "Tos fuerte en 'graznido de ganso' al tirar de la correa, al excitarse y al beber. Sin fiebre ni pérdida de apetito. Pasea con collar."
+    },
+    {
+     "title": "Datos relevantes",
+     "question": "¿Qué datos son relevantes?",
+     "options": [
+      "Raza toy y obesidad",
+      "Uso de collar y tos al beber",
+      "Vacunación al día",
+      "Tos crónica en graznido"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "Reseña, agravantes y tipo de tos orientan a colapso traqueal; la vacunación no discrimina."
+    },
+    {
+     "title": "Diagnóstico diferencial",
+     "question": "¿Cuál es el principal diferencial?",
+     "options": [
+      "CIRDC",
+      "Colapso traqueal",
+      "Parálisis laríngea",
+      "Asma"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation": "Crónico, toy, graznido. CIRDC es agudo; parálisis laríngea en razas grandes con estridor; asma es felina."
+    },
+    {
+     "title": "Pruebas",
+     "question": "¿Qué pides primero?",
+     "options": [
+      "Rx cervical en inspiración y torácica en espiración + auscultación/ECG",
+      "Biopsia hepática",
+      "PCR de CIRDC",
+      "Ecografía abdominal"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "La rx dinámica es la primera prueba; soplo obliga a valorar silueta cardiaca y edema."
+    },
+    {
+     "title": "Resultados",
+     "text": "EF: FC 110 lpm con arritmia sinusal, FR 28 rpm, reflejo traqueal muy +, soplo mitral 2/6, hepatomegalia. Rx: estrechamiento traqueal cervical en inspiración, silueta cardiaca normal, sin edema. Bioquímica:",
+     "lab": [
+      [
+       "ALT",
+       "145",
+       "U/L",
+       "10–100"
+      ],
+      [
+       "Ácidos biliares pospandriales",
+       "32",
+       "µmol/L",
+       "< 25"
+      ],
+      [
+       "Glucosa",
+       "5,4",
+       "mmol/L",
+       "4,0–7,0"
+      ],
+      [
+       "NT-proBNP",
+       "650",
+       "pmol/L",
+       "< 900"
+      ]
+     ]
+    },
+    {
+     "title": "Interpretación",
+     "question": "¿Qué interpretas?",
+     "options": [
+      "ICC por DVM",
+      "Edema pulmonar",
+      "Colapso traqueal cervical con DVM subclínica y alteración hepática leve",
+      "Neumonía"
+     ],
+     "answer": [
+      2
+     ],
+     "explanation": "Arritmia sinusal, FR normal, sin edema y NT-proBNP bajo descartan ICC; la alteración hepática es frecuente en el colapso."
+    },
+    {
+     "title": "Diagnóstico",
+     "question": "¿Siguiente paso para confirmar y graduar?",
+     "options": [
+      "Fluoroscopia/traqueobroncoscopia",
+      "Furosemida de prueba",
+      "Stent inmediato",
+      "TAC abdominal"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "La endoscopia gradúa, valora broncomalacia y permite BAL."
+    },
+    {
+     "title": "Tratamiento",
+     "question": "¿Plan inicial?",
+     "options": [
+      "Stent intraluminal",
+      "Pérdida de peso, arnés, antitusígeno opioide, corticoide en ciclo corto",
+      "Doxiciclina 2 meses",
+      "Condroprotectores"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation": "Tratamiento médico de primera elección; stent si refractario."
+    }
+   ],
+   "take_home": "En el perro toy con tos y soplo, FR, ritmo y edema deciden si la tos es cardiaca; el colapso se trata primero médicamente.",
+   "simulated": true
+  },
+  {
+   "id": "P02-CASE2",
+   "title": "Gata que 'vomita bolas de pelo' y entra en disnea",
+   "species": "gato",
+   "difficulty": 3,
+   "steps": [
+    {
+     "title": "Llega el paciente",
+     "text": "Gata siamesa, 3 años, interior, llega con respiración de boca abierta."
+    },
+    {
+     "title": "Anamnesis",
+     "text": "Desde hace 2 meses episodios de 'intentar vomitar bolas de pelo' agazapada con el cuello extendido; arena perfumada nueva; vive en zona con casos de dirofilariosis."
+    },
+    {
+     "title": "Datos relevantes",
+     "question": "¿Qué datos son relevantes?",
+     "options": [
+      "Postura de tos confundida con náusea",
+      "Raza siamesa",
+      "Arena perfumada",
+      "Zona endémica de Dirofilaria"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explanation": "Todos: tos felina, predisposición, alérgeno/irritante y DD parasitario."
+    },
+    {
+     "title": "Diagnóstico diferencial",
+     "question": "¿Qué DD es obligado descartar?",
+     "options": [
+      "HARD/Dirofilaria",
+      "Hipertiroidismo",
+      "Pancreatitis",
+      "Lipidosis"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "HARD causa inflamación eosinofílica bronquial idéntica clínicamente."
+    },
+    {
+     "title": "Pruebas",
+     "question": "¿Qué haces primero?",
+     "options": [
+      "Oxígeno y terbutalina con mínimo estrés",
+      "Rx inmediata sujetándola en decúbito",
+      "BAL urgente",
+      "Ecocardio prolongada"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Estabilizar antes de diagnosticar; la respuesta al broncodilatador apoya asma."
+    },
+    {
+     "title": "Resultados",
+     "text": "Mejora en 20 min tras terbutalina. Estable: rx con patrón bronquial, hiperinsuflación y colapso del lóbulo medio derecho. Hemograma y BAL:",
+     "lab": [
+      [
+       "Eosinófilos (sangre)",
+       "1,9",
+       "×10⁹/L",
+       "0,0–1,5"
+      ],
+      [
+       "Leucocitos",
+       "13,8",
+       "×10⁹/L",
+       "5,5–19,5"
+      ],
+      [
+       "Eosinófilos (BAL)",
+       "48",
+       "%",
+       "variable; puede ser alto en sanos"
+      ],
+      [
+       "Antígeno Dirofilaria",
+       "negativo",
+       "—",
+       "negativo"
+      ],
+      [
+       "Anticuerpos Dirofilaria",
+       "positivo",
+       "—",
+       "negativo"
+      ]
+     ]
+    },
+    {
+     "title": "Interpretación",
+     "question": "¿Cómo interpretas los anticuerpos positivos con antígeno negativo?",
+     "options": [
+      "Excluye HARD",
+      "Exposición a larvas (posible HARD); no confirma ni excluye",
+      "Confirma asma",
+      "Error de laboratorio seguro"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation": "En el gato, los anticuerpos indican exposición; el antígeno suele ser negativo con pocas hembras adultas. HARD sigue siendo posible: el caso es ambiguo."
+    },
+    {
+     "title": "Diagnóstico",
+     "question": "¿Diagnóstico de trabajo?",
+     "options": [
+      "Enfermedad bronquial eosinofílica: asma vs HARD",
+      "ICC",
+      "Neumonía bacteriana",
+      "Bronquitis crónica neutrofílica"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Clínica, rx y BAL eosinofílico compatibles con ambos; ecocardio y seguimiento serológico ayudan."
+    },
+    {
+     "title": "Tratamiento",
+     "question": "¿Plan?",
+     "options": [
+      "Prednisolona con reducción a mínima eficaz + salbutamol de rescate + arena sin polvo + prevención de dirofilaria",
+      "Salbutamol diario como única terapia",
+      "Teofilina transdérmica",
+      "Antihistamínicos"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "El corticoide trata la inflamación de ambas causas; el broncodilatador es de rescate; prevención mensual de dirofilaria."
+    }
+   ],
+   "take_home": "En el gato con tos, eosinófilos y respuesta a terbutalina, el asma es probable, pero en zona endémica la HARD no se excluye con antígeno negativo.",
+   "simulated": true
+  }
+ ],
+ "historical_audit": [
+  {
+   "id": "A0069",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "f"
+   ],
+   "comment": "Caso clásico de CIRDC (agudo, buen estado, reflejo traqueal +)."
+  },
+  {
+   "id": "A0070",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Igual que A0069."
+  },
+  {
+   "id": "A0099",
+   "topic_ok": false,
+   "suggested_topic": "P01",
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "Hipoplasia traqueal sí es componente de BOAS; colapso traqueal no. Pertenece más a P01."
+  },
+  {
+   "id": "A0102",
+   "topic_ok": false,
+   "suggested_topic": "P01",
+   "marked_answer_ok": true,
+   "correct_options": [
+    "f"
+   ],
+   "comment": "Enfermedad respiratoria felina de vías altas (ISCAID 2017): a–e correctas, en formato de única se elige f."
+  },
+  {
+   "id": "A0103",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c",
+    "e"
+   ],
+   "comment": "a falsa (alvéolos sin receptores); d falsa (gato rara vez tos cardiaca)."
+  },
+  {
+   "id": "A0104",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Falso: primero tratamiento médico; stent si refractario."
+  },
+  {
+   "id": "A0105",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "Pinscher con tos crónica seca y reflejo traqueal +. b sugiere parálisis laríngea."
+  },
+  {
+   "id": "A0106",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Yorkshire obeso con graznido y roce de collar."
+  },
+  {
+   "id": "A0107",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Verdadero: rx estática, falsos negativos."
+  },
+  {
+   "id": "A0108",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "e"
+   ],
+   "comment": "Resto falsas (razas toy, cartílago principal, rx insuficiente, sin condroprotectores)."
+  },
+  {
+   "id": "A0109",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Verdadero."
+  },
+  {
+   "id": "A0110",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Hepatomegalia frecuente de causa no aclarada."
+  },
+  {
+   "id": "A0111",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Falsa: es raro en gatos. Nota: d también es discutible ('la rx suele ser suficiente'), pero a es la más claramente falsa."
+  },
+  {
+   "id": "A0112",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Agravantes descompensan el colapso."
+  },
+  {
+   "id": "A0113",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b"
+   ],
+   "comment": "La cifra de ~80 % procede de series broncoscópicas; varía entre estudios."
+  },
+  {
+   "id": "A0114",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "a falsa (intratorácico en espiración), b falsa (dorsoventral), c falsa (no se resuelve)."
+  },
+  {
+   "id": "A0115",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "d falsa: eosinofilia en BAL no inequívoca. a ('asma solo en gato') es simplificación docente aceptada; ver discrepancia en el capítulo."
+  },
+  {
+   "id": "A0116",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c"
+   ],
+   "comment": "a falsa (doxiciclina, no azitromicina); d y e falsas."
+  },
+  {
+   "id": "A0117",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c",
+    "d"
+   ],
+   "comment": "b falsa: ISCAID recomienda doxiciclina; amoxicilina-clavulánico alternativa."
+  },
+  {
+   "id": "A0118",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Edad, condición corporal e higiene no ayudan; es la menos útil."
+  },
+  {
+   "id": "A0120",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Lo propio es el infiltrado neutrofílico; b y c describen celularidad de fondo, por lo que 'd' podría defenderse. Pregunta ambigua."
+  },
+  {
+   "id": "A0121",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "e",
+    "f"
+   ],
+   "comment": "Coincide con Nelson & Couto."
+  },
+  {
+   "id": "A0122",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c",
+    "d"
+   ],
+   "comment": "a falsa: la hipersensibilidad tipo I no es la patogenia en perros."
+  },
+  {
+   "id": "A0123",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": false,
+   "correct_options": [
+    "b",
+    "d",
+    "f",
+    "i",
+    "k",
+    "n"
+   ],
+   "comment": "La extracción fusionó las opciones h–n en una línea; la marca recae sobre esa línea. Correctas: b, d, f, i (sibilancias), k (patrón bronquial), n (neutrófilos). h (fiebre/anorexia) es incorrecta."
+  },
+  {
+   "id": "A0124",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "d",
+    "f"
+   ],
+   "comment": "Coincide."
+  },
+  {
+   "id": "A0125",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Inmunoterapia con beneficio en modelos experimentales; MSC y ciclosporina también estudiadas experimentalmente, pero a es la esperada."
+  },
+  {
+   "id": "A0126",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "b derrame/PIF; c metástasis."
+  },
+  {
+   "id": "A0127",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "e",
+    "f",
+    "g"
+   ],
+   "comment": "Coincide."
+  },
+  {
+   "id": "A0128",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Antihistamínicos poco eficaces en gato; la tos sí es predominante."
+  },
+  {
+   "id": "A0129",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "d falsa: la base son los corticoides."
+  },
+  {
+   "id": "A0130",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "d",
+    "f",
+    "h"
+   ],
+   "comment": "h aceptada en examen; la evidencia actual sugiere que la inflamación persiste incluso en casos leves (ver discrepancia). En gato se prefiere prednisolona a prednisona."
+  },
+  {
+   "id": "A0131",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Falso: absorción transdérmica errática."
+  },
+  {
+   "id": "A0132",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Coincide."
+  },
+  {
+   "id": "A0133",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "d falsa: el O2 está indicado."
+  },
+  {
+   "id": "A0134",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "Falsa: O2 indicado."
+  },
+  {
+   "id": "A0156",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "β2 agonista: taquicardia e hiperexcitabilidad correctas; la 'hipertensión' no es efecto típico (vasodilatación β2). Se espera b."
+  },
+  {
+   "id": "B0377",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Opciones mal extraídas: c y la segunda 'b' contienen el texto de la explicación. Coincide con ISCAID 2017."
+  },
+  {
+   "id": "B0378",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Duplicada de A0110."
+  },
+  {
+   "id": "B0379",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "e"
+   ],
+   "comment": "Duplicada de A0113."
+  },
+  {
+   "id": "B0380",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "c",
+    "d"
+   ],
+   "comment": "Duplicada de A0122."
+  },
+  {
+   "id": "B0381",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c",
+    "d"
+   ],
+   "comment": "Pregunta con imágenes no disponibles; contaminación orofaríngea."
+  },
+  {
+   "id": "B0382",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c",
+    "d",
+    "g",
+    "h"
+   ],
+   "comment": "Duplicada de A0130."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Por qué la tráquea colapsa en el cuello al inspirar y en el tórax al toser",
+   "duration_min": 5,
+   "why": "presión transmural, concepto muy preguntado",
+   "beats": [
+    "tráquea normal y anillos en C",
+    "presiones en inspiración",
+    "colapso cervical",
+    "presiones en espiración y tos",
+    "colapso intratorácico",
+    "consecuencia radiográfica"
+   ]
+  },
+  {
+   "title": "Bronquio sano, bronquitis crónica y asma: qué ves en el lavado y por qué tratas igual",
+   "duration_min": 6,
+   "why": "diferenciar neutrófilos vs eosinófilos y reversibilidad",
+   "beats": [
+    "bronquio sano",
+    "bronquitis neutrofílica y moco",
+    "asma eosinofílica y broncoconstricción",
+    "rx donuts y raíles",
+    "corticoide base",
+    "crisis: O2 + terbutalina"
+   ]
+  }
+ ]
+}
