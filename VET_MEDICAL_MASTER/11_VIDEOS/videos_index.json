@@ -16,5 +16,41 @@
   "thumb": "11_VIDEOS/P01/P01_miniatura.jpg",
   "minutes": 7.4,
   "scenes": 19
+ },
+ "P02": {
+  "topic": "P02",
+  "title": "Vías respiratorias bajas: tráquea y bronquios. El paciente con tos",
+  "file": "11_VIDEOS/P02/P02_video.mp4",
+  "srt": "11_VIDEOS/P02/P02_video.srt",
+  "thumb": "11_VIDEOS/P02/P02_miniatura.jpg",
+  "minutes": 3.1,
+  "scenes": 9
+ },
+ "P03": {
+  "topic": "P03",
+  "title": "Parénquima pulmonar: dificultad respiratoria, neumonías, edema y enfermedad vascular pulmonar",
+  "file": "11_VIDEOS/P03/P03_video.mp4",
+  "srt": "11_VIDEOS/P03/P03_video.srt",
+  "thumb": "11_VIDEOS/P03/P03_miniatura.jpg",
+  "minutes": 3.3,
+  "scenes": 9
+ },
+ "P04": {
+  "topic": "P04",
+  "title": "Cavidad pleural: derrame pleural, piotórax, quilotórax, hemotórax y neumotórax",
+  "file": "11_VIDEOS/P04/P04_video.mp4",
+  "srt": "11_VIDEOS/P04/P04_video.srt",
+  "thumb": "11_VIDEOS/P04/P04_miniatura.jpg",
+  "minutes": 7.1,
+  "scenes": 20
+ },
+ "R01": {
+  "topic": "R01",
+  "title": "Reticulorumen I: motilidad, timpanismo, retículo-peritonitis traumática e indigestión vagal",
+  "file": "11_VIDEOS/R01/R01_video.mp4",
+  "srt": "11_VIDEOS/R01/R01_video.srt",
+  "thumb": "11_VIDEOS/R01/R01_miniatura.jpg",
+  "minutes": 8.4,
+  "scenes": 22
  }
 }

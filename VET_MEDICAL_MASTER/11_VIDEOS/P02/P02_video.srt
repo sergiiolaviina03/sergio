@@ -1,0 +1,308 @@
+1
+00:00:00,500 --> 00:00:01,096
+Tema P 2.
+
+2
+00:00:01,096 --> 00:00:02,752
+Vías respiratorias bajas:
+
+3
+00:00:02,752 --> 00:00:04,076
+tráquea y bronquios.
+
+4
+00:00:04,076 --> 00:00:05,401
+El paciente con tos.
+
+5
+00:00:05,401 --> 00:00:09,176
+En este vídeo vas a ver lo más
+importante para el examen:
+
+6
+00:00:09,176 --> 00:00:12,354
+la idea general, los mecanismos
+que lo explican,
+
+7
+00:00:12,354 --> 00:00:15,666
+las claves que siempre caen y
+las trampas típicas.
+
+8
+00:00:15,666 --> 00:00:16,394
+Vamos allá.
+
+9
+00:00:17,594 --> 00:00:21,307
+Árbol traqueobronquial y localización
+de los procesos del tema.
+
+10
+00:00:21,307 --> 00:00:24,785
+Los receptores de la tos se
+concentran en laringe, tráquea,
+
+11
+00:00:24,785 --> 00:00:27,850
+carina y bronquios grandes y
+faltan en los alvéolos;
+
+12
+00:00:27,850 --> 00:00:32,388
+la tráquea cervical y la intratorácica se
+comportan de forma opuesta frente a
+
+13
+00:00:32,388 --> 00:00:33,744
+los cambios de presión.
+
+14
+00:00:34,944 --> 00:00:36,820
+Algoritmo del paciente con tos.
+
+15
+00:00:36,820 --> 00:00:41,542
+La duración y el estado general deciden si se
+diagnostica clínicamente (CIRDC)
+
+16
+00:00:41,542 --> 00:00:44,266
+o se pasa a imagen y muestreo
+de vías aéreas.
+
+17
+00:00:45,466 --> 00:00:50,035
+Agentes del CIRDC (con indicación de los que
+disponen de vacuna) y algoritmo de
+
+18
+00:00:50,035 --> 00:00:54,545
+uso de antimicrobianos según las guías ISCAID
+2017 de enfermedad respiratoria.
+
+19
+00:00:55,745 --> 00:00:57,711
+Colapso cervical vs intratorácico.
+
+20
+00:00:57,711 --> 00:01:01,816
+El segmento colapsa cuando la presión que
+lo rodea supera la de su luz:
+
+21
+00:01:01,816 --> 00:01:06,326
+en el cuello en inspiración (presión luminal
+negativa frente a la atmosférica)
+
+22
+00:01:06,326 --> 00:01:10,316
+y en el tórax en espiración forzada y tos
+(presión pleural positiva).
+
+23
+00:01:11,516 --> 00:01:18,731
+Grados de colapso traqueal según la
+reducción de la luz (clasificación de
+
+24
+00:01:18,731 --> 00:01:23,278
+Tangner y Hobson, valorada por
+traqueoscopia):
+
+25
+00:01:23,278 --> 00:01:26,441
+I ≈ 25 %, II ≈ 50 %, III ≈ 75 %,
+
+26
+00:01:26,441 --> 00:01:33,459
+IV ≈ 100 % con la membrana dorsal en
+contacto con el cartílago ventral.
+
+27
+00:01:34,659 --> 00:01:38,041
+Ahora, la tabla para
+diferenciarlas en el examen.
+
+28
+00:01:38,041 --> 00:01:42,182
+CIRDC («tos de las perreras»,
+traqueobronquitis infecciosa):
+
+29
+00:01:42,182 --> 00:01:43,011
+la pista es:
+
+30
+00:01:43,011 --> 00:01:43,425
+Apoyo;
+
+31
+00:01:43,425 --> 00:01:47,290
+antibiótico solo si
+fiebre/letargo/anorexia o neumonía →
+
+32
+00:01:47,290 --> 00:01:49,085
+doxiciclina (ISCAID 2017).
+
+33
+00:01:49,085 --> 00:01:50,258
+Colapso traqueal:
+
+34
+00:01:50,258 --> 00:01:51,086
+la pista es:
+
+35
+00:01:51,086 --> 00:01:55,297
+Médico primero (peso, arnés,
+antitusígeno, corticoide corto);
+
+36
+00:01:55,297 --> 00:01:57,091
+stent solo si refractario.
+
+37
+00:01:57,091 --> 00:01:58,886
+Bronquitis crónica canina:
+
+38
+00:01:58,886 --> 00:01:59,714
+la pista es:
+
+39
+00:01:59,714 --> 00:02:03,027
+Corticoides = base, a largo
+plazo con reducción;
+
+40
+00:02:03,027 --> 00:02:04,270
+± broncodilatador;
+
+41
+00:02:04,270 --> 00:02:06,824
+antitusígeno solo junto a corticoide.
+
+42
+00:02:06,824 --> 00:02:07,652
+Asma felina:
+
+43
+00:02:07,652 --> 00:02:08,480
+la pista es:
+
+44
+00:02:08,480 --> 00:02:09,792
+Prednisolona oral →
+
+45
+00:02:09,792 --> 00:02:13,174
+reducción a mínima eficaz /
+fluticasona inhalada;
+
+46
+00:02:13,174 --> 00:02:13,657
+crisis:
+
+47
+00:02:13,657 --> 00:02:16,211
+O2 + terbutalina + corticoide rápido.
+
+48
+00:02:17,411 --> 00:02:22,153
+Para terminar, los post-its que tienes
+que llevar en la cabeza.
+
+49
+00:02:22,153 --> 00:02:23,658
+TOS DE LAS PERRERAS:
+
+50
+00:02:23,658 --> 00:02:25,991
+24–72 h, seca, arcada, alegre →
+
+51
+00:02:25,991 --> 00:02:26,443
+apoyo;
+
+52
+00:02:26,443 --> 00:02:27,722
+fiebre/anorexia →
+
+53
+00:02:27,722 --> 00:02:29,152
+doxiciclina 7–10 d.
+
+54
+00:02:29,152 --> 00:02:30,206
+VACUNAS CIRDC:
+
+55
+00:02:30,206 --> 00:02:32,163
+CPIV + CAV-2 + Bordetella.
+
+56
+00:02:32,163 --> 00:02:33,367
+CUELLO VS TÓRAX:
+
+57
+00:02:33,367 --> 00:02:35,775
+Cervical colapsa en INSPIRACIÓN;
+
+58
+00:02:35,775 --> 00:02:38,184
+intratorácico en ESPIRACIÓN/tos.
+
+59
+00:02:38,184 --> 00:02:39,087
+RX NO BASTA:
+
+60
+00:02:39,087 --> 00:02:40,442
+Colapso dinámico →
+
+61
+00:02:40,442 --> 00:02:43,678
+fluoroscopia / traqueoscopia (grados I–IV).
+
+62
+00:02:43,678 --> 00:02:44,807
+STENT = ÚLTIMO:
+
+63
+00:02:44,807 --> 00:02:48,194
+Peso, arnés, antitusígeno,
+corticoide corto →
+
+64
+00:02:48,194 --> 00:02:49,775
+stent si refractario.
+
+65
+00:02:49,775 --> 00:02:50,828
+COLAPSO = TOY:
+
+66
+00:02:50,828 --> 00:02:54,516
+Yorkshire obeso, graznido,
+collar, hepatomegalia.
+
+67
+00:02:55,716 --> 00:02:57,512
+Y esto es lo esencial del tema.
+
+68
+00:02:57,512 --> 00:03:01,450
+Repasa ahora las flashcards y haz el test
+del tema en la plataforma.
+
+69
+00:03:01,450 --> 00:03:05,330
+Cada pregunta que fallas hoy es una que
+aciertas el día del examen.
+
+70
+00:03:05,330 --> 00:03:05,736
+¡Ánimo!
+

@@ -29,7 +29,7 @@ for b in tem['bloques']:
         topics.append({'id': tid, 'title': d.get('title') or t['titulo'], 'block': 'E' if tid.startswith('E') else b['id'],
                        'tier': d.get('tier') or st.get('tier_evidencia'),
                        'tier_reason': d.get('tier_reason') or (f"Estimación: {st.get('unicos')} preguntas únicas en los recopilatorios" if st else ''),
-                       'html': html, **{k: d.get(k, []) for k in ['subtopics', 'questions', 'short_questions', 'flashcards', 'postits', 'glossary', 'comparisons', 'cases', 'videos']}})
+                       'html': html, **{k: d.get(k, []) for k in ['subtopics', 'questions', 'short_questions', 'flashcards', 'postits', 'glossary', 'comparisons', 'cases', 'videos', 'multi_questions']}})
         for a in d.get('historical_audit', []): audit[a['id']] = a
 
 def qtype(q):

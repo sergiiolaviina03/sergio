@@ -238,7 +238,7 @@ route(/^\/tema\/([A-Z]\d\d)(?:\?(.*))?$/, (id, qs) => {
   const t = T[id]; if (!t) { main.innerHTML = '<p>Tema no encontrado.</p>'; return; }
   const st = topicState(id); st.visits++; st.last = Date.now(); if (st.status === 'pend') st.status = 'est'; save(); recent('tema', id, `${id} · ${t.title}`);
   const params = new URLSearchParams(qs || ''); const tab = params.get('tab') || 'lectura';
-  const tabs = [['lectura', '📖 Lectura'], ['resumen', '⚡ Resumen'], ['esquemas', '🖼 Esquemas y dibujos'], ['tablas', '⚖ Tablas'], ['postits', '🟨 Post-its'], ['flash', '🃏 Flashcards'], ['preguntas', '❓ Preguntas'], ['cortas', '✍ Razonamiento clínico'], ['casos', '🩺 Casos'], ['historico', '🗂 Histórico'], ['videos', '🎬 Vídeo']];
+  const tabs = [['lectura', '📖 Lectura'], ['resumen', '⚡ Resumen'], ['esquemas', '🖼 Esquemas y dibujos'], ['tablas', '⚖ Tablas'], ['postits', '🟨 Post-its'], ['flash', '🃏 Flashcards'], ['preguntas', '❓ Preguntas'], ['multi', '✅ Multirrespuesta'], ['cortas', '✍ Razonamiento clínico'], ['casos', '🩺 Casos'], ['historico', '🗂 Histórico'], ['videos', '🎬 Vídeo']];
   const s = topicQStats(id);
   const hasVid = (D.videos || []).some(v => v.topic === id);
   main.innerHTML = `<section class="thero" style="--bc:${BLOCK_COLOR[t.block] || 'var(--brand)'}"><div class="ring" style="--p:${pct(s.ok, s.total)}"><div><b>${pct(s.ok, s.total)}%</b><small>aciertos</small></div></div>
@@ -273,6 +273,10 @@ route(/^\/tema\/([A-Z]\d\d)(?:\?(.*))?$/, (id, qs) => {
     flashSession(body, (t.flashcards || []).map(f => f.id), true);
   } else if (tab === 'preguntas') {
     practiceList(body, (t.questions || []));
+  } else if (tab === 'multi') {
+    const mq = ALLMQ.filter(q => q.topic === id);
+    body.innerHTML = mq.length ? `<p class="row"><button class="btn primary" id="mtGo">▶ Practicar las ${mq.length} de este tema</button><span class="hint">Incluye preguntas reales de examen y nuevas al estilo del profesor.</span></p>` : '<p class="empty">Aún no hay multirrespuesta para este tema.</p>';
+    if (mq.length) $('#mtGo').onclick = () => runMulti({ qs: shuffle(mq), minutes: 0, mode: 'todo', pen: 0.33, instant: true });
   } else if (tab === 'cortas') {
     body.innerHTML = (t.short_questions || []).map((q, i) => `<div class="card"><p><b>${i + 1}.</b> ${esc(q.q)}</p><textarea rows="4" style="width:100%;box-sizing:border-box" placeholder="Escribe tu respuesta antes de ver el modelo…"></textarea><details><summary class="btn small">Ver respuesta modelo y rúbrica</summary><div class="expl"><p style="white-space:pre-wrap">${esc(q.model_answer)}</p>${q.rubric ? `<ul>${q.rubric.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}</div></details></div>`).join('') || '<p class="empty">Sin preguntas cortas.</p>';
   } else if (tab === 'casos') {
@@ -554,6 +558,76 @@ route(/^\/logros$/, () => {
   <div class="card"><h3>Insignias</h3><div class="badges">${BADGES.map(([id, e, n, d]) => `<div class="badge ${S.badges[id] ? '' : 'locked'}"><div class="e">${e}</div><div class="n">${n}</div><div class="d">${d}</div></div>`).join('')}</div></div>
   <div class="card"><h3>Últimos 14 días</h3><div class="row" style="align-items:flex-end;gap:6px;height:120px">${Array.from({ length: 14 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - 13 + i); const k = d.toISOString().slice(0, 10); const q = (S.days[k] || {}).q || 0; return `<div title="${k}: ${q} preguntas" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px"><div style="width:100%;border-radius:8px 8px 3px 3px;background:var(--grad);height:${Math.min(100, q / Math.max(1, S.goal) * 100)}px;min-height:3px"></div><small class="hint">${d.getDate()}</small></div>`; }).join('')}</div></div>`;
 });
+
+/* ================= MULTIRRESPUESTA ================= */
+const MQ = {}; TOPICS.forEach(t => (t.multi_questions || []).forEach(q => { q.topic = t.id; q.src = 'nueva'; MQ[q.id] = q; }));
+// históricas multirrespuesta reales (respuesta: corrección de la auditoría si existe; si no, la marcada en el recopilatorio)
+H.filter(h => h.type === 'multirrespuesta' && h.opts.length >= 4 && !/imagen|figura|foto|radiograf[ií]a adjunta/i.test(h.stem)).forEach(h => {
+  const aud = h.audit || {}; let ans = h.opts.map((o, i) => o.ok ? i : -1).filter(i => i >= 0);
+  if (aud.correct_options && aud.correct_options.length > 1) { const ix = aud.correct_options.map(k => h.opts.findIndex(o => o.k === k)).filter(i => i >= 0); if (ix.length) ans = ix; }
+  MQ['H-' + h.id] = { id: 'H-' + h.id, topic: h.topic, src: 'histórica', stem: h.stem, options: h.opts.map(o => o.t), answers: ans, explanation: aud.comment ? `Revisión: ${aud.comment}` : 'Pregunta real de los recopilatorios; respuesta según lo marcado.', why: [], historical: [h.id], difficulty: 2, audit_flag: aud.marked_answer_ok === false };
+});
+const ALLMQ = Object.values(MQ);
+function scoreMulti(q, sel, mode, pen) {
+  const A = new Set(q.answers), n = A.size; const hit = sel.filter(i => A.has(i)).length, bad = sel.filter(i => !A.has(i)).length;
+  const exact = hit === n && bad === 0;
+  if (!sel.length) return { pts: 0, exact: false, blank: true };
+  if (mode === 'todo') return { pts: exact ? 1 : -pen, exact };
+  if (mode === 'parcial0') return { pts: Math.max(0, (hit - bad) / n), exact };
+  return { pts: (hit - bad) / n, exact };   // parcial con negativos
+}
+const MODE_TXT = { todo: 'Todo o nada (+1 si marcas exactamente las correctas; si no, −penalización)', parcial0: 'Parcial: +1/n por cada correcta marcada, −1/n por cada incorrecta (mínimo 0 por pregunta)', parcial: 'Parcial con negativos: +1/n por correcta, −1/n por incorrecta (puede restar)' };
+function mqHtml(q, i) {
+  return `<div class="qcard" data-mq="${q.id}"><div class="row" style="justify-content:space-between"><span class="hint"><b>${i + 1}.</b> ${q.topic} · ${q.src === 'histórica' ? '🗂 pregunta real de examen' : '✨ estilo profesor'}${q.style ? ' · ' + esc(q.style) : ''}</span><span class="pill">${q.answers.length > 1 ? 'Varias correctas' : 'Marca las correctas'}</span></div>
+  <div class="qstem">${esc(q.stem)}</div>${q.options.map((o, k) => `<label class="opt mopt" data-i="${k}"><input type="checkbox" style="margin-top:4px"> <span class="lt">${'abcdefghijklmnop'[k]}</span><span>${esc(o)}</span></label>`).join('')}<div class="fb"></div></div>`;
+}
+function mqCorrect(card, q, mode, pen) {
+  const sel = $$('.mopt', card).filter(l => $('input', l).checked).map(l => +l.dataset.i); const A = new Set(q.answers);
+  $$('.mopt', card).forEach(l => { const i = +l.dataset.i; $('input', l).disabled = true; if (A.has(i)) l.classList.add('ok'); else if (sel.includes(i)) l.classList.add('bad'); });
+  const r = scoreMulti(q, sel, mode, pen);
+  $('.fb', card).innerHTML = `<div class="expl"><b>${r.blank ? 'En blanco' : r.exact ? '✔ Perfecta' : '✘ No exacta'}</b> · puntos: <b>${r.pts.toFixed(2)}</b> · correctas: <b>${q.answers.map(i => 'abcdefghijklmnop'[i]).join(', ')}</b>${q.audit_flag ? ' <span class="pill" style="background:#FFE4E6;color:#BE123C">la respuesta marcada en el recopilatorio era dudosa; se usa la revisada</span>' : ''}
+   <p>${esc(q.explanation || '')}</p>${(q.why || []).length ? `<details open><summary>Opción por opción</summary><ul>${q.why.map((w, k) => `<li><b>${'abcdefghijklmnop'[k]}</b> ${A.has(k) ? '✔' : '✘'} ${esc(w)}</li>`).join('')}</ul></details>` : ''}
+   <p class="hint"><a href="#/tema/${q.topic}">Repasar el tema ${q.topic}</a></p></div>`;
+  return { sel, ...r };
+}
+route(/^\/multi$/, () => {
+  const nNew = ALLMQ.filter(q => q.src === 'nueva').length, nH = ALLMQ.length - nNew;
+  main.innerHTML = `<h1 class="page">✅ Multirrespuesta</h1>
+  <div class="warn-banner">La guía 2025/26 describe un test de respuesta única. Si este año el examen es <b>multirrespuesta</b>, practica aquí: ${nNew} preguntas nuevas al estilo del profesor y ${nH} preguntas reales de los recopilatorios. El sistema de puntuación oficial no está publicado: elige uno.</div>
+  <div class="card grid g2"><div><h3>Qué preguntas</h3>
+    <p><label>Origen <select id="mO"><option value="all">Todas</option><option value="nueva">Solo nuevas (estilo profesor)</option><option value="histórica">Solo reales de examen</option></select></label></p>
+    <div class="chips">${['D', 'R', 'P', 'C'].map(b => `<label><input type="checkbox" class="mB" value="${b}" checked> ${BLOCK_NAME[b]}</label>`).join('<br>')}</div>
+    <p><label>Tema concreto <select id="mT"><option value="">Todos</option>${TOPICS.map(t => `<option value="${t.id}">${t.id} · ${esc(t.title.slice(0, 50))}</option>`).join('')}</select></label></p></div>
+   <div><h3>Cómo</h3><p><label>Nº de preguntas <input type="number" id="mN" value="20" min="5" max="150"></label></p>
+    <p><label>Tiempo (min, 0 = sin límite) <input type="number" id="mM" value="30" min="0"></label></p>
+    <p><label>Puntuación <select id="mS">${Object.entries(MODE_TXT).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></label></p>
+    <p><label>Penalización (todo o nada) <input type="number" id="mP" value="0.33" step="0.05" min="0" max="1"></label></p>
+    <p><label><input type="checkbox" id="mF" checked> Corregir cada pregunta al momento (si no, al entregar)</label></p>
+    <button class="btn primary big" id="mGo">▶ Empezar</button></div></div>`;
+  $('#mGo').onclick = () => {
+    const bs = $$('.mB').filter(c => c.checked).map(c => c.value), o = $('#mO').value, tt = $('#mT').value;
+    let pool = ALLMQ.filter(q => T[q.topic] && (tt ? q.topic === tt : bs.includes(examBlock(q.topic))) && (o === 'all' || q.src === o));
+    if (!pool.length) { alert('No hay preguntas con esa selección.'); return; }
+    runMulti({ qs: shuffle(pool).slice(0, +$('#mN').value), minutes: +$('#mM').value, mode: $('#mS').value, pen: +$('#mP').value, instant: $('#mF').checked });
+  };
+});
+function runMulti(cfg) {
+  const t0 = Date.now(); let done = false, tm = null;
+  main.innerHTML = `<div class="row" style="justify-content:space-between"><h2 style="margin:0;border:0">✅ Multirrespuesta · ${cfg.qs.length} preguntas</h2><div class="row"><span class="timer" id="mTm"></span><button class="btn primary" id="mEnd">Entregar</button></div></div><p class="hint">${MODE_TXT[cfg.mode]}</p>
+   <div class="grid" id="mL">${cfg.qs.map(mqHtml).join('')}</div><p><button class="btn primary big" id="mEnd2">Entregar y ver nota</button></p>`;
+  const res = {};
+  $$('#mL .qcard').forEach(card => { const q = MQ[card.dataset.mq];
+    if (cfg.instant) card.insertAdjacentHTML('beforeend', '<button class="btn small mchk" style="margin-top:8px">Corregir</button>');
+    const b = $('.mchk', card); if (b) b.onclick = () => { if (res[q.id]) return; res[q.id] = mqCorrect(card, q, cfg.mode, cfg.pen); b.remove(); logAnswer(q.id, res[q.id].sel, res[q.id].exact); }; });
+  const finish = () => { if (done) return; done = true; clearInterval(tm);
+    $$('#mL .qcard').forEach(card => { const q = MQ[card.dataset.mq]; if (!res[q.id]) { res[q.id] = mqCorrect(card, q, cfg.mode, cfg.pen); logAnswer(q.id, res[q.id].sel, res[q.id].exact, true); } $$('.mchk', card).forEach(x => x.remove()); });
+    const pts = Object.values(res).reduce((s, r) => s + r.pts, 0), ex = Object.values(res).filter(r => r.exact).length, nota = Math.max(0, pts / cfg.qs.length * 10);
+    S.attempts.push({ date: Date.now(), title: 'Multirrespuesta', mode: 'multi', score: Math.max(0, pts), max: cfg.qs.length, correct: ex, wrong: cfg.qs.length - ex, blank: Object.values(res).filter(r => r.blank).length, blocksPass: nota >= 5 });
+    gain(20, null, 'e'); save(); if (nota >= 5) confetti();
+    main.insertAdjacentHTML('afterbegin', `<div class="hero" style="min-height:0"><h1>Nota: ${nota.toFixed(2)} / 10</h1><p>${ex} de ${cfg.qs.length} preguntas perfectas · ${pts.toFixed(2)} puntos · ${nota >= 5 ? '¡Aprobado! 🎉' : 'Repasa las explicaciones de abajo: así se sube nota.'}</p><div class="row"><a class="btn" href="#/multi">Otra ronda</a></div></div>`); window.scrollTo(0, 0); };
+  $('#mEnd').onclick = $('#mEnd2').onclick = () => { if (confirm('¿Entregar?')) finish(); };
+  if (cfg.minutes) { const end = t0 + cfg.minutes * 60000; const tick = () => { const r = Math.max(0, end - Date.now()); const el = $('#mTm'); if (!el) { clearInterval(tm); return; } el.textContent = `${Math.floor(r / 60000)}:${String(Math.floor(r / 1000) % 60).padStart(2, '0')}`; if (!r) finish(); }; tick(); tm = setInterval(tick, 1000); cleanup = () => clearInterval(tm); }
+}
 
 /* ================= AJUSTES / DATOS ================= */
 route(/^\/ajustes$/, () => {

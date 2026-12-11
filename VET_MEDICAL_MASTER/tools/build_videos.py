@@ -136,6 +136,9 @@ def build_scenes(tid):
     ideas = []
     for el in section_after(soup, 'Ideas clave'):
         ideas += el.find_all('li') if el.name in ('ul', 'ol') else []
+    if len(ideas) < 3:  # capítulo sin la sección exacta: usa las listas del nivel 1
+        l1 = soup.find('section', class_='l1')
+        ideas = [li for li in (l1.find_all('li') if l1 else []) if len(li.get_text()) > 40]
     for li in ideas[:10]:
         b = li.find(['b', 'strong'])
         txt = clean(li.get_text())
