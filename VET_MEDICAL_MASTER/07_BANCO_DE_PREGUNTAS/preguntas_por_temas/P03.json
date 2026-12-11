@@ -1,0 +1,1497 @@
+[
+ {
+  "id": "P03-Q001",
+  "subtopic": "P03-disnea",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Un perro presenta esfuerzo inspiratorio lento y profundo con estridor audible sin fonendo. ¿Dónde localizas la lesión?",
+  "options": [
+   "Bronquios intratorácicos",
+   "Vías altas extratorácicas",
+   "Espacio pleural",
+   "Parénquima pulmonar"
+  ],
+  "answer": 1,
+  "explanation": "En inspiración la luz de la vía extratorácica queda más negativa que la atmósfera y tiende a colapsar: la obstrucción alta empeora en inspiración y genera estridor.",
+  "why_wrong": [
+   "Los bronquios intratorácicos empeoran en espiración (sibilancias).",
+   "Correcta.",
+   "El espacio pleural da respiración rápida y superficial con sonidos apagados.",
+   "El parénquima da taquipnea mixta con crepitaciones."
+  ],
+  "ref": "Nelson & Couto 6ª ed., cap. Manifestaciones clínicas/diagnóstico del paciente con dificultad respiratoria",
+  "historical": [],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q002",
+  "subtopic": "P03-disnea",
+  "species": "gato",
+  "difficulty": 3,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Gato con respiración rápida y superficial, movimiento paradójico y sonidos apagados en la mitad ventral del tórax. ¿Qué haces primero tras el oxígeno?",
+  "options": [
+   "Furosemida y esperar 24 h",
+   "Ecografía a pie de camilla y toracocentesis",
+   "Lavado broncoalveolar",
+   "Radiografía en tres proyecciones"
+  ],
+  "answer": 1,
+  "explanation": "Patrón restrictivo con sonidos apagados ventrales = derrame pleural; la toracocentesis es diagnóstica y terapéutica y va antes que la radiografía en el disneico.",
+  "why_wrong": [
+   "Sin evacuar el derrame el pulmón no se expande.",
+   "Correcta.",
+   "El BAL requiere anestesia y no aborda la causa.",
+   "La manipulación radiográfica puede descompensarlo."
+  ],
+  "ref": "Nelson & Couto 6ª ed., cap. Manifestaciones clínicas/diagnóstico del paciente con dificultad respiratoria",
+  "historical": [],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q003",
+  "subtopic": "P03-disnea",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "¿Qué sonido auscultatorio es más típico de enfermedad del parénquima (edema o neumonía)?",
+  "options": [
+   "Estridor",
+   "Crepitaciones inspiratorias",
+   "Sibilancias espiratorias",
+   "Silencio dorsal"
+  ],
+  "answer": 1,
+  "explanation": "Las crepitaciones son discontinuas: apertura brusca de pequeñas vías colapsadas o llenas de líquido.",
+  "why_wrong": [
+   "El estridor es laríngeo.",
+   "Correcta.",
+   "Las sibilancias indican vía estrechada (bronquios).",
+   "Silencio dorsal sugiere neumotórax."
+  ],
+  "ref": "Nelson & Couto 6ª ed., cap. Manifestaciones clínicas/diagnóstico del paciente con dificultad respiratoria",
+  "historical": [
+   "A0154"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q004",
+  "subtopic": "P03-disnea",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "En la ecografía torácica de un perro con disnea aguda aparecen numerosas líneas verticales hiperecogénicas que nacen en la pleura y alcanzan el fondo de la pantalla. ¿Qué indican?",
+  "options": [
+   "Neumotórax",
+   "Pulmón aireado normal (líneas A)",
+   "Síndrome intersticial/edema (líneas B)",
+   "Derrame pericárdico"
+  ],
+  "answer": 2,
+  "explanation": "Las líneas B (cola de cometa) se forman cuando el intersticio subpleural tiene líquido; indican pulmón húmedo (edema, infiltrado).",
+  "why_wrong": [
+   "El neumotórax elimina deslizamiento y líneas B.",
+   "Las líneas A son horizontales y paralelas.",
+   "Correcta.",
+   "El derrame pericárdico se ve como anecoico alrededor del corazón."
+  ],
+  "ref": "Lisciandro GR, Vet BLUE/TFAST; Nelson & Couto 6ª ed.",
+  "historical": [
+   "A0150",
+   "A0066"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q005",
+  "subtopic": "P03-disnea",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Qué combinación gasométrica es más típica de una neumopatía parenquimatosa no terminal?",
+  "options": [
+   "Hipoxemia con hipocapnia",
+   "Hipoxemia con hipercapnia",
+   "Hiperoxemia con hipocapnia",
+   "Normoxemia con hipercapnia"
+  ],
+  "answer": 0,
+  "explanation": "El CO₂ difunde mucho mejor que el O₂ y la taquipnea lo elimina: hipoxemia por V/Q y shunt con PaCO₂ normal o baja.",
+  "why_wrong": [
+   "Correcta.",
+   "Hipercapnia sugiere hipoventilación (obstrucción alta grave, fatiga, neuromuscular).",
+   "Sin O₂ suplementario no hay hiperoxemia.",
+   "Una hipercapnia sin hipoxemia apunta a hipoventilación leve, no a parénquima."
+  ],
+  "ref": "Nelson & Couto 6ª ed., cap. Manifestaciones clínicas/diagnóstico del paciente con dificultad respiratoria",
+  "historical": [],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q006",
+  "subtopic": "P03-disnea",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "trap",
+  "stem": "Perro con soplo grado V/VI y disnea grave con crepitaciones. ¿Cuál es el primer paso?",
+  "options": [
+   "Lavado traqueal",
+   "O₂, mínima manipulación y furosemida; pruebas cuando se estabilice",
+   "Fluidoterapia de choque",
+   "Radiografía y ecocardiografía inmediatas para conocer la causa"
+  ],
+  "answer": 1,
+  "explanation": "Estabilizar antes que diagnosticar: el estrés de las pruebas puede precipitar una parada. La sospecha de edema cardiogénico justifica furosemida empírica.",
+  "why_wrong": [
+   "Requiere manipulación y no está indicado.",
+   "Correcta.",
+   "Los fluidos empeoran el edema.",
+   "Correcta solo tras estabilizar."
+  ],
+  "ref": "Keene BW et al. Consenso ACVIM 2019 DVMC, J Vet Intern Med 2019",
+  "historical": [
+   "A0151",
+   "A0066"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q007",
+  "subtopic": "P03-disnea",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "DD",
+  "type": "mcq",
+  "stem": "¿Cuál de los siguientes puede causar taquipnea con auscultación pulmonar normal (imitador no respiratorio)?",
+  "options": [
+   "Edema pulmonar cardiogénico",
+   "Anemia grave",
+   "Bronconeumopatía eosinofílica",
+   "Neumonía por aspiración"
+  ],
+  "answer": 1,
+  "explanation": "La anemia reduce el contenido arterial de O₂ y estimula la ventilación sin lesión pulmonar.",
+  "why_wrong": [
+   "Cursa con crepitaciones.",
+   "Correcta.",
+   "Es una enfermedad respiratoria con tos y sibilancias/crepitaciones.",
+   "Cursa con crepitaciones y patrón alveolar."
+  ],
+  "ref": "Nelson & Couto 6ª ed., cap. Manifestaciones clínicas/diagnóstico del paciente con dificultad respiratoria",
+  "historical": [],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q008",
+  "subtopic": "P03-neumonia",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Cuál es el hallazgo radiográfico más compatible con neumonía bacteriana?",
+  "options": [
+   "Patrón nodular difuso",
+   "Patrón alveolar craneoventral",
+   "Patrón vascular con venas dilatadas",
+   "Patrón broncointersticial caudal"
+  ],
+  "answer": 1,
+  "explanation": "El material aspirado/inhalado y la menor eficacia del aclaramiento afectan a los lóbulos craneales y medio derecho; el exudado sustituye al aire (alveolar con broncograma).",
+  "why_wrong": [
+   "Sugiere metástasis o micosis.",
+   "Correcta.",
+   "Es congestión por ICC izquierda.",
+   "Caudal sugiere edema o bronquitis."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0146",
+   "A0136",
+   "B0420"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q009",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿En qué se basa la confirmación diagnóstica de la neumonía bacteriana?",
+  "options": [
+   "Inflamación neutrofílica séptica en el lavado de vías bajas y cultivo positivo",
+   "Leucocitosis con desviación a la izquierda y fiebre",
+   "Respuesta a los antibióticos en 48 h",
+   "Cultivo positivo del lavado, porque el árbol bronquial es estéril"
+  ],
+  "answer": 0,
+  "explanation": "Se requiere citología con neutrófilos degenerados y bacterias fagocitadas y cultivo positivo en un paciente compatible; el hemograma es normal en muchos.",
+  "why_wrong": [
+   "Correcta.",
+   "El hemograma es inespecífico y a menudo normal.",
+   "La respuesta terapéutica no confirma.",
+   "Las vías bajas no son estériles: el cultivo aislado no basta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0140",
+   "A0143"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q010",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "tf",
+  "stem": "La neumonía bacteriana es un trastorno pulmonar primario infrecuente; en un adulto suele existir una causa predisponente.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 0,
+  "explanation": "Las defensas respiratorias son eficaces; la neumonía surge cuando las supera la aspiración, un virus, Bordetella, un cuerpo extraño o la inmunosupresión.",
+  "why_wrong": [
+   "Correcta.",
+   "Es verdadero: casi siempre es secundaria."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0142"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q011",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "En carnívoros, ¿cuál es la vía habitual de llegada de las bacterias al pulmón en la neumonía bacteriana?",
+  "options": [
+   "Linfática desde el mediastino",
+   "Transdiafragmática",
+   "Hematógena, por Gram positivos",
+   "Aerógena (inhalación/aspiración)"
+  ],
+  "answer": 3,
+  "explanation": "La mayoría de las neumonías son aerógenas; la diseminación hematógena es rara y predominan Gram negativos.",
+  "why_wrong": [
+   "No es la vía habitual.",
+   "Excepcional.",
+   "Es rara y los Gram negativos predominan.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0141",
+   "A0143"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q012",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Qué factor explica la mayor morbilidad de la neumonía en perros jóvenes?",
+  "options": [
+   "Mayor frecuencia de megaesófago adquirido",
+   "Coinfección por calicivirus y herpesvirus",
+   "Coinfección por Aelurostrongylus abstrusus",
+   "Exposición a colectividades (residencias, refugios)"
+  ],
+  "answer": 3,
+  "explanation": "Inmunidad inmadura y alta presión de infección por CIRDC y Bordetella en colectividades.",
+  "why_wrong": [
+   "El megaesófago adquirido es más de adultos.",
+   "Son virus felinos.",
+   "Es un parásito del gato.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0145"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q013",
+  "subtopic": "P03-neumonia",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Respecto a la neumonía bacteriana felina, ¿qué afirmación sigue el enfoque docente?",
+  "options": [
+   "Muchas son poco sintomáticas y los signos respiratorios evidentes indican proceso avanzado",
+   "Se diagnostica solo con hemograma",
+   "La mayoría muestran tos intensa desde el inicio",
+   "Siempre se acompaña de eosinofilia"
+  ],
+  "answer": 0,
+  "explanation": "En el gato los signos son sutiles e inespecíficos; cuando aparecen signos respiratorios claros el proceso suele estar avanzado.",
+  "why_wrong": [
+   "Correcta.",
+   "El hemograma no diagnostica.",
+   "La tos es menos frecuente en el gato.",
+   "La eosinofilia no es propia de la neumonía bacteriana."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0141",
+   "A0147"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q014",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "tf",
+  "stem": "Todos los perros con neumonía bacteriana presentan leucocitosis con neutrofilia.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Una proporción importante tiene hemograma normal; la ausencia de leucocitosis no la descarta.",
+  "why_wrong": [
+   "Es falso.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0141"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q015",
+  "subtopic": "P03-neumonia",
+  "species": "varias",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Según ISCAID 2017, ¿qué tratamiento empírico corresponde a un perro con neumonía y signos de sepsis?",
+  "options": [
+   "Fluoroquinolona oral + aminoglucósido oral",
+   "Doxiciclina oral",
+   "Amoxicilina-clavulánico oral y antitusígeno",
+   "Fluoroquinolona parenteral + ampicilina o clindamicina"
+  ],
+  "answer": 3,
+  "explanation": "La fluoroquinolona cubre Gram negativos; ampicilina o clindamicina añaden Gram positivos y anaerobios; vía parenteral por la gravedad.",
+  "why_wrong": [
+   "La vía oral no es adecuada y los aminoglucósidos orales no se absorben.",
+   "Insuficiente en sepsis.",
+   "Vía oral inadecuada y el antitusígeno está contraindicado.",
+   "Correcta."
+  ],
+  "ref": "Lappin MR et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats (ISCAID), J Vet Intern Med 2017",
+  "historical": [
+   "A0138",
+   "B0421"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q016",
+  "subtopic": "P03-neumonia",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "tf",
+  "stem": "La doxiciclina es una elección adecuada como monoterapia en un perro con neumonía grave (dificultad respiratoria, fiebre, leucocitosis, patrón alveolar).",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "ISCAID reserva la doxiciclina para neumonías leves sin sepsis; la grave requiere combinación parenteral.",
+  "why_wrong": [
+   "Es falso.",
+   "Correcta."
+  ],
+  "ref": "Lappin MR et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats (ISCAID), J Vet Intern Med 2017",
+  "historical": [
+   "A0144"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q017",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "tf",
+  "stem": "En la neumonía bacteriana los antibióticos deben administrarse un mínimo de 6 semanas.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "La duración depende de la evolución clínica y radiográfica; ISCAID propone reevaluar a los 10–14 días.",
+  "why_wrong": [
+   "Es falso.",
+   "Correcta."
+  ],
+  "ref": "Lappin MR et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats (ISCAID), J Vet Intern Med 2017",
+  "historical": [
+   "A0139"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q018",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Qué paciente con neumonía es candidato a tratamiento oral ambulatorio con revisión a las 48–72 h?",
+  "options": [
+   "Perro con hipotensión y neutropenia",
+   "Perro deshidratado y anoréxico",
+   "Perro alerta, que come y bebe, sin hipoxemia",
+   "Perro con SpO₂ 88 % y fiebre de 40,5 °C"
+  ],
+  "answer": 2,
+  "explanation": "Los pacientes estables (alerta, sin hipoxemia, que comen y beben) pueden tratarse por vía oral con seguimiento estrecho.",
+  "why_wrong": [
+   "Sepsis: IV y hospitalización.",
+   "Requiere fluidos y hospitalización.",
+   "Correcta.",
+   "Hipoxemia: hospitalizar."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0136",
+   "A0135"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q019",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Cuál es una medida de soporte correcta en la neumonía bacteriana?",
+  "options": [
+   "Antitusígenos para el bienestar",
+   "Teofilina como único tratamiento",
+   "Nebulización con salino seguida de coupage y ejercicio suave",
+   "Furosemida para secar el pulmón"
+  ],
+  "answer": 2,
+  "explanation": "Humidificar y licuar secreciones y movilizarlas mediante percusión y ejercicio mejora el aclaramiento.",
+  "why_wrong": [
+   "Impiden expulsar el exudado.",
+   "Eficacia no demostrada; no sustituye al antibiótico.",
+   "Correcta.",
+   "Deseca y espesa las secreciones."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "B0420",
+   "A0135",
+   "A0138"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q020",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "trap",
+  "stem": "En un perro con neumonía, deshidratado y con secreciones espesas, los fluidos parenterales:",
+  "options": [
+   "Deben sustituirse por diuréticos",
+   "Están indicados para mantener la hidratación sistémica y fluidificar secreciones",
+   "Solo se usan si hay edema cardiogénico asociado",
+   "Están contraindicados por riesgo de encharcamiento"
+  ],
+  "answer": 1,
+  "explanation": "La hidratación sistémica mantiene el moco fluido y el aclaramiento mucociliar; se evita la sobrecarga.",
+  "why_wrong": [
+   "Los diuréticos empeoran la viscosidad.",
+   "Correcta.",
+   "En edema cardiogénico precisamente se evitan.",
+   "Falso: no están contraindicados."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0135"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q021",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "A los 4 días de tratamiento empírico, un perro con neumonía empeora. ¿Qué haces?",
+  "options": [
+   "Añadir glucocorticoides",
+   "Mantener igual: la eficacia no se aprecia hasta 2 semanas",
+   "Añadir codeína",
+   "Reevaluar: cultivo/antibiograma, causa no corregida, absceso, cuerpo extraño"
+  ],
+  "answer": 3,
+  "explanation": "El deterioro precoz sugiere resistencia, causa persistente o complicación y justifica pruebas y cambio terapéutico.",
+  "why_wrong": [
+   "Inmunosuprimen.",
+   "Esperar es un error.",
+   "Contraindicada.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0136",
+   "A0141"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q022",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "Lavado traqueal: abundantes neutrófilos con núcleo hinchado y pálido, con bacilos intracelulares; escasos macrófagos. Interpretación:",
+  "options": [
+   "Inflamación eosinofílica",
+   "Contaminación orofaríngea",
+   "Inflamación neutrofílica séptica compatible con neumonía bacteriana",
+   "Lavado normal"
+  ],
+  "answer": 2,
+  "explanation": "Neutrófilos degenerados con bacterias fagocitadas = sepsis bacteriana de vías bajas.",
+  "why_wrong": [
+   "No hay eosinófilos.",
+   "La contaminación muestra células escamosas y Simonsiella, bacterias extracelulares.",
+   "Correcta.",
+   "En el sano predominan macrófagos."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "B0423"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q023",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "case",
+  "stem": "Yorkshire de 10 años, tos leve, 38,9 °C, SpO₂ 98 %, neutrofilia leve sin bandas, patrón intersticial difuso leve; brote de pneumovirus en la zona. ¿Antibiótico?",
+  "options": [
+   "Sí, fluoroquinolona + clindamicina",
+   "No; soporte y vigilancia, sin signos de infección bacteriana secundaria",
+   "Sí, amoxicilina-clavulánico por si acaso",
+   "No; glucocorticoides a dosis inmunosupresoras"
+  ],
+  "answer": 1,
+  "explanation": "Neumonía vírica presuntiva sin signos de sobreinfección (secreción mucopurulenta, bandas, alveolar): ISCAID desaconseja antibióticos de rutina.",
+  "why_wrong": [
+   "Excesivo para un caso leve sin sepsis.",
+   "Correcta.",
+   "Uso innecesario de antimicrobianos.",
+   "No indicados."
+  ],
+  "ref": "Lappin MR et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats (ISCAID), J Vet Intern Med 2017",
+  "historical": [
+   "B0376"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q024",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "trap",
+  "stem": "Perra de 1 año con tos en graznido tras estancia en residencia, sin fiebre y con auscultación normal. ¿Qué fármaco?",
+  "options": [
+   "Hidrocodona/codeína",
+   "Doxiciclina",
+   "Amoxicilina-clavulánico",
+   "Difenhidramina"
+  ],
+  "answer": 0,
+  "explanation": "Traqueobronquitis infecciosa no complicada (CIRDC): vírica y autolimitante; el antitusígeno rompe el ciclo de la tos. Sin neumonía no se prohíbe.",
+  "why_wrong": [
+   "Correcta.",
+   "Antibiótico innecesario en traqueobronquitis vírica.",
+   "No está indicado sin neumonía.",
+   "Sin evidencia de utilidad."
+  ],
+  "ref": "Lappin MR et al. Antimicrobial use guidelines for treatment of respiratory tract disease in dogs and cats (ISCAID), J Vet Intern Med 2017",
+  "historical": [
+   "B0375"
+  ],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q025",
+  "subtopic": "P03-neumonia",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Por qué un cultivo positivo del BAL con escaso crecimiento no basta para diagnosticar neumonía?",
+  "options": [
+   "Porque solo vale el hemocultivo",
+   "Porque las bacterias del pulmón no crecen in vitro",
+   "Porque el BAL no puede cultivarse",
+   "Porque las vías bajas no son estériles y puede haber contaminación"
+  ],
+  "answer": 3,
+  "explanation": "En perros sanos se aíslan pocas bacterias de vías bajas; hay que interpretar con la citología (neutrófilos sépticos).",
+  "why_wrong": [
+   "El hemocultivo es poco sensible.",
+   "Sí crecen.",
+   "Sí se cultiva.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0143"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q026",
+  "subtopic": "P03-aspiracion",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Cuál es la causa más frecuente de neumonía por aspiración en el perro?",
+  "options": [
+   "Asma",
+   "Bronquitis crónica",
+   "Enfermedad esofágica (megaesófago)",
+   "Cardiopatía"
+  ],
+  "answer": 2,
+  "explanation": "El megaesófago y otras esofagopatías son la causa más citada; le siguen vómitos, enfermedad neurológica, laríngea y anestesia.",
+  "why_wrong": [
+   "No predispone a aspirar.",
+   "No es causa típica.",
+   "Correcta.",
+   "No causa aspiración."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0137"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q027",
+  "subtopic": "P03-aspiracion",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Qué lóbulo se afecta con más frecuencia en la neumonía por aspiración del perro?",
+  "options": [
+   "Accesorio",
+   "Caudal derecho",
+   "Caudal izquierdo",
+   "Medio derecho"
+  ],
+  "answer": 3,
+  "explanation": "El bronquio del lóbulo medio derecho sale ventral y casi en línea con la tráquea.",
+  "why_wrong": [
+   "Raro.",
+   "Típico de espigas, no de aspiración.",
+   "Los caudales se afectan más por cuerpos extraños inhalados.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q028",
+  "subtopic": "P03-aspiracion",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Qué medida es clave para evitar recidivas en un perro con megaesófago y neumonía por aspiración?",
+  "options": [
+   "Glucocorticoides crónicos",
+   "Antibióticos profilácticos indefinidos como único pilar",
+   "Antitusígenos a largo plazo",
+   "Alimentación en posición vertical y tratamiento de la causa"
+  ],
+  "answer": 3,
+  "explanation": "Sin corregir el mecanismo de aspiración la neumonía recidiva.",
+  "why_wrong": [
+   "Contraindicados.",
+   "No resuelven la causa y seleccionan resistencias.",
+   "Contraindicados.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0135"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q029",
+  "subtopic": "P03-aspiracion",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "sequence",
+  "stem": "Ordena la fisiopatología de la aspiración de contenido gástrico:",
+  "options": [
+   "Broncodilatación → edema cardiogénico → infección",
+   "Infección hematógena → absceso → aspiración",
+   "Neumonitis química (↑ permeabilidad) → inflamación neutrofílica → sobreinfección bacteriana",
+   "Sobreinfección bacteriana → neumonitis química → hipoxemia"
+  ],
+  "answer": 2,
+  "explanation": "El ácido lesiona epitelio y endotelio primero; la infección bacteriana es secundaria horas-días después.",
+  "why_wrong": [
+   "Mecanismo erróneo.",
+   "Secuencia errónea.",
+   "Correcta.",
+   "Orden invertido."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q030",
+  "subtopic": "P03-eosinofilica",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Qué razas están predispuestas a la bronconeumopatía eosinofílica?",
+  "options": [
+   "Bulldog inglés y Carlino",
+   "West Highland White Terrier y Scottish",
+   "Husky siberiano y Alaskan Malamute",
+   "Yorkshire y Chihuahua"
+  ],
+  "answer": 2,
+  "explanation": "Predisposición descrita en razas nórdicas.",
+  "why_wrong": [
+   "Braquicéfalos: BOAS.",
+   "El WHWT se asocia a fibrosis pulmonar.",
+   "Correcta.",
+   "Más asociados a colapso traqueal."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q031",
+  "subtopic": "P03-eosinofilica",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Cuál NO es un criterio de neumonía eosinofílica?",
+  "options": [
+   "Rápida respuesta a glucocorticoides",
+   "BAL con abundantes macrófagos, neumocitos y neutrófilos",
+   "Infiltrados radiográficos con eosinofilia periférica",
+   "Eosinófilos en el BAL sin evidencia de infección"
+  ],
+  "answer": 1,
+  "explanation": "Ese BAL describe un lavado normal o una inflamación neutrofílica.",
+  "why_wrong": [
+   "Es criterio.",
+   "Correcta.",
+   "Es criterio.",
+   "Es criterio."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0148",
+   "B0422"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q032",
+  "subtopic": "P03-eosinofilica",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "DD",
+  "type": "mcq",
+  "stem": "Antes de confirmar una bronconeumopatía eosinofílica en un perro de Lugo, ¿qué es imprescindible descartar?",
+  "options": [
+   "Leishmaniosis",
+   "Enfermedad de Addison",
+   "Angiostrongylus vasorum y Dirofilaria immitis",
+   "Hipotiroidismo"
+  ],
+  "answer": 2,
+  "explanation": "Los parásitos cardiopulmonares producen infiltrado eosinofílico; Angiostrongylus es endémico en Galicia.",
+  "why_wrong": [
+   "No es la causa a descartar prioritaria.",
+   "No relevante.",
+   "Correcta.",
+   "No produce infiltrado eosinofílico pulmonar."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0149"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q033",
+  "subtopic": "P03-eosinofilica",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de la bronconeumopatía eosinofílica:",
+  "options": [
+   "Sildenafilo",
+   "Antibióticos, broncodilatadores y mucolíticos",
+   "Furosemida",
+   "Glucocorticoides a largo plazo con reducción progresiva"
+  ],
+  "answer": 3,
+  "explanation": "Es inflamatoria idiopática: glucocorticoides durante meses; muchos responden y algunos pueden retirarlos.",
+  "why_wrong": [
+   "No es hipertensión pulmonar.",
+   "No requiere antibióticos ni mucolíticos sistemáticos.",
+   "No es edema.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0149"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q034",
+  "subtopic": "P03-eosinofilica",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "tf",
+  "stem": "Todos los perros con neumonía eosinofílica presentan eosinofilia en sangre periférica.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "La eosinofilia periférica aparece solo en una parte; el BAL es más fiable.",
+  "why_wrong": [
+   "Es falso.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "B0422"
+  ],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q035",
+  "subtopic": "P03-edema",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Cuál es la causa más frecuente de edema pulmonar en perros y gatos?",
+  "options": [
+   "Obstrucción linfática",
+   "Electrocución",
+   "Enfermedad cardiaca izquierda",
+   "Hipoalbuminemia"
+  ],
+  "answer": 2,
+  "explanation": "El edema cardiogénico por ↑ presión hidrostática es con diferencia el más frecuente.",
+  "why_wrong": [
+   "Muy rara.",
+   "Causa de permeabilidad, menos frecuente.",
+   "Correcta.",
+   "Rara como causa única."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0151",
+   "A0154"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q036",
+  "subtopic": "P03-edema",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Diurético de elección en el edema pulmonar agudo cardiogénico:",
+  "options": [
+   "Manitol",
+   "Furosemida IV",
+   "Espironolactona",
+   "Torasemida oral"
+  ],
+  "answer": 1,
+  "explanation": "Diurético de asa potente y rápido, con venodilatación precoz.",
+  "why_wrong": [
+   "Expande volumen: contraindicado.",
+   "Correcta.",
+   "Débil y lento: crónico.",
+   "Para manejo crónico oral."
+  ],
+  "ref": "Keene BW et al. Consenso ACVIM 2019 DVMC, J Vet Intern Med 2019",
+  "historical": [
+   "A0151",
+   "A0153"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q037",
+  "subtopic": "P03-edema",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Cuál de estas NO produce edema por aumento de permeabilidad vascular?",
+  "options": [
+   "Leptospirosis",
+   "Pancreatitis",
+   "Insuficiencia cardiaca congestiva",
+   "SDRA"
+  ],
+  "answer": 2,
+  "explanation": "La ICC aumenta la presión hidrostática capilar; las otras dañan la barrera alveolocapilar.",
+  "why_wrong": [
+   "Síndrome hemorrágico pulmonar por permeabilidad.",
+   "SDRA secundario.",
+   "Correcta.",
+   "Prototipo de permeabilidad."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0152"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q038",
+  "subtopic": "P03-edema",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "¿Dónde se localiza típicamente el edema por aumento de permeabilidad?",
+  "options": [
+   "Solo lóbulo medio derecho",
+   "Perihiliar con cardiomegalia",
+   "Craneoventral",
+   "Caudodorsal"
+  ],
+  "answer": 3,
+  "explanation": "Las regiones caudodorsales reciben más flujo: donde más sangre pasa, más líquido escapa.",
+  "why_wrong": [
+   "Aspiración.",
+   "Es el cardiogénico del perro.",
+   "Es la neumonía.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0155"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q039",
+  "subtopic": "P03-edema",
+  "species": "varias",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "trap",
+  "stem": "Afirmación FALSA:",
+  "options": [
+   "En perros y gatos el edema cardiogénico es alveolar craneoventral",
+   "La mayoría de edemas pulmonares son cardiogénicos",
+   "Disnea, taquipnea, ortopnea y crepitaciones sugieren edema agudo",
+   "TEP se asocia a dirofilariosis, neoplasias, CID e hiperadrenocorticismo"
+  ],
+  "answer": 0,
+  "explanation": "En el perro es perihiliar/caudodorsal y en el gato parcheado/difuso; craneoventral es la neumonía.",
+  "why_wrong": [
+   "Correcta (es la falsa).",
+   "Verdadera.",
+   "Verdadera.",
+   "Verdadera."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0154"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q040",
+  "subtopic": "P03-edema",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Perro que mordió un cable eléctrico con disnea aguda y corazón normal. Mecanismo del edema:",
+  "options": [
+   "↑ Presión hidrostática por fallo izquierdo",
+   "Obstrucción linfática",
+   "↓ Presión oncótica",
+   "Descarga simpática con daño de la barrera (neurogénico, permeabilidad)"
+  ],
+  "answer": 3,
+  "explanation": "La descarga adrenérgica provoca un pico de presión que lesiona la barrera y lesión endotelial; edema rico en proteínas.",
+  "why_wrong": [
+   "Corazón normal.",
+   "No es el mecanismo.",
+   "Albúmina normal.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q041",
+  "subtopic": "P03-edema",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué una albúmina de 1,8 g/dl rara vez produce por sí sola edema pulmonar grave?",
+  "options": [
+   "Porque la albúmina no influye en la presión oncótica",
+   "Porque bajan también las proteínas intersticiales y aumenta el drenaje linfático (factores de seguridad)",
+   "Porque la furosemida endógena lo evita",
+   "Porque el pulmón carece de linfáticos"
+  ],
+  "answer": 1,
+  "explanation": "Los factores de seguridad (dilución de proteínas intersticiales, ↑ flujo linfático, ↑ presión intersticial) amortiguan la caída oncótica.",
+  "why_wrong": [
+   "Es la principal proteína oncótica.",
+   "Correcta.",
+   "No existe tal mecanismo.",
+   "El pulmón tiene abundantes linfáticos."
+  ],
+  "ref": "Guyton & Hall, Fisiología médica (analogía); Nelson & Couto 6ª ed.",
+  "historical": [
+   "A0155"
+  ],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q042",
+  "subtopic": "P03-edema",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento del edema no cardiogénico por SDRA:",
+  "options": [
+   "Furosemida a dosis altas como pilar",
+   "Fluidos de choque",
+   "Pimobendán",
+   "Soporte (O₂, ventilación) y tratar la causa"
+  ],
+  "answer": 3,
+  "explanation": "La barrera está rota; los diuréticos sirven poco y el tratamiento es de soporte hasta la reparación.",
+  "why_wrong": [
+   "Beneficio limitado.",
+   "Empeoran la fuga.",
+   "No hay disfunción cardiaca.",
+   "Correcta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0151"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q043",
+  "subtopic": "P03-edema",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "case",
+  "stem": "Mastín napolitano de 3 años con disnea súbita, crepitaciones, fibrilación auricular y líneas B. Actitud más adecuada:",
+  "options": [
+   "Edema cardiogénico: reposo, O₂, furosemida y pimobendán IV; pruebas tras estabilizar",
+   "Edema neurogénico: corticoide IV",
+   "Neumonía: Rx inmediata y antibióticos IV",
+   "Edema por enteropatía perdedora: coloides y furosemida oral"
+  ],
+  "answer": 0,
+  "explanation": "Raza gigante con FA sugiere CMD con ICC izquierda; estabilizar primero.",
+  "why_wrong": [
+   "Correcta.",
+   "No hay signos neurológicos.",
+   "Sin estabilizar y sin fiebre.",
+   "Inicio súbito y FA no encajan."
+  ],
+  "ref": "Keene BW et al. Consenso ACVIM 2019 DVMC, J Vet Intern Med 2019",
+  "historical": [
+   "A0066"
+  ],
+  "priority": "S",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q044",
+  "subtopic": "P03-vascular",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Qué enfermedad predispone al tromboembolismo pulmonar por pérdida de antitrombina?",
+  "options": [
+   "Nefropatía perdedora de proteínas",
+   "Colapso traqueal",
+   "Parálisis laríngea",
+   "Hipotiroidismo"
+  ],
+  "answer": 0,
+  "explanation": "La antitrombina (pequeña) se pierde por el glomérulo lesionado → hipercoagulabilidad (vértice de Virchow).",
+  "why_wrong": [
+   "Correcta.",
+   "No relacionado.",
+   "No relacionado.",
+   "No es causa principal."
+  ],
+  "ref": "Goggs R et al. CURATIVE, J Vet Emerg Crit Care 2019",
+  "historical": [
+   "A0154"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q045",
+  "subtopic": "P03-vascular",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Perro con AHIM que desarrolla disnea súbita e hipoxemia grave con radiografía casi normal. Sospecha:",
+  "options": [
+   "Tromboembolismo pulmonar",
+   "Neumonía por aspiración",
+   "Bronconeumopatía eosinofílica",
+   "Edema cardiogénico"
+  ],
+  "answer": 0,
+  "explanation": "Hipoxemia desproporcionada a la imagen en paciente protrombótico.",
+  "why_wrong": [
+   "Correcta.",
+   "Daría alveolar craneoventral.",
+   "Curso crónico.",
+   "Habría cardiomegalia y edema visible."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. Trastornos del parénquima pulmonar",
+  "historical": [
+   "A0154"
+  ],
+  "priority": "A",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q046",
+  "subtopic": "P03-vascular",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "tf",
+  "stem": "El tratamiento más eficaz del tromboembolismo pulmonar es la extracción quirúrgica del émbolo.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Se trata médicamente: O₂ y anticoagulantes (± trombolíticos en casos seleccionados).",
+  "why_wrong": [
+   "Es falso.",
+   "Correcta."
+  ],
+  "ref": "Goggs R et al. CURATIVE 2019",
+  "historical": [
+   "A0155"
+  ],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q047",
+  "subtopic": "P03-vascular",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Velocidad máxima de insuficiencia tricuspídea 4 m/s. Gradiente VD-AD estimado:",
+  "options": [
+   "16 mmHg",
+   "100 mmHg",
+   "32 mmHg",
+   "64 mmHg"
+  ],
+  "answer": 3,
+  "explanation": "Bernoulli simplificada: ΔP = 4v² = 4 × 16 = 64 mmHg; probabilidad alta de HP.",
+  "why_wrong": [
+   "Sería 4v sin cuadrado.",
+   "Excesivo.",
+   "Sería 2v².",
+   "Correcta."
+  ],
+  "ref": "Reinero C et al. Consenso ACVIM 2020 hipertensión pulmonar en perros, J Vet Intern Med 2020",
+  "historical": [],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q048",
+  "subtopic": "P03-vascular",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Mecanismo del sildenafilo en la hipertensión pulmonar:",
+  "options": [
+   "Diurético de asa",
+   "Inhibición de la PDE5 → ↑ GMPc → vasodilatación pulmonar",
+   "Inhibición de la ECA",
+   "Bloqueo β1"
+  ],
+  "answer": 1,
+  "explanation": "Potencia la vía NO-GMPc en el músculo liso arterial pulmonar.",
+  "why_wrong": [
+   "Eso es furosemida.",
+   "Correcta.",
+   "Eso es benazepril.",
+   "No es betabloqueante."
+  ],
+  "ref": "Reinero C et al. Consenso ACVIM 2020 hipertensión pulmonar en perros, J Vet Intern Med 2020",
+  "historical": [],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q049",
+  "subtopic": "P03-vascular",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Según ACVIM 2020, ¿a qué grupo pertenece la HP secundaria a degeneración valvular mitral?",
+  "options": [
+   "Grupo 1",
+   "Grupo 3",
+   "Grupo 5",
+   "Grupo 2"
+  ],
+  "answer": 3,
+  "explanation": "Grupo 2: cardiopatía izquierda (poscapilar), la causa más frecuente en el perro.",
+  "why_wrong": [
+   "Hipertensión arterial pulmonar.",
+   "Respiratoria/hipoxia.",
+   "Parasitaria.",
+   "Correcta."
+  ],
+  "ref": "Reinero C et al. Consenso ACVIM 2020 hipertensión pulmonar en perros, J Vet Intern Med 2020",
+  "historical": [],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q050",
+  "subtopic": "P03-vascular",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Por qué se administra doxiciclina en el protocolo de dirofilariosis canina?",
+  "options": [
+   "Mata los vermes adultos",
+   "Sustituye a la melarsomina",
+   "Previene la trombosis",
+   "Elimina Wolbachia, reduciendo inflamación y viabilidad larvaria"
+  ],
+  "answer": 3,
+  "explanation": "Wolbachia es endosimbionte necesaria para el parásito y contribuye a la inflamación.",
+  "why_wrong": [
+   "El adulticida es la melarsomina.",
+   "No sustituye al adulticida.",
+   "No es anticoagulante.",
+   "Correcta."
+  ],
+  "ref": "American Heartworm Society, Canine Guidelines (vigentes)",
+  "historical": [],
+  "priority": "B",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P03-Q051",
+  "subtopic": "P03-neoplasia",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Para buscar metástasis pulmonares en radiografía, ¿cuántas proyecciones?",
+  "options": [
+   "Solo DV",
+   "Una lateral",
+   "Dos laterales",
+   "Tres: ambas laterales y VD/DV"
+  ],
+  "answer": 3,
+  "explanation": "El pulmón declive se atelectasia y oculta nódulos; las dos laterales y una VD/DV maximizan la detección.",
+  "why_wrong": [
+   "Insuficiente.",
+   "Insuficiente.",
+   "Falta la ortogonal.",
+   "Correcta."
+  ],
+  "ref": "Ettinger 8ª ed., cap. Enfermedades del parénquima pulmonar",
+  "historical": [],
+  "priority": "C",
+  "topic": "P03",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

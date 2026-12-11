@@ -1,0 +1,1396 @@
+[
+ {
+  "id": "R01-Q001",
+  "subtopic": "R01-motilidad",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Qué estructura inicia el ciclo primario (de mezcla) del reticulorumen?",
+  "options": [
+   "El retículo, con una contracción bifásica",
+   "El saco ventral del rumen",
+   "El omaso",
+   "El saco dorsal del rumen"
+  ],
+  "answer": 0,
+  "explanation": "El ciclo primario empieza siempre con la contracción bifásica del retículo, seguida del saco craneal, el saco dorsal y el saco ventral.",
+  "why_wrong": [
+   "Correcta",
+   "El saco ventral cierra el ciclo",
+   "El omaso no inicia los ciclos reticuloruminales",
+   "El saco dorsal se contrae en cuarto lugar"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q002",
+  "subtopic": "R01-motilidad",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "sequence",
+  "stem": "Ordena el ciclo primario: (1) saco ventral, (2) retículo bifásico, (3) saco dorsal, (4) saco craneal.",
+  "options": [
+   "2-3-4-1",
+   "4-2-3-1",
+   "3-2-4-1",
+   "2-4-3-1"
+  ],
+  "answer": 3,
+  "explanation": "Retículo (dos fases) → saco craneal → saco dorsal (craneal a caudal) → saco ventral, que impulsa el contenido hacia arriba.",
+  "why_wrong": [
+   "El saco craneal va antes que el dorsal",
+   "El retículo siempre es el primero",
+   "El dorsal no inicia el ciclo",
+   "Correcta"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q003",
+  "subtopic": "R01-motilidad",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Frecuencia aproximada de movimientos ruminales en una vaca adulta sana según la docencia:",
+  "options": [
+   "2 movimientos cada 3 minutos",
+   "3 movimientos por minuto",
+   "3 movimientos cada 2 minutos",
+   "1 movimiento cada 5 minutos"
+  ],
+  "answer": 2,
+  "explanation": "En la vaca adulta hay unos 1–1,5 ciclos por minuto; la cifra docente es 3 cada 2 minutos. Se ausculta durante 2 minutos.",
+  "why_wrong": [
+   "Es demasiado baja (hipomotilidad)",
+   "Es hipermotilidad (indigestión vagal temprana)",
+   "Correcta",
+   "Sería atonía casi completa"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0260"
+  ],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q004",
+  "subtopic": "R01-motilidad",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "La rumia consiste en la regurgitación del bolo:",
+  "options": [
+   "Directamente desde el saco ventral del rumen",
+   "Desde el retículo (y atrio) a la boca, para remasticarlo",
+   "Desde el omaso a la boca",
+   "Desde el abomaso al rumen"
+  ],
+  "answer": 1,
+  "explanation": "Una contracción reticular extra y una inspiración con glotis cerrada abren el cardias y el contenido reticular sube por antiperistalsis a la boca.",
+  "why_wrong": [
+   "Error clásico: no es directamente del rumen",
+   "Correcta",
+   "El omaso no regurgita",
+   "El abomaso no participa en la rumia"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0260"
+  ],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q005",
+  "subtopic": "R01-motilidad",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Sobre el eructo en el bovino, señale la correcta:",
+  "options": [
+   "Es una contracción secundaria del rumen con apertura del cardias, regulada por el vago",
+   "Es el primer paso del ciclo de la rumia",
+   "Ocurre en cada ciclo primario para mezclar el contenido",
+   "Lo produce una contracción secundaria del retículo"
+  ],
+  "answer": 0,
+  "explanation": "El eructo depende del ciclo secundario (solo rumen, caudal → craneal), desencadenado por el aumento de presión en el saco dorsal, con apertura vagal del cardias libre de líquido.",
+  "why_wrong": [
+   "Correcta",
+   "La rumia empieza con una contracción reticular extra, no con el eructo",
+   "No ocurre en cada ciclo ni sirve para mezclar",
+   "El retículo no participa en el ciclo secundario"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0261"
+  ],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q006",
+  "subtopic": "R01-motilidad",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué el cardias no se abre cuando está cubierto de líquido o espuma?",
+  "options": [
+   "Porque falta calcio",
+   "Porque el omaso está lleno",
+   "Porque el esófago está obstruido",
+   "Porque receptores de la zona del cardias detectan líquido e inhiben el reflejo del eructo"
+  ],
+  "answer": 3,
+  "explanation": "Es un mecanismo protector frente a la aspiración: con líquido o espuma en el cardias el reflejo se inhibe. Es la base del timpanismo espumoso y del gaseoso por decúbito lateral.",
+  "why_wrong": [
+   "La hipocalcemia produce atonía, no este reflejo",
+   "El omaso no regula el cardias",
+   "La obstrucción esofágica es otra causa distinta",
+   "Correcta"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q007",
+  "subtopic": "R01-motilidad",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Cuál de los siguientes estímulos INHIBE la motilidad reticuloruminal?",
+  "options": [
+   "Distensión moderada del retículo",
+   "Fibra larga en contacto con el epitelio",
+   "Distensión del abomaso",
+   "Ingestión de alimento"
+  ],
+  "answer": 2,
+  "explanation": "La distensión abomasal inhibe el reticulorumen por vía refleja vagal. La distensión moderada, la fibra gruesa y comer lo estimulan.",
+  "why_wrong": [
+   "La distensión moderada estimula (receptores de umbral bajo)",
+   "La fibra estimula los receptores epiteliales",
+   "Correcta",
+   "Comer estimula la motilidad"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q008",
+  "subtopic": "R01-motilidad",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Un Cl⁻ en el líquido ruminal de 55 mmol/L indica:",
+  "options": [
+   "Acidosis ruminal",
+   "Reflujo de contenido abomasal al rumen",
+   "Alcalosis ruminal por urea",
+   "Valor normal en vaca lechera"
+  ],
+  "answer": 1,
+  "explanation": "El Cl⁻ ruminal normal es < 30 mmol/L. Un valor alto refleja reflujo de HCl abomasal (indigestión vagal tipo III, vólvulo, obstrucción pilórica).",
+  "why_wrong": [
+   "La acidosis se valora con el pH, no con el Cl⁻",
+   "Correcta",
+   "La alcalosis por urea se valora con pH y amoniaco",
+   "Es muy superior al normal (< 30)"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0290"
+  ],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q009",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "El timpanismo primario corresponde a:",
+  "options": [
+   "Timpanismo espumoso",
+   "Timpanismo por obstrucción esofágica",
+   "Timpanismo por lesión vagal",
+   "Timpanismo gaseoso"
+  ],
+  "answer": 0,
+  "explanation": "El espumoso es primario: la dieta (leguminosas, grano fino) es la causa. El gaseoso es secundario a otro proceso.",
+  "why_wrong": [
+   "Correcta",
+   "Es causa de timpanismo gaseoso (secundario)",
+   "Es causa de gaseoso (indigestión vagal tipo I)",
+   "El gaseoso es secundario"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0252",
+   "A0257"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q010",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Las leguminosas tiernas (alfalfa, tréboles) predisponen sobre todo a:",
+  "options": [
+   "Indigestión vagal",
+   "Retículo-peritonitis traumática",
+   "Timpanismo gaseoso",
+   "Timpanismo espumoso"
+  ],
+  "answer": 3,
+  "explanation": "Sus proteínas solubles, saponinas y pectinas estabilizan la espuma, impidiendo la coalescencia del gas.",
+  "why_wrong": [
+   "No tienen relación con el vago",
+   "No se relacionan con cuerpos extraños",
+   "Error histórico frecuente (A0258a)",
+   "Correcta"
+  ],
+  "ref": "MSD Veterinary Manual, «Bloat in Ruminants»",
+  "historical": [
+   "A0258"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q011",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "El mecanismo esencial del timpanismo espumoso es:",
+  "options": [
+   "Una producción de gas anormalmente baja",
+   "Un fallo en la eliminación del gas libre por obstrucción esofágica",
+   "Un fallo en la coalescencia de las burbujas por aumento de la viscosidad, con espuma estable que bloquea el cardias",
+   "La evolución de un timpanismo gaseoso no tratado"
+  ],
+  "answer": 2,
+  "explanation": "Las burbujas no se unen; la espuma cubre el cardias e inhibe el eructo. No es una fase del gaseoso.",
+  "why_wrong": [
+   "La producción de gas está aumentada",
+   "Ese es el mecanismo del gaseoso",
+   "Correcta",
+   "Son procesos distintos, no evolutivos (A0257a)"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0256",
+   "A0257",
+   "A0264"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q012",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Al sondar a una vaca timpanizada, la sonda pasa pero apenas sale gas y no mejora. Sospechamos:",
+  "options": [
+   "Timpanismo gaseoso por hipocalcemia",
+   "Timpanismo espumoso (o contenido espumoso por motilidad anormal en algunas indigestiones vagales)",
+   "Desplazamiento de abomaso a la izquierda",
+   "Obstrucción esofágica"
+  ],
+  "answer": 1,
+  "explanation": "La sonda solo extrae gas libre; si hay espuma, sale poco o nada y se tapona.",
+  "why_wrong": [
+   "En el gaseoso la sonda libera gas y alivia",
+   "Correcta",
+   "El DAI no produce esta respuesta a la sonda",
+   "En la obstrucción la sonda no avanza"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0256",
+   "A0258"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q013",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "El tratamiento específico del timpanismo espumoso es:",
+  "options": [
+   "Antiespumantes (poloxaleno, aceites, siliconas)",
+   "Solo sondaje orogástrico",
+   "Atropina",
+   "Parasimpaticomiméticos para estimular el eructo"
+  ],
+  "answer": 0,
+  "explanation": "Los antiespumantes son tensioactivos que rompen la espuma; no estimulan el eructo.",
+  "why_wrong": [
+   "Correcta",
+   "La sonda sola no extrae la espuma",
+   "La atropina paraliza el rumen",
+   "Son tratamiento docente del gaseoso (A0258c)"
+  ],
+  "ref": "MSD Veterinary Manual, «Bloat in Ruminants»",
+  "historical": [
+   "A0256",
+   "A0258"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q014",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Para estimular el eructo en el timpanismo gaseoso, la docencia indica:",
+  "options": [
+   "Cianocobalamina",
+   "Atropina",
+   "Sulfato de magnesio",
+   "Cloruro de carbamilcolina (carbacol)"
+  ],
+  "answer": 3,
+  "explanation": "Es un parasimpaticomimético que estimula la motilidad reticuloruminal. En la práctica actual su eficacia es dudosa y lo prioritario es descomprimir y tratar la causa.",
+  "why_wrong": [
+   "Vitamina B12, sin efecto sobre el eructo",
+   "Parasimpaticolítico: disminuye la motilidad",
+   "Laxante salino",
+   "Correcta (docencia)"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0253"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q015",
+  "subtopic": "R01-timpanismo",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Mejor medida para prevenir el timpanismo espumoso en terneros de cebo intensivo:",
+  "options": [
+   "Carbacol diario",
+   "Poloxaleno en la ración",
+   "Incluir un 10–15 % de heno (fibra larga) y evitar el grano muy molido",
+   "Aumentar el grano finamente molido"
+  ],
+  "answer": 2,
+  "explanation": "El espumoso de cebadero se debe a mucílago bacteriano con grano fino; la fibra larga lo previene. El poloxaleno es poco eficaz en este tipo.",
+  "why_wrong": [
+   "No previene el espumoso y tiene efectos adversos",
+   "Poco eficaz en el timpanismo de cebadero (A0256d)",
+   "Correcta",
+   "Lo favorece"
+  ],
+  "ref": "MSD Veterinary Manual, «Bloat in Ruminants»",
+  "historical": [
+   "A0256",
+   "A0258"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q016",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "¿Cuál de los siguientes NO es un signo de timpanismo?",
+  "options": [
+   "Respiración con la boca abierta y ollares dilatados",
+   "Hiperamoniemia en el líquido ruminal",
+   "Bostezos, miradas al flanco, no come ni bebe",
+   "Prominencia del ijar izquierdo"
+  ],
+  "answer": 1,
+  "explanation": "La hiperamoniemia ruminal es propia de la indigestión con alcalosis (tema R02).",
+  "why_wrong": [
+   "Signo de asfixia",
+   "Correcta (no es signo de timpanismo)",
+   "Signos de malestar típicos",
+   "Signo principal"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0259"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q017",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "tf",
+  "stem": "En el timpanismo de la vaca adulta, el perfil del hemiabdomen izquierdo puede superar la altura de las apófisis transversas lumbares, tanto en el espumoso como en el gaseoso.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 0,
+  "explanation": "La distensión de la fosa paralumbar izquierda es común a ambos tipos; el tipo se diferencia con la sonda.",
+  "why_wrong": [
+   "Correcta",
+   "Ocurre en ambos tipos (A0254)"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0254"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q018",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "etiología",
+  "type": "case",
+  "stem": "Vaca de 3 años con timpanismo gaseoso recidivante y adenomegalia mediastínica. Mecanismo más probable:",
+  "options": [
+   "Acidosis ruminal",
+   "Impactación del omaso por arena",
+   "Espuma estable por leguminosas",
+   "Compresión esofágica/vagal que impide el eructo"
+  ],
+  "answer": 3,
+  "explanation": "Las adenomegalias mediastínicas (leucosis, tuberculosis, abscesos) comprimen el esófago o irritan el vago: timpanismo gaseoso secundario.",
+  "why_wrong": [
+   "No produce timpanismo recidivante típico",
+   "No relacionado",
+   "Sería espumoso y agudo",
+   "Correcta"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q019",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué una vaca con hipocalcemia en decúbito lateral se timpaniza?",
+  "options": [
+   "Porque aumenta la producción de saponinas",
+   "Porque come leguminosas",
+   "Porque hay atonía ruminal y el cardias queda sumergido en líquido",
+   "Porque desarrolla una obstrucción esofágica"
+  ],
+  "answer": 2,
+  "explanation": "Sin Ca²⁺ no hay contracción secundaria y, en decúbito lateral, el cardias queda bajo el líquido: el reflejo del eructo se inhibe.",
+  "why_wrong": [
+   "Las saponinas son de origen vegetal",
+   "No hay relación con la dieta aquí",
+   "Correcta",
+   "No es mecánico esofágico"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q020",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "case",
+  "stem": "Diez vacas pastan alfalfa en prefloración; una está en decúbito con cianosis y disnea extrema. ¿Qué haces primero con ella?",
+  "options": [
+   "Sonda orogástrica y esperar",
+   "Rumenotomía de urgencia (o trócar de gran calibre) para descomprimir",
+   "Carbacol IM",
+   "Atropina IV"
+  ],
+  "answer": 1,
+  "explanation": "Con asfixia inminente se descomprime de inmediato; el trócar fino se tapona con espuma. Después antiespumante y revisar al resto del rebaño.",
+  "why_wrong": [
+   "Demasiado lenta e ineficaz con espuma",
+   "Correcta",
+   "Ineficaz y peligroso",
+   "Paraliza el rumen"
+  ],
+  "ref": "MSD Veterinary Manual, «Bloat in Ruminants»",
+  "historical": [],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q021",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "trap",
+  "type": "mcq",
+  "stem": "Señale la correcta sobre el timpanismo:",
+  "options": [
+   "El gaseoso también se denomina secundario",
+   "Los antiespumantes estimulan el eructo",
+   "El espumoso es la evolución del gaseoso",
+   "El secundario es siempre consecuencia de una indigestión vagal"
+  ],
+  "answer": 0,
+  "explanation": "El gaseoso = secundario; puede deberse a obstrucción/estenosis esofágica, esofagitis, inhibición del reflejo, lesión vagal, decúbito…",
+  "why_wrong": [
+   "Correcta",
+   "Rompen la espuma, no estimulan el eructo",
+   "Son procesos distintos",
+   "No siempre: hay muchas causas"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0257",
+   "A0256"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q022",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "La monensina en la prevención del timpanismo de pradera actúa:",
+  "options": [
+   "Estimulando el vago",
+   "Neutralizando el amoniaco",
+   "Como antiespumante directo",
+   "Modificando la población bacteriana y reduciendo la incidencia"
+  ],
+  "answer": 3,
+  "explanation": "Es un ionóforo que altera la flora (menos productoras de gas y mucílago).",
+  "why_wrong": [
+   "No actúa sobre el vago",
+   "No es su mecanismo",
+   "No es tensioactivo",
+   "Correcta"
+  ],
+  "ref": "MSD Veterinary Manual, «Bloat in Ruminants»",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q023",
+  "subtopic": "R01-timpanismo",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Las leguminosas «no timpanizantes» como la esparceta o el loto deben esta propiedad a:",
+  "options": [
+   "Su alto contenido en almidón",
+   "Su alto contenido en saponinas",
+   "Los taninos condensados, que precipitan las proteínas solubles",
+   "Su bajo contenido en fibra"
+  ],
+  "answer": 2,
+  "explanation": "Los taninos condensados se unen a las proteínas solubles e impiden que estabilicen la espuma.",
+  "why_wrong": [
+   "No es la razón",
+   "Las saponinas favorecen la espuma",
+   "Correcta",
+   "No es la razón"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "B",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q024",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Por qué la disposición de papilas bucales y rugosidades palatinas favorece la RPT en el bovino?",
+  "options": [
+   "No tiene relación",
+   "Están orientadas aboralmente y facilitan que el objeto avance sin ser rechazado",
+   "Solo influye en cuerpos no metálicos",
+   "Solo influye en la reticulitis simple"
+  ],
+  "answer": 1,
+  "explanation": "El bovino no selecciona el alimento; su anatomía bucal facilita tragar cualquier objeto, metálico o no.",
+  "why_wrong": [
+   "Sí tiene relación (A0300)",
+   "Correcta",
+   "Influye con independencia del material",
+   "Influye en todas las formas"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0300",
+   "A0302"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q025",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Cuál de los siguientes es un factor PREDISPONENTE de RPT?",
+  "options": [
+   "Contracción concéntrica y vigorosa del retículo",
+   "Procesos febriles gastrointestinales",
+   "Consumo de pastos muy fibrosos",
+   "Alteración de la flora intestinal"
+  ],
+  "answer": 0,
+  "explanation": "La contracción concéntrica del retículo clava el objeto en la pared; es predisponente, no determinante.",
+  "why_wrong": [
+   "Correcta",
+   "No tiene relación",
+   "No es factor de RPT",
+   "No tiene relación"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0301",
+   "A0302"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q026",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Señale el desencadenante típico de la perforación en la RPT:",
+  "options": [
+   "Dieta con alta fibra",
+   "Ayuno",
+   "Destete",
+   "Parto y gestación avanzada (aumento de presión intraabdominal)"
+  ],
+  "answer": 3,
+  "explanation": "El aumento de presión intraabdominal (gestación avanzada, parto, esfuerzos, monta, transporte) empuja el objeto a través de la pared.",
+  "why_wrong": [
+   "No relacionado",
+   "No relacionado",
+   "No relacionado",
+   "Correcta"
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3.ª ed. (2018), cap. 5: enfermedades del aparato digestivo",
+  "historical": [],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q027",
+  "subtopic": "R01-rpt",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Qué especie está más predispuesta a la RPT?",
+  "options": [
+   "Ovino",
+   "Caprino",
+   "Bovino",
+   "Todas por igual"
+  ],
+  "answer": 2,
+  "explanation": "Ovejas y cabras seleccionan con los labios; la vaca come de forma grosera, con grandes bocados y deglución rápida.",
+  "why_wrong": [
+   "Selecciona más",
+   "Selecciona más",
+   "Correcta",
+   "El bovino es claramente el más predispuesto"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0305",
+   "A0306",
+   "A0307"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q028",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Punto clave de la patogenia que decide entre cura, RPT crónica circunscrita o peritonitis difusa:",
+  "options": [
+   "El tipo de metal",
+   "La formación o no de un depósito de fibrina",
+   "La raza",
+   "La producción lechera"
+  ],
+  "answer": 1,
+  "explanation": "La fibrina forma adherencias que delimitan la infección; si no se forma, la peritonitis se generaliza.",
+  "why_wrong": [
+   "Influye en la perforación, no en la delimitación",
+   "Correcta",
+   "No",
+   "No"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0304"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q029",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Ordene de menor a mayor gravedad:",
+  "options": [
+   "Reticulitis simple < RPT crónica < RPT aguda localizada < RPT aguda difusa < reticulopericarditis",
+   "RPT aguda difusa < RPT aguda localizada < reticulitis simple < pericarditis",
+   "Reticulitis simple < RPT aguda difusa < RPT aguda localizada < pericarditis",
+   "Pericarditis < RPT difusa < RPT localizada < reticulitis simple"
+  ],
+  "answer": 0,
+  "explanation": "La difusa es más grave que la localizada; la pericarditis es la más grave.",
+  "why_wrong": [
+   "Correcta",
+   "Invertido",
+   "La difusa es más grave que la localizada",
+   "Invertido"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0295",
+   "A0305"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q030",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "En la retículo-peritonitis traumática aguda:",
+  "options": [
+   "No hay fiebre",
+   "El animal come y bebe con normalidad",
+   "Defecar y orinar no son dolorosos",
+   "Hay fiebre moderada, anorexia brusca y pruebas de dolor positivas"
+  ],
+  "answer": 3,
+  "explanation": "La peritonitis aguda provoca dolor (quejido, dorso arqueado), fiebre y atonía.",
+  "why_wrong": [
+   "Hay fiebre",
+   "No come por el dolor",
+   "Son dolorosos",
+   "Correcta"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0295",
+   "A0299"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q031",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "La reticulitis simple:",
+  "options": [
+   "Es el origen habitual de la indigestión simple",
+   "Se diagnostica con facilidad",
+   "Frecuentemente pasa inadvertida",
+   "Evoluciona casi siempre a peritonitis difusa"
+  ],
+  "answer": 2,
+  "explanation": "Sin perforación, los signos son leves e inespecíficos.",
+  "why_wrong": [
+   "La indigestión simple es fermentativa",
+   "Es difícil de diagnosticar",
+   "Correcta",
+   "Depende del objeto"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0298"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q032",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Vaca con RPT que presenta ingurgitación yugular, edema de papada, taquicardia y ruidos de chapoteo:",
+  "options": [
+   "Hernia diafragmática",
+   "Reticulopericarditis traumática",
+   "Indigestión vagal tipo II",
+   "Absceso hepático"
+  ],
+  "answer": 1,
+  "explanation": "El exudado pericárdico impide el llenado diastólico (ICC derecha); el gas y el líquido producen chapoteo.",
+  "why_wrong": [
+   "No produce estos signos cardiacos típicos",
+   "Correcta",
+   "Daría distensión y bradicardia",
+   "No produce ICC"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0299"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q033",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "En el laboratorio de una RPT esperamos:",
+  "options": [
+   "Elevación de fibrinógeno y proteínas totales (globulinas)",
+   "Hipoglobulinemia",
+   "Eosinofilia marcada",
+   "Proteínas totales y fibrinógeno muy bajos"
+  ],
+  "answer": 0,
+  "explanation": "Inflamación: proteína de fase aguda (fibrinógeno) y globulinas aumentadas.",
+  "why_wrong": [
+   "Correcta",
+   "Hay hiperglobulinemia",
+   "No es típico",
+   "Están elevados (A0306c)"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0306",
+   "A0307"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q034",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "La prueba de imagen más útil en la práctica para la RPT es:",
+  "options": [
+   "Detector de metales",
+   "Endoscopia",
+   "Termografía",
+   "Ecografía de la región reticular"
+  ],
+  "answer": 3,
+  "explanation": "Muestra fibrina, abscesos y alteración de las contracciones reticulares.",
+  "why_wrong": [
+   "Poco específico: muchas vacas sanas tienen metal",
+   "No aplicable al retículo",
+   "No útil",
+   "Correcta"
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3.ª ed. (2018), cap. 5: enfermedades del aparato digestivo",
+  "historical": [
+   "A0303"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q035",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Prueba de dolor que consiste en levantar un palo bajo el xifoides y soltarlo, buscando un quejido:",
+  "options": [
+   "Prueba de la atropina",
+   "Pinzamiento de la cruz",
+   "Prueba del bastón",
+   "Plano descendente"
+  ],
+  "answer": 2,
+  "explanation": "El movimiento del peritoneo craneoventral inflamado provoca un quejido.",
+  "why_wrong": [
+   "Es para la bradicardia vagal",
+   "Busca la resistencia a ventroflexionar",
+   "Correcta",
+   "Consiste en caminar cuesta abajo"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q036",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Por qué duele más a la vaca con RPT bajar una pendiente que subirla?",
+  "options": [
+   "Por la cojera asociada",
+   "Porque las vísceras se desplazan cranealmente y presionan el retículo contra el diafragma inflamado",
+   "Porque aumenta la producción de gas",
+   "Porque se estimula el vago"
+  ],
+  "answer": 1,
+  "explanation": "Al bajar, el peso visceral empuja el retículo contra el foco peritoneal craneoventral.",
+  "why_wrong": [
+   "No hay cojera",
+   "Correcta",
+   "No",
+   "No"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q037",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento conservador de la RPT aguda localizada:",
+  "options": [
+   "Imán oral, antimicrobianos, reposo con tercio anterior elevado",
+   "Carbacol",
+   "Laxantes salinos",
+   "Solo AINE"
+  ],
+  "answer": 0,
+  "explanation": "El imán atrapa el metal, el antibiótico trata la peritonitis y la elevación reduce la presión sobre el retículo.",
+  "why_wrong": [
+   "Correcta",
+   "Contraindicado con peritonitis",
+   "No indicado",
+   "Insuficiente y enmascara"
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3.ª ed. (2018), cap. 5: enfermedades del aparato digestivo",
+  "historical": [
+   "A0303"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q038",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Complicaciones secundarias más frecuentes de la RPT:",
+  "options": [
+   "Acidosis ruminal y laminitis",
+   "Cetosis e hígado graso",
+   "Desplazamiento y úlceras de abomaso",
+   "Pericarditis traumática, hernia diafragmática e indigestión vagal"
+  ],
+  "answer": 3,
+  "explanation": "Derivan de la migración del objeto y de la inflamación perirreticular sobre el vago.",
+  "why_wrong": [
+   "No relacionadas",
+   "Pueden coexistir pero no son complicaciones directas",
+   "No son complicaciones típicas (A0307b)",
+   "Correcta"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0305",
+   "A0306",
+   "A0307"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q039",
+  "subtopic": "R01-rpt",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "trap",
+  "type": "mcq",
+  "stem": "Sobre los cuerpos extraños ingeridos por el bovino, señale la correcta:",
+  "options": [
+   "Siempre producen reticulitis traumática",
+   "Siempre producen lesiones importantes",
+   "Generalmente llegan al retículo, pero según peso y forma pueden caer al rumen o eliminarse sin signos",
+   "Si pasan del peritoneo no pueden dañar otras estructuras"
+  ],
+  "answer": 2,
+  "explanation": "Muchos objetos quedan inertes o se eliminan; solo los punzantes atrapados en el retículo causan enfermedad.",
+  "why_wrong": [
+   "No siempre",
+   "No siempre",
+   "Correcta",
+   "Pueden afectar corazón, pleura, hígado, bazo"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0296",
+   "A0297"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q040",
+  "subtopic": "R01-vagal",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Al explorar un «rumen en L», sospechamos sobre todo:",
+  "options": [
+   "Meteorismo espumoso",
+   "Indigestión vagal (estenosis anterior)",
+   "Acidosis ruminal",
+   "Indigestión ruminal simple"
+  ],
+  "answer": 1,
+  "explanation": "El rumen en «L»/silueta papple es típico de la indigestión vagal; en el examen se asocia a la estenosis anterior (tipo II).",
+  "why_wrong": [
+   "Distensión dorsal izquierda aguda",
+   "Correcta",
+   "No produce «L»",
+   "Deformación variable, no en «L»"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0289",
+   "A0292"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q041",
+  "subtopic": "R01-vagal",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "La indigestión vagal más frecuente es la de tipo:",
+  "options": [
+   "I",
+   "II",
+   "III",
+   "IV"
+  ],
+  "answer": 1,
+  "explanation": "El tipo II (fallo del transporte omasal, estenosis anterior) es el más diagnosticado.",
+  "why_wrong": [
+   "Fallo del eructo, menos frecuente",
+   "Correcta",
+   "Estenosis posterior, menos frecuente",
+   "Gestación avanzada"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0293"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q042",
+  "subtopic": "R01-vagal",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "Vaca con silueta papple: Cl⁻ ruminal 48 mmol/L, Cl⁻ sérico 78 mmol/L, K⁺ 2,9 mmol/L, HCO₃⁻ 38 mmol/L. Interpretación:",
+  "options": [
+   "Acidosis metabólica por sobrecarga",
+   "Hipercloremia con hiperpotasemia",
+   "Tipo II con equilibrio normal",
+   "Tipo III: reflujo abomasal con alcalosis metabólica hipoclorémica e hipopotasémica"
+  ],
+  "answer": 3,
+  "explanation": "El HCl secuestrado en abomaso y rumen eleva el Cl⁻ ruminal y produce alcalosis con hipocloremia e hipopotasemia.",
+  "why_wrong": [
+   "El HCO₃⁻ está alto, no bajo",
+   "Es hipocloremia e hipopotasemia",
+   "En el II el Cl⁻ ruminal es normal",
+   "Correcta"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0290"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q043",
+  "subtopic": "R01-vagal",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué en la indigestión vagal tipo II el Cl⁻ ruminal es normal?",
+  "options": [
+   "Porque el omaso absorbe todo el Cl⁻",
+   "Porque el rumen secreta bicarbonato",
+   "Porque el contenido no llega al abomaso y no hay reflujo de HCl",
+   "Porque hay acidosis"
+  ],
+  "answer": 2,
+  "explanation": "El fallo está antes del abomaso: no hay HCl que refluya al rumen.",
+  "why_wrong": [
+   "No es la explicación",
+   "No es la explicación",
+   "Correcta",
+   "No hay acidosis característica"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0290"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q044",
+  "subtopic": "R01-vagal",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Hallazgo cardiovascular que orienta a indigestión vagal en una vaca anoréxica:",
+  "options": [
+   "Taquicardia > 120 lpm",
+   "Bradicardia (< 60 lpm)",
+   "Soplo sistólico",
+   "Pulso yugular positivo"
+  ],
+  "answer": 1,
+  "explanation": "El aumento del tono vagal produce bradicardia en parte de los casos, inesperada en una vaca enferma.",
+  "why_wrong": [
+   "Típica de toxemia/pericarditis",
+   "Correcta",
+   "Endocarditis",
+   "ICC derecha"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q045",
+  "subtopic": "R01-vagal",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Respecto a la indigestión vagal, señale la correcta:",
+  "options": [
+   "Tiende a la cronicidad, con episodios de mejoría en la forma IV",
+   "El primer signo de la estenosis posterior es la disminución de heces",
+   "Las estenosis anteriores tienen peor pronóstico",
+   "El rumen en «L» se explora solo en las estenosis posteriores"
+  ],
+  "answer": 0,
+  "explanation": "La forma IV (obstrucción parcial, gestación avanzada) es crónica y fluctuante.",
+  "why_wrong": [
+   "Correcta",
+   "Suele ser el timpanismo crónico",
+   "Tienen mejor pronóstico",
+   "En el examen se asocia a las anteriores"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [
+   "A0294"
+  ],
+  "priority": "S",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q046",
+  "subtopic": "R01-vagal",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa más frecuente de indigestión vagal en vacuno:",
+  "options": [
+   "Hipomagnesemia",
+   "Cetosis",
+   "Acidosis ruminal",
+   "RPT con adherencias o abscesos que afectan al vago ventral"
+  ],
+  "answer": 3,
+  "explanation": "El ramo ventral del vago discurre por la pared medial del retículo.",
+  "why_wrong": [
+   "No",
+   "No",
+   "No",
+   "Correcta"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R01-Q047",
+  "subtopic": "R01-vagal",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fluidoterapia más adecuada en una indigestión vagal tipo III con alcalosis hipoclorémica:",
+  "options": [
+   "Glucosa al 5 % sola",
+   "Bicarbonato sódico",
+   "Solución salina con cloruro potásico",
+   "Lactato de Ringer con bicarbonato"
+  ],
+  "answer": 2,
+  "explanation": "El aporte de Cl⁻ y K⁺ permite al riñón excretar HCO₃⁻ y corrige la alcalosis.",
+  "why_wrong": [
+   "No corrige el déficit de Cl⁻/K⁺",
+   "Empeora la alcalosis",
+   "Correcta",
+   "Aporta precursores de base"
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11.ª ed. (2017), cap. 8: enfermedades del tracto digestivo de rumiantes",
+  "historical": [],
+  "priority": "A",
+  "topic": "R01",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

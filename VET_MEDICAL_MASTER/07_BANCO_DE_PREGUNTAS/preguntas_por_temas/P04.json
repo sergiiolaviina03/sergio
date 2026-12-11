@@ -1,0 +1,1503 @@
+[
+ {
+  "id": "P04-Q001",
+  "subtopic": "P04-fisiologia",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Qué genera la presión subatmosférica del espacio pleural?",
+  "options": [
+   "La retracción elástica del pulmón opuesta a la tendencia de la pared torácica a expandirse",
+   "La secreción activa de líquido por la pleura visceral",
+   "La contracción tónica del mediastino",
+   "La absorción continua de aire por los linfáticos"
+  ],
+  "answer": 0,
+  "explanation": "Dos fuerzas opuestas (pared hacia fuera, pulmón hacia dentro) actúan sobre una película de líquido incompresible y crean una presión negativa.",
+  "why_wrong": [
+   "",
+   "La secreción de líquido no genera presión negativa; el líquido es lubricante.",
+   "El mediastino no se contrae.",
+   "No hay aire en el espacio pleural normal."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [],
+  "priority": "A",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q002",
+  "subtopic": "P04-fisiologia",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por dónde sale principalmente el líquido pleural en condiciones normales?",
+  "options": [
+   "A través de los capilares de la pleura visceral",
+   "Por difusión a los alvéolos",
+   "Por los estomas linfáticos de la pleura parietal (diafragma y mediastino)",
+   "Por los vasos bronquiales"
+  ],
+  "answer": 2,
+  "explanation": "Los estomas linfáticos parietales drenan líquido, proteínas y células hacia los linfáticos y el conducto torácico.",
+  "why_wrong": [
+   "La pleura visceral apenas reabsorbe en perro y gato.",
+   "El líquido no pasa a los alvéolos.",
+   "",
+   "No es la vía de salida."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [],
+  "priority": "A",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q003",
+  "subtopic": "P04-fisiologia",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué los derrames y neumotórax de perro y gato suelen ser bilaterales?",
+  "options": [
+   "Porque las causas son siempre sistémicas",
+   "Porque la pleura visceral es gruesa",
+   "Porque el conducto torácico es bilateral",
+   "Porque el mediastino es fino y fenestrado y comunica ambas hemicavidades"
+  ],
+  "answer": 3,
+  "explanation": "El mediastino incompleto permite el paso de líquido y aire; los exudados ricos en fibrina pueden sellarlo y quedar unilaterales.",
+  "why_wrong": [
+   "Hay causas locales (traumáticas) que también son bilaterales por el mediastino.",
+   "Es fina en perro y gato.",
+   "No explica la bilateralidad.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0157",
+   "A0166",
+   "A0167",
+   "B0443"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q004",
+  "subtopic": "P04-fisiologia",
+  "species": "gato",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué la cardiomiopatía hipertrófica felina (insuficiencia izquierda) produce a menudo derrame pleural?",
+  "options": [
+   "Porque causa hipoalbuminemia",
+   "Porque en el gato las venas de la pleura visceral drenan en las venas pulmonares",
+   "Porque rompe el conducto torácico",
+   "Porque el gato no desarrolla nunca edema pulmonar"
+  ],
+  "answer": 1,
+  "explanation": "La congestión venosa pulmonar eleva la presión en la pleura visceral felina y aumenta la filtración pleural.",
+  "why_wrong": [
+   "La ICC no produce hipoalbuminemia significativa.",
+   "",
+   "No hay rotura del conducto.",
+   "El gato también hace edema pulmonar."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [],
+  "priority": "A",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q005",
+  "subtopic": "P04-fisiologia",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Una hipoalbuminemia grave por nefropatía con pérdida de proteínas produce típicamente:",
+  "options": [
+   "Exudado séptico",
+   "Derrame quiloso",
+   "Trasudado puro",
+   "Derrame hemorrágico"
+  ],
+  "answer": 2,
+  "explanation": "La caída de la presión oncótica aumenta la filtración de un líquido pobre en proteínas y células.",
+  "why_wrong": [
+   "No hay infección.",
+   "No afecta al conducto torácico.",
+   "",
+   "No hay sangrado."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0161"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q006",
+  "subtopic": "P04-derrame",
+  "species": "gato",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "¿Qué patrón respiratorio es característico de la enfermedad pleural?",
+  "options": [
+   "Restrictivo: respiraciones rápidas y superficiales con esfuerzo inspiratorio",
+   "Inspiración lenta y ruidosa con estridor",
+   "Esfuerzo espiratorio con empuje abdominal",
+   "Respiración de Cheyne-Stokes"
+  ],
+  "answer": 0,
+  "explanation": "La ocupación del espacio pleural limita la expansión pulmonar; respirar rápido y superficial reduce el trabajo elástico.",
+  "why_wrong": [
+   "",
+   "Es propio de vías altas.",
+   "Es propio de vías bajas (asma).",
+   "Es un patrón de origen central."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0085",
+   "A0162"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q007",
+  "subtopic": "P04-derrame",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "En la auscultación de un paciente con derrame pleural es típico encontrar:",
+  "options": [
+   "Crepitaciones difusas",
+   "Sonidos aumentados en zonas declives",
+   "Sibilancias espiratorias",
+   "Sonidos cardíacos y pulmonares apagados ventralmente y conservados dorsalmente"
+  ],
+  "answer": 3,
+  "explanation": "El líquido se acumula ventralmente y aleja corazón y pulmón de la pared; dorsalmente el pulmón sigue en contacto.",
+  "why_wrong": [
+   "Las crepitaciones son de parénquima.",
+   "Están disminuidos, no aumentados.",
+   "Son de vías bajas.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0063",
+   "A0160",
+   "A0162"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q008",
+  "subtopic": "P04-derrame",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "tf",
+  "stem": "La presencia de tos en un paciente disneico descarta el derrame pleural.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "El derrame puede causar tos seca por irritación pleural o compresión, y la causa (neoplasia, cardiopatía) también puede producirla.",
+  "why_wrong": [
+   "La tos no es exclusiva de vías aéreas o parénquima.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0157",
+   "A0158"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q009",
+  "subtopic": "P04-derrame",
+  "species": "gato",
+  "difficulty": 3,
+  "competence": "diagnóstico",
+  "type": "case",
+  "stem": "Gato Persa de 1 año, afebril, patrón restrictivo, sonidos ausentes salvo en campos dorsales, corazón apenas audible e hiperglobulinemia marcada. ¿Qué actuación es más correcta?",
+  "options": [
+   "Corticoides por sospecha de asma",
+   "Jaula de O₂ y toracocentesis hasta estabilizar; luego más pruebas",
+   "Radiografía VD y sedación para lavado traqueal",
+   "Furosemida por edema cardiogénico"
+  ],
+  "answer": 1,
+  "explanation": "Los signos indican derrame pleural (probable PIF por edad e hiperglobulinemia). La toracocentesis es diagnóstica y terapéutica y va antes de otras pruebas.",
+  "why_wrong": [
+   "El asma no da silencio ventral ni patrón restrictivo.",
+   "",
+   "No se sujeta ni se seda profundamente a un disneico antes de drenar.",
+   "El edema da crepitaciones."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0063"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q010",
+  "subtopic": "P04-derrame",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "DD",
+  "type": "case",
+  "stem": "Dóberman de 6 años con disnea de 24 h, taquipnea, crepitaciones, extrasístoles ventriculares y líneas B en la eco-FAST. ¿Diagnóstico más probable?",
+  "options": [
+   "Edema pulmonar cardiogénico (CMD)",
+   "Derrame pleural",
+   "Neumotórax espontáneo",
+   "Neumonía por aspiración"
+  ],
+  "answer": 0,
+  "explanation": "Crepitaciones + líneas B = parénquima (edema); las extrasístoles en un Dóberman orientan a cardiomiopatía dilatada.",
+  "why_wrong": [
+   "",
+   "El derrame no da crepitaciones ni líneas B; daría silencio ventral.",
+   "Daría silencio dorsal y ausencia de líneas B.",
+   "Curso y arritmias no encajan."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0061"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q011",
+  "subtopic": "P04-derrame",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "En un gato con disnea aguda grave, ¿cuál es la secuencia más adecuada?",
+  "options": [
+   "Radiografía torácica en dos proyecciones y después oxígeno",
+   "Corticoide IV y pruebas inmediatas sin sedación",
+   "O₂ con mínimo estrés ± sedación ligera, T-FAST y toracocentesis si hay líquido",
+   "Ecocardiografía completa en decúbito lateral"
+  ],
+  "answer": 2,
+  "explanation": "Primero estabilizar: la manipulación puede descompensarlo. La T-FAST se hace sin sujeción y detecta líquido o AI dilatada.",
+  "why_wrong": [
+   "La radiografía no es la primera prueba en el disneico.",
+   "Sin diagnóstico, el corticoide puede ser inadecuado; la sedación ligera puede ayudar.",
+   "",
+   "Es estresante; se pospone hasta estabilizar."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0383"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q012",
+  "subtopic": "P04-derrame",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "En una radiografía de un paciente con derrame pleural, comparada con la VD, la proyección DV muestra:",
+  "options": [
+   "Corazón separado del esternón",
+   "Mejor definición de la silueta cardíaca",
+   "Las mismas imágenes que una bronconeumonía",
+   "Peor definición de la silueta cardíaca, porque el líquido se acumula alrededor del corazón"
+  ],
+  "answer": 3,
+  "explanation": "En DV el líquido cae ventralmente y rodea el corazón; en VD se va a los canales paravertebrales. Aun así la DV es más segura.",
+  "why_wrong": [
+   "Es signo de neumotórax en lateral.",
+   "Es al revés.",
+   "Las diferencias con bronconeumonía son claras.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0161",
+   "A0158"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q013",
+  "subtopic": "P04-derrame",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "¿Cuál NO es un signo radiográfico de derrame pleural?",
+  "options": [
+   "Fisuras interlobares visibles",
+   "Espacio radiolúcido sin trama vascular entre pulmón y pared dorsal",
+   "Silueta cardíaca borrada",
+   "Bordes pulmonares retraídos y redondeados"
+  ],
+  "answer": 1,
+  "explanation": "El espacio radiolúcido sin trama vascular es aire libre: neumotórax.",
+  "why_wrong": [
+   "Es signo de derrame.",
+   "",
+   "Es signo de derrame.",
+   "Es signo de derrame."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0444"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q014",
+  "subtopic": "P04-derrame",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "En el examen, ¿en qué situación el estudio del líquido pleural se considera NO útil?",
+  "options": [
+   "Paciente febril (claramente piotórax)",
+   "Sospecha de neoplasia, por riesgo de siembra",
+   "Enfermedad cardíaca confirmada",
+   "Sospecha de coagulopatía"
+  ],
+  "answer": 2,
+  "explanation": "Es la respuesta docente: si ya se conoce la causa cardíaca el análisis aporta poco. Aun así, la toracocentesis terapéutica sigue indicada y un líquido atípico debe analizarse.",
+  "why_wrong": [
+   "La fiebre no confirma piotórax.",
+   "La siembra no justifica no puncionar.",
+   "",
+   "El líquido ayuda al diagnóstico."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0163",
+   "B0440"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q015",
+  "subtopic": "P04-derrame",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Respecto a la toracocentesis en el derrame pleural:",
+  "options": [
+   "Es diagnóstica y terapéutica y se hace en el tercio ventral del 7.º–8.º EIC",
+   "Se punciona en el tercio dorsal del 3.º EIC",
+   "Solo se hace en pacientes con compromiso respiratorio grave",
+   "Debe hacerse siempre después de la radiografía"
+  ],
+  "answer": 0,
+  "explanation": "El líquido se acumula ventralmente; la punción alivia y aporta muestra.",
+  "why_wrong": [
+   "",
+   "Punto incorrecto (el dorsal es para aire).",
+   "Tiene valor diagnóstico en todos.",
+   "En el disneico va antes."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0162",
+   "B0445"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q016",
+  "subtopic": "P04-derrame",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Por qué la aguja de toracocentesis entra por el borde craneal de la costilla?",
+  "options": [
+   "Porque allí la pleura es más fina",
+   "Porque el borde caudal es cartilaginoso",
+   "Para llegar antes al mediastino",
+   "Porque los vasos y el nervio intercostales discurren por el borde caudal"
+  ],
+  "answer": 3,
+  "explanation": "Evitar el paquete vasculonervioso intercostal reduce el riesgo de hemorragia y dolor.",
+  "why_wrong": [
+   "No es el motivo.",
+   "Falso.",
+   "No se busca el mediastino.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [],
+  "priority": "A",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q017",
+  "subtopic": "P04-clasificacion",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "Líquido pleural: PT 1,6 g/dL; CNT 500/µL; escasas células mononucleares. Clasificación y causa más probable:",
+  "options": [
+   "Trasudado modificado; ICC",
+   "Trasudado puro; hipoalbuminemia",
+   "Exudado no séptico; neoplasia",
+   "Quiloso; idiopático"
+  ],
+  "answer": 1,
+  "explanation": "PT < 2,5 g/dL y CNT < 1.500/µL = trasudado puro, por descenso de la presión oncótica.",
+  "why_wrong": [
+   "PT y CNT demasiado bajas.",
+   "",
+   "Faltan proteínas y células.",
+   "No hay datos de TG ni aspecto lechoso."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [],
+  "priority": "A",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q018",
+  "subtopic": "P04-clasificacion",
+  "species": "gato",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "Líquido pleural de un gato: amarillo-rosado, PT 3,8 g/dL, CNT 2.500/µL, macrófagos y células mesoteliales reactivas. Ecocardiografía: AI muy dilatada. Clasificación:",
+  "options": [
+   "Trasudado modificado compatible con ICC",
+   "Exudado séptico",
+   "Trasudado puro",
+   "Derrame hemorrágico"
+  ],
+  "answer": 0,
+  "explanation": "PT intermedia y CNT baja-moderada sin bacterias: trasudado modificado; la AI dilatada orienta a cardiopatía.",
+  "why_wrong": [
+   "",
+   "No hay neutrófilos degenerados ni bacterias.",
+   "PT demasiado alta.",
+   "No es sangre."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [],
+  "priority": "A",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q019",
+  "subtopic": "P04-clasificacion",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "El líquido de un piotórax es:",
+  "options": [
+   "Trasudado puro",
+   "Trasudado modificado",
+   "Exudado séptico",
+   "Quiloso"
+  ],
+  "answer": 2,
+  "explanation": "Alta PT y CNT, neutrófilos degenerados con bacterias intracelulares.",
+  "why_wrong": [
+   "Error frecuente.",
+   "Error frecuente.",
+   "",
+   "Distinto mecanismo."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0160"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q020",
+  "subtopic": "P04-clasificacion",
+  "species": "gato",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "Gato de 10 meses: líquido amarillo, viscoso, PT 6,5 g/dL, CNT 3.000/µL (neutrófilos no degenerados y macrófagos), A:G 0,3. Diagnóstico más probable:",
+  "options": [
+   "Piotórax",
+   "ICC",
+   "Quilotórax",
+   "PIF efusiva"
+  ],
+  "answer": 3,
+  "explanation": "Exudado no séptico, muy proteico y poco celular, con A:G bajo en gato joven = PIF.",
+  "why_wrong": [
+   "No hay bacterias ni neutrófilos degenerados.",
+   "La PT es demasiado alta para una ICC.",
+   "Faltaría aspecto lechoso y TG altos.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0063"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q021",
+  "subtopic": "P04-clasificacion",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Sobre el aspecto y la naturaleza del líquido pleural:",
+  "options": [
+   "Aporta poca información porque casi todos son hemorrágicos",
+   "Orienta mucho la causa (lechoso, purulento, hemorrágico, viscoso)",
+   "Solo importa el cultivo",
+   "Solo importa la citología"
+  ],
+  "answer": 1,
+  "explanation": "El aspecto es el primer paso del algoritmo y sugiere la categoría.",
+  "why_wrong": [
+   "La mayoría no son hemorrágicos.",
+   "",
+   "Es una parte.",
+   "Es una parte."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0157"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q022",
+  "subtopic": "P04-clasificacion",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Sensibilidad de la citología para detectar bacterias en el líquido pleural (cifras docentes) en perro y gato, respectivamente:",
+  "options": [
+   "91 % y 68 %",
+   "50 % y 50 %",
+   "68 % y 91 %",
+   "100 % y 80 %"
+  ],
+  "answer": 2,
+  "explanation": "Global ≈ 80 %, perro 68 %, gato 91 %: una citología negativa no descarta piotórax, sobre todo en el perro.",
+  "why_wrong": [
+   "Invertidas.",
+   "No son las cifras.",
+   "",
+   "No son las cifras."
+  ],
+  "ref": "Apuntes docentes de la asignatura recogidos en los recopilatorios históricos (cifras no verificadas en fuente primaria)",
+  "historical": [
+   "A0164",
+   "B0439"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q023",
+  "subtopic": "P04-clasificacion",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "trap",
+  "type": "mcq",
+  "stem": "Perro de caza con disnea y fiebre; líquido turbio con neutrófilos degenerados, sin bacterias visibles. ¿Qué haces?",
+  "options": [
+   "Cultivo aerobio y anaerobio: la citología tiene ≈ 68 % de sensibilidad en perro",
+   "Descartas piotórax porque no hay bacterias",
+   "Diagnosticas PIF",
+   "Pautas corticoides"
+  ],
+  "answer": 0,
+  "explanation": "Actinomyces/Nocardia en gránulos o antibióticos previos reducen la detección; el cultivo es obligatorio.",
+  "why_wrong": [
+   "",
+   "Error: sensibilidad limitada.",
+   "La PIF es felina.",
+   "Contraindicados ante sospecha séptica."
+  ],
+  "ref": "Apuntes docentes de la asignatura recogidos en los recopilatorios históricos (cifras no verificadas en fuente primaria)",
+  "historical": [
+   "A0164",
+   "B0439"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q024",
+  "subtopic": "P04-clasificacion",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "¿Qué hallazgo indica que un líquido sanguinolento procede de una hemorragia previa real y no de una punción iatrogénica?",
+  "options": [
+   "Que coagula rápidamente en el tubo",
+   "Presencia abundante de plaquetas",
+   "Hematocrito bajo",
+   "Eritrofagocitosis y ausencia de plaquetas"
+  ],
+  "answer": 3,
+  "explanation": "La sangre que lleva tiempo en la cavidad se desfibrina, pierde plaquetas y es fagocitada por macrófagos.",
+  "why_wrong": [
+   "Sugiere sangre reciente/iatrogénica.",
+   "Sugiere sangre reciente.",
+   "No discrimina.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [],
+  "priority": "A",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q025",
+  "subtopic": "P04-causas",
+  "species": "gato",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Cuál es la causa más frecuente de derrame pleural en el gato según los datos docentes?",
+  "options": [
+   "PIF",
+   "Enfermedad cardíaca",
+   "Piotórax",
+   "Quilotórax"
+  ],
+  "answer": 1,
+  "explanation": "Enfermedad cardíaca ≈ 35,5 %, seguida de neoplasia ≈ 30,7 %.",
+  "why_wrong": [
+   "≈ 8,5 %.",
+   "",
+   "≈ 8,8 %.",
+   "≈ 4,6 %."
+  ],
+  "ref": "Apuntes docentes de la asignatura recogidos en los recopilatorios históricos (cifras no verificadas en fuente primaria)",
+  "historical": [
+   "A0159",
+   "B0438",
+   "A0161"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q026",
+  "subtopic": "P04-causas",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "sequence",
+  "stem": "Ordena de mayor a menor frecuencia las causas de derrame pleural felino (datos docentes):",
+  "options": [
+   "Cardíaca > neoplasia > piotórax > PIF > quilotórax",
+   "PIF > neoplasia > cardíaca > piotórax > quilotórax",
+   "Neoplasia > PIF > cardíaca > quilotórax > piotórax",
+   "Piotórax > cardíaca > neoplasia > PIF > quilotórax"
+  ],
+  "answer": 0,
+  "explanation": "35,5 / 30,7 / 8,8 / 8,5 / 4,6 %.",
+  "why_wrong": [
+   "",
+   "Error de la opción trampa del examen (A0161 a).",
+   "Orden incorrecto.",
+   "Orden incorrecto."
+  ],
+  "ref": "Apuntes docentes de la asignatura recogidos en los recopilatorios históricos (cifras no verificadas en fuente primaria)",
+  "historical": [
+   "A0159",
+   "B0438",
+   "A0161"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q027",
+  "subtopic": "P04-causas",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causas frecuentes de derrame pleural en el perro:",
+  "options": [
+   "Hiperalbuminemia y PIF",
+   "Solo traumatismos",
+   "Piotórax, quilotórax idiopático, estasis venosa por insuficiencia derecha y cardiomiopatía dilatada",
+   "Asma y bronquitis crónica"
+  ],
+  "answer": 2,
+  "explanation": "Es el enunciado marcado y coherente con la bibliografía.",
+  "why_wrong": [
+   "La hiperalbuminemia no causa derrame y la PIF es felina.",
+   "Hay muchas causas no traumáticas.",
+   "",
+   "Son enfermedades de vías bajas."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0161"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q028",
+  "subtopic": "P04-causas",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Gato joven FeLV positivo con derrame y menor compresibilidad del tórax craneal. Sospecha principal:",
+  "options": [
+   "Neumotórax espontáneo",
+   "Hernia diafragmática",
+   "Cardiomiopatía hipertrófica",
+   "Linfoma mediastínico"
+  ],
+  "answer": 3,
+  "explanation": "La masa mediastínica craneal reduce la compresibilidad; el linfoma exfolia y se diagnostica bien por citología.",
+  "why_wrong": [
+   "No produce derrame.",
+   "Antecedente traumático y vísceras en tórax.",
+   "Gato adulto con soplo/galope.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0159"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q029",
+  "subtopic": "P04-piotorax",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Según la evidencia actual, la vía más aceptada de piotórax en el gato es:",
+  "options": [
+   "Hematógena desde endocarditis",
+   "Extensión parapneumónica tras aspiración de flora orofaríngea (además de las mordeduras)",
+   "Perforación esofágica",
+   "Migración de espigas"
+  ],
+  "answer": 1,
+  "explanation": "Barrs y Beatty (2009): muchas veces no hay heridas; la flora es oral y polimicrobiana.",
+  "why_wrong": [
+   "Rara.",
+   "",
+   "Rara.",
+   "Típica del perro."
+  ],
+  "ref": "Barrs y Beatty, Feline pyothorax – new insights into an old problem, J Feline Med Surg 2009",
+  "historical": [
+   "B0441"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q030",
+  "subtopic": "P04-piotorax",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa clásica de piotórax en perros de caza:",
+  "options": [
+   "Mordeduras de gato",
+   "Hipoalbuminemia",
+   "Migración de espigas (cuerpos extraños vegetales)",
+   "Dirofilariosis"
+  ],
+  "answer": 2,
+  "explanation": "Las espigas inhaladas migran por el parénquima e introducen Actinomyces/Nocardia y anaerobios.",
+  "why_wrong": [
+   "Más relevante en gatos.",
+   "Produce trasudado.",
+   "",
+   "No causa piotórax."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0441"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q031",
+  "subtopic": "P04-piotorax",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Sobre la flora del piotórax:",
+  "options": [
+   "Es casi siempre polimicrobiana, con anaerobios obligados y aerobios/facultativos",
+   "Es exclusivamente anaerobia obligada",
+   "Es siempre estéril",
+   "Es exclusivamente Pasteurella"
+  ],
+  "answer": 0,
+  "explanation": "Mezcla de anaerobios (Bacteroides, Fusobacterium, Peptostreptococcus) y aerobios (Pasteurella, E. coli, Actinomyces, Nocardia).",
+  "why_wrong": [
+   "",
+   "Falso (B0441 e).",
+   "Es séptico por definición.",
+   "Es frecuente en gato pero no exclusiva."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0441"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q032",
+  "subtopic": "P04-piotorax",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Duración habitual de la antibioterapia en el piotórax:",
+  "options": [
+   "3–5 días",
+   "1–2 semanas",
+   "Dosis única",
+   "Semanas (clásicamente 4–6)"
+  ],
+  "answer": 3,
+  "explanation": "Infección profunda con fibrina y loculaciones; la duración óptima no está establecida (ISCAID 2017), pero se trata durante semanas.",
+  "why_wrong": [
+   "Insuficiente.",
+   "Insuficiente (B0441 a).",
+   "Insuficiente.",
+   ""
+  ],
+  "ref": "Lappin et al., ISCAID antimicrobial use guidelines for respiratory tract disease, JVIM 2017",
+  "historical": [
+   "B0441"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q033",
+  "subtopic": "P04-piotorax",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Cuál es la base del tratamiento del piotórax?",
+  "options": [
+   "Toracocentesis única y antibiótico oral",
+   "Tubos de toracostomía con lavado pleural y antibióticos IV de amplio espectro",
+   "Corticoides y diuréticos",
+   "Pleurodesis inmediata"
+  ],
+  "answer": 1,
+  "explanation": "El drenaje continuo y el lavado retiran exudado y fibrina; la toracocentesis aislada no basta.",
+  "why_wrong": [
+   "Insuficiente (B0441 c).",
+   "",
+   "Contraindicados/inútiles.",
+   "No es el tratamiento."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0441"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q034",
+  "subtopic": "P04-piotorax",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Qué indica cirugía torácica en un perro con piotórax?",
+  "options": [
+   "Sospecha de absceso pulmonar o de cuerpo extraño migratorio",
+   "Fiebre al ingreso",
+   "Que el líquido sea fétido",
+   "Que sea bilateral"
+  ],
+  "answer": 0,
+  "explanation": "Las lesiones focales mantienen la infección y no se resuelven con drenaje.",
+  "why_wrong": [
+   "",
+   "No es indicación.",
+   "No es indicación.",
+   "No es indicación."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0441"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q035",
+  "subtopic": "P04-quilotorax",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Criterio clave para diagnosticar quilotórax:",
+  "options": [
+   "Colesterol del derrame > suero",
+   "Glucosa del derrame baja",
+   "Triglicéridos del derrame > triglicéridos séricos",
+   "Hematocrito del derrame alto"
+  ],
+  "answer": 2,
+  "explanation": "El quilo contiene quilomicrones ricos en TG; el colesterol del derrame es ≤ al sérico.",
+  "why_wrong": [
+   "Propio del pseudoquiloso.",
+   "Sugiere séptico.",
+   "",
+   "Hemotórax."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0165"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q036",
+  "subtopic": "P04-quilotorax",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Razas caninas predispuestas a quilotórax idiopático:",
+  "options": [
+   "Bóxer y Bulldog",
+   "Caniche y Yorkshire",
+   "Dóberman y Gran Danés",
+   "Afgano y Shiba Inu"
+  ],
+  "answer": 3,
+  "explanation": "Predisposición racial descrita en la bibliografía.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "Predispuestos a CMD.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0165"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q037",
+  "subtopic": "P04-quilotorax",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "trap",
+  "type": "mcq",
+  "stem": "¿Qué cardiopatía congénita se asocia a quilotórax en el perro?",
+  "options": [
+   "Displasia mitral",
+   "Displasia tricúspide",
+   "Conducto arterioso persistente",
+   "Estenosis aórtica"
+  ],
+  "answer": 1,
+  "explanation": "La insuficiencia derecha eleva la presión venosa sistémica y dificulta el vaciado del conducto torácico.",
+  "why_wrong": [
+   "Corazón izquierdo: edema (trampa A0165 f).",
+   "",
+   "Sobrecarga izquierda.",
+   "Sobrecarga izquierda."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0165"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q038",
+  "subtopic": "P04-quilotorax",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Sobre el tratamiento del quilotórax:",
+  "options": [
+   "Siempre es quirúrgico",
+   "La dieta baja en grasa reduce el volumen del quilo",
+   "La ligadura del conducto torácico con pericardiectomía es la técnica más utilizada",
+   "La rutina es curativa en la mayoría"
+  ],
+  "answer": 2,
+  "explanation": "La dieta reduce el contenido lipídico (facilita la reabsorción) pero no el volumen; el tratamiento se individualiza.",
+  "why_wrong": [
+   "No siempre.",
+   "Reduce lípidos, no volumen.",
+   "",
+   "Evidencia limitada."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0165"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q039",
+  "subtopic": "P04-quilotorax",
+  "species": "varias",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Tras meses de quilotórax, los lóbulos no se reexpanden pese a drenar el líquido. Causa más probable:",
+  "options": [
+   "Pleuritis fibrosante",
+   "Edema por reexpansión",
+   "Neumotórax a tensión",
+   "Hipoalbuminemia"
+  ],
+  "answer": 0,
+  "explanation": "La irritación crónica engrosa la pleura visceral y atrapa los lóbulos (bordes redondeados).",
+  "why_wrong": [
+   "",
+   "Es aguda y tras reexpansión.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [],
+  "priority": "A",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q040",
+  "subtopic": "P04-hemotorax",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Perro con hemotórax, sin trauma, con TP muy prolongado. Causa más probable y tratamiento específico:",
+  "options": [
+   "Hemangiosarcoma; quimioterapia",
+   "PIF; antivirales",
+   "Trombocitopenia; corticoides",
+   "Rodenticidas anticoagulantes; vitamina K₁ y plasma"
+  ],
+  "answer": 3,
+  "explanation": "Los anticoagulantes inhiben la regeneración de vitamina K; el factor VII (vida media corta) cae primero y prolonga el TP.",
+  "why_wrong": [
+   "No prolonga el TP.",
+   "Felina y no hemorrágica.",
+   "Daría TP normal.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [],
+  "priority": "A",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q041",
+  "subtopic": "P04-neumotorax",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Tipo de neumotórax más frecuente en perro y gato:",
+  "options": [
+   "Espontáneo primario en el perro y traumático en el gato",
+   "Traumático en ambas especies",
+   "Espontáneo secundario en ambas",
+   "Iatrogénico"
+  ],
+  "answer": 1,
+  "explanation": "El traumático (atropellos, heridas) es el más frecuente en ambas especies.",
+  "why_wrong": [
+   "Trampa (A0157 d, A0158 b).",
+   "",
+   "Menos frecuente.",
+   "Menos frecuente."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0157",
+   "A0158"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q042",
+  "subtopic": "P04-neumotorax",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Hallazgos de exploración típicos del neumotórax:",
+  "options": [
+   "Ausencia de sonidos pulmonares dorsalmente e hiperresonancia dorsal",
+   "Matidez ventral y sonidos apagados ventralmente",
+   "Crepitaciones y fiebre",
+   "Estridor inspiratorio"
+  ],
+  "answer": 0,
+  "explanation": "El aire sube a la parte dorsal del tórax.",
+  "why_wrong": [
+   "",
+   "Derrame.",
+   "Neumonía.",
+   "Vías altas."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0157",
+   "A0158"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q043",
+  "subtopic": "P04-neumotorax",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "En el neumotórax a tensión:",
+  "options": [
+   "La presión pleural sigue siendo negativa",
+   "Es siempre unilateral y leve",
+   "Se reduce el retorno venoso por colapso de las venas intratorácicas",
+   "La toracocentesis está contraindicada"
+  ],
+  "answer": 2,
+  "explanation": "Un mecanismo valvular eleva la presión pleural por encima de la atmosférica → shock obstructivo.",
+  "why_wrong": [
+   "Supera la atmosférica.",
+   "Es una urgencia vital.",
+   "",
+   "Es el tratamiento urgente."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "A0166"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q044",
+  "subtopic": "P04-neumotorax",
+  "species": "varias",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "image_text",
+  "stem": "¿Qué combinación de hallazgos radiográficos es compatible con neumotórax?",
+  "options": [
+   "Fisuras marcadas y densidad de tejido blando sobre el esternón",
+   "Megaesófago",
+   "Patrón bronquial difuso",
+   "Corazón separado del esternón, lóbulos separados de pared/diafragma sin trama vascular periférica y ↑ densidad pulmonar"
+  ],
+  "answer": 3,
+  "explanation": "El aire libre separa pulmón y corazón de la pared; el pulmón colapsado es más denso.",
+  "why_wrong": [
+   "Son signos de derrame.",
+   "No relacionado.",
+   "Vías bajas.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0444"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q045",
+  "subtopic": "P04-neumotorax",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Qué hallazgo ecográfico es muy específico de neumotórax?",
+  "options": [
+   "Líneas B abundantes",
+   "Punto pulmón",
+   "Líquido anecoico",
+   "Signo del murciélago con deslizamiento"
+  ],
+  "answer": 1,
+  "explanation": "El punto pulmón marca la transición entre aire libre (sin deslizamiento) y pulmón que desliza.",
+  "why_wrong": [
+   "Excluyen neumotórax en ese punto.",
+   "",
+   "Derrame.",
+   "Es normal."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0443",
+   "A0167"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q046",
+  "subtopic": "P04-neumotorax",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Sobre la toracocentesis en el neumotórax:",
+  "options": [
+   "Debe hacerse siempre después de la radiografía",
+   "Hay que extraer al menos 50 mL/kg para que mejore",
+   "Un drenaje demasiado rápido puede causar edema por reexpansión y romper los sellos de fibrina",
+   "Está contraindicada en el traumático cerrado"
+  ],
+  "answer": 2,
+  "explanation": "Drenar de forma progresiva protege el pulmón colapsado y los sellos de fibrina.",
+  "why_wrong": [
+   "En el inestable va antes.",
+   "No hay volumen mínimo.",
+   "",
+   "Es diagnóstica y terapéutica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0445",
+   "A0167",
+   "A0166"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q047",
+  "subtopic": "P04-neumotorax",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Sobre el tratamiento del neumotórax:",
+  "options": [
+   "El oxígeno acelera la reabsorción del aire pleural",
+   "El drenaje con succión es obligatorio en todos los casos",
+   "Los espontáneos se resuelven con reposo, O₂ y corticoides",
+   "La toracocentesis se hace en el tercio ventral"
+  ],
+  "answer": 0,
+  "explanation": "La desnitrogenación aumenta el gradiente de difusión del N₂ pleural (hasta unas 4 veces, datos humanos).",
+  "why_wrong": [
+   "",
+   "Los leves y estables solo se observan.",
+   "Los espontáneos primarios suelen requerir cirugía.",
+   "Es dorsal."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0446",
+   "A0167"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q048",
+  "subtopic": "P04-neumotorax",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Husky de 5 años con neumotórax espontáneo primario por bullas. Pronóstico y recomendación:",
+  "options": [
+   "Excelente con reposo; no requiere seguimiento",
+   "Bueno con corticoides",
+   "Grave; eutanasia",
+   "Reservado por alta recidiva con manejo conservador; se recomienda cirugía (lobectomía tras TC)"
+  ],
+  "answer": 3,
+  "explanation": "El tratamiento quirúrgico reduce las recidivas frente al conservador.",
+  "why_wrong": [
+   "Recidiva alta.",
+   "Los corticoides no tratan las bullas.",
+   "Exagerado.",
+   ""
+  ],
+  "ref": "Puerto et al., JAVMA 2002 (neumotórax espontáneo canino); Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0446",
+   "A0158"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q049",
+  "subtopic": "P04-neumotorax",
+  "species": "gato",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Gato con neumotórax espontáneo secundario a asma felina. Manejo más habitual:",
+  "options": [
+   "Lobectomía urgente",
+   "Manejo médico (drenaje + tratamiento del asma)",
+   "Pleurodesis",
+   "Ligadura del conducto torácico"
+  ],
+  "answer": 1,
+  "explanation": "La lesión pulmonar es difusa; la cirugía no suele ser útil y el manejo conservador suele bastar.",
+  "why_wrong": [
+   "No indicada en enfermedad difusa.",
+   "",
+   "Excepcional.",
+   "Es para quilotórax."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0443"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "P04-Q050",
+  "subtopic": "P04-imagen",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Sobre la TC en la enfermedad pleural:",
+  "options": [
+   "Es la prueba más sensible para neumotórax y permite localizar bullas, espigas y masas",
+   "No aporta más que radiografía + ecografía",
+   "Está contraindicada en el quilotórax",
+   "Sustituye a la toracocentesis"
+  ],
+  "answer": 0,
+  "explanation": "La TC detecta neumotórax pequeños, bullas/blebs y cuerpos extraños, y con linfangiografía visualiza el conducto torácico.",
+  "why_wrong": [
+   "",
+   "Falso (B0443 a).",
+   "Se usa para linfangiografía.",
+   "No es terapéutica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., sección de enfermedades de la cavidad pleural y mediastino",
+  "historical": [
+   "B0443"
+  ],
+  "priority": "S",
+  "topic": "P04",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

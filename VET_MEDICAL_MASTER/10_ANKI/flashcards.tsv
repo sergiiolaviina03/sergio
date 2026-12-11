@@ -1,0 +1,344 @@
+#separator:tab
+#html:true
+#columns:id	Frente	Reverso	Etiquetas
+#tags column:4
+P01-F001	Secreción nasal unilateral: ¿qué tipo de causa sugiere?	Causa local: cuerpo extraño, neoplasia, aspergilosis, fístula oronasal/absceso dental, pólipo (gato).	P01 S P01 bloque_P tipo_basic
+P01-F002	Secreción nasal bilateral: ¿qué tipo de causa sugiere?	Difusa o sistémica: víricas/CIRDC, rinitis linfoplasmocitaria, rinosinusitis felina, alergia, discinesia ciliar; tumor o aspergilosis avanzados.	P01 S P01 bloque_P tipo_basic
+P01-F003	El DD de epistaxis incluye {{c1::leishmaniosis}}, {{c2::ehrlichiosis}}, {{c3::hipertensión sistémica}} y {{c4::coagulopatías}}.	El DD de epistaxis incluye leishmaniosis, ehrlichiosis, hipertensión sistémica y coagulopatías.	P01 S P01 bloque_P tipo_cloze
+P01-F004	¿Por qué se descartan causas sistémicas antes de la rinoscopia en una epistaxis?	Porque una trombocitopenia o coagulopatía explicaría el sangrado y haría peligrosa la biopsia.	P01 S P01 bloque_P tipo_reasoning
+P01-F005	¿La leptospirosis es DD a priori de epistaxis?	No: solo sangra en formas graves; su cuadro dominante es renal/hepático.	P01 S P01 bloque_P tipo_basic
+P01-F006	Orden diagnóstico en enfermedad nasal crónica	Base de datos + coagulación + PA → TC (o RM) → rinoscopia anterior y retroflexa → biopsias múltiples ± cultivo de tejido.	P01 S P01 bloque_P tipo_sequence
+P01-F007	¿Por qué la TC va antes que la rinoscopia?	La sangre y el líquido de la rinoscopia/biopsia simulan tejido blando en la imagen; la TC además guía la biopsia.	P01 S P01 bloque_P tipo_reasoning
+P01-F008	¿Mejor técnica para hueso, senos y lámina cribiforme?	TC.	P01 S P01 bloque_P tipo_basic
+P01-F009	¿Mejor técnica para tejido blando y extensión intracraneal?	RM.	P01 S P01 bloque_P tipo_basic
+P01-F010	Limitación clave de la radiografía nasal	Baja sensibilidad para distinguir moco de tejido blando; superposición.	P01 S P01 bloque_P tipo_basic
+P01-F011	Los cultivos de hisopo nasal tienen valor {{c1::limitado}} porque la nariz sana tiene {{c2::flora abundante}}.	Los cultivos de hisopo nasal tienen valor limitado porque la nariz sana tiene flora abundante.	P01 S P01 bloque_P tipo_cloze
+P01-F012	¿Las bacterias son causa primaria frecuente de rinitis?	No: casi siempre son secundarias y contribuyen a la cronicidad.	P01 S P01 bloque_P tipo_basic
+P01-F013	Estornudos paroxísticos agudos + frotarse + unilateral	Cuerpo extraño (espiga).	P01 S P01 bloque_P tipo_dd
+P01-F014	Perro mayor + epistaxis unilateral + deformidad facial + epífora	Neoplasia intranasal.	P01 S P01 bloque_P tipo_dd
+P01-F015	Tumor nasal más frecuente en perro / en gato	Perro: carcinoma (adenocarcinoma). Gato: linfoma.	P01 S P01 bloque_P tipo_basic
+P01-F016	Tratamiento de elección del tumor nasal canino	Radioterapia (la cirugía sola no mejora la supervivencia).	P01 S P01 bloque_P tipo_basic
+P01-F017	Precaución en la biopsia nasal a ciegas	No superar la distancia narina–canto medial (lámina cribiforme); comprobar plaquetas y coagulación.	P01 S P01 bloque_P tipo_basic
+P01-F018	Dolicocéfalo, dolor nasal, narina despigmentada y ulcerada	Aspergilosis nasal.	P01 S P01 bloque_P tipo_dd
+P01-F019	Imagen típica de aspergilosis en TC	Rinitis destructiva cavitaria: pérdida de cornetes, placas parietales, afectación del seno frontal.	P01 S P01 bloque_P tipo_basic
+P01-F020	Tratamiento de la aspergilosis nasal	Desbridamiento de placas + clotrimazol o enilconazol tópico.	P01 S P01 bloque_P tipo_basic
+P01-F021	¿Cuándo no usar clotrimazol tópico?	Con la lámina cribiforme destruida: riesgo de meningoencefalitis.	P01 S P01 bloque_P tipo_reasoning
+P01-F022	Gato con nariz de payaso, nódulos cutáneos y coriorretinitis	Criptococosis.	P01 S P01 bloque_P tipo_dd
+P01-F023	Prueba diagnóstica de criptococosis	Aglutinación en látex del antígeno capsular en suero (+ citología: levaduras con cápsula).	P01 S P01 bloque_P tipo_basic
+P01-F024	Tratamiento de criptococosis	Fluconazol o itraconazol durante meses hasta negativizar el antígeno; anfotericina B si es grave/SNC.	P01 S P01 bloque_P tipo_basic
+P01-F025	El FHV-1 permanece latente en el {{c1::ganglio trigémino}} y se reactiva con {{c2::estrés o corticoides}}.	El FHV-1 permanece latente en el ganglio trigémino y se reactiva con estrés o corticoides.	P01 S P01 bloque_P tipo_cloze
+P01-F026	Úlceras linguales + cojera en gatito	Calicivirus felino.	P01 S P01 bloque_P tipo_dd
+P01-F027	Úlcera corneal dendrítica en gato	Herpesvirus felino tipo 1.	P01 S P01 bloque_P tipo_dd
+P01-F028	Tratamiento de Chlamydia felis	Doxiciclina 4 semanas a todos los gatos del grupo (ISCAID 2017).	P01 S P01 bloque_P tipo_basic
+P01-F029	Definición de rinosinusitis crónica felina	Enfermedad nasal crónica sin etiología identificada; FHV-1 iniciador, patogenia desconocida.	P01 S P01 bloque_P tipo_basic
+P01-F030	Tratamiento propuesto en rinitis linfoplasmocitaria canina	Doxiciclina + piroxicam; corticoides no eficaces en todos.	P01 S P01 bloque_P tipo_basic
+P01-F031	Gato joven con estertor, otitis y síndrome de Horner	Pólipo nasofaríngeo.	P01 S P01 bloque_P tipo_dd
+P01-F032	Pneumonyssoides caninum: especie y signo típico	Perro; estornudo invertido.	P01 S P01 bloque_P tipo_basic
+P01-F033	Estertor vs estridor	Estertor: grave, tejido blando nasal/faríngeo. Estridor: agudo, inspiratorio, laringe/tráquea cervical.	P01 S P01 bloque_P tipo_basic
+P01-F034	¿Por qué la obstrucción laríngea da disnea inspiratoria?	En inspiración la presión en la luz extratorácica es menor que la atmosférica y la pared débil se colapsa.	P01 S P01 bloque_P tipo_reasoning
+P01-F035	Componente principal del BOAS	Paladar blando largo y grueso.	P01 S P01 bloque_P tipo_basic
+P01-F036	Componentes secundarios del BOAS	Eversión de sáculos, colapso laríngeo, eversión de tonsilas, edema.	P01 S P01 bloque_P tipo_basic
+P01-F037	Alteraciones digestivas del BOAS: {{c1::hernia de hiato}}, {{c2::estenosis pilórica}}, esofagitis, cardias incompetente, esófago redundante; NO {{c3::megaesófago}}.	Alteraciones digestivas del BOAS: hernia de hiato, estenosis pilórica, esofagitis, cardias incompetente, esófago redundante; NO megaesófago.	P01 S P01 bloque_P tipo_cloze
+P01-F038	¿El BOAS mejora con la edad?	No: progresa; cirugía temprana (rinoplastia + palatoplastia).	P01 S P01 bloque_P tipo_basic
+P01-F039	Grados de colapso laríngeo (Leonard)	I sáculos evertidos; II cuneiformes; III corniculados.	P01 S P01 bloque_P tipo_basic
+P01-F040	Músculo e inervación afectados en la parálisis laríngea	Cricoaritenoideo dorsal (único abductor); nervio laríngeo recurrente.	P01 S P01 bloque_P tipo_basic
+P01-F041	Labrador > 10 años, estridor inspiratorio con calor, ladrido ronco, tos al beber	Parálisis laríngea adquirida (GOLPP).	P01 S P01 bloque_P tipo_dd
+P01-F042	Razas con parálisis laríngea congénita	Bouvier de Flandes, Husky siberiano, Bull Terrier (+ Dálmata, Rottweiler).	P01 S P01 bloque_P tipo_basic
+P01-F043	Cómo explorar la laringe	Laringoscopia con sedación ligera, correlacionando con la inspiración; doxapram si hay dudas.	P01 S P01 bloque_P tipo_basic
+P01-F044	Tratamiento definitivo y complicación principal de la parálisis laríngea	Lateralización aritenoidea unilateral; neumonía por aspiración.	P01 S P01 bloque_P tipo_basic
+P01-F045	Caballo: ruido inspiratorio, relincho ronco, atrofia del cricoaritenoideo dorsal izquierdo	Hemiplejía laríngea (neuropatía laríngea recurrente).	P01 S P01 bloque_P tipo_dd
+P02-F001	¿Dónde se concentran los receptores de la tos?	Laringe, tráquea, carina y bronquios grandes; ausentes en alvéolos.	P02 S P02 bloque_P tipo_basic
+P02-F002	¿Por qué un gato que tose rara vez es cardiópata?	La ICC felina da disnea/derrame, casi nunca tos; la tos felina = vías bajas o parásitos.	P02 S P02 bloque_P tipo_basic
+P02-F003	Tos cardiaca vs respiratoria: pista de la FC	ICC: taquicardia sin arritmia sinusal. Respiratoria: arritmia sinusal marcada.	P02 S P02 bloque_P tipo_dd
+P02-F004	Células escamosas + Simonsiella en lavado traqueal	Contaminación orofaríngea: cultivo no válido.	P02 A P02 bloque_P tipo_basic
+P02-F005	El CIRDC se diagnostica por {{c1::signos clínicos}}, presentación {{c2::aguda}} e historia de {{c3::contagio}}.	Diagnóstico clínico.	P02 S P02 bloque_P tipo_cloze
+P02-F006	Agentes del CIRDC con vacuna	CPIV, CAV-2 y Bordetella bronchiseptica (influenza en algunos países).	P02 S P02 bloque_P tipo_basic
+P02-F007	Bacterias principales del CIRDC	Bordetella bronchiseptica y Mycoplasma (M. cynos).	P02 S P02 bloque_P tipo_basic
+P02-F008	Antibiótico de 1ª elección en CIRDC (ISCAID 2017): {{c1::doxiciclina}} durante {{c2::7–10}} días.	5 mg/kg PO c/12 h o 10 mg/kg c/24 h.	P02 S P02 bloque_P tipo_cloze
+P02-F009	¿Por qué doxiciclina y no amoxicilina en CIRDC?	Cubre Mycoplasma (sin pared, resistente a betalactámicos) y Bordetella; buena penetración bronquial.	P02 A P02 bloque_P tipo_reasoning
+P02-F010	¿Cuándo dar antibiótico en CIRDC?	Fiebre, letargo o anorexia con secreción mucopurulenta, o neumonía.	P02 S P02 bloque_P tipo_basic
+P02-F011	Tos típica del CIRDC	Aguda, seca, paroxística, en graznido, con arcada final; animal alegre; reflejo traqueal +.	P02 S P02 bloque_P tipo_basic
+P02-F012	¿PCR + a Bordetella en perro sano?	Puede ocurrir (portador, vacuna intranasal): no indica tratar.	P02 A P02 bloque_P tipo_basic
+P02-F013	Agente de neumonía hemorrágica hiperaguda en refugios	Streptococcus equi subsp. zooepidemicus.	P02 B P02 bloque_P tipo_basic
+P02-F014	Razas con colapso traqueal	Toy: yorkshire, pomerania, caniche toy, chihuahua, maltés.	P02 S P02 bloque_P tipo_basic
+P02-F015	Mecanismo del colapso traqueal	Condromalacia (cartílago hipocelular, ↓ GAG y condroitín sulfato) + membrana dorsal laxa → estrechamiento dorsoventral.	P02 S P02 bloque_P tipo_basic
+P02-F016	Colapso cervical en {{c1::inspiración}}; intratorácico en {{c2::espiración}} y tos.	Presión transmural.	P02 S P02 bloque_P tipo_cloze
+P02-F017	¿Por qué colapsa la tráquea cervical en inspiración?	Presión luminal negativa < presión atmosférica externa.	P02 S P02 bloque_P tipo_reasoning
+P02-F018	Tos característica del colapso traqueal	Graznido de ganso, crónica, seca; collar, excitación, comer/beber.	P02 S P02 bloque_P tipo_basic
+P02-F019	Grados de colapso traqueal	I 25 %, II 50 %, III 75 %, IV ~100 % de reducción de luz.	P02 A P02 bloque_P tipo_basic
+P02-F020	Prueba de referencia para graduar el colapso	Traqueobroncoscopia (± BAL).	P02 S P02 bloque_P tipo_basic
+P02-F021	¿Basta una rx lateral en inspiración para descartar colapso?	No: es dinámico; inspiración y espiración, fluoroscopia o endoscopia.	P02 S P02 bloque_P tipo_basic
+P02-F022	Tratamiento de 1ª elección del colapso traqueal	Médico: peso, arnés, antitusígeno, corticoide corto; stent si refractario.	P02 S P02 bloque_P tipo_basic
+P02-F023	Hallazgo abdominal frecuente en colapso traqueal	Hepatomegalia (causa no aclarada).	P02 A P02 bloque_P tipo_basic
+P02-F024	Factores agravantes del colapso	Obesidad, cardiomegalia/DVM, enfermedad respiratoria, humo, collar, calor.	P02 S P02 bloque_P tipo_basic
+P02-F025	Broncomalacia con colapso traqueal	En la mayoría (hasta ~80 %); también en razas grandes sin colapso.	P02 A P02 bloque_P tipo_basic
+P02-F026	Complicaciones del stent traqueal	Tejido de granulación, fractura, migración, infección, tos persistente.	P02 A P02 bloque_P tipo_basic
+P02-F027	Hipoplasia traqueal vs colapso traqueal	Hipoplasia: congénita, braquicéfalos (BOAS). Colapso: condromalacia, toy.	P02 A P02 bloque_P tipo_dd
+P02-F028	Bronquitis crónica: tos ≥ {{c1::2 meses}} en el año previo + exceso de {{c2::moco}} + exclusión.	Criterios.	P02 S P02 bloque_P tipo_cloze
+P02-F029	Citología de bronquitis crónica canina	Neutrófilos no degenerados, moco, sin bacterias.	P02 S P02 bloque_P tipo_basic
+P02-F030	Base del tratamiento de la bronquitis crónica	Corticoides a largo plazo con reducción a mínima eficaz.	P02 S P02 bloque_P tipo_basic
+P02-F031	Antitusígeno en bronquitis crónica	Solo asociado a corticoide.	P02 S P02 bloque_P tipo_basic
+P02-F032	Rx en bronquitis crónica	Normal o patrón bronquial (donuts y raíles).	P02 S P02 bloque_P tipo_basic
+P02-F033	Bronquitis crónica: secuencia	Agresión → inflamación neutrofílica → hipersecreción + fibrosis → obstrucción irreversible → tos.	P02 A P02 bloque_P tipo_sequence
+P02-F034	Mecanismo de la teofilina	Inhibe fosfodiesterasa (↑ AMPc), antagoniza adenosina, mejora diafragma.	P02 A P02 bloque_P tipo_basic
+P02-F035	Asma felina: célula clave	Eosinófilo (hipersensibilidad tipo I, Th2).	P02 S P02 bloque_P tipo_basic
+P02-F036	Rx del asma felina	Patrón bronquial, hiperinsuflación, colapso del lóbulo medio derecho.	P02 S P02 bloque_P tipo_basic
+P02-F037	¿Eosinofilia en BAL = asma inequívoca?	No: gatos sanos y parasitosis también la presentan.	P02 S P02 bloque_P tipo_basic
+P02-F038	Crisis asmática felina: {{c1::oxígeno}} + {{c2::terbutalina}} 0,01 mg/kg SC/IM/IV + corticoide rápido.	Nelson & Couto.	P02 S P02 bloque_P tipo_cloze
+P02-F039	Salbutamol vs fluticasona	Salbutamol: agonista β2 broncodilatador. Fluticasona: corticoide inhalado.	P02 S P02 bloque_P tipo_basic
+P02-F040	¿Teofilina transdérmica como 1ª línea en asma felina?	No: absorción errática.	P02 A P02 bloque_P tipo_basic
+P02-F041	DD parasitario del asma felina	Dirofilaria (HARD), Aelurostrongylus, Toxocara, Eucoleus.	P02 S P02 bloque_P tipo_basic
+P03-F001	Esfuerzo inspiratorio con estridor: ¿localización?	Vías altas extratorácicas (laringe, faringe, nariz, tráquea cervical).	P03 S P03 bloque_P tipo_basic
+P03-F002	Esfuerzo espiratorio con sibilancias: ¿localización?	Vías bajas intratorácicas (bronquios: asma felina, bronquitis).	P03 S P03 bloque_P tipo_basic
+P03-F003	Respiración rápida y superficial con sonidos apagados: ¿localización?	Espacio pleural (patrón restrictivo).	P03 S P03 bloque_P tipo_basic
+P03-F004	Taquipnea mixta con crepitaciones: ¿localización?	Parénquima pulmonar.	P03 S P03 bloque_P tipo_basic
+P03-F005	¿Por qué la obstrucción alta empeora en inspiración?	La presión intraluminal extratorácica cae por debajo de la atmosférica y la vía colapsa.	P03 S P03 bloque_P tipo_reasoning
+P03-F006	¿Qué es la ortopnea?	Disnea que obliga a adoptar una postura (de pie/esternal, codos abducidos, cuello extendido).	P03 S P03 bloque_P tipo_basic
+P03-F007	Las {{c1::crepitaciones}} indican parénquima; las {{c2::sibilancias}}, vías bajas estrechadas.	Crepitaciones / sibilancias.	P03 S P03 bloque_P tipo_cloze
+P03-F008	¿Qué significan las líneas B en la ecografía pulmonar?	Síndrome intersticial: pulmón húmedo (edema, infiltrado).	P03 S P03 bloque_P tipo_basic
+P03-F009	¿Qué significan las líneas A?	Pulmón aireado normal (reverberación horizontal de la pleura).	P03 S P03 bloque_P tipo_basic
+P03-F010	Orden en el paciente disneico	Observar → O₂ y mínima manipulación → sedación → POCUS → toracocentesis si derrame → Rx cuando tolere → resto de pruebas.	P03 S P03 bloque_P tipo_sequence
+P03-F011	Imitadores no respiratorios de la disnea	Anemia, hipertermia, dolor, acidosis metabólica, distensión abdominal, shock, neuromuscular.	P03 B P03 bloque_P tipo_dd
+P03-F012	Distribución radiográfica de la neumonía bacteriana	Alveolar craneoventral (lóbulos craneales y medio derecho).	P03 S P03 bloque_P tipo_basic
+P03-F013	Lóbulo más afectado en la neumonía por aspiración	Medio derecho.	P03 A P03 bloque_P tipo_basic
+P03-F014	Confirmación de neumonía bacteriana	Inflamación neutrofílica séptica (neutrófilos degenerados con bacterias) en lavado + cultivo positivo.	P03 S P03 bloque_P tipo_basic
+P03-F015	La vía de infección habitual de la neumonía es {{c1::aerógena}}; la hematógena es {{c2::rara}}.	Aerógena / rara.	P03 A P03 bloque_P tipo_cloze
+P03-F016	Bacterias predominantes en la neumonía canina	Gram negativas (E. coli, Klebsiella, Pasteurella, Bordetella) + Streptococcus, Staphylococcus, Mycoplasma, anaerobios.	P03 A P03 bloque_P tipo_basic
+P03-F017	Causas predisponentes de neumonía por aspiración (5)	Esofágica, vómitos, neurológica, laríngea, faríngea (+ anestesia).	P03 A P03 bloque_P tipo_basic
+P03-F018	¿Por qué el cultivo aislado del BAL no basta?	Las vías bajas no son estériles; se interpreta con la citología.	P03 A P03 bloque_P tipo_reasoning
+P03-F019	ISCAID 2017: neumonía leve sin sepsis	Oral; doxiciclina razonable (5 mg/kg/12 h o 10 mg/kg/24 h PO).	P03 S P03 bloque_P tipo_basic
+P03-F020	ISCAID 2017: neumonía con sepsis	IV: fluoroquinolona + ampicilina (± sulbactam) o clindamicina.	P03 S P03 bloque_P tipo_basic
+P03-F021	¿Por qué añadir ampicilina o clindamicina a la fluoroquinolona?	Cubren Gram positivos y anaerobios que la fluoroquinolona cubre mal.	P03 S P03 bloque_P tipo_reasoning
+P03-F022	Duración del antibiótico en la neumonía	Según evolución clínica/radiográfica; reevaluar a 10–14 días; no «6 semanas fijas».	P03 S P03 bloque_P tipo_basic
+P03-F023	Criterios para tratamiento ambulatorio	Alerta, sin hipoxemia, come y bebe → oral + revisión 48–72 h.	P03 S P03 bloque_P tipo_basic
+P03-F024	Medidas de soporte en neumonía	O₂, fluidos, nebulización salina + coupage, ejercicio suave, corregir la causa.	P03 S P03 bloque_P tipo_basic
+P03-F025	¿Por qué no antitusígenos en neumonía?	La tos productiva expulsa el exudado; suprimirla lo retiene.	P03 S P03 bloque_P tipo_reasoning
+P03-F026	¿Por qué no diuréticos en neumonía?	Deshidratan y espesan las secreciones.	P03 S P03 bloque_P tipo_reasoning
+P03-F027	¿Por qué en la CIRDC no complicada sí se usa codeína?	La tos es seca y autoperpetuante; no hay exudado alveolar que expulsar.	P03 B P03 bloque_P tipo_reasoning
+P03-F028	Razas con bronconeumopatía eosinofílica	Husky siberiano, Alaskan Malamute.	P03 A P03 bloque_P tipo_basic
+P03-F029	Criterios de neumonía eosinofílica	Infiltrados Rx + eosinofilia BAL (± sangre) + respuesta rápida a corticoides + exclusión de parásitos.	P03 A P03 bloque_P tipo_basic
+P03-F030	Tratamiento de la bronconeumopatía eosinofílica	Glucocorticoides a largo plazo con reducción progresiva; sin antibióticos.	P03 A P03 bloque_P tipo_basic
+P03-F031	Causa más frecuente de edema pulmonar	Enfermedad cardiaca izquierda (cardiogénico).	P03 S P03 bloque_P tipo_basic
+P03-F032	Edema cardiogénico del perro: distribución {{c1::perihiliar/caudodorsal}}; gato: {{c2::parcheado/difuso}}.	Perihiliar-caudodorsal / parcheado.	P03 S P03 bloque_P tipo_cloze
+P03-F033	Causas de edema por ↑ permeabilidad	SDRA, sepsis, pancreatitis, leptospirosis, electrocución, convulsiones, TCE, obstrucción alta, humo.	P03 S P03 bloque_P tipo_basic
+P03-F034	Distribución del edema no cardiogénico	Caudodorsal, con corazón normal.	P03 S P03 bloque_P tipo_basic
+P03-F035	Diurético del edema agudo	Furosemida IV (torasemida = crónico oral; espironolactona = crónico).	P03 S P03 bloque_P tipo_basic
+P03-F036	Furosemida ACVIM 2019 (DVMC estadio C agudo)	2 mg/kg IV/IM cada hora hasta mejorar (máx. ~8 mg/kg/4 h) o CRI 0,66–1 mg/kg/h.	P03 S P03 bloque_P tipo_basic
+P03-F037	¿Por qué el edema de permeabilidad responde mal a diuréticos?	La presión hidrostática es normal; el problema es la barrera rota.	P03 A P03 bloque_P tipo_reasoning
+P03-F038	Ecuación de Starling	J = Kf[(Pc − Pi) − σ(πc − πi)].	P03 B P03 bloque_P tipo_basic
+P03-F039	Tríada de Virchow	Estasis, lesión endotelial, hipercoagulabilidad.	P03 A P03 bloque_P tipo_basic
+P03-F040	Causas de TEP en el perro	AHIM, NPP/EPP, hiperadrenocorticismo, neoplasia, sepsis/CID, dirofilariosis.	P03 A P03 bloque_P tipo_basic
+P03-F041	Pista clínica del TEP	Disnea súbita con hipoxemia grave y Rx casi normal.	P03 A P03 bloque_P tipo_basic
+P03-F042	Estimación de la presión pulmonar	ΔP = 4v² con la velocidad de la insuficiencia tricuspídea.	P03 B P03 bloque_P tipo_basic
+P03-F043	Fármaco específico de la HP	Sildenafilo (inhibidor PDE5).	P03 B P03 bloque_P tipo_basic
+P03-F044	Grupos de HP (ACVIM 2020)	1 HAP; 2 cardiopatía izquierda; 3 respiratoria/hipoxia; 4 TEP; 5 parasitaria; 6 multifactorial.	P03 B P03 bloque_P tipo_basic
+P03-F045	Doxiciclina en dirofilariosis	4 semanas para eliminar Wolbachia, antes de la melarsomina.	P03 B P03 bloque_P tipo_basic
+P04-F001	¿Qué patrón respiratorio produce la enfermedad pleural?	Restrictivo: respiraciones rápidas y superficiales con esfuerzo inspiratorio.	P04 S P04 bloque_P tipo_basic
+P04-F002	Auscultación típica del derrame pleural	Sonidos cardíacos y pulmonares apagados ventralmente, conservados dorsalmente; sin crepitaciones.	P04 S P04 bloque_P tipo_basic
+P04-F003	Auscultación y percusión del neumotórax	Silencio pulmonar dorsal e hiperresonancia dorsal.	P04 S P04 bloque_P tipo_basic
+P04-F004	¿Por qué toracocentesis antes que radiografía en el disneico?	Es diagnóstica y terapéutica; la sujeción para Rx puede descompensar al paciente.	P04 S P04 bloque_P tipo_reasoning
+P04-F005	La toracocentesis para líquido se hace en el tercio {{c1::ventral}} del {{c2::7.º–8.º}} EIC.	ventral; 7.º–8.º	P04 S P04 bloque_P tipo_cloze
+P04-F006	La toracocentesis para aire se hace en el tercio {{c1::dorsal}} del 7.º–9.º EIC.	dorsal	P04 S P04 bloque_P tipo_cloze
+P04-F007	¿Por qué se entra por el borde craneal de la costilla?	Vasos y nervio intercostales discurren por el borde caudal.	P04 S P04 bloque_P tipo_reasoning
+P04-F008	Origen de la presión pleural negativa	Pared torácica que tiende a expandirse vs retracción elástica pulmonar.	P04 S P04 bloque_P tipo_basic
+P04-F009	Vía principal de reabsorción del líquido pleural	Estomas linfáticos de la pleura parietal → linfáticos → conducto torácico.	P04 S P04 bloque_P tipo_basic
+P04-F010	¿Por qué los procesos pleurales suelen ser bilaterales en perro y gato?	Mediastino fino y fenestrado.	P04 S P04 bloque_P tipo_reasoning
+P04-F011	¿Por qué el gato con CMH hace derrame pleural?	La pleura visceral felina drena a venas pulmonares; la congestión izquierda aumenta la filtración pleural.	P04 S P04 bloque_P tipo_reasoning
+P04-F012	Trasudado puro: PT y CNT	PT < 2,5 g/dL; CNT < 1.500/µL. Causa: hipoalbuminemia.	P04 S P04 bloque_P tipo_basic
+P04-F013	Trasudado modificado: PT, CNT y causas	PT ≈ 2,5–5 g/dL; CNT ≈ 1.000–7.000/µL. ICC, neoplasia, hernia.	P04 S P04 bloque_P tipo_basic
+P04-F014	Exudado: PT y CNT	PT > 3 g/dL; CNT > 5.000–7.000/µL.	P04 S P04 bloque_P tipo_basic
+P04-F015	Exudado séptico: citología	Neutrófilos degenerados con bacterias intracelulares.	P04 S P04 bloque_P tipo_basic
+P04-F016	Quilotórax: TG del derrame {{c1::>}} TG séricos; colesterol del derrame {{c2::≤}} sérico.	> ; ≤	P04 S P04 bloque_P tipo_cloze
+P04-F017	Citología del quilotórax	Linfocitos pequeños; en crónico, neutrófilos no degenerados.	P04 S P04 bloque_P tipo_basic
+P04-F018	Hemotórax real vs punción iatrogénica	Real: no coagula, sin plaquetas, eritrofagocitosis.	P04 S P04 bloque_P tipo_basic
+P04-F019	Causas de derrame felino por frecuencia (docentes)	Cardíaca 35,5 % > neoplasia 30,7 % > piotórax 8,8 % > PIF 8,5 % > quilotórax 4,6 % > otros 3,7 %.	P04 S P04 bloque_P tipo_sequence
+P04-F020	Causas frecuentes de derrame en el perro	Piotórax, quilotórax idiopático, ICC derecha/CMD, neoplasia, hipoalbuminemia, hemotórax.	P04 S P04 bloque_P tipo_basic
+P04-F021	Sensibilidad de la citología para bacterias: global {{c1::80 %}}, perro {{c2::68 %}}, gato {{c3::91 %}}.	80/68/91	P04 S P04 bloque_P tipo_cloze
+P04-F022	PIF efusiva: líquido	Exudado no séptico, viscoso, PT muy alta, CNT baja-moderada, A:G bajo.	P04 S P04 bloque_P tipo_basic
+P04-F023	Linfoma mediastínico felino: pistas	Gato joven, FeLV+, menor compresibilidad craneal, linfoblastos en el líquido.	P04 S P04 bloque_P tipo_basic
+P04-F024	Piotórax felino: origen	Flora oral; mordeduras y, sobre todo, extensión parapneumónica tras aspiración.	P04 S P04 bloque_P tipo_basic
+P04-F025	Piotórax canino: origen clásico	Espigas migratorias (perros de caza); Actinomyces, Nocardia, anaerobios.	P04 S P04 bloque_P tipo_basic
+P04-F026	Tratamiento del piotórax	Tubos de toracostomía + lavado + antibióticos IV amplio espectro durante semanas.	P04 A P04 bloque_P tipo_basic
+P04-F027	Indicaciones de cirugía en el piotórax	Cuerpo extraño, absceso pulmonar, lesiones mediastínicas, fracaso médico.	P04 A P04 bloque_P tipo_basic
+P04-F028	¿Exclusivamente anaerobios en piotórax?	No: polimicrobiano, anaerobios + aerobios/facultativos.	P04 A P04 bloque_P tipo_dd
+P04-F029	Razas con quilotórax idiopático	Afgano y Shiba Inu.	P04 A P04 bloque_P tipo_basic
+P04-F030	¿Displasia mitral o tricúspide en el quilotórax canino?	Tricúspide (↑ presión venosa sistémica).	P04 A P04 bloque_P tipo_dd
+P04-F031	Cirugía de elección del quilotórax	Ligadura del conducto torácico + pericardiectomía subtotal ± ablación de la cisterna del quilo.	P04 A P04 bloque_P tipo_basic
+P04-F032	Efecto de la dieta baja en grasa en el quilotórax	Reduce el contenido lipídico (mejor reabsorción) pero no el volumen.	P04 A P04 bloque_P tipo_basic
+P04-F033	Pleuritis fibrosante	Engrosamiento de la pleura visceral por irritación crónica: lóbulos redondeados que no se reexpanden.	P04 A P04 bloque_P tipo_basic
+P04-F034	Neumotórax más frecuente	Traumático, en perro y gato.	P04 A P04 bloque_P tipo_basic
+P04-F035	Neumotórax espontáneo primario	Rotura de bullas/blebs; perros grandes de tórax profundo, Husky; alta recidiva → cirugía.	P04 A P04 bloque_P tipo_basic
+P04-F036	Neumotórax espontáneo secundario felino	Asma/bronquitis felina; suele manejarse médicamente.	P04 A P04 bloque_P tipo_basic
+P04-F037	Neumotórax a tensión	Válvula → P pleural > atm → colapso + compresión de cavas → ↓ retorno venoso → shock.	P04 A P04 bloque_P tipo_sequence
+P04-F038	Signos radiográficos de neumotórax	Corazón separado del esternón, lóbulos retraídos sin trama periférica, ↑ densidad pulmonar.	P04 A P04 bloque_P tipo_basic
+P04-F039	Signos ecográficos de neumotórax	Sin deslizamiento, sin líneas B, solo líneas A; punto pulmón muy específico.	P04 A P04 bloque_P tipo_basic
+P04-F040	¿Por qué drenar despacio?	Evitar edema por reexpansión y no romper sellos de fibrina.	P04 A P04 bloque_P tipo_reasoning
+P04-F041	¿Por qué el O₂ acelera la reabsorción del neumotórax?	Desnitrogena la sangre y aumenta el gradiente de difusión del N₂ pleural.	P04 A P04 bloque_P tipo_reasoning
+P04-F042	DV vs VD en derrame	DV: líquido alrededor del corazón (silueta peor) pero más segura; VD: corazón mejor visible pero peligrosa.	P04 A P04 bloque_P tipo_dd
+R01-F001	¿Qué compartimento inicia el ciclo primario?	El retículo, con una contracción bifásica.	R01 motilidad A R01 bloque_R tipo_basic
+R01-F002	Secuencia del ciclo primario	Retículo (½ → completa) → saco craneal → saco dorsal → saco ventral.	R01 motilidad A R01 bloque_R tipo_sequence
+R01-F003	La frecuencia docente de movimientos ruminales es {{c1::3 cada 2 minutos}}.	3 cada 2 minutos (≈ 1–1,5/min).	R01 motilidad A R01 bloque_R tipo_cloze
+R01-F004	¿Qué compartimentos participan en el ciclo secundario?	Solo el rumen (saco dorsal y sacos ciegos, luego el ventral), de caudal a craneal; sin retículo.	R01 motilidad A R01 bloque_R tipo_basic
+R01-F005	¿Por qué el cardias no se abre si está cubierto de espuma?	Receptores de la zona del cardias detectan líquido/espuma e inhiben el reflejo del eructo (protección frente a la aspiración).	R01 motilidad S R01 bloque_R tipo_reasoning
+R01-F006	La rumia regurgita el bolo desde el {{c1::retículo}}, no directamente desde el rumen.	Retículo.	R01 motilidad A R01 bloque_R tipo_cloze
+R01-F007	Mecanismo de la regurgitación en la rumia	Contracción reticular extra + inspiración con glotis cerrada → presión intratorácica negativa → se abre el cardias → antiperistalsis.	R01 motilidad A R01 bloque_R tipo_basic
+R01-F008	Estímulos que inhiben la motilidad ruminal	Dolor, fiebre, endotoxemia, hipocalcemia, acidosis, distensión abomasal, sobredistensión ruminal, xilacina, atropina.	R01 motilidad A R01 bloque_R tipo_basic
+R01-F009	El Cl⁻ normal del líquido ruminal es {{c1::< 30 mmol/L}}.	< 30 mmol/L; más alto = reflujo abomasal.	R01 vagal S R01 bloque_R tipo_cloze
+R01-F010	¿Cuánto tiempo se ausculta el rumen?	2 minutos, valorando frecuencia, fuerza y carácter de las contracciones.	R01 motilidad A R01 bloque_R tipo_basic
+R01-F011	Timpanismo primario = …	Espumoso (causa dietética).	R01 timpanismo S R01 bloque_R tipo_basic
+R01-F012	Timpanismo secundario = …	Gaseoso (de gas libre, secundario a otro proceso).	R01 timpanismo S R01 bloque_R tipo_basic
+R01-F013	¿Por qué las leguminosas jóvenes producen timpanismo espumoso?	Proteínas solubles de la hoja, saponinas y pectinas estabilizan la espuma; además fermentan muy rápido y producen mucho gas.	R01 timpanismo S R01 bloque_R tipo_reasoning
+R01-F014	Mecanismo del timpanismo espumoso	Fallo de la coalescencia de las burbujas (aumento de viscosidad) → espuma estable que cubre el cardias.	R01 timpanismo S R01 bloque_R tipo_basic
+R01-F015	Mecanismo del timpanismo gaseoso	Fallo en la eliminación del gas libre (obstrucción esofágica, lesión vagal, decúbito, atonía).	R01 timpanismo S R01 bloque_R tipo_basic
+R01-F016	La sonda pasa pero no sale gas	Timpanismo espumoso (o contenido espumoso por motilidad anormal en algunas indigestiones vagales).	R01 timpanismo S R01 bloque_R tipo_dd
+R01-F017	La sonda no avanza por el esófago	Obstrucción esofágica (patata, manzana, remolacha).	R01 timpanismo S R01 bloque_R tipo_dd
+R01-F018	Antiespumantes del timpanismo espumoso	Poloxaleno, aceites vegetales/minerales, siliconas (dimeticona), docusato.	R01 timpanismo S R01 bloque_R tipo_basic
+R01-F019	¿Estimulan el eructo los antiespumantes?	No: rompen la espuma para que el gas sea libre y pueda eructarse o salir por la sonda.	R01 timpanismo S R01 bloque_R tipo_reasoning
+R01-F020	En terneros de cebo, incluir un {{c1::10–15 %}} de heno reduce el timpanismo espumoso.	10–15 %.	R01 timpanismo S R01 bloque_R tipo_cloze
+R01-F021	¿Por qué el poloxaleno no es la mejor prevención en terneros de cebo?	El espumoso de cebadero se debe a mucílago bacteriano por grano fino, no a proteínas de leguminosas; el poloxaleno es poco eficaz ahí.	R01 timpanismo A R01 bloque_R tipo_basic
+R01-F022	Fármaco docente para estimular el eructo en el timpanismo gaseoso	Carbacol (cloruro de carbamilcolina), parasimpaticomimético. Nunca atropina.	R01 timpanismo S R01 bloque_R tipo_basic
+R01-F023	Signos de asfixia en el timpanismo	Respiración con la boca abierta, lengua fuera, ollares dilatados, cabeza extendida, cianosis.	R01 timpanismo A R01 bloque_R tipo_basic
+R01-F024	Hiperamoniemia del líquido ruminal	No es signo de timpanismo: es propia de la indigestión con alcalosis (R02).	R01 timpanismo A R01 bloque_R tipo_dd
+R01-F025	Causas de timpanismo gaseoso	Obstrucción/estenosis esofágica, adenomegalia mediastínica, lesión vagal, tétanos, decúbito lateral (hipocalcemia), atonía, hernia diafragmática.	R01 timpanismo A R01 bloque_R tipo_basic
+R01-F026	Leguminosas no timpanizantes y por qué	Esparceta y loto: sus taninos condensados precipitan las proteínas solubles.	R01 timpanismo B R01 bloque_R tipo_basic
+R01-F027	Hábitos alimentarios del bovino que favorecen la RPT	No selecciona con los labios, grandes bocados, poca masticación, deglución rápida, lame objetos, poca sensibilidad del paladar.	R01 rpt S R01 bloque_R tipo_basic
+R01-F028	Las papilas bucales y rugosidades palatinas del bovino están orientadas en sentido {{c1::aboral}}.	Aboral (hacia atrás).	R01 rpt S R01 bloque_R tipo_cloze
+R01-F029	Desencadenantes de la perforación en la RPT	Gestación avanzada, parto, esfuerzos, monta, transporte (↑ presión intraabdominal).	R01 rpt S R01 bloque_R tipo_basic
+R01-F030	¿Qué decide el curso de la RPT tras la perforación?	El depósito de fibrina: delimita (localizada → crónica) o no (difusa).	R01 rpt S R01 bloque_R tipo_reasoning
+R01-F031	Gravedad creciente de las formas de reticulitis	Reticulitis simple < RPT crónica < RPT aguda localizada < RPT aguda difusa < reticulopericarditis.	R01 rpt S R01 bloque_R tipo_sequence
+R01-F032	Pruebas de dolor en la RPT	Pinzamiento de la cruz, prueba del bastón, palpación/percusión xifoidea (prueba de la cruz), plano descendente.	R01 rpt S R01 bloque_R tipo_basic
+R01-F033	Laboratorio en la RPT	Neutrofilia con desviación izquierda (aguda), fibrinógeno ↑, proteínas totales ↑ (globulinas).	R01 rpt S R01 bloque_R tipo_basic
+R01-F034	Mejor prueba de imagen en la RPT	Ecografía (fibrina, abscesos, motilidad reticular).	R01 rpt A R01 bloque_R tipo_basic
+R01-F035	Signos de reticulopericarditis	Taquicardia, tonos apagados, roces y chapoteo, ingurgitación yugular, edema de papada, fiebre.	R01 rpt S R01 bloque_R tipo_basic
+R01-F036	Complicaciones más frecuentes de la RPT	Pericarditis traumática, hernia diafragmática, indigestión vagal.	R01 rpt S R01 bloque_R tipo_basic
+R01-F037	Tratamiento conservador de la RPT	Imán oral, antimicrobianos, reposo con tercio anterior elevado; rumenotomía si no mejora.	R01 rpt S R01 bloque_R tipo_basic
+R01-F038	Tipos de Hoflund	I fallo del eructo · II fallo del transporte omasal · III impactación abomasal secundaria · IV obstrucción parcial/gestación.	R01 vagal S R01 bloque_R tipo_basic
+R01-F039	Rumen en «L» (docencia)	Indigestión vagal tipo II (estenosis anterior).	R01 vagal S R01 bloque_R tipo_dd
+R01-F040	Silueta papple	Izquierda distendida entera (manzana) + derecha distendida en su mitad ventral (pera).	R01 vagal S R01 bloque_R tipo_basic
+R01-F041	Cl⁻ ruminal elevado en indigestión vagal	Tipo III (estenosis posterior), con alcalosis hipoclorémica e hipopotasémica.	R01 vagal S R01 bloque_R tipo_dd
+R01-F042	¿Por qué hay bradicardia en la indigestión vagal?	Aumento del tono vagal eferente por irritación del vago (y anorexia).	R01 vagal A R01 bloque_R tipo_reasoning
+R01-F043	Pronóstico comparado de la indigestión vagal	Mejor tipo I y II con causa corregible; malo en el tipo III.	R01 vagal A R01 bloque_R tipo_basic
+R02-F001	pH ruminal normal	6,0–7,0	R02 A R02 bloque_R tipo_basic
+R02-F002	pH acidosis grave	4,5–5,0	R02 A R02 bloque_R tipo_basic
+R02-F003	pH acidosis comatosa	< 4,5	R02 A R02 bloque_R tipo_basic
+R02-F004	pH acidosis leve	> 5	R02 A R02 bloque_R tipo_basic
+R02-F005	pH SARA	5,2–5,6 intermitente (corte ≤5,5)	R02 A R02 bloque_R tipo_basic
+R02-F006	pH alcalosis ruminal	7,5–8,5	R02 A R02 bloque_R tipo_basic
+R02-F007	La acidosis ruminal es una alteración reticulorruminal {{c1::fermentativa}}.	fermentativa	R02 A R02 bloque_R tipo_cloze
+R02-F008	El primer productor de lactato en la sobrecarga es {{c1::Streptococcus bovis}}.	S. bovis	R02 A R02 bloque_R tipo_cloze
+R02-F009	Con pH < 5 predomina {{c1::Lactobacillus}}, que produce lactato D y L.	Lactobacillus	R02 A R02 bloque_R tipo_cloze
+R02-F010	¿Por qué hay deshidratación en la acidosis aguda?	Hiperosmolaridad ruminal → agua del plasma al rumen.	R02 A R02 bloque_R tipo_reasoning
+R02-F011	¿Por qué el D-lactato causa acidosis sistémica?	Se metaboliza muy lentamente y se acumula (AG ↑).	R02 A R02 bloque_R tipo_reasoning
+R02-F012	Principal tampón ruminal	Saliva (HCO₃⁻ y fosfato), 100–180 L/día	R02 A R02 bloque_R tipo_basic
+R02-F013	Función de la fibra efectiva	Estimula rumia → saliva; manta ruminal; motilidad	R02 A R02 bloque_R tipo_basic
+R02-F014	AGV principales y proporción	Acético 60–70 %, propiónico 15–25 %, butírico 10–15 %	R02 A R02 bloque_R tipo_basic
+R02-F015	Utilizadoras de lactato	Megasphaera elsdenii, Selenomonas ruminantium	R02 A R02 bloque_R tipo_basic
+R02-F016	pH por debajo del cual se detiene la digestión de la celulosa (examen)	< 5 (celulolíticas inhibidas ya < 6)	R02 A R02 bloque_R tipo_basic
+R02-F017	Indigestión simple: tipo de atonía	Primaria	R02 A R02 bloque_R tipo_basic
+R02-F018	Indigestión simple: constantes vitales	Normales	R02 A R02 bloque_R tipo_basic
+R02-F019	Estimulantes de la motilidad ruminal	Parasimpaticomiméticos (neostigmina)	R02 A R02 bloque_R tipo_basic
+R02-F020	¿Qué corrige la transfaunación?	La disbiosis (no la motilidad directamente)	R02 A R02 bloque_R tipo_basic
+R02-F021	Predisponentes de acidosis	HC fácil digestión, poca fibra, sin adaptación, molido fino, pocas tomas	R02 A R02 bloque_R tipo_basic
+R02-F022	Animales con acidosis	Vacas lecheras de alta producción y terneros de cebo	R02 A R02 bloque_R tipo_basic
+R02-F023	Líquido ruminal en acidosis	Gris lechoso, agrio, acuoso, sin protozoos, Gram+	R02 A R02 bloque_R tipo_basic
+R02-F024	Líquido ruminal en alcalosis	Verde-negruzco, amoniacal/pútrido, pH 7,5–8,5	R02 A R02 bloque_R tipo_basic
+R02-F025	Lesiones de la acidosis	Ruminitis, enteritis, peritonitis difusa	R02 A R02 bloque_R tipo_basic
+R02-F026	Secuelas de la acidosis	Ruminitis → absceso hepático → trombosis vena cava; laminitis; PEM	R02 A R02 bloque_R tipo_sequence
+R02-F027	Antiácido oral en acidosis	MgO / Mg(OH)₂	R02 A R02 bloque_R tipo_basic
+R02-F028	Alcalinizante IV en acidosis grave	Bicarbonato sódico (déficit = PV × 0,3 × DB)	R02 A R02 bloque_R tipo_basic
+R02-F029	Error terapéutico en acidosis	Suero glucosado, azúcar o melaza	R02 A R02 bloque_R tipo_basic
+R02-F030	Por qué tiamina en acidosis	Tiaminasas → polioencefalomalacia	R02 A R02 bloque_R tipo_basic
+R02-F031	Diagnóstico de SARA	Ruminocentesis 12 vacas; ≥3 con pH ≤5,5	R02 A R02 bloque_R tipo_basic
+R02-F032	SARA: signos de rebaño	Grasa láctea ↓, laminitis, heces irregulares, abscesos hepáticos	R02 A R02 bloque_R tipo_basic
+R02-F033	SARA: ácido acumulado	AGV (no lactato)	R02 A R02 bloque_R tipo_basic
+R02-F034	Prevención SARA (docente)	Tampones: bicarbonato, bentonita (+ formular fibra efectiva)	R02 A R02 bloque_R tipo_basic
+R02-F035	Causa de alcalosis	Exceso de proteína/urea/NNP con pocos HC; putrefacción	R02 A R02 bloque_R tipo_basic
+R02-F036	Flora de la alcalosis	E. coli, Proteus (proteolíticas)	R02 A R02 bloque_R tipo_basic
+R02-F037	Tratamiento de la alcalosis	Ácido acético 5 % oral + agua fría; sales Ca y Mg	R02 A R02 bloque_R tipo_basic
+R02-F038	Signos de la alcalosis	Nerviosos (temblores, incoordinación, tetania), cólico, espuma	R02 A R02 bloque_R tipo_basic
+R02-F039	Simple vs acidosis: la pista	Constantes normales vs deshidratación + pH < 5	R02 A R02 bloque_R tipo_dd
+R02-F040	Acidosis vs alcalosis: la pista	Gris agrio pH < 5 vs amoniacal pH > 7,5 con signos nerviosos	R02 A R02 bloque_R tipo_dd
+R02-F041	Azul de metileno	Decoloración ≈3–6 min = flora activa; prolongado = flora inactiva	R02 A R02 bloque_R tipo_basic
+R02-F042	Sedimentación-flotación normal	Partículas flotan en 4–8 min; en acidosis sedimentan rápido y no flotan	R02 A R02 bloque_R tipo_basic
+R03-F001	% de desplazamientos que son DAI	85–95 %	R03 S R03 bloque_R tipo_basic
+R03-F002	Momento típico del DAI	Primeras 4 semanas posparto (sobre todo las 2 primeras)	R03 S R03 bloque_R tipo_basic
+R03-F003	La hipocalcemia {{c1::disminuye}} la motilidad abomasal.	La hipocalcemia disminuye la motilidad abomasal.	R03 S R03 bloque_R tipo_cloze
+R03-F004	En el DAI la tira de orina suele mostrar {{c1::cetonuria}}.	En el DAI la tira de orina suele mostrar cetonuria.	R03 S R03 bloque_R tipo_cloze
+R03-F005	Ping del DAI	Costillas 9–13 izquierdas, tercio medio-superior, cruza la línea tuber coxae–codo	R03 S R03 bloque_R tipo_basic
+R03-F006	Ping del neumorrumen	Fosa paralumbar izquierda dorsal, sigue el saco dorsal	R03 S R03 bloque_R tipo_basic
+R03-F007	Ping del neumoperitoneo	Banda dorsal bilateral	R03 S R03 bloque_R tipo_basic
+R03-F008	Ping del ciego	Fosa paralumbar derecha dorsal	R03 S R03 bloque_R tipo_basic
+R03-F009	Heces en el DAI	Escasas, blandas, oscuras; posible diarrea intermitente	R03 S R03 bloque_R tipo_basic
+R03-F010	Principal DD del DAI	Cetosis primaria (sin ping)	R03 S R03 bloque_R tipo_dd
+R03-F011	¿Por qué los AGV predisponen al DA?	Inhiben la motilidad abomasal y aumentan el gas	R03 S R03 bloque_R tipo_reasoning
+R03-F012	Sucusión	Peloteo + auscultación: chapoteo de líquido en la víscera	R03 S R03 bloque_R tipo_basic
+R03-F013	Prueba de Liptak	Aspirado en la zona del ping: pH ≈ 2–4 = abomaso	R03 S R03 bloque_R tipo_basic
+R03-F014	Cl⁻ ruminal que indica reflujo abomasal	> 30 mEq/L	R03 S R03 bloque_R tipo_basic
+R03-F015	Cascada del secuestro de HCl	HCl secuestrado → hipocloremia → alcalosis metabólica → hipopotasemia → aciduria paradójica	R03 S R03 bloque_R tipo_sequence
+R03-F016	¿Por qué aparece la aciduria paradójica?	Aldosterona + falta de Cl⁻ y K⁺ → Na⁺ se intercambia por H⁺	R03 S R03 bloque_R tipo_reasoning
+R03-F017	Tres causas de hipopotasemia en el DA	Anorexia, entrada en las células por alcalosis, pérdida renal	R03 S R03 bloque_R tipo_basic
+R03-F018	Criterios clásicos de gravedad del vólvulo	Líquido abomasal, Cl⁻ sérico, FC	R03 S R03 bloque_R tipo_basic
+R03-F019	pH normal con Cl⁻ muy bajo y lactato alto	Acidosis láctica superpuesta: mal pronóstico	R03 S R03 bloque_R tipo_reasoning
+R03-F020	Fluido de elección en el vólvulo	NaCl 0,9 % + KCl	R03 S R03 bloque_R tipo_basic
+R03-F021	¿Por qué no Ringer lactato?	El lactato se metaboliza a HCO₃⁻ y aporta menos Cl⁻	R03 S R03 bloque_R tipo_reasoning
+R03-F022	Velocidad máxima de KCl IV	0,5 mEq/kg/h	R03 S R03 bloque_R tipo_basic
+R03-F023	Volteo	Decúbito lateral dcho. → dorsal y balanceo → lateral izq. → esternal	R03 S R03 bloque_R tipo_sequence
+R03-F024	Riesgo principal del volteo del DAI	Recidiva	R03 S R03 bloque_R tipo_basic
+R03-F025	El DAD {{c1::nunca}} se voltea.	El DAD nunca se voltea.	R03 S R03 bloque_R tipo_cloze
+R03-F026	Cirugía válida para DAI, DAD y vólvulo	Omentopexia por flanco derecho (en pie)	R03 S R03 bloque_R tipo_basic
+R03-F027	Abomasopexia por flanco izquierdo	Solo DAI	R03 S R03 bloque_R tipo_basic
+R03-F028	Complicación tardía del vólvulo	Indigestión vagal tipo III (fallo del vaciado pilórico)	R03 S R03 bloque_R tipo_basic
+R03-F029	Úlcera tipo II	No perforada, hemorrágica: melena + palidez	R03 S R03 bloque_R tipo_basic
+R03-F030	Úlcera tipo III	Perforada con peritonitis local; poca sangre; simula RPT	R03 S R03 bloque_R tipo_basic
+R03-F031	Úlcera tipo IV	Perforada con peritonitis difusa: mortal	R03 S R03 bloque_R tipo_basic
+R03-F032	La sangre de una úlcera abomasal aparece como {{c1::melena}}.	La sangre de una úlcera abomasal aparece como melena.	R03 S R03 bloque_R tipo_cloze
+R03-F033	Dieta en la úlcera	Heno de calidad, menos concentrado	R03 S R03 bloque_R tipo_basic
+R03-F034	Vía de los antisecretores en la vaca adulta	Parenteral (la oral se diluye en el rumen)	R03 S R03 bloque_R tipo_basic
+R03-F035	Causas de la impactación de abomaso	Forraje de mala calidad con poca agua, arena, lesión vagal	R03 S R03 bloque_R tipo_basic
+R03-F036	Masa en la impactación	Tras el arco costal derecho, ventral	R03 S R03 bloque_R tipo_basic
+R03-F037	Impactación grave (decúbito, FC alta)	Sacrificio	R03 S R03 bloque_R tipo_basic
+R03-F038	Ciego en torsión por recto	Tenso, no se alcanza el extremo	R03 S R03 bloque_R tipo_basic
+R03-F039	Tratamiento de la dilatación leve de ciego	Calcio, purgantes salinos, neostigmina, forraje	R03 S R03 bloque_R tipo_basic
+R03-F040	Hipocalemia vs hipocalcemia	K⁺ bajo vs Ca²⁺ bajo	R03 S R03 bloque_R tipo_dd
+R04-F001	Cuatro agentes principales de diarrea neonatal del ternero	E. coli ETEC (F5/K99), rotavirus, coronavirus bovino y Cryptosporidium parvum.	R04 S R04 bloque_R tipo_basic
+R04-F002	Patógenos emergentes de diarrea neonatal	Norovirus bovino, nebovirus, torovirus (Breda); también astrovirus y kobuvirus.	R04 A R04 bloque_R tipo_basic
+R04-F003	ETEC causa diarrea en terneros de {{c1::1–4(5) días}} de vida.	1–4(5) días: las fimbrias F5 solo se unen a enterocitos del neonato.	R04 S R04 bloque_R tipo_cloze
+R04-F004	Rotavirus y coronavirus afectan sobre todo entre los {{c1::5 y 21}} días.	5–21 días (pico 1–2 semanas).	R04 A R04 bloque_R tipo_cloze
+R04-F005	Cryptosporidium parvum: {{c1::5–35}} días, pico en la {{c2::segunda}} semana.	5–35 días; pico 2.ª semana.	R04 A R04 bloque_R tipo_cloze
+R04-F006	Edad y heces típicas de la coccidiosis del ternero	> 3 semanas (≈ al mes); diarrea sanguinolenta con tenesmo.	R04 A R04 bloque_R tipo_basic
+R04-F007	Tratamiento de la coccidiosis del ternero	Toltrazurilo o diclazurilo (dosis única oral, metafilaxis); decoquinato en pienso. No halofuginona.	R04 S R04 bloque_R tipo_basic
+R04-F008	Indicación de la halofuginona en el ternero	Prevención y reducción de la diarrea por Cryptosporidium parvum; 7 días PO tras la toma; margen estrecho.	R04 S R04 bloque_R tipo_basic
+R04-F009	Mecanismo de la diarrea por ETEC	STa → guanilato ciclasa C → ↑ GMPc → PKG → apertura del CFTR → secreción de Cl⁻ → Na⁺ y agua; + inhibición de NHE3.	R04 S R04 bloque_R tipo_sequence
+R04-F010	¿Por qué funciona la SEO con glucosa en la diarrea por ETEC?	Vellosidades íntegras: SGLT1 absorbe glucosa + Na⁺ y el agua sigue.	R04 A R04 bloque_R tipo_reasoning
+R04-F011	Mecanismo de la diarrea por rotavirus/Cryptosporidium	Atrofia de vellosidades → ↓ lactasa y transportadores → diarrea osmótica + fermentación colónica (D-lactato).	R04 A R04 bloque_R tipo_basic
+R04-F012	Trastornos metabólicos de la diarrea neonatal	Deshidratación, acidosis metabólica, hiperpotasemia, hipoglucemia, hipotermia.	R04 S R04 bloque_R tipo_basic
+R04-F013	¿Por qué hay hiperpotasemia si se pierde K⁺ por las heces?	Salida de K⁺ celular en la acidosis inorgánica + ↓ filtración glomerular por hipovolemia; el K⁺ total está bajo.	R04 A R04 bloque_R tipo_reasoning
+R04-F014	Cuatro fuentes de acidosis en el ternero diarreico	Pérdida fecal de HCO₃⁻/Na⁺, D-lactato, L-lactato (hipoperfusión), ↓ excreción renal de H⁺.	R04 A R04 bloque_R tipo_basic
+R04-F015	Acidosis leve: ternero {{c1::de pie con dificultad}} y succión {{c2::débil}}.	Grado 1, DB ≈ 5 mmol/L.	R04 S R04 bloque_R tipo_cloze
+R04-F016	Acidosis moderada: decúbito {{c1::esternal}}, no se levanta.	Grado 2, DB ≈ 10 mmol/L.	R04 S R04 bloque_R tipo_cloze
+R04-F017	Acidosis grave: decúbito {{c1::lateral}}.	Grado 3, DB ≈ 15–20 mmol/L.	R04 S R04 bloque_R tipo_cloze
+R04-F018	Mejores indicadores clínicos de deshidratación en el ternero	Enoftalmos (mm) y duración del pliegue cutáneo (cuello/párpado).	R04 A R04 bloque_R tipo_basic
+R04-F019	Enoftalmos y % de deshidratación	2–4 mm ≈ 6–8 %; 4–6 mm ≈ 8–10 %; 6–8 mm ≈ 10–12 %; > 8 mm > 12 %.	R04 S R04 bloque_R tipo_basic
+R04-F020	Déficit de HCO₃⁻ (mmol) = peso (kg) × {{c1::déficit de bases}} × {{c2::0,6}}	Factor 0,6 en el ternero neonato (Berchtold 2009).	R04 S R04 bloque_R tipo_cloze
+R04-F021	Concentración del NaHCO₃ al 8,4 % y al 1,3 %	8,4 % = 1 mmol/mL (hipertónico); 1,3 % ≈ 155 mmol/L (isotónico).	R04 A R04 bloque_R tipo_basic
+R04-F022	Criterio para elegir vía oral o IV	Oral si está de pie y mama (deshidratación < 8 %); IV si no mama, decúbito o ≥ 8 %.	R04 S R04 bloque_R tipo_basic
+R04-F023	Componentes de una solución electrolítica oral	Na⁺ (≈ 90–130 mmol/L), glucosa, Cl⁻, K⁺ y alcalinizante (acetato, propionato o bicarbonato).	R04 A R04 bloque_R tipo_basic
+R04-F024	¿Se retira la leche en el ternero con diarrea?	No: tomas pequeñas y frecuentes; aporta energía y repara la mucosa. SEO entre tomas.	R04 A R04 bloque_R tipo_reasoning
+R04-F025	¿Por qué no mezclar SEO con bicarbonato con la leche?	Eleva el pH abomasal e impide el coágulo de caseína.	R04 A R04 bloque_R tipo_reasoning
+R04-F026	Salina hipertónica en el ternero deshidratado	No es la forma de empezar (examen); solo útil si después recibe gran volumen de agua o SEO.	R04 A R04 bloque_R tipo_basic
+R04-F027	Indicación de antimicrobianos en la diarrea neonatal	Solo con afectación sistémica (fiebre/hipotermia, depresión, no mama, sospecha de bacteriemia).	R04 S R04 bloque_R tipo_basic
+R04-F028	Antimicrobianos de primera elección prudente en la diarrea del ternero	Categoría D con espectro Gram −: amoxicilina/ampicilina, trimetoprim-sulfamida.	R04 S R04 bloque_R tipo_basic
+R04-F029	Categoría AMEG de la enrofloxacina y espectro	Categoría B (restringir); espectro sobre todo Gram − y Mycoplasma; no de primera elección.	R04 S R04 bloque_R tipo_basic
+R04-F030	Volumen y momento de la primera toma de calostro	3–4 L (≈ 10 % PV), lo antes posible (ideal < 2 h; máximo 4–6 h).	R04 A R04 bloque_R tipo_basic
+R04-F031	Cómo medir la calidad del calostro	Calostrímetro (densidad) o refractómetro Brix (≥ 22 % ≈ IgG ≥ 50 g/L).	R04 A R04 bloque_R tipo_basic
+R04-F032	PT séricas ≥ {{c1::5,5}} g/dL = encalostrado adecuado (criterio clásico).	≈ IgG ≥ 10 g/L; consenso 2020: ≥ 6,2 excelente.	R04 A R04 bloque_R tipo_cloze
+R04-F033	Causa de PT falsamente normales en un ternero con FTP	Deshidratación (hemoconcentración).	R04 A R04 bloque_R tipo_basic
+R04-F034	Definición de ruminal drinking	Paso de leche al rumen por fallo de la gotera esofágica (o reflujo abomasal), con fermentación láctica.	R04 A R04 bloque_R tipo_basic
+R04-F035	Heces del ruminal drinking	Pastosas, pegajosas, blanquecinas, «de arcilla».	R04 A R04 bloque_R tipo_basic
+R04-F036	Signo clínico clave del ruminal drinking	Chapoteo a la auscultación-sucusión del ijar izquierdo durante la ingestión de leche.	R04 A R04 bloque_R tipo_basic
+R04-F037	Cloruros ruminales bajos vs altos en ruminal drinking	Bajos = fallo de la gotera; altos = reflujo abomasal.	R04 A R04 bloque_R tipo_dd
+R04-F038	Factores de ruminal drinking	Lactorreemplazante con proteína no láctea, cubo/toma forzada, estrés, enfermedad, abomasitis/úlcera.	R04 A R04 bloque_R tipo_basic
+R04-F039	Causa principal de abomasitis en terneros con lactorreemplazante	Proteínas no lácteas que impiden el coágulo abomasal; cambios bruscos; C. perfringens tipo A.	R04 A R04 bloque_R tipo_basic
+R04-F040	Edad y causa de la indigestión del destete	6–8 semanas; fallo en el manejo del destete con rumen inmaduro.	R04 A R04 bloque_R tipo_basic
+R04-F041	Cuadro clínico de la indigestión del destete	Diarrea osmótica no profusa, retraso, abdomen pendular, caquexia; constantes normales.	R04 A R04 bloque_R tipo_basic
+R04-F042	Tratamiento de la indigestión del destete	Corregir el manejo (gradual, iniciador, forraje, agua); transfaunación útil; ruminatorios no contraindicados.	R04 A R04 bloque_R tipo_basic

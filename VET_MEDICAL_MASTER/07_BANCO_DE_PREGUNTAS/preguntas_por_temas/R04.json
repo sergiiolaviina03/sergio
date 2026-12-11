@@ -1,0 +1,1464 @@
+[
+ {
+  "id": "R04-Q001",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Cuáles se consideran actualmente los principales agentes de la diarrea neonatal del ternero?",
+  "options": [
+   "E. coli ETEC, rotavirus, coronavirus bovino y Cryptosporidium parvum",
+   "Campylobacter, Listeria y Clostridium perfringens tipo A",
+   "Eimeria bovis, E. zuernii y nematodos gastrointestinales",
+   "Virus de la diarrea vírica bovina, Salmonella y Giardia"
+  ],
+  "answer": 0,
+  "explanation": "Los cuatro agentes clásicos (ETEC, rotavirus, coronavirus y C. parvum) explican la mayoría de los casos, a menudo en infecciones mixtas.",
+  "why_wrong": [
+   "Correcta.",
+   "No son los agentes principales ni los emergentes descritos.",
+   "Coccidios y nematodos aparecen en terneros mayores, no en el neonato.",
+   "BVD inmunodeprime pero no es la causa principal; Salmonella y Giardia son secundarios."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [
+   "A0336",
+   "A0348"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q002",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Cuál de estos virus se describe como patógeno EMERGENTE de diarrea neonatal en terneros?",
+  "options": [
+   "Virus de la leucosis bovina",
+   "Nebovirus bovino",
+   "Virus de la lengua azul",
+   "Herpesvirus bovino tipo 1"
+  ],
+  "answer": 1,
+  "explanation": "Norovirus bovinos (GIII), nebovirus y torovirus (Breda) se describen como emergentes en la diarrea neonatal.",
+  "why_wrong": [
+   "El BLV causa leucosis en adultos.",
+   "Correcta.",
+   "Lengua azul es una enfermedad vectorial sistémica, no entérica neonatal.",
+   "BoHV-1 causa IBR (respiratoria/reproductiva)."
+  ],
+  "ref": "Cho & Yoon, J Vet Sci 2014 (etiología de la diarrea del ternero)",
+  "historical": [
+   "A0336"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q003",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Un ternero de 2 días, mal encalostrado, presenta diarrea acuosa profusa y deshidratación en pocas horas. ¿Agente más probable?",
+  "options": [
+   "Coccidios",
+   "Coronavirus",
+   "E. coli enterotoxigénico (F5/K99)",
+   "Salmonella Dublin"
+  ],
+  "answer": 2,
+  "explanation": "ETEC afecta a terneros de 1–4(5) días: sus fimbrias F5 solo se fijan a enterocitos del neonato, y el FTP favorece la colonización.",
+  "why_wrong": [
+   "Los coccidios no causan diarrea antes de ≈ 3 semanas.",
+   "El coronavirus suele aparecer a partir de los 5 días.",
+   "Correcta.",
+   "Salmonella suele afectar a terneros de 2–6 semanas con fiebre."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [
+   "A0338",
+   "A0346"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q004",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "trap",
+  "stem": "Las diarreas por E. coli ETEC asociadas a mala transferencia pasiva son más frecuentes:",
+  "options": [
+   "Hacia el mes de vida",
+   "Tras el destete",
+   "A partir de los 8–10 días de vida",
+   "En los primeros 1–4(5) días de vida"
+  ],
+  "answer": 3,
+  "explanation": "La adherencia de F5 depende de receptores del enterocito neonatal que se pierden en la primera semana.",
+  "why_wrong": [
+   "Al mes piensa en coccidios o Salmonella.",
+   "Tras el destete ETEC F5 no es relevante.",
+   "Es el distractor del examen: a esa edad dominan virus y Cryptosporidium.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [
+   "A0346"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q005",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Ternero de 30 días con diarrea sanguinolenta y tenesmo. ¿Qué tratamiento específico NO está indicado?",
+  "options": [
+   "Halofuginona",
+   "Corrección de la deshidratación",
+   "Toltrazurilo",
+   "Diclazurilo"
+  ],
+  "answer": 0,
+  "explanation": "El cuadro sugiere coccidiosis. La halofuginona está autorizada en el ternero solo frente a Cryptosporidium parvum.",
+  "why_wrong": [
+   "Correcta: no sirve para coccidiosis en el ternero.",
+   "Siempre indicada si hay deshidratación.",
+   "Indicado: triazinona anticoccidiósica.",
+   "Indicado: anticoccidiósico de dosis única."
+  ],
+  "ref": "Ficha técnica Halocur (lactato de halofuginona), EMA; Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [
+   "A0338",
+   "B0466"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q006",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "tf",
+  "stem": "La halofuginona es un antiparasitario indicado para el tratamiento de la coccidiosis del ternero.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Falso: en el ternero está autorizada para prevención y reducción de la diarrea por Cryptosporidium parvum.",
+  "why_wrong": [
+   "Confusión con su antiguo uso como anticoccidiósico en aves.",
+   "Correcta."
+  ],
+  "ref": "Ficha técnica Halocur (lactato de halofuginona), EMA",
+  "historical": [
+   "B0466"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q007",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Sobre el lactato de halofuginona en terneros, señala la correcta:",
+  "options": [
+   "Se administra en dosis única IM",
+   "Se da 7 días consecutivos por vía oral después de la toma de leche",
+   "Es seguro a dosis dobles, por lo que no es necesario pesar al ternero",
+   "Está indicado en terneros débiles con diarrea de más de 3 días"
+  ],
+  "answer": 1,
+  "explanation": "Ficha técnica: 100 µg/kg PO cada 24 h durante 7 días, tras la toma; margen de seguridad estrecho; no en terneros débiles ni con diarrea de >24 h.",
+  "why_wrong": [
+   "Es oral y diaria.",
+   "Correcta.",
+   "La toxicidad aparece a 2× la dosis: hay que pesar.",
+   "Contraindicado en esos terneros."
+  ],
+  "ref": "Ficha técnica Halocur (lactato de halofuginona), EMA",
+  "historical": [],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q008",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Cuál es el mecanismo de la diarrea por ETEC en el ternero?",
+  "options": [
+   "Hipermotilidad por toxina β",
+   "Atrofia de vellosidades con pérdida de lactasa",
+   "Enterotoxina STa → guanilato ciclasa C → GMPc → apertura del CFTR y secreción de Cl⁻",
+   "Invasión de la mucosa con ulceración y sangre"
+  ],
+  "answer": 2,
+  "explanation": "Diarrea secretora con vellosidades íntegras: el CFTR secreta Cl⁻ (y HCO₃⁻) y el agua sigue.",
+  "why_wrong": [
+   "La β-toxina es de C. perfringens tipo C (necrosis).",
+   "Es el mecanismo de virus y Cryptosporidium.",
+   "Correcta.",
+   "Es propio de Salmonella."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q009",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Por qué la rehidratación oral con glucosa es eficaz en la diarrea secretora por ETEC?",
+  "options": [
+   "Porque la glucosa inhibe el CFTR",
+   "Porque estimula el cierre de la gotera esofágica",
+   "Porque la glucosa bloquea la enterotoxina",
+   "Porque el cotransportador Na⁺-glucosa (SGLT1) de las vellosidades sigue funcionando"
+  ],
+  "answer": 3,
+  "explanation": "Las vellosidades están intactas; SGLT1 absorbe glucosa y Na⁺ y el agua sigue por ósmosis.",
+  "why_wrong": [
+   "No actúa sobre el CFTR.",
+   "La gotera no explica la absorción intestinal.",
+   "La glucosa no neutraliza la toxina.",
+   "Correcta."
+  ],
+  "ref": "Smith GW. Vet Clin North Am Food Anim Pract 2009 (fluidoterapia oral)",
+  "historical": [],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q010",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "La diarrea por rotavirus y Cryptosporidium es fundamentalmente:",
+  "options": [
+   "Malabsortiva/osmótica por atrofia de vellosidades",
+   "Por aumento de la permeabilidad vascular",
+   "Por hipermotilidad pura",
+   "Secretora por AMPc"
+  ],
+  "answer": 0,
+  "explanation": "Destruyen enterocitos maduros: menos lactasa y transportadores, solutos en luz que arrastran agua y fermentación colónica (D-lactato).",
+  "why_wrong": [
+   "Correcta.",
+   "No es el mecanismo principal.",
+   "La motilidad no es el mecanismo principal.",
+   "Es el patrón de la toxina colérica/ETEC."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q011",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Qué trastornos metabólicos produce la diarrea neonatal?",
+  "options": [
+   "Deshidratación, alcalosis metabólica e hipopotasemia",
+   "Deshidratación, acidosis metabólica e hiperpotasemia",
+   "Deshidratación, alcalosis metabólica e hipertermia",
+   "Sobrehidratación y acidosis respiratoria"
+  ],
+  "answer": 1,
+  "explanation": "Se pierde HCO₃⁻ y Na⁺ con las heces, se acumulan D- y L-lactato, y el K⁺ sale de las células y no se excreta por la hipovolemia.",
+  "why_wrong": [
+   "Alcalosis e hipopotasemia son los distractores típicos.",
+   "Correcta.",
+   "La hipertermia no es un trastorno metabólico de la diarrea.",
+   "Hay deshidratación, no sobrecarga."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [
+   "A0337",
+   "A0338",
+   "A0346",
+   "A0347"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q012",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué un ternero diarreico deshidratado puede tener hiperpotasemia aunque pierda K⁺ en las heces?",
+  "options": [
+   "Por hemólisis intravascular",
+   "Porque absorbe más K⁺ de la leche",
+   "Por salida de K⁺ de las células en la acidosis y menor excreción renal por hipovolemia",
+   "Porque el K⁺ corporal total está aumentado"
+  ],
+  "answer": 2,
+  "explanation": "El K⁺ total baja, pero el plasmático sube por redistribución y ↓ filtración glomerular; al corregir puede aparecer hipopotasemia.",
+  "why_wrong": [
+   "No hay hemólisis relevante.",
+   "No mama o mama poco.",
+   "Correcta.",
+   "El K⁺ total está disminuido."
+  ],
+  "ref": "Trefz FM et al. PLoS One 2013; Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [
+   "A0337"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q013",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Ternero con diarrea en decúbito esternal, que no se levanta, con succión débil. Grado de acidosis estimado:",
+  "options": [
+   "Grave (3)",
+   "Sin acidosis (0)",
+   "Leve (1)",
+   "Moderada/media (2)"
+  ],
+  "answer": 3,
+  "explanation": "Decúbito esternal sin levantarse = acidosis moderada (déficit de bases ≈ 10 mmol/L).",
+  "why_wrong": [
+   "Grave = decúbito lateral.",
+   "Hay signos claros de acidosis.",
+   "Leve = de pie con dificultad y succión débil.",
+   "Correcta."
+  ],
+  "ref": "Naylor JM. Can Vet J 1989 (signos clínicos y gravedad de la acidosis en terneros diarreicos); Smith, Large Animal Internal Medicine 6ª ed., enfermedades del ternero neonato",
+  "historical": [
+   "A0352",
+   "A0353"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q014",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Un ternero que mantiene la estación con dificultad y tiene reflejo de succión débil tiene una acidosis:",
+  "options": [
+   "Leve (1)",
+   "No se puede saber sin gasometría",
+   "Grave (3)",
+   "Moderada (2)"
+  ],
+  "answer": 0,
+  "explanation": "Es el grado 1 de la escala 0–3 (déficit de bases ≈ 5 mmol/L).",
+  "why_wrong": [
+   "Correcta.",
+   "La exploración permite estimarlo razonablemente.",
+   "Grave es decúbito lateral.",
+   "Moderada es decúbito esternal."
+  ],
+  "ref": "Naylor JM. Can Vet J 1989 (signos clínicos y gravedad de la acidosis en terneros diarreicos)",
+  "historical": [
+   "A0352",
+   "A0353"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q015",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "trap",
+  "stem": "Ternero en decúbito lateral, sin reflejo de succión y con 8 mm de enoftalmos. ¿Qué afirmación es correcta?",
+  "options": [
+   "Acidosis moderada y deshidratación ≈ 5 %",
+   "Acidosis grave y deshidratación ≈ 10–12 %",
+   "Acidosis leve y deshidratación ≈ 8 %",
+   "No hay acidosis porque no hay fiebre"
+  ],
+  "answer": 1,
+  "explanation": "Decúbito lateral = acidosis grave (3); 6–8 mm de enoftalmos ≈ 10–12 % de deshidratación.",
+  "why_wrong": [
+   "Infravalora ambos.",
+   "Correcta.",
+   "Infravalora ambos.",
+   "La fiebre no tiene relación con la acidosis."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero; Naylor JM. Can Vet J 1989 (signos clínicos y gravedad de la acidosis en terneros diarreicos)",
+  "historical": [
+   "A0346"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q016",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Un enoftalmos de 4–6 mm en un ternero con diarrea corresponde aproximadamente a una deshidratación de:",
+  "options": [
+   "< 5 %",
+   "6–8 %",
+   "8–10 %",
+   "> 12 %"
+  ],
+  "answer": 2,
+  "explanation": "Progresión orientativa: 2–4 mm ≈ 6–8 %, 4–6 ≈ 8–10 %, 6–8 ≈ 10–12 %, > 8 mm > 12 %.",
+  "why_wrong": [
+   "Sin enoftalmos apreciable.",
+   "Corresponde a 2–4 mm.",
+   "Correcta.",
+   "Corresponde a > 8 mm."
+  ],
+  "ref": "Constable PD et al. JAVMA 1998 (evaluación de la hidratación en terneros diarreicos)",
+  "historical": [],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q017",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Cuáles son los mejores indicadores clínicos del grado de deshidratación en el ternero?",
+  "options": [
+   "Color de las heces y consistencia",
+   "Reflejo de succión y capacidad de levantarse",
+   "Frecuencia respiratoria y temperatura",
+   "Enoftalmos y duración del pliegue cutáneo"
+  ],
+  "answer": 3,
+  "explanation": "El hundimiento del globo ocular y el pliegue del cuello/párpado se correlacionan mejor con el % de deshidratación.",
+  "why_wrong": [
+   "No cuantifican la hidratación.",
+   "Estiman la acidosis, no la deshidratación.",
+   "Poco específicos.",
+   "Correcta."
+  ],
+  "ref": "Constable PD et al. JAVMA 1998",
+  "historical": [],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q018",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Déficit de bicarbonato en un ternero neonato de 50 kg con exceso de bases de −10 mmol/L:",
+  "options": [
+   "300 mmol",
+   "500 mmol",
+   "1000 mmol",
+   "150 mmol"
+  ],
+  "answer": 0,
+  "explanation": "50 × 10 × 0,6 = 300 mmol de HCO₃⁻.",
+  "why_wrong": [
+   "Correcta.",
+   "Omite el factor 0,6.",
+   "Error de cálculo.",
+   "Usa 0,3 (espacio extracelular del adulto)."
+  ],
+  "ref": "Berchtold J. Vet Clin North Am Food Anim Pract 2009 (fluidoterapia IV en la diarrea del ternero)",
+  "historical": [],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q019",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "lab",
+  "stem": "Ternero de 40 kg, DB = 15 mmol/L. ¿Cuántos mL de NaHCO₃ al 8,4 % contienen el bicarbonato necesario?",
+  "options": [
+   "180 mL",
+   "360 mL",
+   "600 mL",
+   "36 mL"
+  ],
+  "answer": 1,
+  "explanation": "40 × 15 × 0,6 = 360 mmol; el NaHCO₃ al 8,4 % contiene 1 mmol/mL → 360 mL (diluidos en fluido isotónico).",
+  "why_wrong": [
+   "Usa 0,3.",
+   "Correcta.",
+   "Omite 0,6.",
+   "Confunde mL con g o divide por 10."
+  ],
+  "ref": "Berchtold J. Vet Clin North Am Food Anim Pract 2009 (fluidoterapia IV en la diarrea del ternero)",
+  "historical": [],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q020",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Por qué en el ternero neonato se usa 0,6 (y no 0,3) en la fórmula del déficit de bicarbonato?",
+  "options": [
+   "Por convenio, sin base fisiológica",
+   "Porque el ternero metaboliza el bicarbonato a CO₂ más rápido",
+   "Porque su espacio de distribución aparente del HCO₃⁻ es mayor (más LEC y tamponamiento intracelular)",
+   "Porque los terneros tienen el doble de volumen plasmático que el adulto"
+  ],
+  "answer": 2,
+  "explanation": "El espacio del bicarbonato incluye el LEC, mayor en el neonato, y el HCO₃⁻ consumido por tampones intracelulares y óseos.",
+  "why_wrong": [
+   "Tiene base empírica y fisiológica.",
+   "No es la razón.",
+   "Correcta.",
+   "El volumen plasmático no es el doble."
+  ],
+  "ref": "Berchtold J. Vet Clin North Am Food Anim Pract 2009 (fluidoterapia IV en la diarrea del ternero)",
+  "historical": [],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q021",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Ternero de 8 días, de pie, mama con fuerza, enoftalmos 2 mm, diarrea acuosa. ¿Conducta?",
+  "options": [
+   "Retirar la leche 3 días y dar solo agua",
+   "Enrofloxacina parenteral",
+   "Fluidoterapia IV con bicarbonato hipertónico",
+   "Solución electrolítica oral entre tomas y mantener la leche"
+  ],
+  "answer": 3,
+  "explanation": "De pie y con succión: absorbe por vía oral. La leche se mantiene en tomas pequeñas.",
+  "why_wrong": [
+   "Retirar la leche provoca déficit energético y retrasa la reparación.",
+   "Sin afectación sistémica no hay indicación; y la enrofloxacina es categoría B.",
+   "No necesita vía IV.",
+   "Correcta."
+  ],
+  "ref": "Smith GW. Vet Clin North Am Food Anim Pract 2009",
+  "historical": [],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q022",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "trap",
+  "stem": "En terneros muy deshidratados debemos comenzar la fluidoterapia con soluciones hipertónicas IV para restablecer la volemia lo antes posible.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Falso como regla: se corrige con fluidos isotónicos (IV si no mama). La salina hipertónica solo funciona si va seguida de gran volumen de agua o solución oral.",
+  "why_wrong": [
+   "La hipertónica moviliza agua, no la aporta; no es la forma de empezar.",
+   "Correcta."
+  ],
+  "ref": "Constable PD et al. JAVMA 1998; Koch A & Kaske M. JVIM 2008",
+  "historical": [
+   "A0347",
+   "A0348"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q023",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Por qué no deben mezclarse con la leche las soluciones electrolíticas orales que contienen bicarbonato?",
+  "options": [
+   "Porque elevan el pH abomasal e impiden la formación del coágulo de caseína",
+   "Porque destruyen la lactosa",
+   "Porque provocan hipernatremia siempre",
+   "Porque precipitan el calcio de la leche"
+  ],
+  "answer": 0,
+  "explanation": "El coágulo necesita pH ácido y quimosina; el bicarbonato lo dificulta. Separar 2–3 h o usar acetato.",
+  "why_wrong": [
+   "Correcta.",
+   "No destruye la lactosa.",
+   "No siempre; el problema es el coágulo.",
+   "No es el problema principal."
+  ],
+  "ref": "Smith GW. Vet Clin North Am Food Anim Pract 2009",
+  "historical": [],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q024",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "tf",
+  "stem": "La enrofloxacina es un bactericida del grupo de las quinolonas y, a día de hoy, es la primera opción para tratar la diarrea en terneros.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Falso: es categoría B (AMEG) y solo se justifica sin alternativas de categoría C/D, idealmente con antibiograma.",
+  "why_wrong": [
+   "Su espectro es adecuado, pero no es de primera elección.",
+   "Correcta."
+  ],
+  "ref": "EMA, Categorisation of antibiotics for use in animals (AMEG), 2019; Constable PD. JVIM 2004 (antimicrobianos en la diarrea del ternero)",
+  "historical": [
+   "A0341",
+   "B0469"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q025",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "En un ternero con diarrea, fiebre, depresión y sin succión, ¿qué antimicrobiano es la primera elección prudente?",
+  "options": [
+   "Ceftiofur",
+   "Amoxicilina o trimetoprim-sulfamida",
+   "Colistina",
+   "Enrofloxacina"
+  ],
+  "answer": 1,
+  "explanation": "Espectro Gram-negativo y categoría D (prudencia). Fluoroquinolonas, cefalosporinas de 3.ª–4.ª gen. y polimixinas son categoría B.",
+  "why_wrong": [
+   "Categoría B.",
+   "Correcta.",
+   "Categoría B.",
+   "Categoría B."
+  ],
+  "ref": "EMA, Categorisation of antibiotics for use in animals (AMEG), 2019; Constable PD. JVIM 2004 (antimicrobianos en la diarrea del ternero)",
+  "historical": [
+   "A0346"
+  ],
+  "priority": "S",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q026",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Cuándo están indicados los antimicrobianos en la diarrea neonatal?",
+  "options": [
+   "Nunca",
+   "Siempre, porque las infecciones mixtas son frecuentes",
+   "Solo si hay afectación sistémica (fiebre/hipotermia, depresión, no mama, sospecha de bacteriemia)",
+   "Solo en la diarrea por rotavirus"
+  ],
+  "answer": 2,
+  "explanation": "Hasta un 20–30 % de los terneros diarreicos graves tienen bacteriemia (sobre todo E. coli); sin afectación sistémica no aportan beneficio.",
+  "why_wrong": [
+   "En el ternero sistémico sí están indicados.",
+   "Uso indiscriminado contrario al Reglamento (UE) 2019/6.",
+   "Correcta.",
+   "Los virus no responden a antibióticos."
+  ],
+  "ref": "Constable PD. JVIM 2004",
+  "historical": [
+   "A0348"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q027",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "trap",
+  "stem": "La enrofloxacina tiene actividad principalmente frente a Gram-positivos y por eso es de elección en las diarreas neonatales.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Falso por dos motivos: su espectro es sobre todo Gram-negativo (y Mycoplasma) y es categoría B.",
+  "why_wrong": [
+   "Ambas partes del enunciado son erróneas.",
+   "Correcta."
+  ],
+  "ref": "EMA, Categorisation of antibiotics for use in animals (AMEG), 2019; Constable PD. JVIM 2004 (antimicrobianos en la diarrea del ternero)",
+  "historical": [
+   "A0341"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q028",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Antes de decidir el tratamiento de un ternero con diarrea, ¿qué debe valorarse en el examen físico?",
+  "options": [
+   "El agente causal mediante PCR",
+   "La condición corporal de la madre",
+   "Solo la consistencia de las heces",
+   "Grado de deshidratación, gravedad de la acidosis y presencia de hipotermia e hipoglucemia"
+  ],
+  "answer": 3,
+  "explanation": "Son los trastornos que determinan la vía, el volumen, el bicarbonato y la glucosa.",
+  "why_wrong": [
+   "El agente no cambia el tratamiento inmediato.",
+   "No determina el tratamiento del ternero.",
+   "Insuficiente.",
+   "Correcta."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., enfermedades del ternero neonato",
+  "historical": [
+   "A0348"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q029",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "clínica",
+  "type": "case",
+  "stem": "Ternero de 14 días con diarrea leve, sin enoftalmos, pero atáxico, deprimido y con reflejo palpebral reducido. ¿Qué sospechas?",
+  "options": [
+   "Acidosis por D-lactato",
+   "Hipernatremia por sobrehidratación",
+   "Meningitis por Listeria",
+   "Hipoglucemia aislada"
+  ],
+  "answer": 0,
+  "explanation": "El D-lactato (fermentación colónica o ruminal) causa depresión y ataxia sin deshidratación marcada.",
+  "why_wrong": [
+   "Correcta.",
+   "No encaja.",
+   "Poco probable a esta edad y sin otros signos.",
+   "Posible, pero no explica la ataxia con reflejos alterados sin otros signos."
+  ],
+  "ref": "Lorenz I. Vet J 2004 (acidosis D-láctica en terneros)",
+  "historical": [],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q030",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Qué técnica permite ver los ooquistes de Cryptosporidium en heces?",
+  "options": [
+   "Flotación con solución salina estándar y recuento de huevos",
+   "Tinción de Ziehl-Neelsen modificada",
+   "Tinción de Gram",
+   "Cultivo en MacConkey"
+  ],
+  "answer": 1,
+  "explanation": "Los ooquistes (≈ 4–6 µm) son ácido-alcohol resistentes; también hay tests rápidos, ELISA y PCR.",
+  "why_wrong": [
+   "Útil para Eimeria y nematodos.",
+   "Correcta.",
+   "No los distingue.",
+   "Es un medio para enterobacterias."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q031",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "DD",
+  "type": "mcq",
+  "stem": "Ternero de 3 semanas con diarrea con fibrina y sangre, fiebre de 40,8 °C y otros terneros y un operario con diarrea. Sospecha principal:",
+  "options": [
+   "ETEC",
+   "Rotavirus",
+   "Salmonelosis",
+   "Indigestión del destete"
+  ],
+  "answer": 2,
+  "explanation": "Fiebre alta, fibrina, sangre y carácter zoonósico sugieren Salmonella.",
+  "why_wrong": [
+   "ETEC afecta a 1–4 días y no causa fiebre alta.",
+   "El rotavirus no produce fibrina ni fiebre alta.",
+   "Correcta.",
+   "Edad y cuadro no compatibles."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q032",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Qué agente de diarrea del ternero es una zoonosis importante y cuyos ooquistes resisten la mayoría de desinfectantes?",
+  "options": [
+   "E. coli ETEC F5",
+   "Coronavirus bovino",
+   "Rotavirus",
+   "Cryptosporidium parvum"
+  ],
+  "answer": 3,
+  "explanation": "C. parvum es zoonósico y sus ooquistes son muy resistentes en el ambiente.",
+  "why_wrong": [
+   "No es una zoonosis relevante.",
+   "No es zoonósico.",
+   "Se inactiva con desinfectantes habituales.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q033",
+  "subtopic": "R04-diarrea",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "Ternero diarreico: Hto 48 %, PT 6,0 g/dL. ¿Cómo interpretas las PT respecto al encalostrado?",
+  "options": [
+   "Pueden estar falsamente elevadas por hemoconcentración: no excluyen fallo de transferencia",
+   "Indican sobrehidratación",
+   "Indican hipoproteinemia",
+   "Encalostrado excelente con seguridad"
+  ],
+  "answer": 0,
+  "explanation": "Las PT valoran el encalostrado solo en terneros hidratados; la deshidratación las eleva.",
+  "why_wrong": [
+   "Correcta.",
+   "El Hto alto indica deshidratación.",
+   "El valor está en rango.",
+   "No es fiable con el Hto elevado."
+  ],
+  "ref": "Lombard J et al. J Dairy Sci 2020 (consenso sobre transferencia pasiva en terneros)",
+  "historical": [],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q034",
+  "subtopic": "R04-calostro",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "tf",
+  "stem": "Las proteínas totales séricas en los primeros días de vida sirven para valorar el grado de encalostrado del ternero.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 0,
+  "explanation": "Verdadero: la refractometría de PT (o Brix sérico) es un sustituto barato de la IgG sérica.",
+  "why_wrong": [
+   "Correcta.",
+   "Es la prueba de campo más utilizada."
+  ],
+  "ref": "Lombard J et al. J Dairy Sci 2020 (consenso sobre transferencia pasiva en terneros)",
+  "historical": [
+   "A0342"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q035",
+  "subtopic": "R04-calostro",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Según el criterio clásico, ¿qué valor de PT séricas indica encalostrado adecuado?",
+  "options": [
+   "≥ 4,0 g/dL",
+   "≥ 5,5 g/dL",
+   "≥ 8,0 g/dL",
+   "≥ 3,5 g/dL"
+  ],
+  "answer": 1,
+  "explanation": "PT ≥ 5,5 g/dL ≈ IgG ≥ 10 g/L. El consenso de 2020 propone categorías más exigentes (≥ 6,2 excelente).",
+  "why_wrong": [
+   "Bajo: es fallo de transferencia.",
+   "Correcta.",
+   "Inalcanzable por encalostrado.",
+   "Muy bajo."
+  ],
+  "ref": "Lombard J et al. J Dairy Sci 2020 (consenso sobre transferencia pasiva en terneros)",
+  "historical": [
+   "A0342",
+   "A0346"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q036",
+  "subtopic": "R04-calostro",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Qué volumen de calostro se recomienda en la primera toma de un ternero de 40 kg?",
+  "options": [
+   "0,5–1 L",
+   "1–2 L",
+   "3–4 L (≈ 10 % PV)",
+   "6–8 L"
+  ],
+  "answer": 2,
+  "explanation": "La primera toma debe ser de 3–4 L (≈ 10 % del peso vivo) de calostro de calidad.",
+  "why_wrong": [
+   "Insuficiente.",
+   "Insuficiente.",
+   "Correcta.",
+   "Excesivo."
+  ],
+  "ref": "Lombard J et al. J Dairy Sci 2020 (consenso sobre transferencia pasiva en terneros); Smith, Large Animal Internal Medicine 6ª ed., enfermedades del ternero neonato",
+  "historical": [
+   "A0351"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q037",
+  "subtopic": "R04-calostro",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué debe darse el calostro en las primeras horas de vida?",
+  "options": [
+   "Porque la madre deja de producirlo",
+   "Porque el ternero pierde el reflejo de succión",
+   "Porque después se acidifica el abomaso",
+   "Porque la absorción intestinal no selectiva de IgG disminuye rápidamente hasta el cierre hacia las 24 h"
+  ],
+  "answer": 3,
+  "explanation": "Los enterocitos neonatales que absorben macromoléculas se sustituyen en las primeras horas-días.",
+  "why_wrong": [
+   "La producción continúa como leche de transición.",
+   "El reflejo se mantiene.",
+   "No es la causa.",
+   "Correcta."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., enfermedades del ternero neonato",
+  "historical": [
+   "A0351"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q038",
+  "subtopic": "R04-calostro",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "trap",
+  "stem": "Sobre la calidad del calostro, señala la FALSA:",
+  "options": [
+   "Por lo general las novillas producen calostro de mejor calidad",
+   "Un Brix ≥ 22 % indica calostro de buena calidad",
+   "Puede medirse con calostrímetro",
+   "Puede medirse con refractómetro Brix"
+  ],
+  "answer": 0,
+  "explanation": "Las novillas producen en general calostro de menor calidad y volumen.",
+  "why_wrong": [
+   "Correcta: es la falsa.",
+   "Verdadera (≈ IgG ≥ 50 g/L).",
+   "Verdadera.",
+   "Verdadera."
+  ],
+  "ref": "Lombard J et al. J Dairy Sci 2020 (consenso sobre transferencia pasiva en terneros)",
+  "historical": [
+   "A0351"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q039",
+  "subtopic": "R04-fisiologia",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Qué compartimento gástrico es dominante en el ternero lactante?",
+  "options": [
+   "Omaso",
+   "Abomaso",
+   "Rumen",
+   "Retículo"
+  ],
+  "answer": 1,
+  "explanation": "Al nacer el abomaso supone ≈ 50–60 % de la capacidad gástrica; el rumen crece con el alimento sólido.",
+  "why_wrong": [
+   "Pequeño.",
+   "Correcta.",
+   "Domina en el adulto.",
+   "Pequeño."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q040",
+  "subtopic": "R04-fisiologia",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Qué estimula principalmente el desarrollo de las papilas ruminales?",
+  "options": [
+   "La lactosa",
+   "La leche entera",
+   "Los AGV (sobre todo butirato) de la fermentación del concentrado",
+   "El calostro"
+  ],
+  "answer": 2,
+  "explanation": "Los AGV, especialmente butirato y propionato, estimulan la proliferación epitelial.",
+  "why_wrong": [
+   "No se fermenta en el rumen sano del lactante.",
+   "La leche no llega al rumen.",
+   "Correcta.",
+   "No llega al rumen."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q041",
+  "subtopic": "R04-ruminal-drinking",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Ruminal drinking: ¿qué tipo de heces es característico?",
+  "options": [
+   "Melena",
+   "Heces normales siempre",
+   "Diarrea acuosa voluminosa y blanquecina",
+   "Heces pastosas, pegajosas, blanquecinas («de arcilla»)"
+  ],
+  "answer": 3,
+  "explanation": "La leche mal digerida produce heces arcillosas, no una diarrea acuosa profusa.",
+  "why_wrong": [
+   "Es propia de úlcera abomasal.",
+   "Suele alterar las heces.",
+   "Distractor clásico.",
+   "Correcta."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [
+   "A0344",
+   "B0468",
+   "B0470"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q042",
+  "subtopic": "R04-ruminal-drinking",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Cloruros bajos o indetectables en el líquido ruminal de un ternero con ruminal drinking sugieren:",
+  "options": [
+   "Fallo en el cierre de la gotera esofágica",
+   "Acidosis ruminal por concentrado",
+   "Abomasitis",
+   "Reflujo abomasal"
+  ],
+  "answer": 0,
+  "explanation": "La leche aporta poco Cl⁻; el reflujo de contenido abomasal (HCl) eleva los cloruros.",
+  "why_wrong": [
+   "Correcta.",
+   "No es el criterio.",
+   "Por reflujo daría cloruros altos.",
+   "Daría cloruros altos."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [
+   "A0344",
+   "B0468"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q043",
+  "subtopic": "R04-ruminal-drinking",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Qué hallazgo de la exploración es compatible con ruminal drinking?",
+  "options": [
+   "Ping en flanco derecho",
+   "Ruido de chapoteo a la auscultación-sucusión del ijar izquierdo durante la ingestión de leche",
+   "Bradicardia vagal",
+   "Dolor a la prueba de la cruz"
+  ],
+  "answer": 1,
+  "explanation": "La leche cae al rumen y se oye un chapoteo en el lado izquierdo mientras bebe.",
+  "why_wrong": [
+   "Sugiere desplazamiento o timpanismo abomasal.",
+   "Correcta.",
+   "Propia de indigestión vagal.",
+   "Propia de reticuloperitonitis."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [
+   "A0345"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q044",
+  "subtopic": "R04-ruminal-drinking",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "etiología",
+  "type": "trap",
+  "stem": "¿Qué afirmación sobre el ruminal drinking es correcta?",
+  "options": [
+   "Es común en terneros que maman ad libitum de la madre",
+   "Está asociado a un mal encalostrado",
+   "Lo favorecen los lactorreemplazantes con proteínas no lácteas, el fallo de la gotera y la abomasitis/úlceras",
+   "Cursa con cloruros ruminales altos cuando falla la gotera"
+  ],
+  "answer": 2,
+  "explanation": "Factores: lactorreemplazantes malos, cubo/estrés, fallo de la gotera, enfermedad y reflujo abomasal.",
+  "why_wrong": [
+   "Al revés: la succión del pezón es el mejor estímulo de la gotera.",
+   "No hay relación con el encalostrado.",
+   "Correcta.",
+   "Los cloruros altos indican reflujo."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [
+   "A0343",
+   "A0345",
+   "B0468",
+   "B0470"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q045",
+  "subtopic": "R04-ruminal-drinking",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "sequence",
+  "stem": "Ordena la secuencia del ruminal drinking:",
+  "options": [
+   "Acidosis metabólica → gotera abierta → leche en rumen → diarrea",
+   "Leche en abomaso → coágulo → fermentación → ruminitis",
+   "Fermentación láctica → gotera abierta → leche en rumen → D-lactato",
+   "Gotera abierta → leche en rumen → fermentación láctica → ↓ pH ruminal y D-lactato → acidosis metabólica"
+  ],
+  "answer": 3,
+  "explanation": "El fallo de la gotera permite que la leche fermente en el rumen; el lactato baja el pH y el D-lactato absorbido causa acidosis.",
+  "why_wrong": [
+   "La acidosis es consecuencia, no causa.",
+   "Describe la digestión normal.",
+   "Orden invertido.",
+   "Correcta."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q046",
+  "subtopic": "R04-abomasitis",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Los terneros que no maman de su madre pueden desarrollar abomasitis principalmente por:",
+  "options": [
+   "Lactorreemplazantes con proteínas no lácteas que impiden la formación del coágulo",
+   "Inicio precoz del pienso",
+   "No usar tetinas, que no estimulan la gotera",
+   "Reflujo del contenido desde el rumen"
+  ],
+  "answer": 0,
+  "explanation": "Sin coágulo, la carga llega o fermenta en el abomaso y la mucosa se inflama.",
+  "why_wrong": [
+   "Correcta.",
+   "El pienso afecta al rumen, no al abomaso.",
+   "Eso favorece el ruminal drinking.",
+   "El reflujo es abomaso→rumen, no al revés."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [
+   "A0350",
+   "B0467"
+  ],
+  "priority": "A",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q047",
+  "subtopic": "R04-abomasitis",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Ternero de 4 semanas con lactorreemplazante: distensión abdominal derecha aguda, cólico y chapoteo a la sucusión del flanco derecho. Sospecha:",
+  "options": [
+   "Ruminal drinking",
+   "Timpanismo abomasal/abomasitis",
+   "Indigestión del destete",
+   "Coccidiosis"
+  ],
+  "answer": 1,
+  "explanation": "El lado derecho y el curso agudo apuntan al abomaso; asociado a C. perfringens tipo A.",
+  "why_wrong": [
+   "Afecta al lado izquierdo y es crónico.",
+   "Correcta.",
+   "Crónica y sin cólico marcado.",
+   "Diarrea sanguinolenta sin distensión derecha."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., diarrea neonatal del ternero",
+  "historical": [],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q048",
+  "subtopic": "R04-destete",
+  "species": "ternero",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "La indigestión en el periodo de destete se debe principalmente a:",
+  "options": [
+   "Exceso de agua",
+   "Infección por coccidios",
+   "Fallo en el manejo del destete",
+   "Mal encalostrado"
+  ],
+  "answer": 2,
+  "explanation": "Destete brusco, iniciador o forraje inadecuados y falta de agua con un rumen inmaduro.",
+  "why_wrong": [
+   "La falta de agua (no el exceso) es coadyuvante.",
+   "Es un diferencial.",
+   "Correcta.",
+   "Afecta al neonato."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [
+   "A0340",
+   "A0349"
+  ],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q049",
+  "subtopic": "R04-destete",
+  "species": "ternero",
+  "difficulty": 3,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Señala la correcta sobre la indigestión del destete:",
+  "options": [
+   "Afecta a terneros mayores de 3 meses",
+   "Cursa con fiebre alta y taquicardia",
+   "Cursa con diarrea profusa y deshidratación grave",
+   "Generalmente no altera las constantes ni produce dolor abdominal importante"
+  ],
+  "answer": 3,
+  "explanation": "Cuadro crónico y poco específico: diarrea osmótica no profusa, retraso, abdomen pendular, caquexia, constantes normales.",
+  "why_wrong": [
+   "Típicamente 6–8 semanas.",
+   "Las constantes suelen ser normales.",
+   "Es osmótica, no profusa.",
+   "Correcta."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [
+   "A0339",
+   "A0340"
+  ],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R04-Q050",
+  "subtopic": "R04-destete",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de la indigestión del destete:",
+  "options": [
+   "Corregir el manejo; la transfaunación puede ser beneficiosa",
+   "La transfaunación está contraindicada por la edad",
+   "Los ruminatorios están contraindicados",
+   "El tratamiento sintomático basta sin cambiar el manejo"
+  ],
+  "answer": 0,
+  "explanation": "Sin cambiar el manejo no responde; la resiembra de flora y los ruminatorios pueden usarse.",
+  "why_wrong": [
+   "Correcta.",
+   "Es beneficiosa.",
+   "No están contraindicados.",
+   "No responde sin corregir el manejo."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed., enfermedades digestivas del ternero",
+  "historical": [
+   "A0339",
+   "A0340",
+   "A0349"
+  ],
+  "priority": "B",
+  "topic": "R04",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

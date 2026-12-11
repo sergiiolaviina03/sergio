@@ -1,0 +1,1496 @@
+[
+ {
+  "id": "R03-Q001",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Vaca Holstein 8 días posparto con ↓ de leche y ping en costillas 10–12 izquierdas. ¿Qué hallazgo urinario es más probable?",
+  "options": [
+   "Cetonuria",
+   "Proteinuria intensa",
+   "Hemoglobinuria",
+   "Glucosuria marcada"
+  ],
+  "answer": 0,
+  "explanation": "El DAI se asocia a BEN y anorexia → cetosis secundaria; la cetonuria es casi constante.",
+  "why_wrong": [
+   "Correcta.",
+   "Propia de pielonefritis/amiloidosis.",
+   "Hemoglobinuria posparto por hipofosfatemia, no DAI.",
+   "La vaca con BEN está normoglucémica o hipoglucémica."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0309",
+   "A0311",
+   "A0320",
+   "B0477"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q002",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Cómo influye la hipocalcemia en el riesgo de DAI?",
+  "options": [
+   "Aumenta la motilidad abomasal y favorece el desplazamiento",
+   "No tiene relación",
+   "Disminuye la contractilidad del músculo liso abomasal",
+   "Solo influye en vacas secas"
+  ],
+  "answer": 2,
+  "explanation": "El Ca²⁺ es necesario para la contracción del músculo liso; su déficit produce atonía y acúmulo de gas.",
+  "why_wrong": [
+   "Error clásico: la disminuye.",
+   "Es un factor de riesgo reconocido.",
+   "Correcta.",
+   "Es un factor del posparto."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0319",
+   "B0474"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q003",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "¿Qué tipo de ración predispone al desplazamiento de abomaso?",
+  "options": [
+   "Rica en fibra estructural y pobre en HdC",
+   "Basada exclusivamente en pasto",
+   "Rica en paja durante el secado",
+   "Rica en concentrado y pobre en fibra efectiva"
+  ],
+  "answer": 3,
+  "explanation": "Más AGV que llegan al abomaso (inhiben su motilidad) y rumen poco lleno.",
+  "why_wrong": [
+   "Es la inversa.",
+   "El pastoreo y el ejercicio son protectores.",
+   "La paja en el secado es preventiva.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0318",
+   "A0320",
+   "A0324"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q004",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "DD",
+  "type": "mcq",
+  "stem": "¿Cuál es la principal enfermedad con la que hay que hacer el diagnóstico diferencial del DAI?",
+  "options": [
+   "Reticulitis traumática",
+   "Cetosis primaria",
+   "Hipomagnesemia",
+   "Mastitis gangrenosa"
+  ],
+  "answer": 1,
+  "explanation": "Ambas: posparto, anorexia, ↓ leche y cetonuria. El ping izquierdo las diferencia.",
+  "why_wrong": [
+   "Es un DD, pero con dolor craneal y sin cetonuria típica.",
+   "Correcta.",
+   "Cursa con signos nerviosos.",
+   "Diagnóstico evidente en la ubre."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0319",
+   "A0324"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q005",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "En una vaca con DAI, la motilidad ruminal:",
+  "options": [
+   "Está disminuida y puede no estar abolida",
+   "Es siempre normal porque solo se afecta el abomaso",
+   "Está siempre completamente abolida",
+   "Está aumentada"
+  ],
+  "answer": 0,
+  "explanation": "El abomaso se interpone y el rumen está hipomotil; puede persistir una motilidad reducida. Su presencia no descarta DAI.",
+  "why_wrong": [
+   "Correcta.",
+   "El rumen sí se afecta.",
+   "No tiene por qué estar abolida.",
+   "No hay hipermotilidad."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0309",
+   "A0311",
+   "A0321",
+   "B0477"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q006",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "¿Qué heces esperas en un DAI?",
+  "options": [
+   "Abundantes y muy secas",
+   "Normales en volumen y consistencia",
+   "Escasas, blandas y oscuras, a veces con diarrea intermitente",
+   "Con sangre fresca"
+  ],
+  "answer": 2,
+  "explanation": "Ingesta reducida y vaciado parcial: heces escasas y pastosas; la diarrea intermitente no descarta DAI.",
+  "why_wrong": [
+   "Propio de la impactación.",
+   "El tránsito sí disminuye.",
+   "Correcta.",
+   "Sangre fresca indica origen distal."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0309",
+   "A0311",
+   "A0321"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q007",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Dónde se localiza típicamente el ping del DAI?",
+  "options": [
+   "Fosa paralumbar izquierda, dorsal, siguiendo el saco dorsal",
+   "Flanco derecho, fosa paralumbar",
+   "Banda dorsal en ambos flancos",
+   "Costillas 9–13 izquierdas, tercio medio-superior, cruzando la línea tuber coxae–codo"
+  ],
+  "answer": 3,
+  "explanation": "El abomaso queda entre rumen y pared en la zona costal izquierda.",
+  "why_wrong": [
+   "Neumorrumen.",
+   "Ciego.",
+   "Neumoperitoneo.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q008",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "En la abomasocentesis (prueba de Liptak) en la zona del ping izquierdo, ¿qué resultado apoya el DAI?",
+  "options": [
+   "pH 6,8 con abundantes protozoos",
+   "pH ≈ 2–4 sin protozoos",
+   "pH 8 con sangre",
+   "Líquido claro con fibrina"
+  ],
+  "answer": 1,
+  "explanation": "El contenido abomasal es ácido y sin protozoos; el ruminal suele tener pH > 5,5 y protozoos.",
+  "why_wrong": [
+   "Contenido ruminal.",
+   "Correcta.",
+   "No corresponde.",
+   "Líquido peritoneal inflamatorio."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed. (2018), enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q009",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué el periparto favorece el desplazamiento?",
+  "options": [
+   "Tras el parto queda espacio libre y el rumen está poco lleno, lo que permite al abomaso atónico desplazarse",
+   "El feto comprime el píloro y causa obstrucción completa",
+   "Aumenta la ingesta de forraje",
+   "El estrógeno aumenta la motilidad"
+  ],
+  "answer": 0,
+  "explanation": "El útero grávido desplaza rumen y abomaso; al parir queda un hueco y la ingesta es baja.",
+  "why_wrong": [
+   "Correcta.",
+   "No hay obstrucción completa por el feto.",
+   "La ingesta baja.",
+   "No es el mecanismo."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0318"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q010",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Granja con alta incidencia de DAI. ¿Qué recomendación es más adecuada?",
+  "options": [
+   "Ración de secado más energética y con menos fibra",
+   "Evitar el ejercicio posparto",
+   "Controlar la cetosis subclínica y aumentar la fibra (paja) de la ración",
+   "Secados de menos de 45 días"
+  ],
+  "answer": 2,
+  "explanation": "Prevención: fibra efectiva, rumen lleno, control de BEN/cetosis e hipocalcemia.",
+  "why_wrong": [
+   "Es la inversa.",
+   "El ejercicio es preventivo.",
+   "Correcta.",
+   "No controla el peso y genera estrés metabólico."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0313",
+   "A0314"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q011",
+  "subtopic": "R03-dai",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "tf",
+  "type": "tf",
+  "stem": "El DAD es más frecuente y menos grave que el DAI.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "El DAI supone el 85–95 %; el DAD es menos frecuente y más grave (puede volvularse).",
+  "why_wrong": [
+   "Falso: es al revés.",
+   "Correcto."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0319"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q012",
+  "subtopic": "R03-dad",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "case",
+  "stem": "Vaca de 6 años, 8º mes de gestación: ojos hundidos, cólico, taquicardia marcada y ping amplio en el flanco derecho. ¿Qué es más probable?",
+  "options": [
+   "DAD simple: volteo",
+   "Cólico de otro origen: el DA no ocurre en gestantes",
+   "Neumorrumen",
+   "DAD probablemente con vólvulo: cirugía"
+  ],
+  "answer": 3,
+  "explanation": "Ping derecho amplio + cólico + taquicardia + deshidratación = vólvulo; el DA también aparece al final de la gestación.",
+  "why_wrong": [
+   "Nunca volteo en DAD.",
+   "Sí ocurre en gestación avanzada.",
+   "El ping sería izquierdo.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0310"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q013",
+  "subtopic": "R03-dad",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Por qué no se voltea un DAD?",
+  "options": [
+   "Porque es ineficaz en vacas lecheras",
+   "Porque puede convertirse en vólvulo o agravarlo",
+   "Porque se resuelve solo con dieta",
+   "Porque el volteo solo sirve para el ciego"
+  ],
+  "answer": 1,
+  "explanation": "El rodamiento puede provocar el giro abomasal.",
+  "why_wrong": [
+   "El volteo sí puede corregir DAI.",
+   "Correcta.",
+   "No se resuelve espontáneamente.",
+   "Tampoco sirve para el ciego."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0318",
+   "A0310"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q014",
+  "subtopic": "R03-dad",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "DD",
+  "type": "mcq",
+  "stem": "Ante un ping en el flanco derecho, el DD debe incluir necesariamente:",
+  "options": [
+   "DAD/vólvulo y dilatación/torsión de ciego",
+   "DAI y neumorrumen",
+   "Úlcera tipo I",
+   "Cetosis primaria"
+  ],
+  "answer": 0,
+  "explanation": "Son las causas principales de ping derecho; la palpación rectal ayuda a diferenciarlas.",
+  "why_wrong": [
+   "Correcta.",
+   "Son pings izquierdos.",
+   "No da ping.",
+   "No da ping."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0312"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q015",
+  "subtopic": "R03-dad",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "La clasificación clásica de gravedad del vólvulo de abomaso utiliza:",
+  "options": [
+   "Temperatura, glucemia y BHB",
+   "Calcemia, fosfatemia y magnesemia",
+   "Volumen de líquido abomasal, Cl⁻ sérico y frecuencia cardiaca",
+   "Producción láctea y condición corporal"
+  ],
+  "answer": 2,
+  "explanation": "Smith (1978): más líquido, menos Cl⁻ y más FC = peor pronóstico.",
+  "why_wrong": [
+   "No gradúan el vólvulo.",
+   "No son los criterios.",
+   "Correcta.",
+   "No son criterios."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed. (2020), enfermedades del aparato digestivo de rumiantes",
+  "historical": [
+   "A0324"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q016",
+  "subtopic": "R03-dad",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "¿Qué hallazgo rectal es más típico del vólvulo de abomaso?",
+  "options": [
+   "Cilindro con ápice ciego hacia la pelvis",
+   "Útero aumentado con frémito",
+   "Rumen en forma de L",
+   "Víscera distendida y tensa en el cuadrante derecho"
+  ],
+  "answer": 3,
+  "explanation": "El abomaso volvulado y distendido suele alcanzarse en el cuadrante derecho.",
+  "why_wrong": [
+   "Ciego dilatado.",
+   "Gestación.",
+   "Indigestión vagal.",
+   "Correcta."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed. (2018), enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q017",
+  "subtopic": "R03-dad",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Un ganadero quiere dejar a dieta dos días a una vaca con ping derecho, cólico y sin heces. ¿Qué le dices?",
+  "options": [
+   "Es correcto, se recupera espontáneamente",
+   "Hay que confirmar y corregir quirúrgicamente",
+   "Basta con volteo",
+   "Basta con purgantes"
+  ],
+  "answer": 1,
+  "explanation": "El DAD/vólvulo no se resuelve solo y empeora rápidamente.",
+  "why_wrong": [
+   "Falso.",
+   "Correcta.",
+   "Contraindicado.",
+   "Insuficiente y peligroso si hay vólvulo."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0321"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q018",
+  "subtopic": "R03-acidobase",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Qué alteración ácido-base es típica del vólvulo de abomaso?",
+  "options": [
+   "Alcalosis metabólica hipoclorémica e hipopotasémica",
+   "Acidosis metabólica hiperclorémica",
+   "Acidosis respiratoria",
+   "Alcalosis respiratoria"
+  ],
+  "answer": 0,
+  "explanation": "El HCl secuestrado provoca pérdida de Cl⁻ y ganancia de HCO₃⁻.",
+  "why_wrong": [
+   "Correcta.",
+   "Es la contraria.",
+   "No es el trastorno primario.",
+   "No es el trastorno primario."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q019",
+  "subtopic": "R03-acidobase",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "sequence",
+  "stem": "Ordena la cascada: 1 hipocloremia; 2 secuestro de HCl; 3 alcalosis metabólica; 4 aciduria paradójica.",
+  "options": [
+   "1-2-3-4",
+   "3-2-1-4",
+   "2-1-3-4",
+   "2-3-4-1"
+  ],
+  "answer": 2,
+  "explanation": "Secuestro → pérdida de Cl⁻ → alcalosis → con hipovolemia e hipopotasemia, aciduria paradójica.",
+  "why_wrong": [
+   "El secuestro es lo primero.",
+   "La alcalosis es consecuencia.",
+   "Correcta.",
+   "La hipocloremia precede a la alcalosis."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q020",
+  "subtopic": "R03-acidobase",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué se produce aciduria paradójica?",
+  "options": [
+   "Por exceso de Cl⁻ filtrado",
+   "Por acidosis láctica renal",
+   "Por la pérdida de HCO₃⁻ por orina",
+   "La aldosterona fuerza la reabsorción de Na⁺; sin Cl⁻ ni K⁺ suficientes, se intercambia por H⁺"
+  ],
+  "answer": 3,
+  "explanation": "El riñón defiende el volumen antes que el pH; se excreta H⁺ y se reabsorbe HCO₃⁻.",
+  "why_wrong": [
+   "Hay poco Cl⁻.",
+   "No es el mecanismo.",
+   "Al contrario: se reabsorbe HCO₃⁻.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q021",
+  "subtopic": "R03-acidobase",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Cuál NO es causa de hipopotasemia en el vólvulo?",
+  "options": [
+   "Anorexia",
+   "Liberación de K⁺ por acidosis respiratoria",
+   "Entrada de K⁺ en las células por la alcalosis",
+   "Pérdida renal por aldosterona"
+  ],
+  "answer": 1,
+  "explanation": "Las tres primeras sí contribuyen; la cuarta ni ocurre ni bajaría el K⁺.",
+  "why_wrong": [
+   "Sí causa.",
+   "Correcta: no es causa.",
+   "Sí causa.",
+   "Sí causa."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q022",
+  "subtopic": "R03-acidobase",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "Vólvulo de 3 días: Cl⁻ 68 mEq/L, HCO₃⁻ 30, pH 7,40, L-lactato 8 mmol/L. Interpretación:",
+  "options": [
+   "Alcalosis hipoclorémica con acidosis láctica superpuesta: mal pronóstico",
+   "Analítica casi normal, buen pronóstico",
+   "Acidosis respiratoria compensada",
+   "Error de laboratorio"
+  ],
+  "answer": 0,
+  "explanation": "El pH «normal» con Cl⁻ muy bajo y lactato alto indica isquemia: trastorno mixto grave.",
+  "why_wrong": [
+   "Correcta.",
+   "Engaño del pH.",
+   "No hay datos de PCO₂ elevada.",
+   "Es un patrón coherente."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q023",
+  "subtopic": "R03-acidobase",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Un Cl⁻ ruminal > 30 mEq/L indica:",
+  "options": [
+   "Acidosis ruminal",
+   "Timpanismo espumoso",
+   "Reflujo abomaso-ruminal",
+   "Normalidad"
+  ],
+  "answer": 2,
+  "explanation": "El Cl⁻ del HCl abomasal refluye al rumen en obstrucciones del vaciado.",
+  "why_wrong": [
+   "Se valora con pH.",
+   "No.",
+   "Correcta.",
+   "Normal < 30."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q024",
+  "subtopic": "R03-acidobase",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "¿Qué analítica encaja mejor con un DAI no complicado?",
+  "options": [
+   "Cl⁻ 70, K⁺ 2,5, HCO₃⁻ 45, lactato 7",
+   "Cl⁻ 115, HCO₃⁻ 14",
+   "Todo normal y BHB 0,5",
+   "Cl⁻ 92, K⁺ 3,7, HCO₃⁻ 31, BHB 2,4 mmol/L"
+  ],
+  "answer": 3,
+  "explanation": "Alteraciones leves más cetosis secundaria.",
+  "why_wrong": [
+   "Vólvulo grave.",
+   "Acidosis hiperclorémica (diarrea).",
+   "Sin cetosis es raro.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q025",
+  "subtopic": "R03-tto-da",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Qué fluido eliges para estabilizar un vólvulo con alcalosis hipoclorémica?",
+  "options": [
+   "Ringer lactato",
+   "NaCl 0,9 % + KCl",
+   "Bicarbonato sódico",
+   "Glucosa al 5 %"
+  ],
+  "answer": 1,
+  "explanation": "Aporta volumen, Cl⁻ y K⁺, corrigiendo la causa de la alcalosis.",
+  "why_wrong": [
+   "El lactato se convierte en HCO₃⁻.",
+   "Correcta.",
+   "Contraindicado.",
+   "No aporta Cl⁻ ni volumen eficaz."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "B0479"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q026",
+  "subtopic": "R03-tto-da",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Velocidad máxima de KCl IV en vacuno:",
+  "options": [
+   "0,5 mEq/kg/h",
+   "5 mEq/kg/h",
+   "2 mEq/kg/h",
+   "Sin límite"
+  ],
+  "answer": 0,
+  "explanation": "Por encima hay riesgo de arritmias y parada cardiaca.",
+  "why_wrong": [
+   "Correcta.",
+   "Peligrosa.",
+   "Excesiva.",
+   "Falso."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q027",
+  "subtopic": "R03-tto-da",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Cuál es el principal inconveniente del volteo del DAI?",
+  "options": [
+   "Es muy caro",
+   "Requiere anestesia general",
+   "Alta tasa de recidiva",
+   "No puede hacerse en campo"
+  ],
+  "answer": 2,
+  "explanation": "Sin fijación, recidiva en torno a la mitad o más.",
+  "why_wrong": [
+   "Es barato.",
+   "No requiere.",
+   "Correcta.",
+   "Se hace en campo."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q028",
+  "subtopic": "R03-tto-da",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "sequence",
+  "stem": "Secuencia correcta del volteo:",
+  "options": [
+   "Decúbito lateral izquierdo → dorsal → lateral derecho",
+   "Esternal → lateral derecho → en pie",
+   "Dorsal → lateral derecho → esternal",
+   "Decúbito lateral derecho → dorsal y balanceo → lateral izquierdo → esternal"
+  ],
+  "answer": 3,
+  "explanation": "Así el abomaso flota a ventral y luego hacia la derecha.",
+  "why_wrong": [
+   "Sentido inverso.",
+   "Incompleta.",
+   "Lleva el abomaso a la izquierda.",
+   "Correcta."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed. (2018), enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q029",
+  "subtopic": "R03-tto-da",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "¿Qué técnica sirve para DAI, DAD y vólvulo con la vaca en pie?",
+  "options": [
+   "Abomasopexia por flanco izquierdo",
+   "Omentopexia por flanco derecho",
+   "Abomasopexia paramediana derecha",
+   "Toggle-pin"
+  ],
+  "answer": 1,
+  "explanation": "Desde la derecha se accede a cualquier desplazamiento.",
+  "why_wrong": [
+   "Solo DAI.",
+   "Correcta.",
+   "Decúbito dorsal.",
+   "Solo DAI."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q030",
+  "subtopic": "R03-tto-da",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "trap",
+  "stem": "Sobre el tratamiento del DAI, señala la correcta:",
+  "options": [
+   "El volteo es una opción en casos seleccionados, con riesgo de recidiva",
+   "Siempre cirugía urgente por riesgo de vólvulo",
+   "El volteo está indicado también en el DAD",
+   "La cirugía está contraindicada si hay cetosis"
+  ],
+  "answer": 0,
+  "explanation": "El DAI no suele volvularse; se elige según caso.",
+  "why_wrong": [
+   "Correcta.",
+   "El riesgo de vólvulo es del DAD.",
+   "Nunca en DAD.",
+   "Se trata la cetosis a la vez."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0311"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q031",
+  "subtopic": "R03-tto-da",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Complicación tardía típica tras corregir un vólvulo:",
+  "options": [
+   "Timpanismo espumoso",
+   "Hipocalcemia puerperal",
+   "Fallo del vaciado pilórico (indigestión vagal tipo III)",
+   "Úlcera duodenal"
+  ],
+  "answer": 2,
+  "explanation": "Lesión vagal/isquemia: el abomaso no se vacía.",
+  "why_wrong": [
+   "No relacionado.",
+   "No es complicación típica.",
+   "Correcta.",
+   "No es lo típico."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q032",
+  "subtopic": "R03-ulcera",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Úlcera abomasal no perforada con melena y palidez de mucosas:",
+  "options": [
+   "Tipo I",
+   "Tipo III",
+   "Tipo IV",
+   "Tipo II"
+  ],
+  "answer": 3,
+  "explanation": "Tipo II = hemorragia intensa.",
+  "why_wrong": [
+   "Sangrado mínimo.",
+   "Perforada local, poca sangre.",
+   "Peritonitis difusa.",
+   "Correcta."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed. (2020), enfermedades del aparato digestivo de rumiantes",
+  "historical": [
+   "A0326",
+   "A0328",
+   "A0332"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q033",
+  "subtopic": "R03-ulcera",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "trap",
+  "stem": "Úlcera perforada con peritonitis aguda localizada (tipo III):",
+  "options": [
+   "Causa anemia grave y shock por hemorragia",
+   "Cursa con poca pérdida de sangre y signos parecidos a una RPT",
+   "Es siempre subclínica",
+   "Se acompaña de melena masiva"
+  ],
+  "answer": 1,
+  "explanation": "La perforación sellada produce peritonitis local, no hemorragia importante.",
+  "why_wrong": [
+   "Eso es el tipo II.",
+   "Correcta.",
+   "Hay fiebre y dolor.",
+   "Propio del tipo II."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed. (2020), enfermedades del aparato digestivo de rumiantes",
+  "historical": [
+   "A0326",
+   "A0328",
+   "A0323"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q034",
+  "subtopic": "R03-ulcera",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Las úlceras abomasales sangrantes producen heces:",
+  "options": [
+   "Negras y alquitranadas (melena)",
+   "Con sangre fresca",
+   "Amarillentas",
+   "Con arena"
+  ],
+  "answer": 0,
+  "explanation": "La sangre se digiere en su paso por el intestino.",
+  "why_wrong": [
+   "Correcta.",
+   "Indica origen distal.",
+   "No.",
+   "Impactación."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0316",
+   "A0322",
+   "A0332"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q035",
+  "subtopic": "R03-ulcera",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Factor de riesgo de úlcera abomasal en vacas de leche:",
+  "options": [
+   "Pastoreo extensivo con forraje fibroso",
+   "pH abomasal básico",
+   "Cambios frecuentes de lote",
+   "Raciones con mucha fibra"
+  ],
+  "answer": 2,
+  "explanation": "El estrés social aumenta el cortisol y altera la ingesta.",
+  "why_wrong": [
+   "No.",
+   "Es el pH bajo el que predispone.",
+   "Correcta.",
+   "Es el concentrado."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0322",
+   "B0476"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q036",
+  "subtopic": "R03-ulcera",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Dieta recomendada en una vaca con úlcera abomasal:",
+  "options": [
+   "Rica en concentrado para reponer sangre",
+   "Ayuno absoluto 5 días",
+   "Ensilado de maíz a voluntad",
+   "Heno de buena calidad, reduciendo concentrado"
+  ],
+  "answer": 3,
+  "explanation": "Menos AGV y ácido en el abomaso; más saliva tampón.",
+  "why_wrong": [
+   "Empeora la úlcera.",
+   "No indicado.",
+   "Muy fermentable.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0316"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q037",
+  "subtopic": "R03-ulcera",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Sobre los antisecretores en la vaca adulta con úlcera:",
+  "options": [
+   "La vía oral es la de elección",
+   "La vía parenteral es preferible porque la oral se diluye y degrada en el rumen",
+   "Se usan para bajar el pH abomasal",
+   "Los antibióticos son la medida principal"
+  ],
+  "answer": 1,
+  "explanation": "Salvo cierre de la gotera esofágica, la vía oral es poco eficaz.",
+  "why_wrong": [
+   "No.",
+   "Correcta.",
+   "Suben el pH.",
+   "No."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0322",
+   "A0327",
+   "B0475"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q038",
+  "subtopic": "R03-ulcera",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "En una úlcera tipo II con anemia grave, la transfusión:",
+  "options": [
+   "Es viable y está indicada",
+   "No es viable en campo",
+   "Está contraindicada",
+   "Solo en terneros"
+  ],
+  "answer": 0,
+  "explanation": "Puede hacerse con donante de la granja.",
+  "why_wrong": [
+   "Correcta.",
+   "Falso.",
+   "No.",
+   "No."
+  ],
+  "ref": "Divers & Peek, Rebhun's Diseases of Dairy Cattle 3ª ed. (2018), enfermedades del abomaso",
+  "historical": [
+   "A0332"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q039",
+  "subtopic": "R03-ulcera",
+  "species": "ternero",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causas frecuentes de úlcera de abomaso en terneros:",
+  "options": [
+   "Hipocalcemia",
+   "Gestación",
+   "Cambios bruscos de alimentación y cuerpos extraños",
+   "Pastos ricos en leguminosas"
+  ],
+  "answer": 2,
+  "explanation": "Mucosa inmadura, tricobezoares, cambios de dieta.",
+  "why_wrong": [
+   "Adultos.",
+   "No aplica.",
+   "Correcta.",
+   "Timpanismo."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed. (2020), enfermedades del aparato digestivo de rumiantes",
+  "historical": [
+   "A0323",
+   "A0328"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q040",
+  "subtopic": "R03-ulcera",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "No hay melena en la exploración rectal de una vaca con sospecha de úlcera:",
+  "options": [
+   "Descarta la úlcera",
+   "Confirma úlcera tipo IV",
+   "Indica tipo II",
+   "No la descarta: el sangrado puede ser intermitente o escaso"
+  ],
+  "answer": 3,
+  "explanation": "Repite la exploración y usa sangre oculta.",
+  "why_wrong": [
+   "Error.",
+   "No.",
+   "No.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "B0475"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q041",
+  "subtopic": "R03-impactacion",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa principal de impactación de abomaso:",
+  "options": [
+   "Concentrado rico en almidón",
+   "Forraje de mala calidad con poca agua o ingestión de arena",
+   "Leche en exceso",
+   "Pasto joven"
+  ],
+  "answer": 1,
+  "explanation": "Material poco digestible que no avanza.",
+  "why_wrong": [
+   "No.",
+   "Correcta.",
+   "No.",
+   "No."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0325",
+   "A0316"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q042",
+  "subtopic": "R03-impactacion",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Cuadro típico de impactación de abomaso:",
+  "options": [
+   "Inicio lento, heces escasas y secas con moco, masa tras el arco costal derecho",
+   "Inicio súbito y muerte en horas",
+   "Diarrea acuosa abundante",
+   "Masa tras el arco costal izquierdo"
+  ],
+  "answer": 0,
+  "explanation": "Proceso progresivo.",
+  "why_wrong": [
+   "Correcta.",
+   "No.",
+   "No.",
+   "Es el derecho."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0315",
+   "A0325"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q043",
+  "subtopic": "R03-impactacion",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "En la impactación de abomaso la analítica muestra:",
+  "options": [
+   "Acidosis metabólica",
+   "Hiperpotasemia",
+   "Alcalosis hipoclorémica e hipopotasémica",
+   "Hipercloremia"
+  ],
+  "answer": 2,
+  "explanation": "Secuestro de HCl como en los desplazamientos.",
+  "why_wrong": [
+   "Error.",
+   "No.",
+   "Correcta.",
+   "No."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0325",
+   "A0327"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q044",
+  "subtopic": "R03-impactacion",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "pronóstico",
+  "type": "case",
+  "stem": "Vaca con impactación abomasal, tumbada, débil, deshidratación moderada-grave y FC 118 lpm. Actuación más razonable:",
+  "options": [
+   "Fluidoterapia intensiva sola",
+   "Laxantes",
+   "Antibioterapia",
+   "Sacrificio"
+  ],
+  "answer": 3,
+  "explanation": "Pronóstico malo; los tratamientos rara vez resuelven una impactación avanzada.",
+  "why_wrong": [
+   "Insuficiente.",
+   "Insuficiente.",
+   "No resuelve.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0329"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q045",
+  "subtopic": "R03-ciego",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Dónde se ausculta el ping de una dilatación de ciego?",
+  "options": [
+   "Costillas 9–13 izquierdas",
+   "Fosa paralumbar derecha",
+   "Ventral izquierdo",
+   "Banda dorsal bilateral"
+  ],
+  "answer": 1,
+  "explanation": "El ciego está en el flanco derecho dorsal.",
+  "why_wrong": [
+   "DAI.",
+   "Correcta.",
+   "No.",
+   "Neumoperitoneo."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q046",
+  "subtopic": "R03-ciego",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "¿Cómo diferencias por exploración una torsión de una dilatación simple de ciego?",
+  "options": [
+   "En la torsión el ciego está tenso por recto",
+   "En la dilatación simple el ping llega a las costillas",
+   "En la dilatación hay dolor agudo intenso",
+   "No se pueden diferenciar"
+  ],
+  "answer": 0,
+  "explanation": "Tensión y extremo no alcanzable indican torsión.",
+  "why_wrong": [
+   "Correcta.",
+   "Eso es la torsión.",
+   "Dolor intenso es de la torsión.",
+   "Sí se diferencian."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0330"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q047",
+  "subtopic": "R03-ciego",
+  "species": "vaca",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "La dilatación de ciego se relaciona con:",
+  "options": [
+   "Volvulación primaria sin atonía",
+   "Úlcera cecal",
+   "Íleo paralítico con fermentación y gas",
+   "Hipermotilidad"
+  ],
+  "answer": 2,
+  "explanation": "Los AGV del almidón que llega al ciego causan atonía.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "Correcta.",
+   "No."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0333"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q048",
+  "subtopic": "R03-ciego",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de una dilatación leve de ciego sin torsión:",
+  "options": [
+   "Siempre cirugía",
+   "Volteo",
+   "Ringer lactato y bicarbonato",
+   "Calcio, purgantes salinos y colinérgicos (neostigmina), más forraje"
+  ],
+  "answer": 3,
+  "explanation": "Se usan juntos purgantes y colinérgicos.",
+  "why_wrong": [
+   "No.",
+   "Inútil.",
+   "No.",
+   "Correcta."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0331",
+   "A0312",
+   "A0327"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q049",
+  "subtopic": "R03-ciego",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signo de torsión de ciego:",
+  "options": [
+   "Estado general excelente",
+   "Levanta los cuartos traseros y cocea el abdomen",
+   "Cetonuria sola",
+   "Ping izquierdo"
+  ],
+  "answer": 1,
+  "explanation": "Dolor intenso.",
+  "why_wrong": [
+   "No.",
+   "Correcta.",
+   "No.",
+   "No."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0334"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "R03-Q050",
+  "subtopic": "R03-ciego",
+  "species": "vaca",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Animal típico de dilatación de ciego:",
+  "options": [
+   "Vaca lechera de alto rendimiento de 3–5 años",
+   "Vaca de carne menor de 3 años",
+   "Ternero de 1 semana",
+   "Toro en pastoreo"
+  ],
+  "answer": 0,
+  "explanation": "Raciones ricas en concentrado.",
+  "why_wrong": [
+   "Correcta.",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed. (2017), cap. 8: enfermedades del abomaso",
+  "historical": [
+   "A0331",
+   "A0334"
+  ],
+  "priority": "S",
+  "topic": "R03",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

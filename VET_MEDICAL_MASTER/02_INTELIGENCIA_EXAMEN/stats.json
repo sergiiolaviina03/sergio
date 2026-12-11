@@ -2,7 +2,7 @@
  "total_items": 488,
  "items_A": 364,
  "items_B": 124,
- "conceptos_unicos": 404,
+ "conceptos_unicos": 402,
  "clusters_repetidos": 77,
  "por_tema": {
   "D01": {
@@ -14,10 +14,10 @@
    "titulo": "Afecciones orofaríngeas. Aproximación al paciente con disfagia"
   },
   "D02": {
-   "items": 4,
-   "unicos": 3,
+   "items": 5,
+   "unicos": 4,
    "A": 3,
-   "B": 1,
+   "B": 2,
    "tier_evidencia": "D",
    "titulo": "Esófago: regurgitación, megaesófago, esofagitis, obstrucción y cuerpo extraño"
   },
@@ -70,26 +70,26 @@
    "titulo": "Páncreas exocrino: pancreatitis e insuficiencia pancreática exocrina"
   },
   "R01": {
-   "items": 33,
-   "unicos": 30,
-   "A": 33,
+   "items": 34,
+   "unicos": 31,
+   "A": 34,
    "B": 0,
    "tier_evidencia": "S",
    "titulo": "Reticulorumen I: alteraciones motoras y de la pared (timpanismo, RPT, indigestión vagal)"
   },
   "R02": {
-   "items": 24,
-   "unicos": 22,
-   "A": 24,
+   "items": 25,
+   "unicos": 23,
+   "A": 25,
    "B": 0,
    "tier_evidencia": "A",
    "titulo": "Reticulorumen II: alteraciones fermentativas (indigestión simple, alcalosis, acidosis)"
   },
   "R03": {
-   "items": 33,
-   "unicos": 28,
-   "A": 28,
-   "B": 5,
+   "items": 32,
+   "unicos": 27,
+   "A": 26,
+   "B": 6,
    "tier_evidencia": "S",
    "titulo": "Abomaso y ciego: desplazamientos, vólvulo, úlcera, impactación, dilatación-torsión de ciego"
   },
@@ -110,34 +110,34 @@
    "titulo": "Síndrome cólico en équidos"
   },
   "P01": {
-   "items": 48,
-   "unicos": 39,
-   "A": 35,
-   "B": 13,
+   "items": 43,
+   "unicos": 35,
+   "A": 34,
+   "B": 9,
    "tier_evidencia": "S",
    "titulo": "Vías altas: cavidad nasal y laringe (secreción nasal, estridor/estertor, BOAS, parálisis laríngea)"
   },
   "P02": {
-   "items": 42,
-   "unicos": 35,
-   "A": 36,
-   "B": 6,
+   "items": 44,
+   "unicos": 37,
+   "A": 35,
+   "B": 9,
    "tier_evidencia": "S",
    "titulo": "Vías bajas: tráquea y bronquios (tos, colapso traqueal, CIRDC, bronquitis crónica, asma felina)"
   },
   "P03": {
-   "items": 30,
-   "unicos": 26,
-   "A": 23,
+   "items": 32,
+   "unicos": 28,
+   "A": 25,
    "B": 7,
    "tier_evidencia": "S",
    "titulo": "Parénquima pulmonar: dificultad respiratoria, neumonías, edema, enfermedad vascular pulmonar"
   },
   "P04": {
-   "items": 25,
-   "unicos": 22,
+   "items": 24,
+   "unicos": 18,
    "A": 15,
-   "B": 10,
+   "B": 9,
    "tier_evidencia": "A",
    "titulo": "Cavidad pleural: derrame pleural, quilotórax, piotórax, neumotórax"
   },
@@ -192,16 +192,16 @@
  },
  "por_bloque": {
   "I Digestivo monogástricos": {
-   "items": 109,
-   "unicos": 90
+   "items": 110,
+   "unicos": 91
   },
   "II Digestivo grandes animales": {
-   "items": 126,
-   "unicos": 111
+   "items": 127,
+   "unicos": 112
   },
   "III Respiratorio": {
-   "items": 145,
-   "unicos": 122
+   "items": 143,
+   "unicos": 118
   },
   "IV Cardiovascular": {
    "items": 108,
@@ -260,7 +260,7 @@
   },
   "Secreción nasal / epistaxis": {
    "items": 41,
-   "conceptos_unicos": 37
+   "conceptos_unicos": 36
   },
   "Aspergilosis / criptococosis": {
    "items": 9,
@@ -304,7 +304,7 @@
   },
   "Derrame pleural / quilotórax / piotórax": {
    "items": 32,
-   "conceptos_unicos": 26
+   "conceptos_unicos": 25
   },
   "Neumotórax": {
    "items": 8,
@@ -437,7 +437,7 @@
  },
  "repetidas_mas_veces": [
   {
-   "cluster": "K203",
+   "cluster": "K201",
    "tema": "D08",
    "n": 4,
    "ids": [
@@ -460,7 +460,29 @@
    "enunciado": "Cual o cuales de las siguientes afirmaciones es correcta en relación con la estenosis aórtica"
   },
   {
-   "cluster": "K128",
+   "cluster": "K057",
+   "tema": "P04",
+   "n": 3,
+   "ids": [
+    "A0063",
+    "A0072",
+    "B0442"
+   ],
+   "enunciado": "Un gato Persa de 1 año de edad se presenta en consulta con signos de dificultad respiratoria. Una semana antes había comenzado a mostrar menos apetito y menor actividad física. La exploración física m"
+  },
+  {
+   "cluster": "K066",
+   "tema": "P01",
+   "n": 3,
+   "ids": [
+    "A0075",
+    "A0076",
+    "B0364"
+   ],
+   "enunciado": "El diagnóstico diferencial de DESCARGA NASAL HEMORRÁGICA debe incluir procesos como borreliosis, dirofilariosis, hipertensión sistémica y coagulopatías."
+  },
+  {
+   "cluster": "K126",
    "tema": "P03",
    "n": 3,
    "ids": [
@@ -471,7 +493,7 @@
    "enunciado": "En relación con la neumonía bacteriana (NB) podemos afirmar que:"
   },
   {
-   "cluster": "K290",
+   "cluster": "K288",
    "tema": "R03",
    "n": 3,
    "ids": [
@@ -482,7 +504,7 @@
    "enunciado": "En relación a las úlceras de abomaso podemos afirmar que:"
   },
   {
-   "cluster": "K293",
+   "cluster": "K291",
    "tema": "R03",
    "n": 3,
    "ids": [
@@ -493,7 +515,7 @@
    "enunciado": "Señala la respuesta correcta acerca de la úlcera de abomaso:"
   },
   {
-   "cluster": "K312",
+   "cluster": "K310",
    "tema": "R04",
    "n": 3,
    "ids": [
@@ -755,7 +777,7 @@
   },
   {
    "cluster": "K056",
-   "tema": "P01",
+   "tema": "P04",
    "n": 2,
    "ids": [
     "A0062",
@@ -774,27 +796,7 @@
    "enunciado": "Un perro mestizo macho de 5 años se presenta en consulta debido a una tos seca no productiva que apareció de manera repentina hace 24h. Más allá de su tos el paciente se muestra alerta, activo y con b"
   },
   {
-   "cluster": "K064",
-   "tema": "P01",
-   "n": 2,
-   "ids": [
-    "A0072",
-    "B0442"
-   ],
-   "enunciado": "Una gata Persa de 12 años de edad se presenta en consulta con signos de dificultad respiratoria. Una semana antes había comenzado a mostrar menos apetito y menor actividad física. La exploración físic"
-  },
-  {
-   "cluster": "K068",
-   "tema": "P01",
-   "n": 2,
-   "ids": [
-    "A0076",
-    "B0364"
-   ],
-   "enunciado": "El diagnóstico diferencial de SANGRADO NASAL debe incluir procesos como leishmaniosis, ehrlichiosis, hipertensión sistémica y coagulopatías."
-  },
-  {
-   "cluster": "K074",
+   "cluster": "K072",
    "tema": "P01",
    "n": 2,
    "ids": [
@@ -804,7 +806,7 @@
    "enunciado": "Señala el enunciado verdadero en relación con las afecciones de la CAVIDAD NASAL en la especie felina:"
   },
   {
-   "cluster": "K076",
+   "cluster": "K074",
    "tema": "P01",
    "n": 2,
    "ids": [
@@ -814,7 +816,7 @@
    "enunciado": "Enunciado verdadero en relación con las siguientes afecciones de VÍAS RESPIRATORIAS ALTAS:"
   },
   {
-   "cluster": "K082",
+   "cluster": "K080",
    "tema": "P01",
    "n": 2,
    "ids": [
@@ -824,7 +826,7 @@
    "enunciado": "Cuál de entre los siguientes registros sitúa a la PARÁLISIS LARÍNGEA como unos de los principales diagnósticos diferenciales"
   },
   {
-   "cluster": "K086",
+   "cluster": "K084",
    "tema": "P01",
    "n": 2,
    "ids": [
@@ -834,7 +836,7 @@
    "enunciado": "En relación con parálisis laríngea en perros podemos afirmar que:"
   },
   {
-   "cluster": "K087",
+   "cluster": "K085",
    "tema": "P01",
    "n": 2,
    "ids": [
@@ -844,7 +846,7 @@
    "enunciado": "Cuál de las siguientes anormalidades se describen en pacientes BRAQUICÉFALOS que provocan la coexistencia de sintomatología digestiva junto con la respiratoria:"
   },
   {
-   "cluster": "K095",
+   "cluster": "K093",
    "tema": "P02",
    "n": 2,
    "ids": [
@@ -854,7 +856,7 @@
    "enunciado": "Cuál de los siguientes registros sitúa al COLAPSO TRAQUEAL como uno de los principales diagnósticos diferenciales"
   },
   {
-   "cluster": "K100",
+   "cluster": "K098",
    "tema": "P02",
    "n": 2,
    "ids": [
@@ -864,7 +866,7 @@
    "enunciado": "Señala el enunciado correcto en relación con el colapso traqueal:"
   },
   {
-   "cluster": "K103",
+   "cluster": "K101",
    "tema": "P02",
    "n": 2,
    "ids": [
@@ -874,7 +876,7 @@
    "enunciado": "Señala la respuesta o respuestas correctas en relación con la broncomalacia."
   },
   {
-   "cluster": "K112",
+   "cluster": "K110",
    "tema": "P02",
    "n": 2,
    "ids": [
@@ -884,7 +886,7 @@
    "enunciado": "En relación con la Bronquitis Crónica Canina:"
   },
   {
-   "cluster": "K119",
+   "cluster": "K117",
    "tema": "P02",
    "n": 2,
    "ids": [
@@ -894,7 +896,7 @@
    "enunciado": "Indica los enunciados verdaderos en relación con el tratamiento del asma felina"
   },
   {
-   "cluster": "K121",
+   "cluster": "K119",
    "tema": "P02",
    "n": 2,
    "ids": [
@@ -904,7 +906,7 @@
    "enunciado": "Que sentencia es cierta con respecto al asma felina:"
   },
   {
-   "cluster": "K126",
+   "cluster": "K124",
    "tema": "P03",
    "n": 2,
    "ids": [
@@ -914,7 +916,7 @@
    "enunciado": "Cuál de los siguientes son medidas terapéuticas obligadas en caso de neumonía bacteriana"
   },
   {
-   "cluster": "K136",
+   "cluster": "K134",
    "tema": "P03",
    "n": 2,
    "ids": [
@@ -924,7 +926,7 @@
    "enunciado": "Señala la respuesta FALSA en relación con la neumonía eosinofílica canina."
   },
   {
-   "cluster": "K146",
+   "cluster": "K144",
    "tema": "P04",
    "n": 2,
    "ids": [
@@ -934,7 +936,7 @@
    "enunciado": "Indica el porcentaje de cada una de estas causas de derrame pleural en la especie felina:"
   },
   {
-   "cluster": "K150",
+   "cluster": "K148",
    "tema": "P04",
    "n": 2,
    "ids": [
@@ -944,7 +946,7 @@
    "enunciado": "En qué situaciones el estudio del líquido pleural mediante toracocentesis NO es una prueba complementaria de utilidad para la gestión del caso"
   },
   {
-   "cluster": "K152",
+   "cluster": "K150",
    "tema": "P04",
    "n": 2,
    "ids": [
@@ -954,7 +956,7 @@
    "enunciado": "Señala las respuestas verdaderas en relación con el quilotórax."
   },
   {
-   "cluster": "K156",
+   "cluster": "K154",
    "tema": "D02",
    "n": 2,
    "ids": [
@@ -964,7 +966,7 @@
    "enunciado": "Buster es un Golden Retriever de 4 años que se presenta en consulta con un cuadro de regurgitación desde hace 3 meses. En la radiografía de tórax se confirma la presencia de una dilatación generalizad"
   },
   {
-   "cluster": "K157",
+   "cluster": "K155",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -974,7 +976,7 @@
    "enunciado": "Fresita es una Yorkshire de 4 meses que llegó a consulta con signos de encefalopatía hepática y un cuadro compatible con shunt Portosistémico. ¿Qué parámetro/s sería interesante valorar?"
   },
   {
-   "cluster": "K160",
+   "cluster": "K158",
    "tema": "D04",
    "n": 2,
    "ids": [
@@ -984,7 +986,7 @@
    "enunciado": "Lola es una cachorra de 6 meses y 1.5 kg de peso que acude a consulta con un cuadro de vómitos y diarrea desde hace 2 días; vacunaciones y desparasitaciones están al día. En el examen físico general, "
   },
   {
-   "cluster": "K161",
+   "cluster": "K159",
    "tema": "D04",
    "n": 2,
    "ids": [
@@ -994,7 +996,7 @@
    "enunciado": "Milú, es un gato siamés de 13 años, que acude a consulta con un cuadro de pérdida de peso y diarrea desde hace unos 2 meses. Señala cuál de las siguientes afirmaciones es VERDADERA:"
   },
   {
-   "cluster": "K171",
+   "cluster": "K169",
    "tema": "D01",
    "n": 2,
    "ids": [
@@ -1004,7 +1006,7 @@
    "enunciado": "En relación a la disfagia indica cuál de las siguientes afirmaciones es VERDADERA:"
   },
   {
-   "cluster": "K178",
+   "cluster": "K176",
    "tema": "D03",
    "n": 2,
    "ids": [
@@ -1014,7 +1016,7 @@
    "enunciado": "En relación a la gastritis aguda podemos afirmar:"
   },
   {
-   "cluster": "K179",
+   "cluster": "K177",
    "tema": "D03",
    "n": 2,
    "ids": [
@@ -1024,7 +1026,7 @@
    "enunciado": "En relación a las úlceras gástricas, señala cuál de las siguientes afirmaciones es VERDADERA:"
   },
   {
-   "cluster": "K206",
+   "cluster": "K204",
    "tema": "D08",
    "n": 2,
    "ids": [
@@ -1034,7 +1036,7 @@
    "enunciado": "En relación a las alteraciones pancreáticas podemos afirmar que:"
   },
   {
-   "cluster": "K207",
+   "cluster": "K205",
    "tema": "D08",
    "n": 2,
    "ids": [
@@ -1044,7 +1046,7 @@
    "enunciado": "Respecto a la pancreatitis en el perro podemos afirmar"
   },
   {
-   "cluster": "K208",
+   "cluster": "K206",
    "tema": "D08",
    "n": 2,
    "ids": [
@@ -1054,7 +1056,7 @@
    "enunciado": "Respecto a la insuficiencia pancreática exocrina (IPE) podemos afirmar que:"
   },
   {
-   "cluster": "K213",
+   "cluster": "K211",
    "tema": "D06",
    "n": 2,
    "ids": [
@@ -1064,7 +1066,7 @@
    "enunciado": "En relación al diagnóstico de la enfermedad hepática, señala la respuesta FALSA:"
   },
   {
-   "cluster": "K216",
+   "cluster": "K214",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1074,7 +1076,7 @@
    "enunciado": "Cuál es el signo más característico de encefalopatía hepática en gatos. Seleccione una:"
   },
   {
-   "cluster": "K220",
+   "cluster": "K218",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1084,7 +1086,7 @@
    "enunciado": "Señala la respuesta correcta en relación a la colangitis o enfermedad hepatobiliar inflamatoria:"
   },
   {
-   "cluster": "K225",
+   "cluster": "K223",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1094,7 +1096,7 @@
    "enunciado": "Los shunt intrahepáticos son más comunes en perros de raza grande"
   },
   {
-   "cluster": "K226",
+   "cluster": "K224",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1104,7 +1106,7 @@
    "enunciado": "Señala la respuesta FALSA acerca del shunt portosistémico:"
   },
   {
-   "cluster": "K234",
+   "cluster": "K232",
    "tema": "R01",
    "n": 2,
    "ids": [
@@ -1114,7 +1116,7 @@
    "enunciado": "Señala la respuesta correcta en relación al timpanismo:"
   },
   {
-   "cluster": "K237",
+   "cluster": "K235",
    "tema": "R01",
    "n": 2,
    "ids": [
@@ -1124,7 +1126,7 @@
    "enunciado": "Respecto a la rumia, marque las respuestas correctas."
   },
   {
-   "cluster": "K239",
+   "cluster": "K237",
    "tema": "R02",
    "n": 2,
    "ids": [
@@ -1134,7 +1136,7 @@
    "enunciado": "La indigestión ruminal con acidosis, desde el punto de vista fisiopatológico, se considera y clasifica como:"
   },
   {
-   "cluster": "K259",
+   "cluster": "K257",
    "tema": "R02",
    "n": 2,
    "ids": [
@@ -1144,7 +1146,7 @@
    "enunciado": "Con respecto a la indigestión ruminal con alcalosis:"
   },
   {
-   "cluster": "K280",
+   "cluster": "K278",
    "tema": "R01",
    "n": 2,
    "ids": [
@@ -1154,7 +1156,7 @@
    "enunciado": "Señala la respuesta correcta acerca de la retículo-peritonitis traumática (RPT):"
   },
   {
-   "cluster": "K291",
+   "cluster": "K289",
    "tema": "R03",
    "n": 2,
    "ids": [
@@ -1164,7 +1166,7 @@
    "enunciado": "En relación al desplazamiento de abomaso marca la cierta:"
   },
   {
-   "cluster": "K314",
+   "cluster": "K312",
    "tema": "R04",
    "n": 2,
    "ids": [
@@ -1174,7 +1176,7 @@
    "enunciado": "Señala la respuesta correcta acerca de la diarrea neonatal (infecciosa) en terneros:"
   },
   {
-   "cluster": "K317",
+   "cluster": "K315",
    "tema": "R04",
    "n": 2,
    "ids": [
@@ -1184,7 +1186,7 @@
    "enunciado": "Terneros que no maman de sus madres pueden desarrollar abomasitis por:"
   },
   {
-   "cluster": "K319",
+   "cluster": "K317",
    "tema": "R04",
    "n": 2,
    "ids": [
@@ -1194,7 +1196,7 @@
    "enunciado": "En relación a la evaluación con el examen físico del grado de acidosis podemos afirmar:"
   },
   {
-   "cluster": "K354",
+   "cluster": "K352",
    "tema": "C03",
    "n": 2,
    "ids": [
@@ -1204,7 +1206,7 @@
    "enunciado": "Señala la respuesta o respuestas verdaderas en relación con la cardiomiopatía dilatada canina."
   },
   {
-   "cluster": "K377",
+   "cluster": "K375",
    "tema": "D03",
    "n": 2,
    "ids": [
