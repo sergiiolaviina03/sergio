@@ -52,5 +52,23 @@
   "thumb": "11_VIDEOS/R01/R01_miniatura.jpg",
   "minutes": 8.4,
   "scenes": 22
+ },
+ "R02": {
+  "topic": "R02",
+  "title": "Reticulorumen II: alteraciones fermentativas (indigestión simple, acidosis aguda y subaguda, alcalosis)",
+  "file": "11_VIDEOS/R02/R02_video.mp4",
+  "srt": "11_VIDEOS/R02/R02_video.srt",
+  "thumb": "11_VIDEOS/R02/R02_miniatura.jpg",
+  "minutes": 7.5,
+  "scenes": 19
+ },
+ "R03": {
+  "topic": "R03",
+  "title": "Abomaso y ciego: desplazamientos, vólvulo, úlcera, impactación y dilatación-torsión de ciego",
+  "file": "11_VIDEOS/R03/R03_video.mp4",
+  "srt": "11_VIDEOS/R03/R03_video.srt",
+  "thumb": "11_VIDEOS/R03/R03_miniatura.jpg",
+  "minutes": 4.3,
+  "scenes": 9
  }
 }

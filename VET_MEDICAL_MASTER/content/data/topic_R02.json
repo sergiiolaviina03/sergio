@@ -1,2657 +1,3098 @@
 {
- "topic": "R02",
- "title": "Reticulorumen II: alteraciones fermentativas (indigestión simple, acidosis aguda y subaguda, alcalosis)",
- "tier": "A",
- "tier_reason": "frecuencia histórica observada (24 preguntas en los recopilatorios, 22 del tema) + peso curricular en el bloque de grandes animales + conceptos (pH, flora, tratamiento) muy repetidos",
- "subtopics": [
-  {
-   "id": "R02-fisiologia",
-   "name": "Fisiología de la fermentación ruminal",
-   "tier": "A"
-  },
-  {
-   "id": "R02-simple",
-   "name": "Indigestión simple",
-   "tier": "A"
-  },
-  {
-   "id": "R02-acidosis-aguda",
-   "name": "Acidosis láctica aguda",
-   "tier": "S"
-  },
-  {
-   "id": "R02-sara",
-   "name": "SARA",
-   "tier": "A"
-  },
-  {
-   "id": "R02-alcalosis",
-   "name": "Alcalosis ruminal y putrefacción",
-   "tier": "A"
-  },
-  {
-   "id": "R02-liquido",
-   "name": "Examen del líquido ruminal y DD",
-   "tier": "A"
-  }
- ],
- "questions": [
-  {
-   "id": "R02-Q001",
-   "subtopic": "R02-fisiologia",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "¿Cuál es el principal tampón del rumen bovino?",
-   "options": [
-    "La saliva rica en bicarbonato y fosfato",
-    "El ácido láctico",
-    "El amoníaco de la urea",
-    "La bilis"
-   ],
-   "answer": 0,
-   "explanation": "La saliva (≈100–180 L/día, pH ≈8,2) aporta HCO₃⁻ y fosfato; su producción depende de la masticación y la rumia.",
-   "why_wrong": [
-    "—",
-    "El láctico acidifica, no tampona",
-    "El NH₃ alcaliniza pero no es el sistema tampón fisiológico",
-    "La bilis no llega al rumen"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q002",
-   "subtopic": "R02-fisiologia",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "El pH normal del líquido ruminal de una vaca es aproximadamente:",
-   "options": [
-    "4,5–5,0",
-    "6,0–7,0",
-    "5,2–5,6",
-    "7,5–8,5"
-   ],
-   "answer": 1,
-   "explanation": "Entre 6 y 7 según la dieta.",
-   "why_wrong": [
-    "Acidosis grave",
-    "—",
-    "SARA",
-    "Alcalosis"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0283"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q003",
-   "subtopic": "R02-fisiologia",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "¿Qué AGV es el principal precursor de la glucosa en la vaca?",
-   "options": [
-    "Acético",
-    "Butírico",
-    "Propiónico",
-    "Láctico"
-   ],
-   "answer": 2,
-   "explanation": "El propionato es el sustrato gluconeogénico principal en el hígado del rumiante.",
-   "why_wrong": [
-    "Va a la grasa láctea",
-    "Lo usa la pared ruminal (BHB)",
-    "—",
-    "No es un AGV ni se acumula normalmente"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q004",
-   "subtopic": "R02-fisiologia",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "La fibra físicamente efectiva protege frente a la acidosis principalmente porque:",
-   "options": [
-    "Neutraliza químicamente el ácido láctico",
-    "Inhibe a Streptococcus bovis directamente",
-    "Aporta proteína para la flora",
-    "Estimula masticación y rumia, aumentando la saliva"
-   ],
-   "answer": 3,
-   "explanation": "Las partículas largas estimulan rumia y salivación (tampón) y la motilidad.",
-   "why_wrong": [
-    "La fibra no neutraliza químicamente",
-    "No tiene efecto antibacteriano directo",
-    "No es su función",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q005",
-   "subtopic": "R02-fisiologia",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "¿Qué bacterias convierten el lactato en propionato en el rumen sano?",
-   "options": [
-    "Megasphaera elsdenii y Selenomonas ruminantium",
-    "Lactobacillus spp.",
-    "Escherichia coli y Proteus",
-    "Fusobacterium necrophorum"
-   ],
-   "answer": 0,
-   "explanation": "Las utilizadoras de lactato mantienen su concentración mínima; son lentas y sensibles al pH bajo.",
-   "why_wrong": [
-    "—",
-    "Producen lactato",
-    "Proteolíticas de la alcalosis",
-    "Patógeno del absceso hepático"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q006",
-   "subtopic": "R02-fisiologia",
-   "species": "vaca",
-   "difficulty": 3,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "La flora celulolítica ruminal empieza a inhibirse de forma relevante cuando el pH desciende por debajo de:",
-   "options": [
-    "7,5",
-    "≈6",
-    "4,0",
-    "No le afecta el pH"
-   ],
-   "answer": 1,
-   "explanation": "Las celulolíticas se inhiben por debajo de ≈6 (Russell & Wilson 1996); por debajo de 5 la digestión de la celulosa se detiene.",
-   "why_wrong": [
-    "Es pH normal-alto",
-    "—",
-    "Muy por debajo; ya estarían inhibidas",
-    "Falso"
-   ],
-   "ref": "Russell JB & Wilson DB. J Dairy Sci 1996;79:1503-9",
-   "historical": [
-    "A0273"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q007",
-   "subtopic": "R02-fisiologia",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "fisiopatología",
-   "type": "tf",
-   "stem": "Los protozoos ruminales son de los primeros microorganismos en desaparecer cuando el pH cae por debajo de 5.",
-   "options": [
-    "Verdadero",
-    "Falso"
-   ],
-   "answer": 0,
-   "explanation": "Son muy sensibles al pH bajo; su ausencia es un dato de acidosis.",
-   "why_wrong": [
-    "—",
-    "Lo es"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q008",
-   "subtopic": "R02-simple",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Desde el punto de vista fisiopatológico, la indigestión ruminal con acidosis se clasifica como:",
-   "options": [
-    "Alteración neurovegetativa",
-    "Alteración de la pared",
-    "Alteración reticulorruminal fermentativa",
-    "Indigestión secundaria"
-   ],
-   "answer": 2,
-   "explanation": "Junto a la simple, la alcalosis y la putrefacción, es una alteración de la fermentación.",
-   "why_wrong": [
-    "Timpanismo, indigestión vagal",
-    "Ruminitis, paraqueratosis, RPT",
-    "—",
-    "Secuela de enfermedad sistémica"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0263",
-    "A0277"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q009",
-   "subtopic": "R02-simple",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "La indigestión ruminal simple se caracteriza por:",
-   "options": [
-    "Atonía secundaria del rumen y fiebre",
-    "pH ruminal inferior a 4,5",
-    "Distensión por gas y espuma",
-    "Atonía primaria del rumen con descenso de la producción láctea"
-   ],
-   "answer": 3,
-   "explanation": "Es primaria (origen en la dieta) y cursa con ↓ leche y constantes normales.",
-   "why_wrong": [
-    "Es primaria y sin fiebre",
-    "Acidosis comatosa",
-    "Eso es timpanismo",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0267",
-    "A0270"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q010",
-   "subtopic": "R02-simple",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "¿Qué hallazgo es propio de la indigestión simple?",
-   "options": [
-    "Constantes vitales normales",
-    "Taquicardia > 100 lpm",
-    "Producción aumentada de amoníaco",
-    "Meteorismo grave"
-   ],
-   "answer": 0,
-   "explanation": "El signo discriminante es que T, FC y FR son normales.",
-   "why_wrong": [
-    "—",
-    "Acidosis grave",
-    "Alcalosis",
-    "Es leve-moderado"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0266"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q011",
-   "subtopic": "R02-simple",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Causa típica de indigestión simple:",
-   "options": [
-    "Ingesta accidental de 30 kg de cebada",
-    "Cambio brusco a un ensilado de mala calidad",
-    "Raciones con urea mal mezclada",
-    "Cuerpo extraño metálico"
-   ],
-   "answer": 1,
-   "explanation": "Error dietético moderado: cambio brusco o alimento de mala calidad.",
-   "why_wrong": [
-    "Acidosis aguda",
-    "—",
-    "Alcalosis",
-    "RPT"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q012",
-   "subtopic": "R02-simple",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Para estimular la motilidad ruminal en una paresia por indigestión se utilizan:",
-   "options": [
-    "Parasimpaticolíticos",
-    "Purgantes salinos a baja dosis",
-    "Parasimpaticomiméticos",
-    "Atropina"
-   ],
-   "answer": 2,
-   "explanation": "Aumentan la acción colinérgica vagal (p. ej. neostigmina). Su eficacia clínica real es limitada.",
-   "why_wrong": [
-    "Inhiben la motilidad",
-    "Vacían; no estimulan la motilidad",
-    "—",
-    "Es un parasimpaticolítico"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0268"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q013",
-   "subtopic": "R02-simple",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "La transfaunación con líquido ruminal de una vaca sana corrige principalmente:",
-   "options": [
-    "La hipocalcemia",
-    "La deshidratación",
-    "La acidosis sistémica",
-    "La disbiosis ruminal"
-   ],
-   "answer": 3,
-   "explanation": "Repone bacterias y protozoos.",
-   "why_wrong": [
-    "Requiere calcio",
-    "Requiere fluidos",
-    "Requiere bicarbonato IV",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0268"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q014",
-   "subtopic": "R02-simple",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "pronóstico",
-   "type": "mcq",
-   "stem": "Una vaca con presunta indigestión simple no mejora a las 72 h de corregir la dieta. Lo más adecuado es:",
-   "options": [
-    "Replantear el diagnóstico (RPT, desplazamiento, vagal, cetosis)",
-    "Repetir neostigmina indefinidamente",
-    "Administrar suero glucosado",
-    "Darla de alta"
-   ],
-   "answer": 0,
-   "explanation": "La simple resuelve en 24–48 h; si no, buscar otra causa.",
-   "why_wrong": [
-    "—",
-    "No resuelve la causa",
-    "Sin indicación",
-    "Imprudente"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q015",
-   "subtopic": "R02-simple",
-   "species": "vaca",
-   "difficulty": 3,
-   "competence": "fisiopatología",
-   "type": "trap",
-   "stem": "En la indigestión simple, la alteración del pH ruminal:",
-   "options": [
-    "Nunca interviene en la patogenia",
-    "Puede desviarse ligeramente hacia ácido o alcalino según la causa",
-    "Siempre baja de 4,5",
-    "Siempre supera 8,5"
-   ],
-   "answer": 1,
-   "explanation": "Los cambios ligeros de pH contribuyen a la hipomotilidad.",
-   "why_wrong": [
-    "Sí interviene",
-    "—",
-    "Acidosis comatosa",
-    "Alcalosis extrema"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0267",
-    "A0270"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q016",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Factor predisponente de la acidosis ruminal:",
-   "options": [
-    "Raciones pobres en HC y ricas en fibra",
-    "Mayor número de tomas al día",
-    "Raciones ricas en HC de fácil digestión y pobres en fibra",
-    "Grano entero"
-   ],
-   "answer": 2,
-   "explanation": "Aumentan la velocidad de fermentación y reducen la saliva.",
-   "why_wrong": [
-    "Es al revés",
-    "Lo previene",
-    "—",
-    "Lo molido predispone"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0271"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q017",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Etiología de la indigestión ruminal con acidosis:",
-   "options": [
-    "Todas son ciertas",
-    "Paja amoniacada",
-    "Raciones con urea",
-    "Ingesta copiosa, a veces accidental, de concentrado rico en HC"
-   ],
-   "answer": 3,
-   "explanation": "Las otras opciones causan alcalosis.",
-   "why_wrong": [
-    "Las otras dos opciones son causas de alcalosis",
-    "Alcalosis",
-    "Alcalosis",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0278"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q018",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "sequence",
-   "stem": "Orden correcto en la acidosis láctica aguda:",
-   "options": [
-    "S. bovis → láctico → pH < 5 → Lactobacillus → osmolaridad ↑",
-    "Lactobacillus → S. bovis → pH < 5",
-    "Osmolaridad ↓ → S. bovis → alcalosis",
-    "E. coli → NH₃ → pH < 5"
-   ],
-   "answer": 0,
-   "explanation": "S. bovis prolifera primero; con pH < 5 lo releva Lactobacillus.",
-   "why_wrong": [
-    "—",
-    "Orden invertido",
-    "Osmolaridad aumenta",
-    "Eso es alcalosis"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q019",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "fisiopatología",
-   "type": "tf",
-   "stem": "En la acidosis ruminal aumenta la presión osmótica endorruminal.",
-   "options": [
-    "Verdadero",
-    "Falso"
-   ],
-   "answer": 0,
-   "explanation": "Lactato, glucosa y AGV hacen la luz hiperosmolar; el agua sale del plasma.",
-   "why_wrong": [
-    "—",
-    "Sí aumenta"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0274"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q020",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "La deshidratación de la acidosis láctica aguda se explica sobre todo por:",
-   "options": [
-    "Vómito",
-    "Paso de agua del plasma al rumen por hiperosmolaridad ruminal",
-    "Poliuria por diabetes",
-    "Sudoración"
-   ],
-   "answer": 1,
-   "explanation": "El agua queda secuestrada en el rumen (tercer espacio).",
-   "why_wrong": [
-    "Los rumiantes no vomitan así",
-    "—",
-    "No",
-    "No"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0274"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q021",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 3,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "La acidosis metabólica sistémica con anión gap elevado se debe principalmente a:",
-   "options": [
-    "L-lactato, que se metaboliza muy lento",
-    "Amoníaco",
-    "D-lactato, que se metaboliza lentamente",
-    "Cloruro"
-   ],
-   "answer": 2,
-   "explanation": "El D-lactato producido por Lactobacillus se acumula en sangre.",
-   "why_wrong": [
-    "El L se metaboliza rápido",
-    "Alcalosis",
-    "—",
-    "No es el anión no medido"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q022",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "pH ruminal de 4,5–5,0 es compatible con:",
-   "options": [
-    "Normalidad",
-    "Acidosis leve",
-    "Alcalosis",
-    "Acidosis grave"
-   ],
-   "answer": 3,
-   "explanation": "Leve > 5; grave 4,5–5; comatosa < 4,5.",
-   "why_wrong": [
-    "6–7",
-    "> 5",
-    "7,5–8,5",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0283"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q023",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "En la forma comatosa de la acidosis, el pH ruminal es:",
-   "options": [
-    "< 4,5",
-    "4,5–5,0",
-    "5,2–5,6",
-    "≈ 8"
-   ],
-   "answer": 0,
-   "explanation": "Forma comatosa: < 4,5.",
-   "why_wrong": [
-    "—",
-    "Grave",
-    "SARA",
-    "Alcalosis"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0279"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q024",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "En la acidosis leve, la distensión abdominal se observa en:",
-   "options": [
-    "Flanco derecho medio-superior",
-    "Flanco izquierdo",
-    "Región prepúbica",
-    "No hay distensión posible"
-   ],
-   "answer": 1,
-   "explanation": "El rumen ocupa el lado izquierdo.",
-   "why_wrong": [
-    "Abomaso/ciego",
-    "—",
-    "No",
-    "Puede haber distensión moderada"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0279"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q025",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Líquido ruminal típico de la acidosis aguda:",
-   "options": [
-    "Negruzco y pútrido",
-    "Verde aromático con protozoos ++++",
-    "Gris lechoso, olor agrio, sin protozoos",
-    "Espumoso estable"
-   ],
-   "answer": 2,
-   "explanation": "Gris, agrio, acuoso, sedimenta rápido; Gram+.",
-   "why_wrong": [
-    "Putrefacción/alcalosis",
-    "Normal",
-    "—",
-    "Timpanismo espumoso"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0280"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q026",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Lesiones típicas de la indigestión con acidosis:",
-   "options": [
-    "Abomasitis por leche",
-    "Fibrosis pulmonar",
-    "Reticulitis traumática por alambre",
-    "Ruminitis, enteritis y peritonitis difusa"
-   ],
-   "answer": 3,
-   "explanation": "La lesión química y la invasión bacteriana/fúngica explican ruminitis, enteritis y peritonitis.",
-   "why_wrong": [
-    "Terneros lactantes",
-    "No",
-    "RPT",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0281"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q027",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "En una acidosis grave, ¿qué es imprescindible?",
-   "options": [
-    "Bicarbonato sódico IV con fluidoterapia",
-    "Suero glucosado IV",
-    "Melaza oral",
-    "Ácido acético oral"
-   ],
-   "answer": 0,
-   "explanation": "Corrige la acidemia y la hipovolemia.",
-   "why_wrong": [
-    "—",
-    "Aporta sustrato y no corrige",
-    "Más sustrato fermentable",
-    "Es para la alcalosis"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0280",
-    "A0282"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q028",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Antiácido oral de elección para neutralizar el rumen:",
-   "options": [
-    "Bicarbonato sódico oral en grandes cantidades",
-    "Óxido o hidróxido de magnesio",
-    "Ácido acético 5 %",
-    "Cloruro amónico"
-   ],
-   "answer": 1,
-   "explanation": "Neutraliza sin liberar mucho CO₂ y es laxante.",
-   "why_wrong": [
-    "Genera CO₂ (timpanismo) y sodio",
-    "—",
-    "Acidifica",
-    "Acidificante urinario"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q029",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 3,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Vaca con pH ruminal 4,6, FC 118 lpm y deshidratación del 10 %. La medida local más eficaz es:",
-   "options": [
-    "Neostigmina",
-    "Transfaunación sola",
-    "Rumenotomía con vaciado",
-    "Heno a voluntad"
-   ],
-   "answer": 2,
-   "explanation": "Eliminar ácido y sustrato es prioritario en formas graves.",
-   "why_wrong": [
-    "Ineficaz con pH bajo",
-    "Insuficiente",
-    "—",
-    "Insuficiente"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q030",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "¿Por qué se administra tiamina en la acidosis ruminal?",
-   "options": [
-    "Para corregir el pH",
-    "Para estimular la motilidad",
-    "Como antiácido",
-    "Para prevenir la polioencefalomalacia por tiaminasas"
-   ],
-   "answer": 3,
-   "explanation": "Bacterias productoras de tiaminasa y menor síntesis de vitamina B1.",
-   "why_wrong": [
-    "No",
-    "No",
-    "No",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q031",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "¿Qué animales se afectan fundamentalmente por la indigestión con acidosis?",
-   "options": [
-    "Vacas lecheras de alta producción y terneros de cebo",
-    "Terneros lactantes",
-    "Vacas en pastoreo extensivo",
-    "Toros de lidia en dehesa"
-   ],
-   "answer": 0,
-   "explanation": "Raciones ricas en concentrado.",
-   "why_wrong": [
-    "—",
-    "No ruminan aún",
-    "Poco concentrado",
-    "No"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0276"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q032",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 3,
-   "competence": "interpretación",
-   "type": "lab",
-   "stem": "Vaca: Hto 46 %, PT 88 g/L, HCO₃⁻ 13 mmol/L, Ca 1,7 mmol/L, orina pH 5,8. Interpretación:",
-   "options": [
-    "Alcalosis metabólica hipoclorémica",
-    "Hemoconcentración, acidosis metabólica e hipocalcemia",
-    "Normal",
-    "Hiperamonemia"
-   ],
-   "answer": 1,
-   "explanation": "Patrón de sobrecarga de grano.",
-   "why_wrong": [
-    "HCO₃⁻ estaría alto",
-    "—",
-    "No",
-    "No hay amonio"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q033",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 3,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "El absceso hepático secundario a acidosis se produce porque:",
-   "options": [
-    "La bilis es ácida",
-    "Hay hiperamonemia",
-    "La ruminitis permite el paso de F. necrophorum y T. pyogenes a la porta",
-    "Hay RPT"
-   ],
-   "answer": 2,
-   "explanation": "Complejo ruminitis–absceso hepático.",
-   "why_wrong": [
-    "No",
-    "No",
-    "—",
-    "No"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q034",
-   "subtopic": "R02-acidosis-aguda",
-   "species": "vaca",
-   "difficulty": 3,
-   "competence": "trap",
-   "type": "trap",
-   "stem": "¿Se produce ácido láctico en el rumen?",
-   "options": [
-    "Nunca",
-    "Solo en la alcalosis",
-    "Solo por reflujo abomasal",
-    "Sí, pero (según el enfoque docente) solo en la indigestión con acidosis"
-   ],
-   "answer": 3,
-   "explanation": "Para el examen: solo en acidosis. Matiz: se produce en mínima cantidad y se convierte en propionato; lo patológico es su acumulación.",
-   "why_wrong": [
-    "Falso",
-    "No",
-    "No",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0272"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q035",
-   "subtopic": "R02-sara",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Diagnóstico de SARA en el rebaño:",
-   "options": [
-    "Ruminocentesis en 12 vacas; SARA si ≥3 con pH ≤5,5",
-    "Sonda orogástrica en una vaca",
-    "Gasometría venosa",
-    "Amoníaco sanguíneo"
-   ],
-   "answer": 0,
-   "explanation": "La sonda sobrestima el pH por la saliva.",
-   "why_wrong": [
-    "—",
-    "Poco fiable",
-    "No es específica",
-    "Alcalosis"
-   ],
-   "ref": "Garrett EF et al. J Dairy Sci 1999;82:1170-8",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q036",
-   "subtopic": "R02-sara",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Hallazgo de rebaño sugestivo de SARA:",
-   "options": [
-    "Temblores y espuma",
-    "Grasa láctea baja y laminitis",
-    "Hemoglobinuria",
-    "Rumen en L"
-   ],
-   "answer": 1,
-   "explanation": "Biohidrogenación alterada y endotoxinas.",
-   "why_wrong": [
-    "Alcalosis",
-    "—",
-    "No",
-    "Indigestión vagal"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q037",
-   "subtopic": "R02-sara",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "En la SARA el descenso del pH se debe principalmente a:",
-   "options": [
-    "Acumulación de ácido láctico",
-    "Amoníaco",
-    "Acumulación de AGV",
-    "Reflujo abomasal"
-   ],
-   "answer": 2,
-   "explanation": "Las utilizadoras de lactato siguen activas.",
-   "why_wrong": [
-    "Aguda",
-    "Alcalosis",
-    "—",
-    "No"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q038",
-   "subtopic": "R02-sara",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Medida recomendada (enfoque docente) para prevenir la acidosis crónica:",
-   "options": [
-    "Antiespumantes",
-    "Más concentrado y menos fibra",
-    "Flora para prevenir distocia",
-    "Amortiguadores como bicarbonato o bentonita en la ración"
-   ],
-   "answer": 3,
-   "explanation": "Correcto para el examen; la base es formular bien (fibra efectiva) y adaptar.",
-   "why_wrong": [
-    "Timpanismo",
-    "Lo causa",
-    "Sin sentido",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0275"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q039",
-   "subtopic": "R02-alcalosis",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "pH ruminal en la indigestión con alcalosis:",
-   "options": [
-    "7,5–8,5",
-    "5,2–5,6",
-    "< 6",
-    "< 4,5"
-   ],
-   "answer": 0,
-   "explanation": "Por exceso de NH₃.",
-   "why_wrong": [
-    "—",
-    "SARA",
-    "Acidosis",
-    "Comatosa ácida"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0286"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q040",
-   "subtopic": "R02-alcalosis",
-   "species": "vaca",
-   "difficulty": 1,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Flora destacada en la alcalosis ruminal:",
-   "options": [
-    "Celulolítica",
-    "E. coli y Proteus",
-    "Lactobacillus",
-    "Gram+"
-   ],
-   "answer": 1,
-   "explanation": "Proteolíticas/putrefactivas.",
-   "why_wrong": [
-    "Fisiológica",
-    "—",
-    "Acidosis",
-    "Acidosis"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0285"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q041",
-   "subtopic": "R02-alcalosis",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Tratamiento de la alcalosis ruminal:",
-   "options": [
-    "Ácido acético 10 % IV",
-    "Bicarbonato IV",
-    "Ácido acético 5 % (vinagre) oral con agua fría",
-    "Óxido de magnesio oral"
-   ],
-   "answer": 2,
-   "explanation": "Atrapa NH₃ como NH₄⁺; agua fría diluye y frena la ureasa.",
-   "why_wrong": [
-    "Nunca IV",
-    "Empeora",
-    "—",
-    "Alcaliniza"
-   ],
-   "ref": "MSD Veterinary Manual, Nonprotein nitrogen poisoning",
-   "historical": [
-    "A0286"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "R02-Q042",
-   "subtopic": "R02-alcalosis",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Sobre la alcalosis ruminal:",
-   "options": [
-    "Pronóstico leve y autolimitante",
-    "No hay signos nerviosos",
-    "Exceso de AGV",
-    "Se recomiendan sales de Ca y Mg"
-   ],
-   "answer": 3,
-   "explanation": "Tetania por alteración de Ca/Mg.",
-   "why_wrong": [
-    "Reservado a muy grave",
-    "Son frecuentes",
-    "Es amoníaco",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0288"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q043",
-   "subtopic": "R02-alcalosis",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "La indigestión con alcalosis es:",
-   "options": [
-    "Primaria por raciones ricas en N y pobres en HC fácilmente fermentables",
-    "Secundaria por déficit de N",
-    "Una alteración de la pared",
-    "Siempre por RPT"
-   ],
-   "answer": 0,
-   "explanation": "Error dietético primario.",
-   "why_wrong": [
-    "—",
-    "Es primaria y por exceso",
-    "Fermentativa",
-    "No"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0284"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q044",
-   "subtopic": "R02-alcalosis",
-   "species": "vaca",
-   "difficulty": 3,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "¿Por qué un pH ruminal alto agrava la intoxicación por urea?",
-   "options": [
-    "Inhibe la ureasa",
-    "Aumenta la fracción NH₃ no ionizada que atraviesa el epitelio",
-    "Aumenta el ácido láctico",
-    "Disminuye el amoníaco"
-   ],
-   "answer": 1,
-   "explanation": "pKa ≈9,2: al subir el pH aumenta NH₃ liposoluble.",
-   "why_wrong": [
-    "No",
-    "—",
-    "No",
-    "No"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q045",
-   "subtopic": "R02-alcalosis",
-   "species": "vaca",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "El vaciado ruminal en la alcalosis se indica:",
-   "options": [
-    "De rutina",
-    "Nunca",
-    "Como urgencia en intoxicación por urea o putrefacción grave",
-    "Solo en terneros"
-   ],
-   "answer": 2,
-   "explanation": "No es de rutina.",
-   "why_wrong": [
-    "No",
-    "Sí puede indicarse",
-    "—",
-    "No"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [
-    "A0284"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "R02-Q046",
-   "subtopic": "R02-liquido",
-   "species": "vaca",
-   "difficulty": 3,
-   "competence": "DD",
-   "type": "case",
-   "stem": "Vaca con cambio de silo hace 2 días: come menos, rumia poco, leche ↓, T 38,6 °C, FC 70, rumen pastoso hipomótil, pH ruminal 6,3. Diagnóstico más probable:",
-   "options": [
-    "Acidosis láctica grave",
-    "Alcalosis por urea",
-    "SARA de rebaño",
-    "Indigestión simple"
-   ],
-   "answer": 3,
-   "explanation": "Constantes normales y pH casi normal tras cambio de dieta.",
-   "why_wrong": [
-    "pH < 5 y deshidratación",
-    "pH > 7,5 y signos nerviosos",
-    "Diagnóstico de rebaño por ruminocentesis",
-    "—"
-   ],
-   "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
-   "historical": [],
-   "priority": "A"
-  }
- ],
- "short_questions": [
-  {
-   "id": "R02-SQ01",
-   "q": "Explica por qué una vaca con sobrecarga de grano se deshidrata y desarrolla acidosis metabólica.",
-   "model_answer": "El exceso de almidón favorece a S. bovis, que produce L-lactato y baja el pH; por debajo de 5 lo releva Lactobacillus (L y D-lactato). Lactato, glucosa y AGV elevan la osmolaridad ruminal por encima del plasma: el agua pasa del plasma al rumen y a la luz intestinal (diarrea osmótica) → deshidratación y hemoconcentración. La absorción de ácido, sobre todo de D-lactato (metabolismo lento), y la hipoperfusión producen acidosis metabólica con anión gap alto.",
-   "rubric": [
-    "S. bovis → Lactobacillus (0,25)",
-    "Hiperosmolaridad ruminal → agua al rumen (0,25)",
-    "D-lactato y AG ↑ (0,25)",
-    "Hipovolemia/hemoconcentración (0,25)"
-   ]
-  },
-  {
-   "id": "R02-SQ02",
-   "q": "Describe el tratamiento de una acidosis ruminal aguda grave y justifica cada medida.",
-   "model_answer": "Rumenotomía o lavado ruminal para retirar ácido y sustrato; MgO/Mg(OH)₂ oral para neutralizar; fluidoterapia IV isotónica con bicarbonato calculado según déficit de bases para corregir hipovolemia y acidemia; borogluconato cálcico por hipocalcemia; tiamina para prevenir polioencefalomalacia; AINE con precaución por endotoxemia/laminitis; transfaunación y heno para repoblar la flora. No usar glucosa ni melaza.",
-   "rubric": [
-    "Vaciado (0,25)",
-    "Antiácido oral (0,25)",
-    "Fluidos + bicarbonato IV (0,25)",
-    "Tiamina/Ca/transfaunación y no glucosa (0,25)"
-   ]
-  },
-  {
-   "id": "R02-SQ03",
-   "q": "¿Cómo diferenciarías en la granja indigestión simple, acidosis y alcalosis?",
-   "model_answer": "Anamnesis (cambio de dieta / grano / urea o alimento podrido), estado general (constantes normales en la simple; deshidratación, taquicardia y diarrea agria en la acidosis; signos nerviosos, espuma y cólico en la alcalosis) y líquido ruminal: simple con pH poco alterado y protozoos reducidos; acidosis pH < 5, gris, agrio, sin protozoos, Gram+; alcalosis pH 7,5–8,5, oscuro, amoniacal o pútrido, coliformes.",
-   "rubric": [
-    "Anamnesis (0,25)",
-    "Clínica discriminante (0,25)",
-    "pH (0,25)",
-    "Color/olor/protozoos (0,25)"
-   ]
-  },
-  {
-   "id": "R02-SQ04",
-   "q": "Un rebaño lechero tiene baja grasa en leche y muchas cojeras. ¿Qué sospechas y cómo lo confirmas?",
-   "model_answer": "SARA. Ruminocentesis en 12 vacas de inicio-pico de lactación en el momento de pH mínimo (2–4 h tras concentrado o 5–8 h tras unifeed); ≥3 con pH ≤5,5 confirma. Apoyan: relación grasa/proteína baja, rumia reducida, heces irregulares con fibra larga, hemorragias de suela, abscesos hepáticos en matadero y análisis de la ración (fibra efectiva, almidón).",
-   "rubric": [
-    "SARA (0,25)",
-    "Ruminocentesis 12 vacas (0,25)",
-    "Criterio ≥3 ≤5,5 (0,25)",
-    "Indicadores y causa en ración (0,25)"
-   ]
-  },
-  {
-   "id": "R02-SQ05",
-   "q": "Fisiopatología y tratamiento de la intoxicación por urea (alcalosis ruminal).",
-   "model_answer": "La ureasa bacteriana hidroliza la urea a NH₃; sin energía suficiente no se incorpora a proteína microbiana, el pH sube a 7,5–8,5 y aumenta el NH₃ no ionizado, que atraviesa el epitelio, satura el ciclo hepático de la urea y causa hiperamonemia: temblores, hiperexcitabilidad, incoordinación, tetania, espuma, cólico, muerte. Tratamiento: ácido acético al 5 % (vinagre) oral con agua fría abundante (atrapa NH₄⁺, diluye y frena la ureasa), sales de Ca y Mg, vaciado de urgencia, fluidos.",
-   "rubric": [
-    "Urea → NH₃ (0,25)",
-    "pH alto → absorción (0,25)",
-    "Hiperamonemia/signos (0,25)",
-    "Vinagre oral + agua fría, Ca/Mg (0,25)"
-   ]
-  },
-  {
-   "id": "R02-SQ06",
-   "q": "¿Qué es una indigestión simple y por qué se considera atonía primaria?",
-   "model_answer": "Indigestión fermentativa leve por cambio brusco de dieta o alimento de mala calidad; la microbiota no se adapta, el pH cambia ligeramente y la inhibición química de los receptores epiteliales reduce los ciclos ruminales. Es primaria porque la causa está en el rumen y no en otra enfermedad (fiebre, dolor, hipocalcemia). Cursa con constantes normales y ↓ leche; se trata corrigiendo la dieta, con ruminatorios y transfaunación.",
-   "rubric": [
-    "Causa dietética (0,25)",
-    "Mecanismo de hipomotilidad (0,25)",
-    "Primaria vs secundaria (0,25)",
-    "Clínica y tratamiento (0,25)"
-   ]
-  }
- ],
- "flashcards": [
-  {
-   "id": "R02-F001",
-   "type": "basic",
-   "front": "pH ruminal normal",
-   "back": "6,0–7,0",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F002",
-   "type": "basic",
-   "front": "pH acidosis grave",
-   "back": "4,5–5,0",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F003",
-   "type": "basic",
-   "front": "pH acidosis comatosa",
-   "back": "< 4,5",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F004",
-   "type": "basic",
-   "front": "pH acidosis leve",
-   "back": "> 5",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F005",
-   "type": "basic",
-   "front": "pH SARA",
-   "back": "5,2–5,6 intermitente (corte ≤5,5)",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F006",
-   "type": "basic",
-   "front": "pH alcalosis ruminal",
-   "back": "7,5–8,5",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F007",
-   "type": "cloze",
-   "front": "La acidosis ruminal es una alteración reticulorruminal {{c1::fermentativa}}.",
-   "back": "fermentativa",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F008",
-   "type": "cloze",
-   "front": "El primer productor de lactato en la sobrecarga es {{c1::Streptococcus bovis}}.",
-   "back": "S. bovis",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F009",
-   "type": "cloze",
-   "front": "Con pH < 5 predomina {{c1::Lactobacillus}}, que produce lactato D y L.",
-   "back": "Lactobacillus",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F010",
-   "type": "reasoning",
-   "front": "¿Por qué hay deshidratación en la acidosis aguda?",
-   "back": "Hiperosmolaridad ruminal → agua del plasma al rumen.",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F011",
-   "type": "reasoning",
-   "front": "¿Por qué el D-lactato causa acidosis sistémica?",
-   "back": "Se metaboliza muy lentamente y se acumula (AG ↑).",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F012",
-   "type": "basic",
-   "front": "Principal tampón ruminal",
-   "back": "Saliva (HCO₃⁻ y fosfato), 100–180 L/día",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F013",
-   "type": "basic",
-   "front": "Función de la fibra efectiva",
-   "back": "Estimula rumia → saliva; manta ruminal; motilidad",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F014",
-   "type": "basic",
-   "front": "AGV principales y proporción",
-   "back": "Acético 60–70 %, propiónico 15–25 %, butírico 10–15 %",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F015",
-   "type": "basic",
-   "front": "Utilizadoras de lactato",
-   "back": "Megasphaera elsdenii, Selenomonas ruminantium",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F016",
-   "type": "basic",
-   "front": "pH por debajo del cual se detiene la digestión de la celulosa (examen)",
-   "back": "< 5 (celulolíticas inhibidas ya < 6)",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F017",
-   "type": "basic",
-   "front": "Indigestión simple: tipo de atonía",
-   "back": "Primaria",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F018",
-   "type": "basic",
-   "front": "Indigestión simple: constantes vitales",
-   "back": "Normales",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F019",
-   "type": "basic",
-   "front": "Estimulantes de la motilidad ruminal",
-   "back": "Parasimpaticomiméticos (neostigmina)",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F020",
-   "type": "basic",
-   "front": "¿Qué corrige la transfaunación?",
-   "back": "La disbiosis (no la motilidad directamente)",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F021",
-   "type": "basic",
-   "front": "Predisponentes de acidosis",
-   "back": "HC fácil digestión, poca fibra, sin adaptación, molido fino, pocas tomas",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F022",
-   "type": "basic",
-   "front": "Animales con acidosis",
-   "back": "Vacas lecheras de alta producción y terneros de cebo",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F023",
-   "type": "basic",
-   "front": "Líquido ruminal en acidosis",
-   "back": "Gris lechoso, agrio, acuoso, sin protozoos, Gram+",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F024",
-   "type": "basic",
-   "front": "Líquido ruminal en alcalosis",
-   "back": "Verde-negruzco, amoniacal/pútrido, pH 7,5–8,5",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F025",
-   "type": "basic",
-   "front": "Lesiones de la acidosis",
-   "back": "Ruminitis, enteritis, peritonitis difusa",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F026",
-   "type": "sequence",
-   "front": "Secuelas de la acidosis",
-   "back": "Ruminitis → absceso hepático → trombosis vena cava; laminitis; PEM",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F027",
-   "type": "basic",
-   "front": "Antiácido oral en acidosis",
-   "back": "MgO / Mg(OH)₂",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F028",
-   "type": "basic",
-   "front": "Alcalinizante IV en acidosis grave",
-   "back": "Bicarbonato sódico (déficit = PV × 0,3 × DB)",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F029",
-   "type": "basic",
-   "front": "Error terapéutico en acidosis",
-   "back": "Suero glucosado, azúcar o melaza",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F030",
-   "type": "basic",
-   "front": "Por qué tiamina en acidosis",
-   "back": "Tiaminasas → polioencefalomalacia",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F031",
-   "type": "basic",
-   "front": "Diagnóstico de SARA",
-   "back": "Ruminocentesis 12 vacas; ≥3 con pH ≤5,5",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F032",
-   "type": "basic",
-   "front": "SARA: signos de rebaño",
-   "back": "Grasa láctea ↓, laminitis, heces irregulares, abscesos hepáticos",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F033",
-   "type": "basic",
-   "front": "SARA: ácido acumulado",
-   "back": "AGV (no lactato)",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F034",
-   "type": "basic",
-   "front": "Prevención SARA (docente)",
-   "back": "Tampones: bicarbonato, bentonita (+ formular fibra efectiva)",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F035",
-   "type": "basic",
-   "front": "Causa de alcalosis",
-   "back": "Exceso de proteína/urea/NNP con pocos HC; putrefacción",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F036",
-   "type": "basic",
-   "front": "Flora de la alcalosis",
-   "back": "E. coli, Proteus (proteolíticas)",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F037",
-   "type": "basic",
-   "front": "Tratamiento de la alcalosis",
-   "back": "Ácido acético 5 % oral + agua fría; sales Ca y Mg",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F038",
-   "type": "basic",
-   "front": "Signos de la alcalosis",
-   "back": "Nerviosos (temblores, incoordinación, tetania), cólico, espuma",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F039",
-   "type": "dd",
-   "front": "Simple vs acidosis: la pista",
-   "back": "Constantes normales vs deshidratación + pH < 5",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F040",
-   "type": "dd",
-   "front": "Acidosis vs alcalosis: la pista",
-   "back": "Gris agrio pH < 5 vs amoniacal pH > 7,5 con signos nerviosos",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F041",
-   "type": "basic",
-   "front": "Azul de metileno",
-   "back": "Decoloración ≈3–6 min = flora activa; prolongado = flora inactiva",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  },
-  {
-   "id": "R02-F042",
-   "type": "basic",
-   "front": "Sedimentación-flotación normal",
-   "back": "Partículas flotan en 4–8 min; en acidosis sedimentan rápido y no flotan",
-   "tags": [
-    "R02",
-    "A"
-   ]
-  }
- ],
- "postits": [
-  {
-   "id": "R02-PI01",
-   "title": "PH RUMINAL",
-   "body": "Normal 6–7 · leve >5 · grave 4,5–5 · comatosa <4,5 · alcalosis 7,5–8,5",
-   "tier": "S"
-  },
-  {
-   "id": "R02-PI02",
-   "title": "RELEVO BACTERIANO",
-   "body": "S. bovis → pH <5 → Lactobacillus (D+L lactato) → Gram+",
-   "tier": "S"
-  },
-  {
-   "id": "R02-PI03",
-   "title": "ÓSMOSIS",
-   "body": "Lactato ↑ → osmolaridad ↑ → agua del plasma al rumen → deshidratación",
-   "tier": "S"
-  },
-  {
-   "id": "R02-PI04",
-   "title": "D-LACTATO",
-   "body": "Se metaboliza lento → acidosis metabólica con AG ↑",
-   "tier": "A"
-  },
-  {
-   "id": "R02-PI05",
-   "title": "SIMPLE",
-   "body": "Atonía primaria + constantes normales + ↓ leche → dieta, ruminatorios, transfaunación",
-   "tier": "A"
-  },
-  {
-   "id": "R02-PI06",
-   "title": "NUNCA GLUCOSA",
-   "body": "Acidosis: bicarbonato IV + fluidos; no suero glucosado ni melaza",
-   "tier": "S"
-  },
-  {
-   "id": "R02-PI07",
-   "title": "ANTIÁCIDO",
-   "body": "MgO/Mg(OH)₂ oral; bicarbonato oral → CO₂ y timpanismo",
-   "tier": "A"
-  },
-  {
-   "id": "R02-PI08",
-   "title": "SECUELAS",
-   "body": "Ruminitis → absceso hepático; laminitis; PEM (tiamina)",
-   "tier": "A"
-  },
-  {
-   "id": "R02-PI09",
-   "title": "SARA",
-   "body": "12 vacas por ruminocentesis; ≥3 con pH ≤5,5 = rebaño con SARA",
-   "tier": "A"
-  },
-  {
-   "id": "R02-PI10",
-   "title": "ALCALOSIS",
-   "body": "Urea → NH₃ → pH 7,5–8,5 → temblores → vinagre 5 % ORAL + agua fría",
-   "tier": "S"
-  },
-  {
-   "id": "R02-PI11",
-   "title": "FLORA ALCALOSIS",
-   "body": "E. coli y Proteus; disbacteriosis → diarrea/enterotoxemia",
-   "tier": "A"
-  },
-  {
-   "id": "R02-PI12",
-   "title": "LÍQUIDO RUMINAL",
-   "body": "Gris-agrio = acidosis; negro-amoniacal/pútrido = alcalosis/putrefacción",
-   "tier": "A"
-  }
- ],
- "glossary": [
-  {
-   "term": "AGV",
-   "simple": "Ácidos que produce la flora",
-   "academic": "Ácidos grasos volátiles de cadena corta (acético, propiónico, butírico)",
-   "context": "Fuente energética del rumiante",
-   "example": "El propiónico da glucosa",
-   "related": [
-    "pH ruminal"
-   ]
-  },
-  {
-   "term": "Fibra efectiva (peNDF)",
-   "simple": "Fibra larga que hace rumiar",
-   "academic": "FND físicamente efectiva que estimula masticación y salivación",
-   "context": "Prevención de acidosis",
-   "example": "Heno largo en la ración",
-   "related": [
-    "saliva"
-   ]
-  },
-  {
-   "term": "Transfaunación",
-   "simple": "Pasar líquido ruminal sano",
-   "academic": "Inoculación de microbiota ruminal de un donante sano",
-   "context": "Indigestión simple, posacidosis",
-   "example": "4–8 L por sonda",
-   "related": [
-    "disbiosis"
-   ]
-  },
-  {
-   "term": "Ruminocentesis",
-   "simple": "Pinchar el rumen para sacar líquido",
-   "academic": "Punción percutánea del saco ventral ruminal",
-   "context": "Diagnóstico de SARA",
-   "example": "Aguja de 12 cm en flanco izquierdo",
-   "related": [
-    "SARA"
-   ]
-  },
-  {
-   "term": "SARA",
-   "simple": "Acidosis ruminal leve y repetida",
-   "academic": "Acidosis ruminal subaguda: pH 5,2–5,6 intermitente",
-   "context": "Vacas de alta producción",
-   "example": "Grasa láctea baja",
-   "related": [
-    "laminitis"
-   ]
-  },
-  {
-   "term": "Osmolaridad ruminal",
-   "simple": "Concentración de partículas en el rumen",
-   "academic": "Presión osmótica del líquido ruminal",
-   "context": "Acidosis aguda",
-   "example": "Sube con lactato y glucosa",
-   "related": [
-    "deshidratación"
-   ]
-  },
-  {
-   "term": "D-lactato",
-   "simple": "Isómero del lactato difícil de eliminar",
-   "academic": "Enantiómero producido por Lactobacillus, de metabolismo lento",
-   "context": "Acidosis sistémica",
-   "example": "AG elevado",
-   "related": [
-    "anión gap"
-   ]
-  },
-  {
-   "term": "Azul de metileno (prueba)",
-   "simple": "Prueba de actividad de la flora",
-   "academic": "Tiempo de reducción del colorante por la flora",
-   "context": "Examen de líquido ruminal",
-   "example": "Normal ≈3–6 min",
-   "related": [
-    "protozoos"
-   ]
-  },
-  {
-   "term": "Atonía primaria",
-   "simple": "Rumen parado por causa propia",
-   "academic": "Hipomotilidad por alteración intrínseca del rumen",
-   "context": "Indigestión simple",
-   "example": "Tras cambio de dieta",
-   "related": [
-    "atonía secundaria"
-   ]
-  },
-  {
-   "term": "Parasimpaticomimético",
-   "simple": "Fármaco que imita al vago",
-   "academic": "Agonista o potenciador colinérgico",
-   "context": "Estimular motilidad",
-   "example": "Neostigmina",
-   "related": [
-    "ruminatorio"
-   ]
-  },
-  {
-   "term": "Polioencefalomalacia",
-   "simple": "Necrosis de la corteza cerebral",
-   "academic": "Necrosis laminar cortical por déficit de tiamina o exceso de S",
-   "context": "Secuela de acidosis",
-   "example": "Ceguera y opistótonos",
-   "related": [
-    "tiaminasa"
-   ]
-  },
-  {
-   "term": "Ruminitis",
-   "simple": "Inflamación de la pared ruminal",
-   "academic": "Lesión química e infecciosa del epitelio ruminal",
-   "context": "Acidosis",
-   "example": "Puerta de abscesos hepáticos",
-   "related": [
-    "F. necrophorum"
-   ]
-  },
-  {
-   "term": "Hiperamonemia",
-   "simple": "Amoníaco alto en sangre",
-   "academic": "Exceso de NH₃ circulante por saturación del ciclo de la urea",
-   "context": "Alcalosis por urea",
-   "example": "Temblores",
-   "related": [
-    "NNP"
-   ]
-  },
-  {
-   "term": "NNP",
-   "simple": "Nitrógeno que no es proteína",
-   "academic": "Nitrógeno no proteico (urea, sales amoniacales)",
-   "context": "Alcalosis ruminal",
-   "example": "Urea en el pienso",
-   "related": [
-    "urea"
-   ]
-  },
-  {
-   "term": "Putrefacción ruminal",
-   "simple": "Rumen podrido",
-   "academic": "Fermentación proteolítica anómala por alimento contaminado o estasis",
-   "context": "Alcalosis",
-   "example": "Líquido negruzco pútrido",
-   "related": [
-    "E. coli"
-   ]
-  }
- ],
- "comparisons": [
-  {
-   "title": "Indigestión simple vs acidosis aguda vs alcalosis",
-   "columns": [
-    "Rasgo",
-    "Simple",
-    "Acidosis aguda",
-    "Alcalosis",
-    "La pista que me permite distinguirlas en un examen"
-   ],
-   "rows": [
-    [
-     "Causa",
-     "Cambio/mala calidad",
-     "Grano sin adaptar",
-     "Urea/proteína; podrido",
-     "Pregunta qué comió"
-    ],
-    [
-     "pH",
-     "Ligeros cambios",
-     "4,5–5,0 (<4,5 comatosa)",
-     "7,5–8,5",
-     "pH manda"
-    ],
-    [
-     "Flora",
-     "Actividad ↓",
-     "S. bovis → Lactobacillus, Gram+",
-     "E. coli, Proteus",
-     "Gram+ vs coliformes"
-    ],
-    [
-     "Clínica",
-     "Constantes normales",
-     "Deshidratación, diarrea agria",
-     "Signos nerviosos, espuma",
-     "Normal / seca / tiembla"
-    ],
-    [
-     "Tratamiento",
-     "Dieta, ruminatorios, transfaunación",
-     "Vaciado, MgO, bicarbonato IV, fluidos",
-     "Vinagre 5 % oral, Ca/Mg",
-     "Alcalinizar vs acidificar"
-    ]
-   ]
-  },
-  {
-   "title": "Acidosis aguda vs SARA",
-   "columns": [
-    "Rasgo",
-    "Aguda",
-    "SARA",
-    "La pista que me permite distinguirlas en un examen"
-   ],
-   "rows": [
-    [
-     "Ácido",
-     "Lactato",
-     "AGV",
-     "Lactato = aguda"
-    ],
-    [
-     "pH",
-     "< 5",
-     "5,2–5,6 intermitente",
-     "Intermitente = SARA"
-    ],
-    [
-     "Nivel",
-     "Individuo enfermo",
-     "Rebaño",
-     "Rebaño = SARA"
-    ],
-    [
-     "Diagnóstico",
-     "Líquido ruminal de la vaca",
-     "Ruminocentesis 12 vacas",
-     "12 vacas"
-    ],
-    [
-     "Consecuencia",
-     "Choque, muerte",
-     "Grasa ↓, laminitis",
-     "Grasa baja = SARA"
-    ]
-   ]
-  },
-  {
-   "title": "Muestra por sonda vs ruminocentesis",
-   "columns": [
-    "Rasgo",
-    "Sonda",
-    "Ruminocentesis",
-    "La pista que me permite distinguirlas en un examen"
-   ],
-   "rows": [
-    [
-     "pH",
-     "Sobrestimado por saliva",
-     "Fiable",
-     "SARA exige ruminocentesis"
-    ],
-    [
-     "Riesgo",
-     "Bajo",
-     "Bajo (peritonitis local rara)",
-     "—"
-    ],
-    [
-     "Uso",
-     "Vaca individual, protozoos, olor",
-     "Rebaño (SARA)",
-     "Rebaño = punción"
-    ]
-   ]
-  }
- ],
- "cases": [
-  {
-   "id": "R02-CASE1",
-   "title": "Vaca en el almacén de cebada",
-   "species": "vaca",
-   "difficulty": 2,
-   "steps": [
+  "topic": "R02",
+  "title": "Reticulorumen II: alteraciones fermentativas (indigestión simple, acidosis aguda y subaguda, alcalosis)",
+  "tier": "A",
+  "tier_reason": "frecuencia histórica observada (24 preguntas en los recopilatorios, 22 del tema) + peso curricular en el bloque de grandes animales + conceptos (pH, flora, tratamiento) muy repetidos",
+  "subtopics": [
     {
-     "title": "Llega el paciente",
-     "text": "Frisona de 5 años, 30 L/día, encontrada en el almacén de cebada molida hace 16 h."
+      "id": "R02-fisiologia",
+      "name": "Fisiología de la fermentación ruminal",
+      "tier": "A"
     },
     {
-     "title": "Anamnesis",
-     "text": "Comió una cantidad indeterminada. Ahora no come, tambalea y tiene diarrea."
+      "id": "R02-simple",
+      "name": "Indigestión simple",
+      "tier": "A"
     },
     {
-     "title": "Datos relevantes",
-     "question": "¿Qué datos son relevantes?",
-     "options": [
-      "Acceso a grano molido",
-      "Edad de 5 años",
-      "Diarrea y ataxia",
-      "Color del pelo"
-     ],
-     "answer": [
-      0,
-      2
-     ],
-     "explanation": "La ingesta de grano y los signos digestivos y nerviosos orientan a acidosis."
+      "id": "R02-acidosis-aguda",
+      "name": "Acidosis láctica aguda",
+      "tier": "S"
     },
     {
-     "title": "Diagnóstico diferencial",
-     "question": "¿Qué proceso es más probable?",
-     "options": [
-      "Indigestión simple",
-      "Acidosis láctica aguda",
-      "Alcalosis por urea",
-      "RPT"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation": "Grano + signos sistémicos."
+      "id": "R02-sara",
+      "name": "SARA",
+      "tier": "A"
     },
     {
-     "title": "Pruebas",
-     "question": "¿Qué pides primero?",
-     "options": [
-      "Líquido ruminal (pH, color, olor, protozoos)",
-      "Radiografía",
-      "Biopsia hepática",
-      "Ecocardiografía"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Confirma y gradúa en la granja."
+      "id": "R02-alcalosis",
+      "name": "Alcalosis ruminal y putrefacción",
+      "tier": "A"
     },
     {
-     "title": "Resultados",
-     "text": "pH ruminal 4,7; líquido gris, agrio, sin protozoos. Hto 45 %; HCO₃⁻ 14 mmol/L; Ca 1,8 mmol/L; FC 110 lpm.",
-     "lab": [
-      [
-       "Parámetro",
-       "Valor",
-       "Unidad",
-       "Rango ref."
-      ],
-      [
-       "pH ruminal",
-       "4,7",
-       "—",
-       "6,0–7,0"
-      ],
-      [
-       "Hematocrito",
-       "45",
-       "%",
-       "24–46"
-      ],
-      [
-       "HCO₃⁻",
-       "14",
-       "mmol/L",
-       "20–30"
-      ],
-      [
-       "Calcio total",
-       "1,8",
-       "mmol/L",
-       "2,1–2,8"
-      ]
-     ]
-    },
-    {
-     "title": "Interpretación",
-     "question": "¿Cómo interpretas?",
-     "options": [
-      "Normal",
-      "Alcalosis metabólica",
-      "Acidosis grave con hemoconcentración, acidosis metabólica e hipocalcemia",
-      "Hiperamonemia"
-     ],
-     "answer": [
-      2
-     ],
-     "explanation": "pH 4,5–5 = forma grave."
-    },
-    {
-     "title": "Diagnóstico",
-     "question": "Diagnóstico final",
-     "options": [
-      "Acidosis láctica aguda, forma grave",
-      "SARA",
-      "Indigestión simple",
-      "Alcalosis"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Individual, aguda, pH 4,7."
-    },
-    {
-     "title": "Tratamiento",
-     "question": "¿Qué tratamiento?",
-     "options": [
-      "Suero glucosado y melaza",
-      "Rumenotomía, fluidos con bicarbonato IV, Ca, tiamina, MgO, transfaunación",
-      "Vinagre oral",
-      "Neostigmina sola"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation": "Vaciar, neutralizar, corregir y prevenir complicaciones."
+      "id": "R02-liquido",
+      "name": "Examen del líquido ruminal y DD",
+      "tier": "A"
     }
-   ],
-   "take_home": "pH 4,5–5 + deshidratación = acidosis grave: vaciar, alcalinizar IV, hidratar; nunca glucosa.",
-   "simulated": true
-  },
-  {
-   "id": "R02-CASE2",
-   "title": "Cebadero con temblores y espuma",
-   "species": "ternero",
-   "difficulty": 3,
-   "steps": [
+  ],
+  "questions": [
     {
-     "title": "Llega el paciente",
-     "text": "Añojos de cebo; varios con temblores tras cambio de pienso."
-    },
-    {
-     "title": "Anamnesis",
-     "text": "Nuevo corrector con urea añadido el mismo día; mezcla dudosa."
-    },
-    {
-     "title": "Datos relevantes",
-     "question": "¿Qué datos son relevantes?",
-     "options": [
-      "Urea en el pienso",
-      "Raza",
-      "Temblores y espuma",
-      "Hora de llegada"
-     ],
-     "answer": [
-      0,
-      2
-     ],
-     "explanation": "Urea + signos nerviosos."
-    },
-    {
-     "title": "Diagnóstico diferencial",
-     "question": "¿Qué es más probable?",
-     "options": [
-      "Acidosis láctica",
-      "Intoxicación por urea (alcalosis ruminal)",
-      "Polioencefalomalacia primaria",
-      "Hipocalcemia"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation": "La PEM es diferencial, pero el contexto apunta a NNP; olor amoniacal y pH lo confirmarán."
-    },
-    {
-     "title": "Pruebas",
-     "question": "¿Qué pides primero?",
-     "options": [
-      "pH y olor del líquido ruminal",
-      "TAC",
-      "Coprológico",
-      "Serología"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "pH alcalino y olor amoniacal."
-    },
-    {
-     "title": "Resultados",
-     "text": "pH ruminal 8,1; olor amoniacal; amoníaco sanguíneo elevado.",
-     "lab": [
-      [
-       "Parámetro",
-       "Valor",
-       "Unidad",
-       "Rango ref."
+      "id": "R02-Q001",
+      "subtopic": "R02-fisiologia",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "¿Cuál es el principal tampón del rumen bovino?",
+      "options": [
+        "La saliva rica en bicarbonato y fosfato",
+        "El ácido láctico",
+        "El amoníaco de la urea",
+        "La bilis"
       ],
-      [
-       "pH ruminal",
-       "8,1",
-       "—",
-       "6,0–7,0"
-      ]
-     ]
+      "answer": 0,
+      "explanation": "La saliva (≈100–180 L/día, pH ≈8,2) aporta HCO₃⁻ y fosfato; su producción depende de la masticación y la rumia.",
+      "why_wrong": [
+        "—",
+        "El láctico acidifica, no tampona",
+        "El NH₃ alcaliniza pero no es el sistema tampón fisiológico",
+        "La bilis no llega al rumen"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
     },
     {
-     "title": "Interpretación",
-     "question": "¿Interpretación?",
-     "options": [
-      "Alcalosis ruminal por NNP",
-      "Acidosis",
-      "Normal",
-      "SARA"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "7,5–8,5."
+      "id": "R02-Q002",
+      "subtopic": "R02-fisiologia",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "El pH normal del líquido ruminal de una vaca es aproximadamente:",
+      "options": [
+        "4,5–5,0",
+        "6,0–7,0",
+        "5,2–5,6",
+        "7,5–8,5"
+      ],
+      "answer": 1,
+      "explanation": "Entre 6 y 7 según la dieta.",
+      "why_wrong": [
+        "Acidosis grave",
+        "—",
+        "SARA",
+        "Alcalosis"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0283"
+      ],
+      "priority": "A"
     },
     {
-     "title": "Diagnóstico",
-     "question": "Diagnóstico",
-     "options": [
-      "Indigestión con alcalosis/intoxicación por urea",
-      "Acidosis grave",
-      "Indigestión simple",
-      "Timpanismo"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Urea + pH alto + nervioso."
+      "id": "R02-Q003",
+      "subtopic": "R02-fisiologia",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "¿Qué AGV es el principal precursor de la glucosa en la vaca?",
+      "options": [
+        "Acético",
+        "Butírico",
+        "Propiónico",
+        "Láctico"
+      ],
+      "answer": 2,
+      "explanation": "El propionato es el sustrato gluconeogénico principal en el hígado del rumiante.",
+      "why_wrong": [
+        "Va a la grasa láctea",
+        "Lo usa la pared ruminal (BHB)",
+        "—",
+        "No es un AGV ni se acumula normalmente"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
     },
     {
-     "title": "Tratamiento",
-     "question": "¿Qué haces?",
-     "options": [
-      "Bicarbonato IV",
-      "Ácido acético 5 % oral con agua fría, Ca/Mg, retirar pienso",
-      "Ácido acético 10 % IV",
-      "MgO oral"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation": "Acidificar el rumen por vía oral; nunca IV."
+      "id": "R02-Q004",
+      "subtopic": "R02-fisiologia",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "La fibra físicamente efectiva protege frente a la acidosis principalmente porque:",
+      "options": [
+        "Neutraliza químicamente el ácido láctico",
+        "Inhibe a Streptococcus bovis directamente",
+        "Aporta proteína para la flora",
+        "Estimula masticación y rumia, aumentando la saliva"
+      ],
+      "answer": 3,
+      "explanation": "Las partículas largas estimulan rumia y salivación (tampón) y la motilidad.",
+      "why_wrong": [
+        "La fibra no neutraliza químicamente",
+        "No tiene efecto antibacteriano directo",
+        "No es su función",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q005",
+      "subtopic": "R02-fisiologia",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "¿Qué bacterias convierten el lactato en propionato en el rumen sano?",
+      "options": [
+        "Megasphaera elsdenii y Selenomonas ruminantium",
+        "Lactobacillus spp.",
+        "Escherichia coli y Proteus",
+        "Fusobacterium necrophorum"
+      ],
+      "answer": 0,
+      "explanation": "Las utilizadoras de lactato mantienen su concentración mínima; son lentas y sensibles al pH bajo.",
+      "why_wrong": [
+        "—",
+        "Producen lactato",
+        "Proteolíticas de la alcalosis",
+        "Patógeno del absceso hepático"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q006",
+      "subtopic": "R02-fisiologia",
+      "species": "vaca",
+      "difficulty": 3,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "La flora celulolítica ruminal empieza a inhibirse de forma relevante cuando el pH desciende por debajo de:",
+      "options": [
+        "7,5",
+        "≈6",
+        "4,0",
+        "No le afecta el pH"
+      ],
+      "answer": 1,
+      "explanation": "Las celulolíticas se inhiben por debajo de ≈6 (Russell & Wilson 1996); por debajo de 5 la digestión de la celulosa se detiene.",
+      "why_wrong": [
+        "Es pH normal-alto",
+        "—",
+        "Muy por debajo; ya estarían inhibidas",
+        "Falso"
+      ],
+      "ref": "Russell JB & Wilson DB. J Dairy Sci 1996;79:1503-9",
+      "historical": [
+        "A0273"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q007",
+      "subtopic": "R02-fisiologia",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "fisiopatología",
+      "type": "tf",
+      "stem": "Los protozoos ruminales son de los primeros microorganismos en desaparecer cuando el pH cae por debajo de 5.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 0,
+      "explanation": "Son muy sensibles al pH bajo; su ausencia es un dato de acidosis.",
+      "why_wrong": [
+        "—",
+        "Lo es"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q008",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Desde el punto de vista fisiopatológico, la indigestión ruminal con acidosis se clasifica como:",
+      "options": [
+        "Alteración neurovegetativa",
+        "Alteración de la pared",
+        "Alteración reticulorruminal fermentativa",
+        "Indigestión secundaria"
+      ],
+      "answer": 2,
+      "explanation": "Junto a la simple, la alcalosis y la putrefacción, es una alteración de la fermentación.",
+      "why_wrong": [
+        "Timpanismo, indigestión vagal",
+        "Ruminitis, paraqueratosis, RPT",
+        "—",
+        "Secuela de enfermedad sistémica"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0263",
+        "A0277"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q009",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "La indigestión ruminal simple se caracteriza por:",
+      "options": [
+        "Atonía secundaria del rumen y fiebre",
+        "pH ruminal inferior a 4,5",
+        "Distensión por gas y espuma",
+        "Atonía primaria del rumen con descenso de la producción láctea"
+      ],
+      "answer": 3,
+      "explanation": "Es primaria (origen en la dieta) y cursa con ↓ leche y constantes normales.",
+      "why_wrong": [
+        "Es primaria y sin fiebre",
+        "Acidosis comatosa",
+        "Eso es timpanismo",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0267",
+        "A0270"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q010",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "¿Qué hallazgo es propio de la indigestión simple?",
+      "options": [
+        "Constantes vitales normales",
+        "Taquicardia > 100 lpm",
+        "Producción aumentada de amoníaco",
+        "Meteorismo grave"
+      ],
+      "answer": 0,
+      "explanation": "El signo discriminante es que T, FC y FR son normales.",
+      "why_wrong": [
+        "—",
+        "Acidosis grave",
+        "Alcalosis",
+        "Es leve-moderado"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0266"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q011",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Causa típica de indigestión simple:",
+      "options": [
+        "Ingesta accidental de 30 kg de cebada",
+        "Cambio brusco a un ensilado de mala calidad",
+        "Raciones con urea mal mezclada",
+        "Cuerpo extraño metálico"
+      ],
+      "answer": 1,
+      "explanation": "Error dietético moderado: cambio brusco o alimento de mala calidad.",
+      "why_wrong": [
+        "Acidosis aguda",
+        "—",
+        "Alcalosis",
+        "RPT"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q012",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Para estimular la motilidad ruminal en una paresia por indigestión se utilizan:",
+      "options": [
+        "Parasimpaticolíticos",
+        "Purgantes salinos a baja dosis",
+        "Parasimpaticomiméticos",
+        "Atropina"
+      ],
+      "answer": 2,
+      "explanation": "Aumentan la acción colinérgica vagal (p. ej. neostigmina). Su eficacia clínica real es limitada.",
+      "why_wrong": [
+        "Inhiben la motilidad",
+        "Vacían; no estimulan la motilidad",
+        "—",
+        "Es un parasimpaticolítico"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0268"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q013",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "La transfaunación con líquido ruminal de una vaca sana corrige principalmente:",
+      "options": [
+        "La hipocalcemia",
+        "La deshidratación",
+        "La acidosis sistémica",
+        "La disbiosis ruminal"
+      ],
+      "answer": 3,
+      "explanation": "Repone bacterias y protozoos.",
+      "why_wrong": [
+        "Requiere calcio",
+        "Requiere fluidos",
+        "Requiere bicarbonato IV",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0268"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q014",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "pronóstico",
+      "type": "mcq",
+      "stem": "Una vaca con presunta indigestión simple no mejora a las 72 h de corregir la dieta. Lo más adecuado es:",
+      "options": [
+        "Replantear el diagnóstico (RPT, desplazamiento, vagal, cetosis)",
+        "Repetir neostigmina indefinidamente",
+        "Administrar suero glucosado",
+        "Darla de alta"
+      ],
+      "answer": 0,
+      "explanation": "La simple resuelve en 24–48 h; si no, buscar otra causa.",
+      "why_wrong": [
+        "—",
+        "No resuelve la causa",
+        "Sin indicación",
+        "Imprudente"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q015",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 3,
+      "competence": "fisiopatología",
+      "type": "trap",
+      "stem": "En la indigestión simple, la alteración del pH ruminal:",
+      "options": [
+        "Nunca interviene en la patogenia",
+        "Puede desviarse ligeramente hacia ácido o alcalino según la causa",
+        "Siempre baja de 4,5",
+        "Siempre supera 8,5"
+      ],
+      "answer": 1,
+      "explanation": "Los cambios ligeros de pH contribuyen a la hipomotilidad.",
+      "why_wrong": [
+        "Sí interviene",
+        "—",
+        "Acidosis comatosa",
+        "Alcalosis extrema"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0267",
+        "A0270"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q016",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Factor predisponente de la acidosis ruminal:",
+      "options": [
+        "Raciones pobres en HC y ricas en fibra",
+        "Mayor número de tomas al día",
+        "Raciones ricas en HC de fácil digestión y pobres en fibra",
+        "Grano entero"
+      ],
+      "answer": 2,
+      "explanation": "Aumentan la velocidad de fermentación y reducen la saliva.",
+      "why_wrong": [
+        "Es al revés",
+        "Lo previene",
+        "—",
+        "Lo molido predispone"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0271"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q017",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Etiología de la indigestión ruminal con acidosis:",
+      "options": [
+        "Todas son ciertas",
+        "Paja amoniacada",
+        "Raciones con urea",
+        "Ingesta copiosa, a veces accidental, de concentrado rico en HC"
+      ],
+      "answer": 3,
+      "explanation": "Las otras opciones causan alcalosis.",
+      "why_wrong": [
+        "Las otras dos opciones son causas de alcalosis",
+        "Alcalosis",
+        "Alcalosis",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0278"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q018",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "sequence",
+      "stem": "Orden correcto en la acidosis láctica aguda:",
+      "options": [
+        "S. bovis → láctico → pH < 5 → Lactobacillus → osmolaridad ↑",
+        "Lactobacillus → S. bovis → pH < 5",
+        "Osmolaridad ↓ → S. bovis → alcalosis",
+        "E. coli → NH₃ → pH < 5"
+      ],
+      "answer": 0,
+      "explanation": "S. bovis prolifera primero; con pH < 5 lo releva Lactobacillus.",
+      "why_wrong": [
+        "—",
+        "Orden invertido",
+        "Osmolaridad aumenta",
+        "Eso es alcalosis"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q019",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "fisiopatología",
+      "type": "tf",
+      "stem": "En la acidosis ruminal aumenta la presión osmótica endorruminal.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 0,
+      "explanation": "Lactato, glucosa y AGV hacen la luz hiperosmolar; el agua sale del plasma.",
+      "why_wrong": [
+        "—",
+        "Sí aumenta"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0274"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q020",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "La deshidratación de la acidosis láctica aguda se explica sobre todo por:",
+      "options": [
+        "Vómito",
+        "Paso de agua del plasma al rumen por hiperosmolaridad ruminal",
+        "Poliuria por diabetes",
+        "Sudoración"
+      ],
+      "answer": 1,
+      "explanation": "El agua queda secuestrada en el rumen (tercer espacio).",
+      "why_wrong": [
+        "Los rumiantes no vomitan así",
+        "—",
+        "No",
+        "No"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0274"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q021",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 3,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "La acidosis metabólica sistémica con anión gap elevado se debe principalmente a:",
+      "options": [
+        "L-lactato, que se metaboliza muy lento",
+        "Amoníaco",
+        "D-lactato, que se metaboliza lentamente",
+        "Cloruro"
+      ],
+      "answer": 2,
+      "explanation": "El D-lactato producido por Lactobacillus se acumula en sangre.",
+      "why_wrong": [
+        "El L se metaboliza rápido",
+        "Alcalosis",
+        "—",
+        "No es el anión no medido"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q022",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "pH ruminal de 4,5–5,0 es compatible con:",
+      "options": [
+        "Normalidad",
+        "Acidosis leve",
+        "Alcalosis",
+        "Acidosis grave"
+      ],
+      "answer": 3,
+      "explanation": "Leve > 5; grave 4,5–5; comatosa < 4,5.",
+      "why_wrong": [
+        "6–7",
+        "> 5",
+        "7,5–8,5",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0283"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q023",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "En la forma comatosa de la acidosis, el pH ruminal es:",
+      "options": [
+        "< 4,5",
+        "4,5–5,0",
+        "5,2–5,6",
+        "≈ 8"
+      ],
+      "answer": 0,
+      "explanation": "Forma comatosa: < 4,5.",
+      "why_wrong": [
+        "—",
+        "Grave",
+        "SARA",
+        "Alcalosis"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0279"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q024",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "En la acidosis leve, la distensión abdominal se observa en:",
+      "options": [
+        "Flanco derecho medio-superior",
+        "Flanco izquierdo",
+        "Región prepúbica",
+        "No hay distensión posible"
+      ],
+      "answer": 1,
+      "explanation": "El rumen ocupa el lado izquierdo.",
+      "why_wrong": [
+        "Abomaso/ciego",
+        "—",
+        "No",
+        "Puede haber distensión moderada"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0279"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q025",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Líquido ruminal típico de la acidosis aguda:",
+      "options": [
+        "Negruzco y pútrido",
+        "Verde aromático con protozoos ++++",
+        "Gris lechoso, olor agrio, sin protozoos",
+        "Espumoso estable"
+      ],
+      "answer": 2,
+      "explanation": "Gris, agrio, acuoso, sedimenta rápido; Gram+.",
+      "why_wrong": [
+        "Putrefacción/alcalosis",
+        "Normal",
+        "—",
+        "Timpanismo espumoso"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0280"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q026",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Lesiones típicas de la indigestión con acidosis:",
+      "options": [
+        "Abomasitis por leche",
+        "Fibrosis pulmonar",
+        "Reticulitis traumática por alambre",
+        "Ruminitis, enteritis y peritonitis difusa"
+      ],
+      "answer": 3,
+      "explanation": "La lesión química y la invasión bacteriana/fúngica explican ruminitis, enteritis y peritonitis.",
+      "why_wrong": [
+        "Terneros lactantes",
+        "No",
+        "RPT",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0281"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q027",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "En una acidosis grave, ¿qué es imprescindible?",
+      "options": [
+        "Bicarbonato sódico IV con fluidoterapia",
+        "Suero glucosado IV",
+        "Melaza oral",
+        "Ácido acético oral"
+      ],
+      "answer": 0,
+      "explanation": "Corrige la acidemia y la hipovolemia.",
+      "why_wrong": [
+        "—",
+        "Aporta sustrato y no corrige",
+        "Más sustrato fermentable",
+        "Es para la alcalosis"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0280",
+        "A0282"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q028",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Antiácido oral de elección para neutralizar el rumen:",
+      "options": [
+        "Bicarbonato sódico oral en grandes cantidades",
+        "Óxido o hidróxido de magnesio",
+        "Ácido acético 5 %",
+        "Cloruro amónico"
+      ],
+      "answer": 1,
+      "explanation": "Neutraliza sin liberar mucho CO₂ y es laxante.",
+      "why_wrong": [
+        "Genera CO₂ (timpanismo) y sodio",
+        "—",
+        "Acidifica",
+        "Acidificante urinario"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q029",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 3,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Vaca con pH ruminal 4,6, FC 118 lpm y deshidratación del 10 %. La medida local más eficaz es:",
+      "options": [
+        "Neostigmina",
+        "Transfaunación sola",
+        "Rumenotomía con vaciado",
+        "Heno a voluntad"
+      ],
+      "answer": 2,
+      "explanation": "Eliminar ácido y sustrato es prioritario en formas graves.",
+      "why_wrong": [
+        "Ineficaz con pH bajo",
+        "Insuficiente",
+        "—",
+        "Insuficiente"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q030",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "¿Por qué se administra tiamina en la acidosis ruminal?",
+      "options": [
+        "Para corregir el pH",
+        "Para estimular la motilidad",
+        "Como antiácido",
+        "Para prevenir la polioencefalomalacia por tiaminasas"
+      ],
+      "answer": 3,
+      "explanation": "Bacterias productoras de tiaminasa y menor síntesis de vitamina B1.",
+      "why_wrong": [
+        "No",
+        "No",
+        "No",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q031",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "¿Qué animales se afectan fundamentalmente por la indigestión con acidosis?",
+      "options": [
+        "Vacas lecheras de alta producción y terneros de cebo",
+        "Terneros lactantes",
+        "Vacas en pastoreo extensivo",
+        "Toros de lidia en dehesa"
+      ],
+      "answer": 0,
+      "explanation": "Raciones ricas en concentrado.",
+      "why_wrong": [
+        "—",
+        "No ruminan aún",
+        "Poco concentrado",
+        "No"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0276"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q032",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 3,
+      "competence": "interpretación",
+      "type": "lab",
+      "stem": "Vaca: Hto 46 %, PT 88 g/L, HCO₃⁻ 13 mmol/L, Ca 1,7 mmol/L, orina pH 5,8. Interpretación:",
+      "options": [
+        "Alcalosis metabólica hipoclorémica",
+        "Hemoconcentración, acidosis metabólica e hipocalcemia",
+        "Normal",
+        "Hiperamonemia"
+      ],
+      "answer": 1,
+      "explanation": "Patrón de sobrecarga de grano.",
+      "why_wrong": [
+        "HCO₃⁻ estaría alto",
+        "—",
+        "No",
+        "No hay amonio"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q033",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 3,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "El absceso hepático secundario a acidosis se produce porque:",
+      "options": [
+        "La bilis es ácida",
+        "Hay hiperamonemia",
+        "La ruminitis permite el paso de F. necrophorum y T. pyogenes a la porta",
+        "Hay RPT"
+      ],
+      "answer": 2,
+      "explanation": "Complejo ruminitis–absceso hepático.",
+      "why_wrong": [
+        "No",
+        "No",
+        "—",
+        "No"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q034",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 3,
+      "competence": "trap",
+      "type": "trap",
+      "stem": "¿Se produce ácido láctico en el rumen?",
+      "options": [
+        "Nunca",
+        "Solo en la alcalosis",
+        "Solo por reflujo abomasal",
+        "Sí, pero (según el enfoque docente) solo en la indigestión con acidosis"
+      ],
+      "answer": 3,
+      "explanation": "Para el examen: solo en acidosis. Matiz: se produce en mínima cantidad y se convierte en propionato; lo patológico es su acumulación.",
+      "why_wrong": [
+        "Falso",
+        "No",
+        "No",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0272"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q035",
+      "subtopic": "R02-sara",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Diagnóstico de SARA en el rebaño:",
+      "options": [
+        "Ruminocentesis en 12 vacas; SARA si ≥3 con pH ≤5,5",
+        "Sonda orogástrica en una vaca",
+        "Gasometría venosa",
+        "Amoníaco sanguíneo"
+      ],
+      "answer": 0,
+      "explanation": "La sonda sobrestima el pH por la saliva.",
+      "why_wrong": [
+        "—",
+        "Poco fiable",
+        "No es específica",
+        "Alcalosis"
+      ],
+      "ref": "Garrett EF et al. J Dairy Sci 1999;82:1170-8",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q036",
+      "subtopic": "R02-sara",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Hallazgo de rebaño sugestivo de SARA:",
+      "options": [
+        "Temblores y espuma",
+        "Grasa láctea baja y laminitis",
+        "Hemoglobinuria",
+        "Rumen en L"
+      ],
+      "answer": 1,
+      "explanation": "Biohidrogenación alterada y endotoxinas.",
+      "why_wrong": [
+        "Alcalosis",
+        "—",
+        "No",
+        "Indigestión vagal"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q037",
+      "subtopic": "R02-sara",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "En la SARA el descenso del pH se debe principalmente a:",
+      "options": [
+        "Acumulación de ácido láctico",
+        "Amoníaco",
+        "Acumulación de AGV",
+        "Reflujo abomasal"
+      ],
+      "answer": 2,
+      "explanation": "Las utilizadoras de lactato siguen activas.",
+      "why_wrong": [
+        "Aguda",
+        "Alcalosis",
+        "—",
+        "No"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q038",
+      "subtopic": "R02-sara",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Medida recomendada (enfoque docente) para prevenir la acidosis crónica:",
+      "options": [
+        "Antiespumantes",
+        "Más concentrado y menos fibra",
+        "Flora para prevenir distocia",
+        "Amortiguadores como bicarbonato o bentonita en la ración"
+      ],
+      "answer": 3,
+      "explanation": "Correcto para el examen; la base es formular bien (fibra efectiva) y adaptar.",
+      "why_wrong": [
+        "Timpanismo",
+        "Lo causa",
+        "Sin sentido",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0275"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q039",
+      "subtopic": "R02-alcalosis",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "pH ruminal en la indigestión con alcalosis:",
+      "options": [
+        "7,5–8,5",
+        "5,2–5,6",
+        "< 6",
+        "< 4,5"
+      ],
+      "answer": 0,
+      "explanation": "Por exceso de NH₃.",
+      "why_wrong": [
+        "—",
+        "SARA",
+        "Acidosis",
+        "Comatosa ácida"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0286"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q040",
+      "subtopic": "R02-alcalosis",
+      "species": "vaca",
+      "difficulty": 1,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Flora destacada en la alcalosis ruminal:",
+      "options": [
+        "Celulolítica",
+        "E. coli y Proteus",
+        "Lactobacillus",
+        "Gram+"
+      ],
+      "answer": 1,
+      "explanation": "Proteolíticas/putrefactivas.",
+      "why_wrong": [
+        "Fisiológica",
+        "—",
+        "Acidosis",
+        "Acidosis"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0285"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q041",
+      "subtopic": "R02-alcalosis",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Tratamiento de la alcalosis ruminal:",
+      "options": [
+        "Ácido acético 10 % IV",
+        "Bicarbonato IV",
+        "Ácido acético 5 % (vinagre) oral con agua fría",
+        "Óxido de magnesio oral"
+      ],
+      "answer": 2,
+      "explanation": "Atrapa NH₃ como NH₄⁺; agua fría diluye y frena la ureasa.",
+      "why_wrong": [
+        "Nunca IV",
+        "Empeora",
+        "—",
+        "Alcaliniza"
+      ],
+      "ref": "MSD Veterinary Manual, Nonprotein nitrogen poisoning",
+      "historical": [
+        "A0286"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "R02-Q042",
+      "subtopic": "R02-alcalosis",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Sobre la alcalosis ruminal:",
+      "options": [
+        "Pronóstico leve y autolimitante",
+        "No hay signos nerviosos",
+        "Exceso de AGV",
+        "Se recomiendan sales de Ca y Mg"
+      ],
+      "answer": 3,
+      "explanation": "Tetania por alteración de Ca/Mg.",
+      "why_wrong": [
+        "Reservado a muy grave",
+        "Son frecuentes",
+        "Es amoníaco",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0288"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q043",
+      "subtopic": "R02-alcalosis",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "La indigestión con alcalosis es:",
+      "options": [
+        "Primaria por raciones ricas en N y pobres en HC fácilmente fermentables",
+        "Secundaria por déficit de N",
+        "Una alteración de la pared",
+        "Siempre por RPT"
+      ],
+      "answer": 0,
+      "explanation": "Error dietético primario.",
+      "why_wrong": [
+        "—",
+        "Es primaria y por exceso",
+        "Fermentativa",
+        "No"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0284"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q044",
+      "subtopic": "R02-alcalosis",
+      "species": "vaca",
+      "difficulty": 3,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "¿Por qué un pH ruminal alto agrava la intoxicación por urea?",
+      "options": [
+        "Inhibe la ureasa",
+        "Aumenta la fracción NH₃ no ionizada que atraviesa el epitelio",
+        "Aumenta el ácido láctico",
+        "Disminuye el amoníaco"
+      ],
+      "answer": 1,
+      "explanation": "pKa ≈9,2: al subir el pH aumenta NH₃ liposoluble.",
+      "why_wrong": [
+        "No",
+        "—",
+        "No",
+        "No"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q045",
+      "subtopic": "R02-alcalosis",
+      "species": "vaca",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "El vaciado ruminal en la alcalosis se indica:",
+      "options": [
+        "De rutina",
+        "Nunca",
+        "Como urgencia en intoxicación por urea o putrefacción grave",
+        "Solo en terneros"
+      ],
+      "answer": 2,
+      "explanation": "No es de rutina.",
+      "why_wrong": [
+        "No",
+        "Sí puede indicarse",
+        "—",
+        "No"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0284"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "R02-Q046",
+      "subtopic": "R02-liquido",
+      "species": "vaca",
+      "difficulty": 3,
+      "competence": "DD",
+      "type": "case",
+      "stem": "Vaca con cambio de silo hace 2 días: come menos, rumia poco, leche ↓, T 38,6 °C, FC 70, rumen pastoso hipomótil, pH ruminal 6,3. Diagnóstico más probable:",
+      "options": [
+        "Acidosis láctica grave",
+        "Alcalosis por urea",
+        "SARA de rebaño",
+        "Indigestión simple"
+      ],
+      "answer": 3,
+      "explanation": "Constantes normales y pH casi normal tras cambio de dieta.",
+      "why_wrong": [
+        "pH < 5 y deshidratación",
+        "pH > 7,5 y signos nerviosos",
+        "Diagnóstico de rebaño por ruminocentesis",
+        "—"
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [],
+      "priority": "A"
     }
-   ],
-   "take_home": "Temblores + urea + pH >7,5 = alcalosis: vinagre oral y agua fría.",
-   "simulated": true
-  }
- ],
- "historical_audit": [
-  {
-   "id": "A0251",
-   "topic_ok": false,
-   "suggested_topic": "R01",
-   "marked_answer_ok": true,
-   "correct_options": [
-    "d"
-   ],
-   "comment": "Timpanismo gaseoso (R01): percusión timpánica; la marcada es aceptable."
-  },
-  {
-   "id": "A0263",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Alteración fermentativa."
-  },
-  {
-   "id": "A0266",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": false,
-   "correct_options": [
-    "a",
-    "d",
-    "e",
-    "h"
-   ],
-   "comment": "Pide cuatro; el estudiante marcó cinco. La f (↑ ácido láctico) no es propia de la simple (solo en sobrecarga → acidosis). Correctas probables a, d, e, h."
-  },
-  {
-   "id": "A0267",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Atonía primaria y ↓ leche."
-  },
-  {
-   "id": "A0268",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Respuesta docente; eficacia clínica de la neostigmina limitada (Constable 2017). Ver caja de discrepancia."
-  },
-  {
-   "id": "A0270",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Duplicado conceptual de A0267."
-  },
-  {
-   "id": "A0271",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "d"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0272",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Respuesta docente; fisiológicamente se produce lactato en cantidad mínima y se convierte en propionato (Nagaraja & Titgemeyer 2007). Discrepancia explicada."
-  },
-  {
-   "id": "A0273",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Correcta para el examen; las celulolíticas se inhiben ya por debajo de ≈6."
-  },
-  {
-   "id": "A0274",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0275",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Docente; la base de la prevención es formular fibra efectiva y adaptar. Tampones como complemento."
-  },
-  {
-   "id": "A0276",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c",
-    "d"
-   ],
-   "comment": "Dos correctas (evaluación continua); en formato examen elegir según enunciado."
-  },
-  {
-   "id": "A0277",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Duplicado de A0263."
-  },
-  {
-   "id": "A0278",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "b y c son causas de alcalosis."
-  },
-  {
-   "id": "A0279",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0280",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "d"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0281",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "e"
-   ],
-   "comment": "a y b ciertas → e."
-  },
-  {
-   "id": "A0282",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0283",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0284",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0285",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "E. coli y Proteus."
-  },
-  {
-   "id": "A0286",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta; c también plausible (pronóstico 'muy grave' en ese supuesto)."
-  },
-  {
-   "id": "A0288",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Docente; Ca/Mg como soporte frente a tetania."
-  },
-  {
-   "id": "A0291",
-   "topic_ok": false,
-   "suggested_topic": "R01",
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Indigestión vagal (R01): rumen en L en fallo del transporte omasal (estenosis anterior)."
-  }
- ],
- "videos": [
-  {
-   "title": "Del grano al choque: la acidosis láctica en 6 minutos",
-   "duration_min": 6,
-   "why": "cascada fisiopatológica y ósmosis",
-   "beats": [
-    "rumen sano y tampones",
-    "S. bovis → Lactobacillus",
-    "ósmosis y deshidratación",
-    "D-lactato y acidosis sistémica",
-    "secuelas",
-    "tratamiento"
-   ]
-  },
-  {
-   "title": "Leer el líquido ruminal en la granja",
-   "duration_min": 5,
-   "why": "interpretación práctica",
-   "beats": [
-    "obtención",
-    "color y olor",
-    "pH",
-    "sedimentación y azul de metileno",
-    "protozoos",
-    "simple vs acidosis vs alcalosis"
-   ]
-  }
- ]
+  ],
+  "short_questions": [
+    {
+      "id": "R02-SQ01",
+      "q": "Explica por qué una vaca con sobrecarga de grano se deshidrata y desarrolla acidosis metabólica.",
+      "model_answer": "El exceso de almidón favorece a S. bovis, que produce L-lactato y baja el pH; por debajo de 5 lo releva Lactobacillus (L y D-lactato). Lactato, glucosa y AGV elevan la osmolaridad ruminal por encima del plasma: el agua pasa del plasma al rumen y a la luz intestinal (diarrea osmótica) → deshidratación y hemoconcentración. La absorción de ácido, sobre todo de D-lactato (metabolismo lento), y la hipoperfusión producen acidosis metabólica con anión gap alto.",
+      "rubric": [
+        "S. bovis → Lactobacillus (0,25)",
+        "Hiperosmolaridad ruminal → agua al rumen (0,25)",
+        "D-lactato y AG ↑ (0,25)",
+        "Hipovolemia/hemoconcentración (0,25)"
+      ]
+    },
+    {
+      "id": "R02-SQ02",
+      "q": "Describe el tratamiento de una acidosis ruminal aguda grave y justifica cada medida.",
+      "model_answer": "Rumenotomía o lavado ruminal para retirar ácido y sustrato; MgO/Mg(OH)₂ oral para neutralizar; fluidoterapia IV isotónica con bicarbonato calculado según déficit de bases para corregir hipovolemia y acidemia; borogluconato cálcico por hipocalcemia; tiamina para prevenir polioencefalomalacia; AINE con precaución por endotoxemia/laminitis; transfaunación y heno para repoblar la flora. No usar glucosa ni melaza.",
+      "rubric": [
+        "Vaciado (0,25)",
+        "Antiácido oral (0,25)",
+        "Fluidos + bicarbonato IV (0,25)",
+        "Tiamina/Ca/transfaunación y no glucosa (0,25)"
+      ]
+    },
+    {
+      "id": "R02-SQ03",
+      "q": "¿Cómo diferenciarías en la granja indigestión simple, acidosis y alcalosis?",
+      "model_answer": "Anamnesis (cambio de dieta / grano / urea o alimento podrido), estado general (constantes normales en la simple; deshidratación, taquicardia y diarrea agria en la acidosis; signos nerviosos, espuma y cólico en la alcalosis) y líquido ruminal: simple con pH poco alterado y protozoos reducidos; acidosis pH < 5, gris, agrio, sin protozoos, Gram+; alcalosis pH 7,5–8,5, oscuro, amoniacal o pútrido, coliformes.",
+      "rubric": [
+        "Anamnesis (0,25)",
+        "Clínica discriminante (0,25)",
+        "pH (0,25)",
+        "Color/olor/protozoos (0,25)"
+      ]
+    },
+    {
+      "id": "R02-SQ04",
+      "q": "Un rebaño lechero tiene baja grasa en leche y muchas cojeras. ¿Qué sospechas y cómo lo confirmas?",
+      "model_answer": "SARA. Ruminocentesis en 12 vacas de inicio-pico de lactación en el momento de pH mínimo (2–4 h tras concentrado o 5–8 h tras unifeed); ≥3 con pH ≤5,5 confirma. Apoyan: relación grasa/proteína baja, rumia reducida, heces irregulares con fibra larga, hemorragias de suela, abscesos hepáticos en matadero y análisis de la ración (fibra efectiva, almidón).",
+      "rubric": [
+        "SARA (0,25)",
+        "Ruminocentesis 12 vacas (0,25)",
+        "Criterio ≥3 ≤5,5 (0,25)",
+        "Indicadores y causa en ración (0,25)"
+      ]
+    },
+    {
+      "id": "R02-SQ05",
+      "q": "Fisiopatología y tratamiento de la intoxicación por urea (alcalosis ruminal).",
+      "model_answer": "La ureasa bacteriana hidroliza la urea a NH₃; sin energía suficiente no se incorpora a proteína microbiana, el pH sube a 7,5–8,5 y aumenta el NH₃ no ionizado, que atraviesa el epitelio, satura el ciclo hepático de la urea y causa hiperamonemia: temblores, hiperexcitabilidad, incoordinación, tetania, espuma, cólico, muerte. Tratamiento: ácido acético al 5 % (vinagre) oral con agua fría abundante (atrapa NH₄⁺, diluye y frena la ureasa), sales de Ca y Mg, vaciado de urgencia, fluidos.",
+      "rubric": [
+        "Urea → NH₃ (0,25)",
+        "pH alto → absorción (0,25)",
+        "Hiperamonemia/signos (0,25)",
+        "Vinagre oral + agua fría, Ca/Mg (0,25)"
+      ]
+    },
+    {
+      "id": "R02-SQ06",
+      "q": "¿Qué es una indigestión simple y por qué se considera atonía primaria?",
+      "model_answer": "Indigestión fermentativa leve por cambio brusco de dieta o alimento de mala calidad; la microbiota no se adapta, el pH cambia ligeramente y la inhibición química de los receptores epiteliales reduce los ciclos ruminales. Es primaria porque la causa está en el rumen y no en otra enfermedad (fiebre, dolor, hipocalcemia). Cursa con constantes normales y ↓ leche; se trata corrigiendo la dieta, con ruminatorios y transfaunación.",
+      "rubric": [
+        "Causa dietética (0,25)",
+        "Mecanismo de hipomotilidad (0,25)",
+        "Primaria vs secundaria (0,25)",
+        "Clínica y tratamiento (0,25)"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "R02-F001",
+      "type": "basic",
+      "front": "pH ruminal normal",
+      "back": "6,0–7,0",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F002",
+      "type": "basic",
+      "front": "pH acidosis grave",
+      "back": "4,5–5,0",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F003",
+      "type": "basic",
+      "front": "pH acidosis comatosa",
+      "back": "< 4,5",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F004",
+      "type": "basic",
+      "front": "pH acidosis leve",
+      "back": "> 5",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F005",
+      "type": "basic",
+      "front": "pH SARA",
+      "back": "5,2–5,6 intermitente (corte ≤5,5)",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F006",
+      "type": "basic",
+      "front": "pH alcalosis ruminal",
+      "back": "7,5–8,5",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F007",
+      "type": "cloze",
+      "front": "La acidosis ruminal es una alteración reticulorruminal {{c1::fermentativa}}.",
+      "back": "fermentativa",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F008",
+      "type": "cloze",
+      "front": "El primer productor de lactato en la sobrecarga es {{c1::Streptococcus bovis}}.",
+      "back": "S. bovis",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F009",
+      "type": "cloze",
+      "front": "Con pH < 5 predomina {{c1::Lactobacillus}}, que produce lactato D y L.",
+      "back": "Lactobacillus",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F010",
+      "type": "reasoning",
+      "front": "¿Por qué hay deshidratación en la acidosis aguda?",
+      "back": "Hiperosmolaridad ruminal → agua del plasma al rumen.",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F011",
+      "type": "reasoning",
+      "front": "¿Por qué el D-lactato causa acidosis sistémica?",
+      "back": "Se metaboliza muy lentamente y se acumula (AG ↑).",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F012",
+      "type": "basic",
+      "front": "Principal tampón ruminal",
+      "back": "Saliva (HCO₃⁻ y fosfato), 100–180 L/día",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F013",
+      "type": "basic",
+      "front": "Función de la fibra efectiva",
+      "back": "Estimula rumia → saliva; manta ruminal; motilidad",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F014",
+      "type": "basic",
+      "front": "AGV principales y proporción",
+      "back": "Acético 60–70 %, propiónico 15–25 %, butírico 10–15 %",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F015",
+      "type": "basic",
+      "front": "Utilizadoras de lactato",
+      "back": "Megasphaera elsdenii, Selenomonas ruminantium",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F016",
+      "type": "basic",
+      "front": "pH por debajo del cual se detiene la digestión de la celulosa (examen)",
+      "back": "< 5 (celulolíticas inhibidas ya < 6)",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F017",
+      "type": "basic",
+      "front": "Indigestión simple: tipo de atonía",
+      "back": "Primaria",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F018",
+      "type": "basic",
+      "front": "Indigestión simple: constantes vitales",
+      "back": "Normales",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F019",
+      "type": "basic",
+      "front": "Estimulantes de la motilidad ruminal",
+      "back": "Parasimpaticomiméticos (neostigmina)",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F020",
+      "type": "basic",
+      "front": "¿Qué corrige la transfaunación?",
+      "back": "La disbiosis (no la motilidad directamente)",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F021",
+      "type": "basic",
+      "front": "Predisponentes de acidosis",
+      "back": "HC fácil digestión, poca fibra, sin adaptación, molido fino, pocas tomas",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F022",
+      "type": "basic",
+      "front": "Animales con acidosis",
+      "back": "Vacas lecheras de alta producción y terneros de cebo",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F023",
+      "type": "basic",
+      "front": "Líquido ruminal en acidosis",
+      "back": "Gris lechoso, agrio, acuoso, sin protozoos, Gram+",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F024",
+      "type": "basic",
+      "front": "Líquido ruminal en alcalosis",
+      "back": "Verde-negruzco, amoniacal/pútrido, pH 7,5–8,5",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F025",
+      "type": "basic",
+      "front": "Lesiones de la acidosis",
+      "back": "Ruminitis, enteritis, peritonitis difusa",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F026",
+      "type": "sequence",
+      "front": "Secuelas de la acidosis",
+      "back": "Ruminitis → absceso hepático → trombosis vena cava; laminitis; PEM",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F027",
+      "type": "basic",
+      "front": "Antiácido oral en acidosis",
+      "back": "MgO / Mg(OH)₂",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F028",
+      "type": "basic",
+      "front": "Alcalinizante IV en acidosis grave",
+      "back": "Bicarbonato sódico (déficit = PV × 0,3 × DB)",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F029",
+      "type": "basic",
+      "front": "Error terapéutico en acidosis",
+      "back": "Suero glucosado, azúcar o melaza",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F030",
+      "type": "basic",
+      "front": "Por qué tiamina en acidosis",
+      "back": "Tiaminasas → polioencefalomalacia",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F031",
+      "type": "basic",
+      "front": "Diagnóstico de SARA",
+      "back": "Ruminocentesis 12 vacas; ≥3 con pH ≤5,5",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F032",
+      "type": "basic",
+      "front": "SARA: signos de rebaño",
+      "back": "Grasa láctea ↓, laminitis, heces irregulares, abscesos hepáticos",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F033",
+      "type": "basic",
+      "front": "SARA: ácido acumulado",
+      "back": "AGV (no lactato)",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F034",
+      "type": "basic",
+      "front": "Prevención SARA (docente)",
+      "back": "Tampones: bicarbonato, bentonita (+ formular fibra efectiva)",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F035",
+      "type": "basic",
+      "front": "Causa de alcalosis",
+      "back": "Exceso de proteína/urea/NNP con pocos HC; putrefacción",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F036",
+      "type": "basic",
+      "front": "Flora de la alcalosis",
+      "back": "E. coli, Proteus (proteolíticas)",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F037",
+      "type": "basic",
+      "front": "Tratamiento de la alcalosis",
+      "back": "Ácido acético 5 % oral + agua fría; sales Ca y Mg",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F038",
+      "type": "basic",
+      "front": "Signos de la alcalosis",
+      "back": "Nerviosos (temblores, incoordinación, tetania), cólico, espuma",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F039",
+      "type": "dd",
+      "front": "Simple vs acidosis: la pista",
+      "back": "Constantes normales vs deshidratación + pH < 5",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F040",
+      "type": "dd",
+      "front": "Acidosis vs alcalosis: la pista",
+      "back": "Gris agrio pH < 5 vs amoniacal pH > 7,5 con signos nerviosos",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F041",
+      "type": "basic",
+      "front": "Azul de metileno",
+      "back": "Decoloración ≈3–6 min = flora activa; prolongado = flora inactiva",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    },
+    {
+      "id": "R02-F042",
+      "type": "basic",
+      "front": "Sedimentación-flotación normal",
+      "back": "Partículas flotan en 4–8 min; en acidosis sedimentan rápido y no flotan",
+      "tags": [
+        "R02",
+        "A"
+      ]
+    }
+  ],
+  "postits": [
+    {
+      "id": "R02-PI01",
+      "title": "PH RUMINAL",
+      "body": "Normal 6–7 · leve >5 · grave 4,5–5 · comatosa <4,5 · alcalosis 7,5–8,5",
+      "tier": "S"
+    },
+    {
+      "id": "R02-PI02",
+      "title": "RELEVO BACTERIANO",
+      "body": "S. bovis → pH <5 → Lactobacillus (D+L lactato) → Gram+",
+      "tier": "S"
+    },
+    {
+      "id": "R02-PI03",
+      "title": "ÓSMOSIS",
+      "body": "Lactato ↑ → osmolaridad ↑ → agua del plasma al rumen → deshidratación",
+      "tier": "S"
+    },
+    {
+      "id": "R02-PI04",
+      "title": "D-LACTATO",
+      "body": "Se metaboliza lento → acidosis metabólica con AG ↑",
+      "tier": "A"
+    },
+    {
+      "id": "R02-PI05",
+      "title": "SIMPLE",
+      "body": "Atonía primaria + constantes normales + ↓ leche → dieta, ruminatorios, transfaunación",
+      "tier": "A"
+    },
+    {
+      "id": "R02-PI06",
+      "title": "NUNCA GLUCOSA",
+      "body": "Acidosis: bicarbonato IV + fluidos; no suero glucosado ni melaza",
+      "tier": "S"
+    },
+    {
+      "id": "R02-PI07",
+      "title": "ANTIÁCIDO",
+      "body": "MgO/Mg(OH)₂ oral; bicarbonato oral → CO₂ y timpanismo",
+      "tier": "A"
+    },
+    {
+      "id": "R02-PI08",
+      "title": "SECUELAS",
+      "body": "Ruminitis → absceso hepático; laminitis; PEM (tiamina)",
+      "tier": "A"
+    },
+    {
+      "id": "R02-PI09",
+      "title": "SARA",
+      "body": "12 vacas por ruminocentesis; ≥3 con pH ≤5,5 = rebaño con SARA",
+      "tier": "A"
+    },
+    {
+      "id": "R02-PI10",
+      "title": "ALCALOSIS",
+      "body": "Urea → NH₃ → pH 7,5–8,5 → temblores → vinagre 5 % ORAL + agua fría",
+      "tier": "S"
+    },
+    {
+      "id": "R02-PI11",
+      "title": "FLORA ALCALOSIS",
+      "body": "E. coli y Proteus; disbacteriosis → diarrea/enterotoxemia",
+      "tier": "A"
+    },
+    {
+      "id": "R02-PI12",
+      "title": "LÍQUIDO RUMINAL",
+      "body": "Gris-agrio = acidosis; negro-amoniacal/pútrido = alcalosis/putrefacción",
+      "tier": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "AGV",
+      "simple": "Ácidos que produce la flora",
+      "academic": "Ácidos grasos volátiles de cadena corta (acético, propiónico, butírico)",
+      "context": "Fuente energética del rumiante",
+      "example": "El propiónico da glucosa",
+      "related": [
+        "pH ruminal"
+      ]
+    },
+    {
+      "term": "Fibra efectiva (peNDF)",
+      "simple": "Fibra larga que hace rumiar",
+      "academic": "FND físicamente efectiva que estimula masticación y salivación",
+      "context": "Prevención de acidosis",
+      "example": "Heno largo en la ración",
+      "related": [
+        "saliva"
+      ]
+    },
+    {
+      "term": "Transfaunación",
+      "simple": "Pasar líquido ruminal sano",
+      "academic": "Inoculación de microbiota ruminal de un donante sano",
+      "context": "Indigestión simple, posacidosis",
+      "example": "4–8 L por sonda",
+      "related": [
+        "disbiosis"
+      ]
+    },
+    {
+      "term": "Ruminocentesis",
+      "simple": "Pinchar el rumen para sacar líquido",
+      "academic": "Punción percutánea del saco ventral ruminal",
+      "context": "Diagnóstico de SARA",
+      "example": "Aguja de 12 cm en flanco izquierdo",
+      "related": [
+        "SARA"
+      ]
+    },
+    {
+      "term": "SARA",
+      "simple": "Acidosis ruminal leve y repetida",
+      "academic": "Acidosis ruminal subaguda: pH 5,2–5,6 intermitente",
+      "context": "Vacas de alta producción",
+      "example": "Grasa láctea baja",
+      "related": [
+        "laminitis"
+      ]
+    },
+    {
+      "term": "Osmolaridad ruminal",
+      "simple": "Concentración de partículas en el rumen",
+      "academic": "Presión osmótica del líquido ruminal",
+      "context": "Acidosis aguda",
+      "example": "Sube con lactato y glucosa",
+      "related": [
+        "deshidratación"
+      ]
+    },
+    {
+      "term": "D-lactato",
+      "simple": "Isómero del lactato difícil de eliminar",
+      "academic": "Enantiómero producido por Lactobacillus, de metabolismo lento",
+      "context": "Acidosis sistémica",
+      "example": "AG elevado",
+      "related": [
+        "anión gap"
+      ]
+    },
+    {
+      "term": "Azul de metileno (prueba)",
+      "simple": "Prueba de actividad de la flora",
+      "academic": "Tiempo de reducción del colorante por la flora",
+      "context": "Examen de líquido ruminal",
+      "example": "Normal ≈3–6 min",
+      "related": [
+        "protozoos"
+      ]
+    },
+    {
+      "term": "Atonía primaria",
+      "simple": "Rumen parado por causa propia",
+      "academic": "Hipomotilidad por alteración intrínseca del rumen",
+      "context": "Indigestión simple",
+      "example": "Tras cambio de dieta",
+      "related": [
+        "atonía secundaria"
+      ]
+    },
+    {
+      "term": "Parasimpaticomimético",
+      "simple": "Fármaco que imita al vago",
+      "academic": "Agonista o potenciador colinérgico",
+      "context": "Estimular motilidad",
+      "example": "Neostigmina",
+      "related": [
+        "ruminatorio"
+      ]
+    },
+    {
+      "term": "Polioencefalomalacia",
+      "simple": "Necrosis de la corteza cerebral",
+      "academic": "Necrosis laminar cortical por déficit de tiamina o exceso de S",
+      "context": "Secuela de acidosis",
+      "example": "Ceguera y opistótonos",
+      "related": [
+        "tiaminasa"
+      ]
+    },
+    {
+      "term": "Ruminitis",
+      "simple": "Inflamación de la pared ruminal",
+      "academic": "Lesión química e infecciosa del epitelio ruminal",
+      "context": "Acidosis",
+      "example": "Puerta de abscesos hepáticos",
+      "related": [
+        "F. necrophorum"
+      ]
+    },
+    {
+      "term": "Hiperamonemia",
+      "simple": "Amoníaco alto en sangre",
+      "academic": "Exceso de NH₃ circulante por saturación del ciclo de la urea",
+      "context": "Alcalosis por urea",
+      "example": "Temblores",
+      "related": [
+        "NNP"
+      ]
+    },
+    {
+      "term": "NNP",
+      "simple": "Nitrógeno que no es proteína",
+      "academic": "Nitrógeno no proteico (urea, sales amoniacales)",
+      "context": "Alcalosis ruminal",
+      "example": "Urea en el pienso",
+      "related": [
+        "urea"
+      ]
+    },
+    {
+      "term": "Putrefacción ruminal",
+      "simple": "Rumen podrido",
+      "academic": "Fermentación proteolítica anómala por alimento contaminado o estasis",
+      "context": "Alcalosis",
+      "example": "Líquido negruzco pútrido",
+      "related": [
+        "E. coli"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Indigestión simple vs acidosis aguda vs alcalosis",
+      "columns": [
+        "Rasgo",
+        "Simple",
+        "Acidosis aguda",
+        "Alcalosis",
+        "La pista que me permite distinguirlas en un examen"
+      ],
+      "rows": [
+        [
+          "Causa",
+          "Cambio/mala calidad",
+          "Grano sin adaptar",
+          "Urea/proteína; podrido",
+          "Pregunta qué comió"
+        ],
+        [
+          "pH",
+          "Ligeros cambios",
+          "4,5–5,0 (<4,5 comatosa)",
+          "7,5–8,5",
+          "pH manda"
+        ],
+        [
+          "Flora",
+          "Actividad ↓",
+          "S. bovis → Lactobacillus, Gram+",
+          "E. coli, Proteus",
+          "Gram+ vs coliformes"
+        ],
+        [
+          "Clínica",
+          "Constantes normales",
+          "Deshidratación, diarrea agria",
+          "Signos nerviosos, espuma",
+          "Normal / seca / tiembla"
+        ],
+        [
+          "Tratamiento",
+          "Dieta, ruminatorios, transfaunación",
+          "Vaciado, MgO, bicarbonato IV, fluidos",
+          "Vinagre 5 % oral, Ca/Mg",
+          "Alcalinizar vs acidificar"
+        ]
+      ]
+    },
+    {
+      "title": "Acidosis aguda vs SARA",
+      "columns": [
+        "Rasgo",
+        "Aguda",
+        "SARA",
+        "La pista que me permite distinguirlas en un examen"
+      ],
+      "rows": [
+        [
+          "Ácido",
+          "Lactato",
+          "AGV",
+          "Lactato = aguda"
+        ],
+        [
+          "pH",
+          "< 5",
+          "5,2–5,6 intermitente",
+          "Intermitente = SARA"
+        ],
+        [
+          "Nivel",
+          "Individuo enfermo",
+          "Rebaño",
+          "Rebaño = SARA"
+        ],
+        [
+          "Diagnóstico",
+          "Líquido ruminal de la vaca",
+          "Ruminocentesis 12 vacas",
+          "12 vacas"
+        ],
+        [
+          "Consecuencia",
+          "Choque, muerte",
+          "Grasa ↓, laminitis",
+          "Grasa baja = SARA"
+        ]
+      ]
+    },
+    {
+      "title": "Muestra por sonda vs ruminocentesis",
+      "columns": [
+        "Rasgo",
+        "Sonda",
+        "Ruminocentesis",
+        "La pista que me permite distinguirlas en un examen"
+      ],
+      "rows": [
+        [
+          "pH",
+          "Sobrestimado por saliva",
+          "Fiable",
+          "SARA exige ruminocentesis"
+        ],
+        [
+          "Riesgo",
+          "Bajo",
+          "Bajo (peritonitis local rara)",
+          "—"
+        ],
+        [
+          "Uso",
+          "Vaca individual, protozoos, olor",
+          "Rebaño (SARA)",
+          "Rebaño = punción"
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "R02-CASE1",
+      "title": "Vaca en el almacén de cebada",
+      "species": "vaca",
+      "difficulty": 2,
+      "steps": [
+        {
+          "title": "Llega el paciente",
+          "text": "Frisona de 5 años, 30 L/día, encontrada en el almacén de cebada molida hace 16 h."
+        },
+        {
+          "title": "Anamnesis",
+          "text": "Comió una cantidad indeterminada. Ahora no come, tambalea y tiene diarrea."
+        },
+        {
+          "title": "Datos relevantes",
+          "question": "¿Qué datos son relevantes?",
+          "options": [
+            "Acceso a grano molido",
+            "Edad de 5 años",
+            "Diarrea y ataxia",
+            "Color del pelo"
+          ],
+          "answer": [
+            0,
+            2
+          ],
+          "explanation": "La ingesta de grano y los signos digestivos y nerviosos orientan a acidosis."
+        },
+        {
+          "title": "Diagnóstico diferencial",
+          "question": "¿Qué proceso es más probable?",
+          "options": [
+            "Indigestión simple",
+            "Acidosis láctica aguda",
+            "Alcalosis por urea",
+            "RPT"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation": "Grano + signos sistémicos."
+        },
+        {
+          "title": "Pruebas",
+          "question": "¿Qué pides primero?",
+          "options": [
+            "Líquido ruminal (pH, color, olor, protozoos)",
+            "Radiografía",
+            "Biopsia hepática",
+            "Ecocardiografía"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Confirma y gradúa en la granja."
+        },
+        {
+          "title": "Resultados",
+          "text": "pH ruminal 4,7; líquido gris, agrio, sin protozoos. Hto 45 %; HCO₃⁻ 14 mmol/L; Ca 1,8 mmol/L; FC 110 lpm.",
+          "lab": [
+            [
+              "Parámetro",
+              "Valor",
+              "Unidad",
+              "Rango ref."
+            ],
+            [
+              "pH ruminal",
+              "4,7",
+              "—",
+              "6,0–7,0"
+            ],
+            [
+              "Hematocrito",
+              "45",
+              "%",
+              "24–46"
+            ],
+            [
+              "HCO₃⁻",
+              "14",
+              "mmol/L",
+              "20–30"
+            ],
+            [
+              "Calcio total",
+              "1,8",
+              "mmol/L",
+              "2,1–2,8"
+            ]
+          ]
+        },
+        {
+          "title": "Interpretación",
+          "question": "¿Cómo interpretas?",
+          "options": [
+            "Normal",
+            "Alcalosis metabólica",
+            "Acidosis grave con hemoconcentración, acidosis metabólica e hipocalcemia",
+            "Hiperamonemia"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation": "pH 4,5–5 = forma grave."
+        },
+        {
+          "title": "Diagnóstico",
+          "question": "Diagnóstico final",
+          "options": [
+            "Acidosis láctica aguda, forma grave",
+            "SARA",
+            "Indigestión simple",
+            "Alcalosis"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Individual, aguda, pH 4,7."
+        },
+        {
+          "title": "Tratamiento",
+          "question": "¿Qué tratamiento?",
+          "options": [
+            "Suero glucosado y melaza",
+            "Rumenotomía, fluidos con bicarbonato IV, Ca, tiamina, MgO, transfaunación",
+            "Vinagre oral",
+            "Neostigmina sola"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation": "Vaciar, neutralizar, corregir y prevenir complicaciones."
+        }
+      ],
+      "take_home": "pH 4,5–5 + deshidratación = acidosis grave: vaciar, alcalinizar IV, hidratar; nunca glucosa.",
+      "simulated": true
+    },
+    {
+      "id": "R02-CASE2",
+      "title": "Cebadero con temblores y espuma",
+      "species": "ternero",
+      "difficulty": 3,
+      "steps": [
+        {
+          "title": "Llega el paciente",
+          "text": "Añojos de cebo; varios con temblores tras cambio de pienso."
+        },
+        {
+          "title": "Anamnesis",
+          "text": "Nuevo corrector con urea añadido el mismo día; mezcla dudosa."
+        },
+        {
+          "title": "Datos relevantes",
+          "question": "¿Qué datos son relevantes?",
+          "options": [
+            "Urea en el pienso",
+            "Raza",
+            "Temblores y espuma",
+            "Hora de llegada"
+          ],
+          "answer": [
+            0,
+            2
+          ],
+          "explanation": "Urea + signos nerviosos."
+        },
+        {
+          "title": "Diagnóstico diferencial",
+          "question": "¿Qué es más probable?",
+          "options": [
+            "Acidosis láctica",
+            "Intoxicación por urea (alcalosis ruminal)",
+            "Polioencefalomalacia primaria",
+            "Hipocalcemia"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation": "La PEM es diferencial, pero el contexto apunta a NNP; olor amoniacal y pH lo confirmarán."
+        },
+        {
+          "title": "Pruebas",
+          "question": "¿Qué pides primero?",
+          "options": [
+            "pH y olor del líquido ruminal",
+            "TAC",
+            "Coprológico",
+            "Serología"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "pH alcalino y olor amoniacal."
+        },
+        {
+          "title": "Resultados",
+          "text": "pH ruminal 8,1; olor amoniacal; amoníaco sanguíneo elevado.",
+          "lab": [
+            [
+              "Parámetro",
+              "Valor",
+              "Unidad",
+              "Rango ref."
+            ],
+            [
+              "pH ruminal",
+              "8,1",
+              "—",
+              "6,0–7,0"
+            ]
+          ]
+        },
+        {
+          "title": "Interpretación",
+          "question": "¿Interpretación?",
+          "options": [
+            "Alcalosis ruminal por NNP",
+            "Acidosis",
+            "Normal",
+            "SARA"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "7,5–8,5."
+        },
+        {
+          "title": "Diagnóstico",
+          "question": "Diagnóstico",
+          "options": [
+            "Indigestión con alcalosis/intoxicación por urea",
+            "Acidosis grave",
+            "Indigestión simple",
+            "Timpanismo"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Urea + pH alto + nervioso."
+        },
+        {
+          "title": "Tratamiento",
+          "question": "¿Qué haces?",
+          "options": [
+            "Bicarbonato IV",
+            "Ácido acético 5 % oral con agua fría, Ca/Mg, retirar pienso",
+            "Ácido acético 10 % IV",
+            "MgO oral"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation": "Acidificar el rumen por vía oral; nunca IV."
+        }
+      ],
+      "take_home": "Temblores + urea + pH >7,5 = alcalosis: vinagre oral y agua fría.",
+      "simulated": true
+    }
+  ],
+  "historical_audit": [
+    {
+      "id": "A0251",
+      "topic_ok": false,
+      "suggested_topic": "R01",
+      "marked_answer_ok": true,
+      "correct_options": [
+        "d"
+      ],
+      "comment": "Timpanismo gaseoso (R01): percusión timpánica; la marcada es aceptable."
+    },
+    {
+      "id": "A0263",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Alteración fermentativa."
+    },
+    {
+      "id": "A0266",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": false,
+      "correct_options": [
+        "a",
+        "d",
+        "e",
+        "h"
+      ],
+      "comment": "Pide cuatro; el estudiante marcó cinco. La f (↑ ácido láctico) no es propia de la simple (solo en sobrecarga → acidosis). Correctas probables a, d, e, h."
+    },
+    {
+      "id": "A0267",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Atonía primaria y ↓ leche."
+    },
+    {
+      "id": "A0268",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Respuesta docente; eficacia clínica de la neostigmina limitada (Constable 2017). Ver caja de discrepancia."
+    },
+    {
+      "id": "A0270",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Duplicado conceptual de A0267."
+    },
+    {
+      "id": "A0271",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "d"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0272",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Respuesta docente; fisiológicamente se produce lactato en cantidad mínima y se convierte en propionato (Nagaraja & Titgemeyer 2007). Discrepancia explicada."
+    },
+    {
+      "id": "A0273",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Correcta para el examen; las celulolíticas se inhiben ya por debajo de ≈6."
+    },
+    {
+      "id": "A0274",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0275",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Docente; la base de la prevención es formular fibra efectiva y adaptar. Tampones como complemento."
+    },
+    {
+      "id": "A0276",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c",
+        "d"
+      ],
+      "comment": "Dos correctas (evaluación continua); en formato examen elegir según enunciado."
+    },
+    {
+      "id": "A0277",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Duplicado de A0263."
+    },
+    {
+      "id": "A0278",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "b y c son causas de alcalosis."
+    },
+    {
+      "id": "A0279",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0280",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "d"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0281",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "e"
+      ],
+      "comment": "a y b ciertas → e."
+    },
+    {
+      "id": "A0282",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0283",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0284",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0285",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "E. coli y Proteus."
+    },
+    {
+      "id": "A0286",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta; c también plausible (pronóstico 'muy grave' en ese supuesto)."
+    },
+    {
+      "id": "A0288",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Docente; Ca/Mg como soporte frente a tetania."
+    },
+    {
+      "id": "A0291",
+      "topic_ok": false,
+      "suggested_topic": "R01",
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Indigestión vagal (R01): rumen en L en fallo del transporte omasal (estenosis anterior)."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Del grano al choque: la acidosis láctica en 6 minutos",
+      "duration_min": 6,
+      "why": "cascada fisiopatológica y ósmosis",
+      "beats": [
+        "rumen sano y tampones",
+        "S. bovis → Lactobacillus",
+        "ósmosis y deshidratación",
+        "D-lactato y acidosis sistémica",
+        "secuelas",
+        "tratamiento"
+      ]
+    },
+    {
+      "title": "Leer el líquido ruminal en la granja",
+      "duration_min": 5,
+      "why": "interpretación práctica",
+      "beats": [
+        "obtención",
+        "color y olor",
+        "pH",
+        "sedimentación y azul de metileno",
+        "protozoos",
+        "simple vs acidosis vs alcalosis"
+      ]
+    }
+  ],
+  "multi_questions": [
+    {
+      "id": "R02-M01",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 1,
+      "style": "verdaderas",
+      "stem": "En relación con la indigestión ruminal simple, ¿cuáles son las respuestas verdaderas?",
+      "options": [
+        "Cursa con meteorismo grave",
+        "Hay descenso de la motilidad ruminal",
+        "Cursa con atonía secundaria y mayor formación de AGV",
+        "Es una alteración fermentativa de origen dietético",
+        "La alteración del pH nunca interviene en la patogenia",
+        "Cursa con atonía primaria del rumen y disminución de la producción láctea",
+        "Las constantes vitales suelen ser normales"
+      ],
+      "answers": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "explanation": "Indigestión simple: atonía primaria, constantes normales.",
+      "why": [
+        "F. Leve-moderado.",
+        "V. A0266.",
+        "F. Primaria.",
+        "V. Correcto.",
+        "F. Puede.",
+        "V. A0267/A0270.",
+        "V. A0266."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0266",
+        "A0267",
+        "A0270",
+        "A0265"
+      ]
+    },
+    {
+      "id": "R02-M02",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "Respecto al tratamiento de la indigestión simple, señale las FALSAS:",
+      "options": [
+        "Los parasimpaticolíticos estimulan la motilidad ruminal",
+        "Corregir la ración es imprescindible",
+        "La transfaunación con jugo ruminal de animal sano corrige la disbiosis",
+        "Las grasas poliinsaturadas resuelven la indigestión en fase inicial",
+        "Los preparados liofilizados son siempre preferibles al jugo ruminal",
+        "Los parasimpaticomiméticos estimulan la motilidad"
+      ],
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Motilidad: parasimpaticomiméticos; disbiosis: transfaunación.",
+      "why": [
+        "F. La inhiben.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. No (A0269).",
+        "F. No hay preferencia (A0268).",
+        "V. A0268."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0268",
+        "A0269"
+      ]
+    },
+    {
+      "id": "R02-M03",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "Respecto a la indigestión ruminal con acidosis, ¿cuáles son verdaderas?",
+      "options": [
+        "Se produce por consumo de raciones ricas en hidratos de carbono de fácil digestión y pobres en fibra",
+        "Afecta sobre todo a vacas de alta producción y terneros de cebo",
+        "Se favorece con mayor número de tomas al día",
+        "Lesiones típicas: ruminitis, enteritis y procesos peritoneales",
+        "Aumenta la presión osmótica ruminal con deshidratación",
+        "Se favorece con granos enteros"
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "Acidosis: HC fermentables, poca fibra, molido fino.",
+      "why": [
+        "V. A0271/A0281.",
+        "V. A0276.",
+        "F. Con menos tomas.",
+        "V. A0281.",
+        "V. A0274.",
+        "F. Con molido fino."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0271",
+        "A0274",
+        "A0276",
+        "A0278",
+        "A0281"
+      ]
+    },
+    {
+      "id": "R02-M04",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "En relación con los valores de pH ruminal, señale las FALSAS:",
+      "options": [
+        "Un pH menor de 4,5 corresponde a la forma comatosa",
+        "La celulolisis se mantiene con pH inferior a 5",
+        "Un pH de 7,5–8,5 es compatible con acidosis leve",
+        "Un pH de 6–7 es fisiológico",
+        "Un pH entre 4,5 y 5 es compatible con acidosis grave",
+        "En la forma grave el pH es alrededor de 8"
+      ],
+      "answers": [
+        1,
+        2,
+        5
+      ],
+      "explanation": "Umbrales de pH del material docente.",
+      "why": [
+        "V. A0279.",
+        "F. Se detiene (A0273).",
+        "F. Alcalosis.",
+        "V. A0283.",
+        "V. A0283.",
+        "F. Ácido (A0279)."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0273",
+        "A0279",
+        "A0283",
+        "A0286"
+      ]
+    },
+    {
+      "id": "R02-M05",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "Respecto al tratamiento de la acidosis ruminal aguda, ¿cuáles son verdaderas?",
+      "options": [
+        "Estimular la salivación con forraje",
+        "Administrar concentrado o ensilado para equilibrar la ración",
+        "En casos graves es necesaria la administración IV de bicarbonato",
+        "La corrección de la acidosis con alcalinizantes como el bicarbonato sódico",
+        "La ruminotomía o el vaciado ruminal en casos graves",
+        "Fluidoterapia con suero glucosado y melaza"
+      ],
+      "answers": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Bicarbonato, vaciado ruminal, forraje.",
+      "why": [
+        "V. A0282.",
+        "F. No.",
+        "V. A0280.",
+        "V. A0282.",
+        "V. Correcto.",
+        "F. Acidifica más (A0281/A0282)."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0280",
+        "A0281",
+        "A0282"
+      ]
+    },
+    {
+      "id": "R02-M06",
+      "subtopic": "R02-acidosis-aguda",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "Respecto a la acidosis ruminal aguda o láctica, señale las FALSAS:",
+      "options": [
+        "El líquido ruminal es negruzco y putrefacto",
+        "Puede cursar con diarrea profusa",
+        "El líquido ruminal es grisáceo, olor picante y flora Gram positiva",
+        "El ácido láctico se produce en el rumen en la indigestión con acidosis",
+        "Cursa con constipación grave y rumen impactado",
+        "Es un descenso lento y gradual del pH"
+      ],
+      "answers": [
+        0,
+        4,
+        5
+      ],
+      "explanation": "Acidosis láctica: rápida, gris, picante, Gram+.",
+      "why": [
+        "F. Eso es putrefacción.",
+        "V. Correcto.",
+        "V. A0280.",
+        "V. A0272.",
+        "F. Diarrea.",
+        "F. Rápido."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0272",
+        "A0280"
+      ]
+    },
+    {
+      "id": "R02-M07",
+      "subtopic": "R02-sara",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "Respecto a la acidosis ruminal subaguda/crónica, ¿cuáles son verdaderas?",
+      "options": [
+        "Ocasiona importantes pérdidas económicas",
+        "Los antiespumantes son la medida preventiva clave",
+        "Los amortiguadores como el bicarbonato o la bentonita se usan en la prevención",
+        "Aumentar concentrado y reducir fibra la previene",
+        "Puede asociarse a laminitis, abscesos hepáticos y bajada de grasa en leche",
+        "Es una alteración fermentativa"
+      ],
+      "answers": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "explanation": "Discrepancia: el uso de tampones figura en el material; su eficacia es discutida.",
+      "why": [
+        "V. A0275.",
+        "F. No.",
+        "V. A0275, discutible.",
+        "F. La causa.",
+        "V. Correcto.",
+        "V. A0263/A0277."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0263",
+        "A0275",
+        "A0277"
+      ]
+    },
+    {
+      "id": "R02-M08",
+      "subtopic": "R02-alcalosis",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con la indigestión ruminal con alcalosis, ¿cuáles son verdaderas?",
+      "options": [
+        "Se trata con ácido acético por vía oral",
+        "El pH ruminal se encuentra entre 7,5 y 8,5",
+        "Proliferan bacterias proteolíticas como E. coli y Proteus",
+        "Pueden recomendarse sales de Ca y Mg",
+        "Es un proceso leve y autolimitante",
+        "El pH es menor de 6",
+        "El ácido acético se administra IV"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Alcalosis: amoníaco, E. coli, ácido acético oral.",
+      "why": [
+        "V. A0287.",
+        "V. A0286.",
+        "V. A0285/A0284.",
+        "V. A0288.",
+        "F. Reservado/grave.",
+        "F. Mayor.",
+        "F. Oral (A0286)."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0284",
+        "A0285",
+        "A0286",
+        "A0287",
+        "A0288"
+      ]
+    },
+    {
+      "id": "R02-M09",
+      "subtopic": "R02-alcalosis",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "Respecto a la alcalosis ruminal, señale las FALSAS:",
+      "options": [
+        "Pueden aparecer signos nerviosos",
+        "El vaciado ruminal es tratamiento de rutina",
+        "Se asocia a raciones con urea, sales amoniacales o paja amoniacada",
+        "Se caracteriza por producción excesiva de AGV",
+        "En la forma comatosa el pH es menor de 4,5",
+        "El vaciado ruminal es tratamiento de urgencia en intoxicación por urea"
+      ],
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "Amoníaco y signos nerviosos.",
+      "why": [
+        "V. A0288.",
+        "F. Urgencia.",
+        "V. A0278.",
+        "F. Amoníaco.",
+        "F. Acidosis.",
+        "V. A0284."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0284",
+        "A0288"
+      ]
+    },
+    {
+      "id": "R02-M10",
+      "subtopic": "R02-liquido",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En el análisis del líquido ruminal, ¿cuáles son verdaderas?",
+      "options": [
+        "En la estenosis posterior los cloruros ruminales aumentan",
+        "En la alcalosis predominan Lactobacillus",
+        "El pH, color, olor y sedimentación aportan información",
+        "En la acidosis láctica la flora predominante es Gram positiva",
+        "La prueba de reducción del azul de metileno valora la actividad de la flora",
+        "La flora celulolítica aumenta en la alcalosis"
+      ],
+      "answers": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Líquido ruminal como herramienta diagnóstica.",
+      "why": [
+        "V. Correcto.",
+        "F. E. coli/Proteus.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. No."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0285"
+      ]
+    },
+    {
+      "id": "R02-M11",
+      "subtopic": "R02-fisiologia",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "Respecto a la fisiología fermentativa del rumen, señale las FALSAS:",
+      "options": [
+        "La celulolisis es óptima a pH < 5",
+        "El ácido láctico se produce fisiológicamente en grandes cantidades",
+        "La fibra estimula la rumia y la salivación",
+        "Los AGV son la principal fuente energética del rumiante",
+        "El amoníaco no participa en la síntesis proteica microbiana",
+        "La saliva es un tampón ruminal natural"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Fisiología base.",
+      "why": [
+        "F. pH 6–7.",
+        "F. A0272.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Sí.",
+        "V. Correcto."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0272"
+      ]
+    },
+    {
+      "id": "R02-M12",
+      "subtopic": "R02-simple",
+      "species": "vaca",
+      "difficulty": 2,
+      "style": "caso",
+      "stem": "Una vaca que hace días no come presenta al tacto rectal un rumen distendido en forma de L. Indica las correctas:",
+      "options": [
+        "Es meteorismo espumoso",
+        "Es compatible con estenosis posterior",
+        "El rumen en L implica distensión del saco ventral derecho",
+        "Debe buscarse RPT como causa",
+        "Es compatible con indigestión vagal, estenosis anterior",
+        "Es indigestión simple"
+      ],
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Rumen en L = estenosis anterior.",
+      "why": [
+        "F. No.",
+        "F. Anterior.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. A0291.",
+        "F. No."
+      ],
+      "ref": "Constable PD et al. Veterinary Medicine 11.ª ed. (2017), cap. 8 Diseases of the alimentary tract II (ruminant forestomach)",
+      "historical": [
+        "A0291"
+      ]
+    }
+  ]
 }

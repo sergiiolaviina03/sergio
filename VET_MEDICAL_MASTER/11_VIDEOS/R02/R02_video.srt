@@ -1,0 +1,696 @@
+1
+00:00:00,500 --> 00:00:01,111
+Tema R 2.
+
+2
+00:00:01,111 --> 00:00:02,265
+Reticulorumen II:
+
+3
+00:00:02,265 --> 00:00:07,290
+alteraciones fermentativas (indigestión
+simple, acidosis aguda y subaguda,
+
+4
+00:00:07,290 --> 00:00:08,037
+alcalosis).
+
+5
+00:00:08,037 --> 00:00:11,907
+En este vídeo vas a ver lo más
+importante para el examen:
+
+6
+00:00:11,907 --> 00:00:15,166
+la idea general, los mecanismos
+que lo explican,
+
+7
+00:00:15,166 --> 00:00:18,561
+las claves que siempre caen y
+las trampas típicas.
+
+8
+00:00:18,561 --> 00:00:19,308
+Vamos allá.
+
+9
+00:00:20,508 --> 00:00:22,871
+El rumen es una cuba de fermentación:
+
+10
+00:00:22,871 --> 00:00:27,851
+millones de microorganismos transforman la
+fibra y el almidón en ácidos grasos
+
+11
+00:00:27,851 --> 00:00:30,980
+volátiles (AGV) —acético,
+propiónico y butírico—,
+
+12
+00:00:30,980 --> 00:00:34,173
+que son la principal fuente de
+energía de la vaca.
+
+13
+00:00:34,173 --> 00:00:38,068
+Para que la cuba funcione, el pH debe
+mantenerse entre 6 y 7.
+
+14
+00:00:38,068 --> 00:00:39,601
+Lo consiguen tres cosas:
+
+15
+00:00:39,601 --> 00:00:42,283
+la saliva (rica en bicarbonato y fosfato),
+
+16
+00:00:42,283 --> 00:00:46,306
+la absorción rápida de AGV por las
+papilas y la fibra efectiva,
+
+17
+00:00:46,306 --> 00:00:49,243
+que obliga a masticar y rumiar
+(= más saliva).
+
+18
+00:00:50,443 --> 00:00:54,778
+Las alteraciones fermentativas son las
+indigestiones en las que lo que falla es
+
+19
+00:00:54,778 --> 00:00:58,510
+la química y la microbiota del rumen, no
+la pared ni el nervio vago.
+
+20
+00:00:58,510 --> 00:01:01,089
+Son tres (cuatro si separamos
+la putrefacción):
+
+21
+00:01:02,289 --> 00:01:03,010
+Rumen sano.
+
+22
+00:01:03,010 --> 00:01:07,665
+La fibra efectiva estimula masticación y
+rumia (más saliva tamponante);
+
+23
+00:01:07,665 --> 00:01:12,713
+la flora celulolítica produce sobre todo
+acético y la amilolítica propiónico;
+
+24
+00:01:12,713 --> 00:01:17,826
+las utilizadoras de lactato y los protozoos
+impiden que el lactato se acumule.
+
+25
+00:01:17,826 --> 00:01:22,874
+El pH se mantiene en 6–7 porque se absorben
+AGV y entra saliva continuamente.
+
+26
+00:01:24,074 --> 00:01:25,868
+Escala de pH ruminal.
+
+27
+00:01:25,868 --> 00:01:30,396
+Las zonas de acidosis aguda (leve
+> 5, grave 4,5–5,0,
+
+28
+00:01:30,396 --> 00:01:36,377
+comatosa < 4,5) y alcalosis (7,5–8,5)
+siguen la clasificación docente;
+
+29
+00:01:36,377 --> 00:01:41,503
+la SARA se define por episodios
+intermitentes de pH 5,2–5,6.
+
+30
+00:01:41,503 --> 00:01:45,348
+Debajo de cada zona, la
+microbiota dominante:
+
+31
+00:01:45,348 --> 00:01:52,097
+el giro de Gram− a Gram+ (acidosis) o a
+proteolíticas/coliformes (alcalosis) es
+
+32
+00:01:52,097 --> 00:01:52,866
+la clave.
+
+33
+00:01:54,066 --> 00:01:56,550
+Cascada de la acidosis láctica aguda.
+
+34
+00:01:56,550 --> 00:01:57,355
+El relevo S.
+
+35
+00:01:57,355 --> 00:01:57,825
+bovis →
+
+36
+00:01:57,825 --> 00:02:00,644
+Lactobacillus lleva el pH por debajo de 5;
+
+37
+00:02:00,644 --> 00:02:03,664
+desde ahí el daño se reparte
+en tres frentes:
+
+38
+00:02:03,664 --> 00:02:08,228
+local (atonía, ruminitis, diarrea),
+sistémico agudo (deshidratación,
+
+39
+00:02:08,228 --> 00:02:12,993
+acidosis metabólica, endotoxemia) y
+secuelas tardías (absceso hepático,
+
+40
+00:02:12,993 --> 00:02:15,208
+laminitis, polioencefalomalacia).
+
+41
+00:02:16,408 --> 00:02:17,350
+Ósmosis ruminal.
+
+42
+00:02:17,350 --> 00:02:20,471
+En el rumen sano el agua y los
+AGV pasan a la sangre.
+
+43
+00:02:20,471 --> 00:02:24,593
+En la sobrecarga, los solutos
+osmóticamente activos (lactato, glucosa,
+
+44
+00:02:24,593 --> 00:02:29,186
+AGV) hacen la luz hiperosmolar y el agua se
+desplaza desde el plasma al rumen:
+
+45
+00:02:29,186 --> 00:02:32,836
+el animal se deshidrata aunque el
+rumen esté lleno de líquido.
+
+46
+00:02:34,036 --> 00:02:39,165
+En la SARA el pH cae por debajo de 5,5
+durante horas tras cada comida rica en
+
+47
+00:02:39,165 --> 00:02:41,296
+concentrado y luego se recupera;
+
+48
+00:02:41,296 --> 00:02:45,359
+por eso es intermitente y una sola
+medición puede ser normal.
+
+49
+00:02:45,359 --> 00:02:50,621
+Se mide en el momento de máximo descenso (2–4
+h tras el concentrado en raciones
+
+50
+00:02:50,621 --> 00:02:51,287
+separadas;
+
+51
+00:02:51,287 --> 00:02:53,286
+5–8 h tras servir el unifeed).
+
+52
+00:02:54,486 --> 00:02:55,425
+Clasificación:
+
+53
+00:02:55,425 --> 00:03:00,728
+la acidosis ruminal es una alteración
+reticulorruminal fermentativa (junto a la
+
+54
+00:03:00,728 --> 00:03:04,219
+indigestión simple, la alcalosis
+y la putrefacción).
+
+55
+00:03:04,219 --> 00:03:08,918
+Las motoras/neurovegetativas son el
+timpanismo y la indigestión vagal;
+
+56
+00:03:08,918 --> 00:03:13,549
+las de la pared, la ruminitis, la
+paraqueratosis y la RPT (tema R01).
+
+57
+00:03:14,749 --> 00:03:20,112
+Indigestión simple = indigestión primaria
+(atonía o hipomotilidad primaria del
+
+58
+00:03:20,112 --> 00:03:24,787
+rumen, causada por la propia dieta) con
+constantes vitales normales,
+
+59
+00:03:24,787 --> 00:03:27,675
+repleción ruminal moderadamente aumentada,
+
+60
+00:03:27,675 --> 00:03:31,594
+ligeros cambios de pH y descenso de
+la producción láctea.
+
+61
+00:03:31,594 --> 00:03:34,138
+Cura en 24–48 h corrigiendo la dieta.
+
+62
+00:03:35,338 --> 00:03:37,239
+Acidosis láctica aguda:
+
+63
+00:03:37,239 --> 00:03:39,058
+grano sin adaptación →
+
+64
+00:03:39,058 --> 00:03:39,223
+S.
+
+65
+00:03:39,223 --> 00:03:40,629
+bovis prolifera →
+
+66
+00:03:40,629 --> 00:03:41,869
+ácido láctico →
+
+67
+00:03:41,869 --> 00:03:42,530
+pH < 5 →
+
+68
+00:03:42,530 --> 00:03:43,770
+Lactobacillus →
+
+69
+00:03:43,770 --> 00:03:45,506
+más láctico (L y D) →
+
+70
+00:03:45,506 --> 00:03:47,407
+osmolaridad ruminal ↑ →
+
+71
+00:03:47,407 --> 00:03:49,557
+agua del plasma al rumen →
+
+72
+00:03:49,557 --> 00:03:55,922
+deshidratación + acidosis metabólica (sobre
+todo por D-lactato) + ruminitis →
+
+73
+00:03:55,922 --> 00:04:00,056
+absceso hepático, laminitis,
+polioencefalomalacia.
+
+74
+00:04:01,256 --> 00:04:05,406
+Escala de gravedad por pH (la
+que se pregunta):
+
+75
+00:04:05,406 --> 00:04:12,030
+normal 6–7 · leve > 5 · grave 4,5–5,0 ·
+comatosa < 4,5 · alcalosis 7,5–8,5.
+
+76
+00:04:13,230 --> 00:04:18,562
+Por debajo de pH 5 se detiene la digestión de
+la celulosa (y de las sustancias
+
+77
+00:04:18,562 --> 00:04:21,501
+nitrogenadas y la síntesis de vitaminas B):
+
+78
+00:04:21,501 --> 00:04:24,851
+la flora celulolítica ya sufre
+por debajo de ≈ 6.
+
+79
+00:04:26,051 --> 00:04:29,073
+SARA (acidosis ruminal subaguda/crónica):
+
+80
+00:04:29,073 --> 00:04:34,011
+vacas lecheras de alta producción, pH
+5,2–5,6 durante horas al día,
+
+81
+00:04:34,011 --> 00:04:35,485
+sin un cuadro agudo:
+
+82
+00:04:35,485 --> 00:04:40,645
+baja grasa en leche, ingesta irregular,
+heces blandas con fibra larga,
+
+83
+00:04:40,645 --> 00:04:42,856
+laminitis, abscesos hepáticos.
+
+84
+00:04:42,856 --> 00:04:46,615
+Diagnóstico de rebaño por
+ruminocentesis (12 vacas;
+
+85
+00:04:46,615 --> 00:04:48,900
+alerta si ≥ 3 tienen pH ≤ 5,5).
+
+86
+00:04:50,100 --> 00:04:51,199
+Alcalosis:
+
+87
+00:04:51,199 --> 00:04:54,606
+urea/NNP o proteína en exceso →
+
+88
+00:04:54,606 --> 00:04:55,156
+NH₃ →
+
+89
+00:04:55,156 --> 00:04:56,475
+pH 7,5–8,5 →
+
+90
+00:04:56,475 --> 00:04:58,454
+absorción de NH₃ →
+
+91
+00:04:58,454 --> 00:05:00,102
+hiperamonemia →
+
+92
+00:05:00,102 --> 00:05:01,971
+signos nerviosos.
+
+93
+00:05:01,971 --> 00:05:03,290
+Tratamiento:
+
+94
+00:05:03,290 --> 00:05:08,896
+vinagre (ácido acético 5 %) por
+vía oral, nunca IV.
+
+95
+00:05:10,096 --> 00:05:11,810
+Tratamiento de la acidosis:
+
+96
+00:05:11,810 --> 00:05:14,793
+quitar el ácido (vaciado,
+lavado, rumenotomía),
+
+97
+00:05:14,793 --> 00:05:17,332
+neutralizar en el rumen (MgO / Mg(OH)₂),
+
+98
+00:05:17,332 --> 00:05:21,584
+corregir la acidosis sistémica y la
+deshidratación (bicarbonato IV,
+
+99
+00:05:21,584 --> 00:05:25,709
+fluidos isotónicos), reponer la flora
+(transfaunación) y prevenir
+
+100
+00:05:25,709 --> 00:05:28,185
+complicaciones (tiamina, calcio, AINE).
+
+101
+00:05:29,385 --> 00:05:33,205
+Ahora, la tabla para
+diferenciarlas en el examen.
+
+102
+00:05:33,205 --> 00:05:33,672
+Causa:
+
+103
+00:05:33,672 --> 00:05:34,608
+la pista es:
+
+104
+00:05:34,608 --> 00:05:36,791
+«Cambió de silo o de heno» →
+
+105
+00:05:36,791 --> 00:05:37,337
+simple;
+
+106
+00:05:37,337 --> 00:05:41,547
+«se comió el pienso / entró en el
+almacén de cereal» →
+
+107
+00:05:41,547 --> 00:05:42,248
+acidosis;
+
+108
+00:05:42,248 --> 00:05:45,912
+«urea, purines, gallinaza,
+pienso estropeado» →
+
+109
+00:05:45,912 --> 00:05:46,692
+alcalosis.
+
+110
+00:05:46,692 --> 00:05:47,550
+pH ruminal:
+
+111
+00:05:47,550 --> 00:05:48,485
+la pista es:
+
+112
+00:05:48,485 --> 00:05:50,434
+El pH es la prueba reina:
+
+113
+00:05:50,434 --> 00:05:53,007
+ácido / normal-ligero / alcalino.
+
+114
+00:05:53,007 --> 00:05:54,254
+Flora dominante:
+
+115
+00:05:54,254 --> 00:05:55,190
+la pista es:
+
+116
+00:05:55,190 --> 00:05:57,295
+Gram+ y lactato = acidosis;
+
+117
+00:05:57,295 --> 00:05:59,946
+coliformes y amoníaco = alcalosis.
+
+118
+00:05:59,946 --> 00:06:01,115
+Estado general:
+
+119
+00:06:01,115 --> 00:06:02,051
+la pista es:
+
+120
+00:06:02,051 --> 00:06:04,311
+Constantes normales = simple.
+
+121
+00:06:04,311 --> 00:06:07,118
+Deshidratación + diarrea = acidosis.
+
+122
+00:06:07,118 --> 00:06:10,237
+Temblores + olor a amoníaco = alcalosis.
+
+123
+00:06:10,237 --> 00:06:11,484
+Líquido ruminal:
+
+124
+00:06:11,484 --> 00:06:12,420
+la pista es:
+
+125
+00:06:12,420 --> 00:06:17,097
+Color + olor del líquido ya dan el
+diagnóstico en la granja.
+
+126
+00:06:17,097 --> 00:06:18,501
+Tratamiento clave:
+
+127
+00:06:18,501 --> 00:06:19,436
+la pista es:
+
+128
+00:06:19,436 --> 00:06:19,982
+Ácido →
+
+129
+00:06:19,982 --> 00:06:20,839
+alcalinizo;
+
+130
+00:06:20,839 --> 00:06:21,619
+alcalino →
+
+131
+00:06:21,619 --> 00:06:22,399
+acidifico.
+
+132
+00:06:22,399 --> 00:06:25,205
+Nunca glucosa/azúcar en la acidosis.
+
+133
+00:06:26,405 --> 00:06:32,607
+Para terminar, los post-its que tienes
+que llevar en la cabeza.
+
+134
+00:06:32,607 --> 00:06:33,690
+PH RUMINAL:
+
+135
+00:06:33,690 --> 00:06:41,270
+Normal 6–7 · leve >5 · grave 4,5–5 · comatosa
+<4,5 · alcalosis 7,5–8,5 RELEVO
+
+136
+00:06:41,270 --> 00:06:42,353
+BACTERIANO:
+
+137
+00:06:42,353 --> 00:06:42,549
+S.
+
+138
+00:06:42,549 --> 00:06:43,238
+bovis →
+
+139
+00:06:43,238 --> 00:06:43,928
+pH <5 →
+
+140
+00:06:43,928 --> 00:06:46,782
+Lactobacillus (D+L lactato) →
+
+141
+00:06:46,782 --> 00:06:48,160
+Gram+ ÓSMOSIS:
+
+142
+00:06:48,160 --> 00:06:49,243
+Lactato ↑ →
+
+143
+00:06:49,243 --> 00:06:50,720
+osmolaridad ↑ →
+
+144
+00:06:50,720 --> 00:06:53,279
+agua del plasma al rumen →
+
+145
+00:06:53,279 --> 00:06:56,134
+deshidratación NUNCA GLUCOSA:
+
+146
+00:06:56,134 --> 00:06:57,020
+Acidosis:
+
+147
+00:06:57,020 --> 00:06:59,481
+bicarbonato IV + fluidos;
+
+148
+00:06:59,481 --> 00:07:03,320
+no suero glucosado ni melaza ALCALOSIS:
+
+149
+00:07:03,320 --> 00:07:03,911
+Urea →
+
+150
+00:07:03,911 --> 00:07:04,403
+NH₃ →
+
+151
+00:07:04,403 --> 00:07:05,584
+pH 7,5–8,5 →
+
+152
+00:07:05,584 --> 00:07:06,667
+temblores →
+
+153
+00:07:06,667 --> 00:07:10,506
+vinagre 5 % ORAL + agua fría D-LACTATO:
+
+154
+00:07:10,506 --> 00:07:12,573
+Se metaboliza lento →
+
+155
+00:07:12,573 --> 00:07:15,330
+acidosis metabólica con AG ↑
+
+156
+00:07:16,530 --> 00:07:18,286
+Y esto es lo esencial del tema.
+
+157
+00:07:18,286 --> 00:07:22,137
+Repasa ahora las flashcards y haz el test
+del tema en la plataforma.
+
+158
+00:07:22,137 --> 00:07:25,932
+Cada pregunta que fallas hoy es una que
+aciertas el día del examen.
+
+159
+00:07:25,932 --> 00:07:26,329
+¡Ánimo!
+

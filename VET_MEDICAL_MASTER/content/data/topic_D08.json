@@ -1,1264 +1,1691 @@
 {
- "topic": "D08",
- "title": "Páncreas exocrino: pancreatitis e insuficiencia pancreática exocrina",
- "tier": "A",
- "tier_reason": "frecuencia histórica observada (19 preguntas en los recopilatorios) + peso curricular",
- "subtopics": [
-  {
-   "id": "D08-pancreatitis",
-   "name": "Pancreatitis",
-   "tier": "A"
-  },
-  {
-   "id": "D08-ipe",
-   "name": "Insuficiencia pancreática exocrina",
-   "tier": "A"
-  }
- ],
- "questions": [
-  {
-   "id": "D08-Q001",
-   "subtopic": "D08-pancreatitis",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Prueba sérica más sensible y específica para pancreatitis canina:",
-   "options": [
-    "cPLI (lipasa pancreática específica)",
-    "TLI",
-    "Amilasa",
-    "Lipasa catalítica"
-   ],
-   "answer": 0,
-   "explanation": "Inmunoensayo de lipasa de origen pancreático.",
-   "why_wrong": [
-    "—",
-    "Es para IPE.",
-    "Poco específica.",
-    "Poco específica."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0224",
-    "B0457"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q002",
-   "subtopic": "D08-pancreatitis",
-   "species": "gato",
-   "difficulty": 1,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Prueba útil en pancreatitis felina:",
-   "options": [
-    "No existe ninguna",
-    "fPLI",
-    "Amilasa",
-    "TLI"
-   ],
-   "answer": 1,
-   "explanation": "fPLI suficientemente sensible y específica.",
-   "why_wrong": [
-    "Falso.",
-    "—",
-    "Inútil en gato.",
-    "IPE."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0220",
-    "B0456"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q003",
-   "subtopic": "D08-pancreatitis",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Factor predisponente importante de pancreatitis en el perro:",
-   "options": [
-    "Leucemia felina",
-    "Anorexia",
-    "Obesidad y comida grasa",
-    "Delgadez"
-   ],
-   "answer": 2,
-   "explanation": "Además hipertrigliceridemia (Schnauzer).",
-   "why_wrong": [
-    "Gato, no relevante.",
-    "No.",
-    "—",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0225"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q004",
-   "subtopic": "D08-pancreatitis",
-   "species": "gato",
-   "difficulty": 2,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "En el gato la pancreatitis se asocia sobre todo a:",
-   "options": [
-    "Obesidad extrema",
-    "Comida grasa",
-    "Hipertrigliceridemia",
-    "Colangitis y enteropatía inflamatoria (triaditis)"
-   ],
-   "answer": 3,
-   "explanation": "Desembocadura común de conductos.",
-   "why_wrong": [
-    "Poco relevante.",
-    "Perro.",
-    "Perro.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0222",
-    "A0225"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q005",
-   "subtopic": "D08-pancreatitis",
-   "species": "gato",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Signos más frecuentes en el gato con pancreatitis:",
-   "options": [
-    "Letargia y anorexia",
-    "Vómito y dolor intenso",
-    "Ictericia y diarrea",
-    "Fiebre alta constante"
-   ],
-   "answer": 0,
-   "explanation": "Signos inespecíficos.",
-   "why_wrong": [
-    "—",
-    "Minoría.",
-    "Solo si concomitante.",
-    "Variable."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0222",
-    "A0225"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q006",
-   "subtopic": "D08-pancreatitis",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "Complicaciones sistémicas de la pancreatitis grave:",
-   "options": [
-    "Hipertiroidismo",
-    "Edema pulmonar, hipotensión y CID",
-    "Hipertensión y poliglobulia",
-    "Hipercalcemia"
-   ],
-   "answer": 1,
-   "explanation": "SIRS por enzimas y citocinas.",
-   "why_wrong": [
-    "No.",
-    "—",
-    "No.",
-    "Hipocalcemia."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0224",
-    "A0225",
-    "B0457"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q007",
-   "subtopic": "D08-pancreatitis",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Analgesia en pancreatitis:",
-   "options": [
-    "Ibuprofeno",
-    "Dexametasona",
-    "Opioides (metadona, fentanilo; buprenorfina en leve)",
-    "Meloxicam"
-   ],
-   "answer": 2,
-   "explanation": "Los AINE comprometen riñón y mucosa.",
-   "why_wrong": [
-    "No.",
-    "No.",
-    "—",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0181",
-    "A0225"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q008",
-   "subtopic": "D08-pancreatitis",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Antiemético de elección en pancreatitis:",
-   "options": [
-    "Clorpromacina",
-    "Metoclopramida",
-    "Cisaprida",
-    "Maropitant"
-   ],
-   "answer": 3,
-   "explanation": "NK1, además efecto sobre dolor visceral.",
-   "why_wrong": [
-    "Hipotensión.",
-    "Menos eficaz.",
-    "Procinético.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0221",
-    "A0181"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q009",
-   "subtopic": "D08-pancreatitis",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Antibióticos en pancreatitis canina:",
-   "options": [
-    "Solo si hay evidencia de infección",
-    "Siempre profilácticos",
-    "Penicilina siempre",
-    "Nunca bajo ningún concepto"
-   ],
-   "answer": 0,
-   "explanation": "Suele ser estéril.",
-   "why_wrong": [
-    "—",
-    "No.",
-    "No.",
-    "Si hay infección, sí."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0181"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q010",
-   "subtopic": "D08-pancreatitis",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Nutrición en pancreatitis:",
-   "options": [
-    "Dieta rica en grasa",
-    "Alimentación enteral precoz; gato nunca en ayunas",
-    "Ayuno de 5 días",
-    "Parenteral desde el inicio"
-   ],
-   "answer": 1,
-   "explanation": "Preserva la barrera intestinal.",
-   "why_wrong": [
-    "Perjudicial.",
-    "—",
-    "Desaconsejado.",
-    "Solo si no tolera enteral."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0226"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q011",
-   "subtopic": "D08-pancreatitis",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Hallazgo ecográfico típico de pancreatitis aguda:",
-   "options": [
-    "Gas libre",
-    "Asas en escalera",
-    "Páncreas hipoecogénico con grasa peripancreática hiperecogénica",
-    "Páncreas hiperecogénico con grasa hipoecogénica"
-   ],
-   "answer": 2,
-   "explanation": "Edema/necrosis y saponificación.",
-   "why_wrong": [
-    "Perforación.",
-    "Obstrucción.",
-    "—",
-    "Inverso."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0222"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q012",
-   "subtopic": "D08-pancreatitis",
-   "species": "perro",
-   "difficulty": 3,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "Mecanismo inicial de la pancreatitis:",
-   "options": [
-    "Infección ascendente",
-    "Hipersecreción de bicarbonato",
-    "Exceso de PSTI",
-    "Activación intraacinar de tripsinógeno por catepsina B al colocalizarse con lisosomas"
-   ],
-   "answer": 3,
-   "explanation": "PSTI se satura.",
-   "why_wrong": [
-    "Rara.",
-    "No.",
-    "Lo contrario.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q013",
-   "subtopic": "D08-ipe",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Cuadro típico de IPE:",
-   "options": [
-    "Pérdida de peso con polifagia y heces voluminosas grasientas",
-    "Obesidad y heces con sangre",
-    "Urgencia fecal y tenesmo",
-    "Vómito agudo y dolor"
-   ],
-   "answer": 0,
-   "explanation": "Maldigestión.",
-   "why_wrong": [
-    "—",
-    "No.",
-    "IG.",
-    "Pancreatitis."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0227",
-    "A0228"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q014",
-   "subtopic": "D08-ipe",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Diagnóstico de IPE:",
-   "options": [
-    "Folato alto",
-    "TLI sérica baja",
-    "Amilasa y lipasa bajas",
-    "cPLI alta"
-   ],
-   "answer": 1,
-   "explanation": "< 2,5 µg/L en perro.",
-   "why_wrong": [
-    "Disbiosis.",
-    "—",
-    "Inespecíficas.",
-    "Pancreatitis."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0229",
-    "B0460"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q015",
-   "subtopic": "D08-ipe",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "interpretación",
-   "type": "lab",
-   "stem": "B12 208 ng/L (251–908), folato 11,3 µg/L (7,7–24,4), cTLI 1,8 µg/L (5,7–45,2). Interpretación:",
-   "options": [
-    "ARE",
-    "No concluyente",
-    "Diagnóstico de IPE",
-    "ID proximal"
-   ],
-   "answer": 2,
-   "explanation": "TLI muy baja.",
-   "why_wrong": [
-    "TLI baja descarta.",
-    "Es concluyente.",
-    "—",
-    "Folato normal."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "B0458",
-    "A0205"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q016",
-   "subtopic": "D08-ipe",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "interpretación",
-   "type": "lab",
-   "stem": "B12 147 ng/L (200–500), folato 29 (3,5–18,8), TLI 15,6 (5–35). Interpretación:",
-   "options": [
-    "IPE",
-    "ID proximal",
-    "Normal",
-    "Compatible con disbiosis/ARE"
-   ],
-   "answer": 3,
-   "explanation": "Folato alto y B12 baja con TLI normal.",
-   "why_wrong": [
-    "TLI normal.",
-    "Folato bajo en proximal.",
-    "No.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0205"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q017",
-   "subtopic": "D08-ipe",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Tratamiento principal de la IPE:",
-   "options": [
-    "Enzimas pancreáticas con cada comida + B12 + dieta digestible",
-    "Solo B12",
-    "Antibióticos",
-    "Prednisolona"
-   ],
-   "answer": 0,
-   "explanation": "De por vida.",
-   "why_wrong": [
-    "—",
-    "Insuficiente.",
-    "Solo disbiosis refractaria.",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0227",
-    "A0228",
-    "A0229",
-    "B0460"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q018",
-   "subtopic": "D08-ipe",
-   "species": "gato",
-   "difficulty": 2,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Causa más frecuente de IPE en el gato:",
-   "options": [
-    "Hipoplasia",
-    "Pancreatitis crónica",
-    "Atrofia acinar juvenil",
-    "Neoplasia"
-   ],
-   "answer": 1,
-   "explanation": "Gatos adultos-mayores.",
-   "why_wrong": [
-    "Rara.",
-    "—",
-    "Perro (Pastor alemán).",
-    "Rara."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0223",
-    "B0459"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q019",
-   "subtopic": "D08-ipe",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Raza predispuesta a atrofia acinar pancreática:",
-   "options": [
-    "Yorkshire",
-    "Bóxer",
-    "Pastor alemán",
-    "Schnauzer miniatura"
-   ],
-   "answer": 2,
-   "explanation": "Hereditaria, autoinmune.",
-   "why_wrong": [
-    "PLE/shunt.",
-    "Colitis.",
-    "—",
-    "Pancreatitis."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [],
-   "priority": "A"
-  },
-  {
-   "id": "D08-Q020",
-   "subtopic": "D08-ipe",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "pronóstico",
-   "type": "mcq",
-   "stem": "Pronóstico de la IPE tratada:",
-   "options": [
-    "Muerte en 4 meses",
-    "Curación en 2 semanas",
-    "Reservado siempre",
-    "Bueno; tratamiento de por vida"
-   ],
-   "answer": 3,
-   "explanation": "Recuperan peso en semanas.",
-   "why_wrong": [
-    "Falso.",
-    "Atrofia irreversible.",
-    "No.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
-   "historical": [
-    "A0227",
-    "A0228"
-   ],
-   "priority": "A"
-  }
- ],
- "short_questions": [
-  {
-   "id": "D08-SQ01",
-   "q": "Pancreatitis aguda canina: diagnóstico y tratamiento.",
-   "model_answer": "Clínica (vómito, dolor, reseña) + cPLI + ecografía; descartar obstrucción con Rx. Fluidos, opioides, maropitant, nutrición enteral precoz, antibióticos solo si infección, vigilar SIRS.",
-   "rubric": [
-    "cPLI (0,25)",
-    "Ecografía (0,25)",
-    "Opioides/maropitant (0,25)",
-    "Nutrición precoz (0,25)"
-   ]
-  },
-  {
-   "id": "D08-SQ02",
-   "q": "Interpreta TLI, B12 y folato en diarrea crónica.",
-   "model_answer": "TLI baja = IPE; B12 baja + folato alto con TLI normal = disbiosis; folato bajo = ID proximal; B12 baja = íleon o IPE.",
-   "rubric": [
-    "IPE (0,25)",
-    "Disbiosis (0,25)",
-    "Proximal (0,25)",
-    "Íleon (0,25)"
-   ]
-  },
-  {
-   "id": "D08-SQ03",
-   "q": "Tratamiento de la IPE.",
-   "model_answer": "Enzimas con cada comida de por vida, B12, dieta digestible moderada en grasa; tratar disbiosis/IRE si no responde; buen pronóstico.",
-   "rubric": [
-    "Enzimas (0,25)",
-    "B12 (0,25)",
-    "Dieta (0,25)",
-    "No respondedores (0,25)"
-   ]
-  }
- ],
- "flashcards": [
-  {
-   "id": "D08-F001",
-   "type": "basic",
-   "front": "PLI",
-   "back": "Pancreatitis.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F002",
-   "type": "basic",
-   "front": "TLI",
-   "back": "IPE (baja).",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F003",
-   "type": "basic",
-   "front": "Riesgo perro",
-   "back": "Obesidad, grasa, hipertrigliceridemia (Schnauzer).",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F004",
-   "type": "basic",
-   "front": "Riesgo gato",
-   "back": "Triaditis; obesidad poco relevante.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F005",
-   "type": "basic",
-   "front": "Signos gato",
-   "back": "Letargia, anorexia.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F006",
-   "type": "basic",
-   "front": "Complicaciones",
-   "back": "Edema pulmonar, hipotensión, CID, LRA.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F007",
-   "type": "basic",
-   "front": "Analgesia",
-   "back": "Opioides; nunca AINE.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F008",
-   "type": "basic",
-   "front": "Antiemético",
-   "back": "Maropitant (dolor visceral).",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F009",
-   "type": "basic",
-   "front": "Antibióticos",
-   "back": "Solo si infección.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F010",
-   "type": "basic",
-   "front": "Nutrición",
-   "back": "Enteral precoz; gato nunca en ayunas.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F011",
-   "type": "basic",
-   "front": "Ecografía",
-   "back": "Páncreas hipoecogénico, grasa hiperecogénica.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F012",
-   "type": "basic",
-   "front": "IPE clínica",
-   "back": "Polifagia, adelgazamiento, heces voluminosas grasientas.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F013",
-   "type": "basic",
-   "front": "IPE corte TLI perro",
-   "back": "< 2,5 µg/L.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F014",
-   "type": "basic",
-   "front": "IPE tratamiento",
-   "back": "Enzimas + B12 + dieta digestible.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  },
-  {
-   "id": "D08-F015",
-   "type": "basic",
-   "front": "IPE gato",
-   "back": "Secundaria a pancreatitis crónica.",
-   "tags": [
-    "D08",
-    "A"
-   ]
-  }
- ],
- "postits": [
-  {
-   "id": "D08-PI01",
-   "title": "PLI VS TLI",
-   "body": "PLI = pancreatitis; TLI = IPE.",
-   "tier": "A"
-  },
-  {
-   "id": "D08-PI02",
-   "title": "RIESGO",
-   "body": "Perro obeso/grasa/Schnauzer; gato triaditis.",
-   "tier": "A"
-  },
-  {
-   "id": "D08-PI03",
-   "title": "DOLOR",
-   "body": "Opioides + maropitant; nunca AINE.",
-   "tier": "A"
-  },
-  {
-   "id": "D08-PI04",
-   "title": "COMER",
-   "body": "Enteral precoz; gato nunca ayuno.",
-   "tier": "A"
-  },
-  {
-   "id": "D08-PI05",
-   "title": "SIRS",
-   "body": "Edema pulmonar, hipotensión, CID.",
-   "tier": "A"
-  },
-  {
-   "id": "D08-PI06",
-   "title": "IPE",
-   "body": "Pastor alemán voraz y flaco → TLI ↓ → enzimas + B12.",
-   "tier": "A"
-  }
- ],
- "glossary": [
-  {
-   "term": "Pancreatitis",
-   "simple": "Inflamación del páncreas",
-   "academic": "Inflamación por activación intraacinar de enzimas",
-   "context": "Perro obeso",
-   "example": "Schnauzer",
-   "related": [
-    "PLI"
-   ]
-  },
-  {
-   "term": "IPE",
-   "simple": "Páncreas que no digiere",
-   "academic": "Maldigestión por déficit de enzimas",
-   "context": "Pastor alemán",
-   "example": "Polifagia",
-   "related": [
-    "TLI"
-   ]
-  },
-  {
-   "term": "PLI",
-   "simple": "Lipasa pancreática",
-   "academic": "Inmunoensayo de lipasa pancreática",
-   "context": "Pancreatitis",
-   "example": "Spec cPL",
-   "related": [
-    "Pancreatitis"
-   ]
-  },
-  {
-   "term": "TLI",
-   "simple": "Tripsinógeno en sangre",
-   "academic": "Inmunorreactividad similar a tripsina",
-   "context": "IPE",
-   "example": "< 2,5 µg/L",
-   "related": [
-    "IPE"
-   ]
-  },
-  {
-   "term": "PSTI",
-   "simple": "Freno de la tripsina",
-   "academic": "Inhibidor pancreático secretor de tripsina (SPINK1)",
-   "context": "Fisiología",
-   "example": "Saturado en pancreatitis",
-   "related": [
-    "Tripsina"
-   ]
-  },
-  {
-   "term": "Triaditis",
-   "simple": "Tres órganos",
-   "academic": "Colangitis + pancreatitis + enteropatía felina",
-   "context": "Gato",
-   "example": "Gato ictérico con vómito",
-   "related": [
-    "Colangitis"
-   ]
-  },
-  {
-   "term": "SIRS",
-   "simple": "Inflamación generalizada",
-   "academic": "Síndrome de respuesta inflamatoria sistémica",
-   "context": "Pancreatitis grave",
-   "example": "Hipotensión, CID",
-   "related": [
-    "CID"
-   ]
-  },
-  {
-   "term": "Atrofia acinar pancreática",
-   "simple": "Páncreas que desaparece",
-   "academic": "Destrucción inmunomediada del tejido acinar",
-   "context": "Pastor alemán",
-   "example": "IPE juvenil",
-   "related": [
-    "IPE"
-   ]
-  }
- ],
- "comparisons": [
-  {
-   "title": "Pancreatitis vs IPE",
-   "columns": [
-    "Rasgo",
-    "Pancreatitis",
-    "IPE",
-    "La pista que me permite distinguirlas en un examen"
-   ],
-   "rows": [
-    [
-     "Mecanismo",
-     "Activación enzimática interna",
-     "Falta de enzimas",
-     "Exceso vs defecto"
-    ],
-    [
-     "Clínica",
-     "Vómito, dolor, abdomen agudo",
-     "Diarrea crónica, polifagia, adelgazamiento",
-     "Agudo vs crónico"
-    ],
-    [
-     "Prueba",
-     "PLI",
-     "TLI",
-     "PLI vs TLI"
-    ],
-    [
-     "Tratamiento",
-     "Soporte",
-     "Enzimas + B12",
-     "Sustitución de por vida"
-    ]
-   ]
-  }
- ],
- "cases": [
-  {
-   "id": "D08-CASE1",
-   "title": "Pastor alemán delgado y voraz",
-   "species": "perro",
-   "difficulty": 2,
-   "steps": [
+  "topic": "D08",
+  "title": "Páncreas exocrino: pancreatitis e insuficiencia pancreática exocrina",
+  "tier": "A",
+  "tier_reason": "frecuencia histórica observada (19 preguntas en los recopilatorios) + peso curricular",
+  "subtopics": [
     {
-     "title": "Llega el paciente",
-     "text": "Pastor alemán macho, 3 años, adelgaza desde hace 2 meses pese a comer con ansia."
+      "id": "D08-pancreatitis",
+      "name": "Pancreatitis",
+      "tier": "A"
     },
     {
-     "title": "Anamnesis",
-     "text": "Heces voluminosas, pastosas, amarillentas; coprofagia."
-    },
-    {
-     "title": "Datos relevantes",
-     "question": "¿Qué datos son relevantes?",
-     "options": [
-      "Raza y edad",
-      "Polifagia con adelgazamiento",
-      "Heces voluminosas",
-      "Color del collar"
-     ],
-     "answer": [
-      0,
-      1,
-      2
-     ],
-     "explanation": "Patrón de maldigestión de ID."
-    },
-    {
-     "title": "Diagnóstico diferencial",
-     "question": "Principal sospecha",
-     "options": [
-      "IPE",
-      "Colitis",
-      "Pancreatitis aguda",
-      "Megacolon"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Raza y signos típicos."
-    },
-    {
-     "title": "Pruebas",
-     "question": "¿Qué pides?",
-     "options": [
-      "TLI, B12 y folato en ayunas",
-      "Amilasa y lipasa",
-      "cPLI",
-      "Biopsia"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "TLI diagnostica; B12/folato completan."
-    },
-    {
-     "title": "Resultados",
-     "text": "Perfil:",
-     "lab": [
-      [
-       "TLI",
-       "1,2",
-       "µg/L",
-       "5,7–45,2"
-      ],
-      [
-       "Cobalamina",
-       "180",
-       "ng/L",
-       "251–908"
-      ],
-      [
-       "Folato",
-       "20",
-       "µg/L",
-       "7,7–24,4"
-      ]
-     ]
-    },
-    {
-     "title": "Interpretación",
-     "question": "Interpretación",
-     "options": [
-      "IPE con hipocobalaminemia",
-      "Disbiosis aislada",
-      "ID proximal",
-      "Normal"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "TLI muy baja diagnostica."
-    },
-    {
-     "title": "Diagnóstico",
-     "question": "Causa más probable",
-     "options": [
-      "Atrofia acinar pancreática",
-      "Pancreatitis crónica",
-      "Neoplasia",
-      "Hipoplasia"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Pastor alemán joven."
-    },
-    {
-     "title": "Tratamiento",
-     "question": "Plan",
-     "options": [
-      "Enzimas con cada comida + B12 + dieta digestible",
-      "Antibióticos solos",
-      "Prednisolona",
-      "Ayuno"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Sustitución de por vida."
+      "id": "D08-ipe",
+      "name": "Insuficiencia pancreática exocrina",
+      "tier": "A"
     }
-   ],
-   "take_home": "Pastor alemán flaco y voraz = TLI; enzimas + B12.",
-   "simulated": true
-  }
- ],
- "historical_audit": [
-  {
-   "id": "A0181",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Aceptable; el butorfanol es analgésico débil."
-  },
-  {
-   "id": "A0205",
-   "topic_ok": false,
-   "suggested_topic": "D05",
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b",
-    "d"
-   ],
-   "comment": "Interpretación de perfil intestinal; correcta."
-  },
-  {
-   "id": "A0209",
-   "topic_ok": false,
-   "suggested_topic": "D05",
-   "marked_answer_ok": true,
-   "correct_options": [
-    "d"
-   ],
-   "comment": "Enteropatías crónicas (D05)."
-  },
-  {
-   "id": "A0219",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Okanishi 2019: evidencia limitada."
-  },
-  {
-   "id": "A0220",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": null,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "a correcta; d (obesidad) cierta en perro, no en gato: ambigua."
-  },
-  {
-   "id": "A0221",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0222",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": false,
-   "correct_options": [
-    "d"
-   ],
-   "comment": "d (DD) es correcta; c no se ajusta al gato (letargia/anorexia)."
-  },
-  {
-   "id": "A0223",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta; IPE felina infradiagnosticada (Xenoulis 2016)."
-  },
-  {
-   "id": "A0224",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b",
-    "d"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0225",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b",
-    "h"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0226",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0227",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "e",
-    "g"
-   ],
-   "comment": "Correcta; hoy se prefiere optimizar enzimas/B12 antes de antibióticos."
-  },
-  {
-   "id": "A0228",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "g",
-    "h"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0229",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "B0456",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "B0457",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "B0458",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "B0459",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "B0460",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Correcta."
-  }
- ],
- "videos": []
+  ],
+  "questions": [
+    {
+      "id": "D08-Q001",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Prueba sérica más sensible y específica para pancreatitis canina:",
+      "options": [
+        "cPLI (lipasa pancreática específica)",
+        "TLI",
+        "Amilasa",
+        "Lipasa catalítica"
+      ],
+      "answer": 0,
+      "explanation": "Inmunoensayo de lipasa de origen pancreático.",
+      "why_wrong": [
+        "—",
+        "Es para IPE.",
+        "Poco específica.",
+        "Poco específica."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0224",
+        "B0457"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q002",
+      "subtopic": "D08-pancreatitis",
+      "species": "gato",
+      "difficulty": 1,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Prueba útil en pancreatitis felina:",
+      "options": [
+        "No existe ninguna",
+        "fPLI",
+        "Amilasa",
+        "TLI"
+      ],
+      "answer": 1,
+      "explanation": "fPLI suficientemente sensible y específica.",
+      "why_wrong": [
+        "Falso.",
+        "—",
+        "Inútil en gato.",
+        "IPE."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0220",
+        "B0456"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q003",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Factor predisponente importante de pancreatitis en el perro:",
+      "options": [
+        "Leucemia felina",
+        "Anorexia",
+        "Obesidad y comida grasa",
+        "Delgadez"
+      ],
+      "answer": 2,
+      "explanation": "Además hipertrigliceridemia (Schnauzer).",
+      "why_wrong": [
+        "Gato, no relevante.",
+        "No.",
+        "—",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0225"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q004",
+      "subtopic": "D08-pancreatitis",
+      "species": "gato",
+      "difficulty": 2,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "En el gato la pancreatitis se asocia sobre todo a:",
+      "options": [
+        "Obesidad extrema",
+        "Comida grasa",
+        "Hipertrigliceridemia",
+        "Colangitis y enteropatía inflamatoria (triaditis)"
+      ],
+      "answer": 3,
+      "explanation": "Desembocadura común de conductos.",
+      "why_wrong": [
+        "Poco relevante.",
+        "Perro.",
+        "Perro.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0222",
+        "A0225"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q005",
+      "subtopic": "D08-pancreatitis",
+      "species": "gato",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Signos más frecuentes en el gato con pancreatitis:",
+      "options": [
+        "Letargia y anorexia",
+        "Vómito y dolor intenso",
+        "Ictericia y diarrea",
+        "Fiebre alta constante"
+      ],
+      "answer": 0,
+      "explanation": "Signos inespecíficos.",
+      "why_wrong": [
+        "—",
+        "Minoría.",
+        "Solo si concomitante.",
+        "Variable."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0222",
+        "A0225"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q006",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "Complicaciones sistémicas de la pancreatitis grave:",
+      "options": [
+        "Hipertiroidismo",
+        "Edema pulmonar, hipotensión y CID",
+        "Hipertensión y poliglobulia",
+        "Hipercalcemia"
+      ],
+      "answer": 1,
+      "explanation": "SIRS por enzimas y citocinas.",
+      "why_wrong": [
+        "No.",
+        "—",
+        "No.",
+        "Hipocalcemia."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0224",
+        "A0225",
+        "B0457"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q007",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Analgesia en pancreatitis:",
+      "options": [
+        "Ibuprofeno",
+        "Dexametasona",
+        "Opioides (metadona, fentanilo; buprenorfina en leve)",
+        "Meloxicam"
+      ],
+      "answer": 2,
+      "explanation": "Los AINE comprometen riñón y mucosa.",
+      "why_wrong": [
+        "No.",
+        "No.",
+        "—",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0181",
+        "A0225"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q008",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Antiemético de elección en pancreatitis:",
+      "options": [
+        "Clorpromacina",
+        "Metoclopramida",
+        "Cisaprida",
+        "Maropitant"
+      ],
+      "answer": 3,
+      "explanation": "NK1, además efecto sobre dolor visceral.",
+      "why_wrong": [
+        "Hipotensión.",
+        "Menos eficaz.",
+        "Procinético.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0221",
+        "A0181"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q009",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Antibióticos en pancreatitis canina:",
+      "options": [
+        "Solo si hay evidencia de infección",
+        "Siempre profilácticos",
+        "Penicilina siempre",
+        "Nunca bajo ningún concepto"
+      ],
+      "answer": 0,
+      "explanation": "Suele ser estéril.",
+      "why_wrong": [
+        "—",
+        "No.",
+        "No.",
+        "Si hay infección, sí."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0181"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q010",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Nutrición en pancreatitis:",
+      "options": [
+        "Dieta rica en grasa",
+        "Alimentación enteral precoz; gato nunca en ayunas",
+        "Ayuno de 5 días",
+        "Parenteral desde el inicio"
+      ],
+      "answer": 1,
+      "explanation": "Preserva la barrera intestinal.",
+      "why_wrong": [
+        "Perjudicial.",
+        "—",
+        "Desaconsejado.",
+        "Solo si no tolera enteral."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0226"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q011",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Hallazgo ecográfico típico de pancreatitis aguda:",
+      "options": [
+        "Gas libre",
+        "Asas en escalera",
+        "Páncreas hipoecogénico con grasa peripancreática hiperecogénica",
+        "Páncreas hiperecogénico con grasa hipoecogénica"
+      ],
+      "answer": 2,
+      "explanation": "Edema/necrosis y saponificación.",
+      "why_wrong": [
+        "Perforación.",
+        "Obstrucción.",
+        "—",
+        "Inverso."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0222"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q012",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 3,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "Mecanismo inicial de la pancreatitis:",
+      "options": [
+        "Infección ascendente",
+        "Hipersecreción de bicarbonato",
+        "Exceso de PSTI",
+        "Activación intraacinar de tripsinógeno por catepsina B al colocalizarse con lisosomas"
+      ],
+      "answer": 3,
+      "explanation": "PSTI se satura.",
+      "why_wrong": [
+        "Rara.",
+        "No.",
+        "Lo contrario.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q013",
+      "subtopic": "D08-ipe",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Cuadro típico de IPE:",
+      "options": [
+        "Pérdida de peso con polifagia y heces voluminosas grasientas",
+        "Obesidad y heces con sangre",
+        "Urgencia fecal y tenesmo",
+        "Vómito agudo y dolor"
+      ],
+      "answer": 0,
+      "explanation": "Maldigestión.",
+      "why_wrong": [
+        "—",
+        "No.",
+        "IG.",
+        "Pancreatitis."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0227",
+        "A0228"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q014",
+      "subtopic": "D08-ipe",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Diagnóstico de IPE:",
+      "options": [
+        "Folato alto",
+        "TLI sérica baja",
+        "Amilasa y lipasa bajas",
+        "cPLI alta"
+      ],
+      "answer": 1,
+      "explanation": "< 2,5 µg/L en perro.",
+      "why_wrong": [
+        "Disbiosis.",
+        "—",
+        "Inespecíficas.",
+        "Pancreatitis."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0229",
+        "B0460"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q015",
+      "subtopic": "D08-ipe",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "interpretación",
+      "type": "lab",
+      "stem": "B12 208 ng/L (251–908), folato 11,3 µg/L (7,7–24,4), cTLI 1,8 µg/L (5,7–45,2). Interpretación:",
+      "options": [
+        "ARE",
+        "No concluyente",
+        "Diagnóstico de IPE",
+        "ID proximal"
+      ],
+      "answer": 2,
+      "explanation": "TLI muy baja.",
+      "why_wrong": [
+        "TLI baja descarta.",
+        "Es concluyente.",
+        "—",
+        "Folato normal."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "B0458",
+        "A0205"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q016",
+      "subtopic": "D08-ipe",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "interpretación",
+      "type": "lab",
+      "stem": "B12 147 ng/L (200–500), folato 29 (3,5–18,8), TLI 15,6 (5–35). Interpretación:",
+      "options": [
+        "IPE",
+        "ID proximal",
+        "Normal",
+        "Compatible con disbiosis/ARE"
+      ],
+      "answer": 3,
+      "explanation": "Folato alto y B12 baja con TLI normal.",
+      "why_wrong": [
+        "TLI normal.",
+        "Folato bajo en proximal.",
+        "No.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0205"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q017",
+      "subtopic": "D08-ipe",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Tratamiento principal de la IPE:",
+      "options": [
+        "Enzimas pancreáticas con cada comida + B12 + dieta digestible",
+        "Solo B12",
+        "Antibióticos",
+        "Prednisolona"
+      ],
+      "answer": 0,
+      "explanation": "De por vida.",
+      "why_wrong": [
+        "—",
+        "Insuficiente.",
+        "Solo disbiosis refractaria.",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0227",
+        "A0228",
+        "A0229",
+        "B0460"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q018",
+      "subtopic": "D08-ipe",
+      "species": "gato",
+      "difficulty": 2,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Causa más frecuente de IPE en el gato:",
+      "options": [
+        "Hipoplasia",
+        "Pancreatitis crónica",
+        "Atrofia acinar juvenil",
+        "Neoplasia"
+      ],
+      "answer": 1,
+      "explanation": "Gatos adultos-mayores.",
+      "why_wrong": [
+        "Rara.",
+        "—",
+        "Perro (Pastor alemán).",
+        "Rara."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0223",
+        "B0459"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q019",
+      "subtopic": "D08-ipe",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Raza predispuesta a atrofia acinar pancreática:",
+      "options": [
+        "Yorkshire",
+        "Bóxer",
+        "Pastor alemán",
+        "Schnauzer miniatura"
+      ],
+      "answer": 2,
+      "explanation": "Hereditaria, autoinmune.",
+      "why_wrong": [
+        "PLE/shunt.",
+        "Colitis.",
+        "—",
+        "Pancreatitis."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [],
+      "priority": "A"
+    },
+    {
+      "id": "D08-Q020",
+      "subtopic": "D08-ipe",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "pronóstico",
+      "type": "mcq",
+      "stem": "Pronóstico de la IPE tratada:",
+      "options": [
+        "Muerte en 4 meses",
+        "Curación en 2 semanas",
+        "Reservado siempre",
+        "Bueno; tratamiento de por vida"
+      ],
+      "answer": 3,
+      "explanation": "Recuperan peso en semanas.",
+      "why_wrong": [
+        "Falso.",
+        "Atrofia irreversible.",
+        "No.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0227",
+        "A0228"
+      ],
+      "priority": "A"
+    }
+  ],
+  "short_questions": [
+    {
+      "id": "D08-SQ01",
+      "q": "Pancreatitis aguda canina: diagnóstico y tratamiento.",
+      "model_answer": "Clínica (vómito, dolor, reseña) + cPLI + ecografía; descartar obstrucción con Rx. Fluidos, opioides, maropitant, nutrición enteral precoz, antibióticos solo si infección, vigilar SIRS.",
+      "rubric": [
+        "cPLI (0,25)",
+        "Ecografía (0,25)",
+        "Opioides/maropitant (0,25)",
+        "Nutrición precoz (0,25)"
+      ]
+    },
+    {
+      "id": "D08-SQ02",
+      "q": "Interpreta TLI, B12 y folato en diarrea crónica.",
+      "model_answer": "TLI baja = IPE; B12 baja + folato alto con TLI normal = disbiosis; folato bajo = ID proximal; B12 baja = íleon o IPE.",
+      "rubric": [
+        "IPE (0,25)",
+        "Disbiosis (0,25)",
+        "Proximal (0,25)",
+        "Íleon (0,25)"
+      ]
+    },
+    {
+      "id": "D08-SQ03",
+      "q": "Tratamiento de la IPE.",
+      "model_answer": "Enzimas con cada comida de por vida, B12, dieta digestible moderada en grasa; tratar disbiosis/IRE si no responde; buen pronóstico.",
+      "rubric": [
+        "Enzimas (0,25)",
+        "B12 (0,25)",
+        "Dieta (0,25)",
+        "No respondedores (0,25)"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "D08-F001",
+      "type": "basic",
+      "front": "PLI",
+      "back": "Pancreatitis.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F002",
+      "type": "basic",
+      "front": "TLI",
+      "back": "IPE (baja).",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F003",
+      "type": "basic",
+      "front": "Riesgo perro",
+      "back": "Obesidad, grasa, hipertrigliceridemia (Schnauzer).",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F004",
+      "type": "basic",
+      "front": "Riesgo gato",
+      "back": "Triaditis; obesidad poco relevante.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F005",
+      "type": "basic",
+      "front": "Signos gato",
+      "back": "Letargia, anorexia.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F006",
+      "type": "basic",
+      "front": "Complicaciones",
+      "back": "Edema pulmonar, hipotensión, CID, LRA.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F007",
+      "type": "basic",
+      "front": "Analgesia",
+      "back": "Opioides; nunca AINE.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F008",
+      "type": "basic",
+      "front": "Antiemético",
+      "back": "Maropitant (dolor visceral).",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F009",
+      "type": "basic",
+      "front": "Antibióticos",
+      "back": "Solo si infección.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F010",
+      "type": "basic",
+      "front": "Nutrición",
+      "back": "Enteral precoz; gato nunca en ayunas.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F011",
+      "type": "basic",
+      "front": "Ecografía",
+      "back": "Páncreas hipoecogénico, grasa hiperecogénica.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F012",
+      "type": "basic",
+      "front": "IPE clínica",
+      "back": "Polifagia, adelgazamiento, heces voluminosas grasientas.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F013",
+      "type": "basic",
+      "front": "IPE corte TLI perro",
+      "back": "< 2,5 µg/L.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F014",
+      "type": "basic",
+      "front": "IPE tratamiento",
+      "back": "Enzimas + B12 + dieta digestible.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    },
+    {
+      "id": "D08-F015",
+      "type": "basic",
+      "front": "IPE gato",
+      "back": "Secundaria a pancreatitis crónica.",
+      "tags": [
+        "D08",
+        "A"
+      ]
+    }
+  ],
+  "postits": [
+    {
+      "id": "D08-PI01",
+      "title": "PLI VS TLI",
+      "body": "PLI = pancreatitis; TLI = IPE.",
+      "tier": "A"
+    },
+    {
+      "id": "D08-PI02",
+      "title": "RIESGO",
+      "body": "Perro obeso/grasa/Schnauzer; gato triaditis.",
+      "tier": "A"
+    },
+    {
+      "id": "D08-PI03",
+      "title": "DOLOR",
+      "body": "Opioides + maropitant; nunca AINE.",
+      "tier": "A"
+    },
+    {
+      "id": "D08-PI04",
+      "title": "COMER",
+      "body": "Enteral precoz; gato nunca ayuno.",
+      "tier": "A"
+    },
+    {
+      "id": "D08-PI05",
+      "title": "SIRS",
+      "body": "Edema pulmonar, hipotensión, CID.",
+      "tier": "A"
+    },
+    {
+      "id": "D08-PI06",
+      "title": "IPE",
+      "body": "Pastor alemán voraz y flaco → TLI ↓ → enzimas + B12.",
+      "tier": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Pancreatitis",
+      "simple": "Inflamación del páncreas",
+      "academic": "Inflamación por activación intraacinar de enzimas",
+      "context": "Perro obeso",
+      "example": "Schnauzer",
+      "related": [
+        "PLI"
+      ]
+    },
+    {
+      "term": "IPE",
+      "simple": "Páncreas que no digiere",
+      "academic": "Maldigestión por déficit de enzimas",
+      "context": "Pastor alemán",
+      "example": "Polifagia",
+      "related": [
+        "TLI"
+      ]
+    },
+    {
+      "term": "PLI",
+      "simple": "Lipasa pancreática",
+      "academic": "Inmunoensayo de lipasa pancreática",
+      "context": "Pancreatitis",
+      "example": "Spec cPL",
+      "related": [
+        "Pancreatitis"
+      ]
+    },
+    {
+      "term": "TLI",
+      "simple": "Tripsinógeno en sangre",
+      "academic": "Inmunorreactividad similar a tripsina",
+      "context": "IPE",
+      "example": "< 2,5 µg/L",
+      "related": [
+        "IPE"
+      ]
+    },
+    {
+      "term": "PSTI",
+      "simple": "Freno de la tripsina",
+      "academic": "Inhibidor pancreático secretor de tripsina (SPINK1)",
+      "context": "Fisiología",
+      "example": "Saturado en pancreatitis",
+      "related": [
+        "Tripsina"
+      ]
+    },
+    {
+      "term": "Triaditis",
+      "simple": "Tres órganos",
+      "academic": "Colangitis + pancreatitis + enteropatía felina",
+      "context": "Gato",
+      "example": "Gato ictérico con vómito",
+      "related": [
+        "Colangitis"
+      ]
+    },
+    {
+      "term": "SIRS",
+      "simple": "Inflamación generalizada",
+      "academic": "Síndrome de respuesta inflamatoria sistémica",
+      "context": "Pancreatitis grave",
+      "example": "Hipotensión, CID",
+      "related": [
+        "CID"
+      ]
+    },
+    {
+      "term": "Atrofia acinar pancreática",
+      "simple": "Páncreas que desaparece",
+      "academic": "Destrucción inmunomediada del tejido acinar",
+      "context": "Pastor alemán",
+      "example": "IPE juvenil",
+      "related": [
+        "IPE"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Pancreatitis vs IPE",
+      "columns": [
+        "Rasgo",
+        "Pancreatitis",
+        "IPE",
+        "La pista que me permite distinguirlas en un examen"
+      ],
+      "rows": [
+        [
+          "Mecanismo",
+          "Activación enzimática interna",
+          "Falta de enzimas",
+          "Exceso vs defecto"
+        ],
+        [
+          "Clínica",
+          "Vómito, dolor, abdomen agudo",
+          "Diarrea crónica, polifagia, adelgazamiento",
+          "Agudo vs crónico"
+        ],
+        [
+          "Prueba",
+          "PLI",
+          "TLI",
+          "PLI vs TLI"
+        ],
+        [
+          "Tratamiento",
+          "Soporte",
+          "Enzimas + B12",
+          "Sustitución de por vida"
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "D08-CASE1",
+      "title": "Pastor alemán delgado y voraz",
+      "species": "perro",
+      "difficulty": 2,
+      "steps": [
+        {
+          "title": "Llega el paciente",
+          "text": "Pastor alemán macho, 3 años, adelgaza desde hace 2 meses pese a comer con ansia."
+        },
+        {
+          "title": "Anamnesis",
+          "text": "Heces voluminosas, pastosas, amarillentas; coprofagia."
+        },
+        {
+          "title": "Datos relevantes",
+          "question": "¿Qué datos son relevantes?",
+          "options": [
+            "Raza y edad",
+            "Polifagia con adelgazamiento",
+            "Heces voluminosas",
+            "Color del collar"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Patrón de maldigestión de ID."
+        },
+        {
+          "title": "Diagnóstico diferencial",
+          "question": "Principal sospecha",
+          "options": [
+            "IPE",
+            "Colitis",
+            "Pancreatitis aguda",
+            "Megacolon"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Raza y signos típicos."
+        },
+        {
+          "title": "Pruebas",
+          "question": "¿Qué pides?",
+          "options": [
+            "TLI, B12 y folato en ayunas",
+            "Amilasa y lipasa",
+            "cPLI",
+            "Biopsia"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "TLI diagnostica; B12/folato completan."
+        },
+        {
+          "title": "Resultados",
+          "text": "Perfil:",
+          "lab": [
+            [
+              "TLI",
+              "1,2",
+              "µg/L",
+              "5,7–45,2"
+            ],
+            [
+              "Cobalamina",
+              "180",
+              "ng/L",
+              "251–908"
+            ],
+            [
+              "Folato",
+              "20",
+              "µg/L",
+              "7,7–24,4"
+            ]
+          ]
+        },
+        {
+          "title": "Interpretación",
+          "question": "Interpretación",
+          "options": [
+            "IPE con hipocobalaminemia",
+            "Disbiosis aislada",
+            "ID proximal",
+            "Normal"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "TLI muy baja diagnostica."
+        },
+        {
+          "title": "Diagnóstico",
+          "question": "Causa más probable",
+          "options": [
+            "Atrofia acinar pancreática",
+            "Pancreatitis crónica",
+            "Neoplasia",
+            "Hipoplasia"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Pastor alemán joven."
+        },
+        {
+          "title": "Tratamiento",
+          "question": "Plan",
+          "options": [
+            "Enzimas con cada comida + B12 + dieta digestible",
+            "Antibióticos solos",
+            "Prednisolona",
+            "Ayuno"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Sustitución de por vida."
+        }
+      ],
+      "take_home": "Pastor alemán flaco y voraz = TLI; enzimas + B12.",
+      "simulated": true
+    }
+  ],
+  "historical_audit": [
+    {
+      "id": "A0181",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Aceptable; el butorfanol es analgésico débil."
+    },
+    {
+      "id": "A0205",
+      "topic_ok": false,
+      "suggested_topic": "D05",
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b",
+        "d"
+      ],
+      "comment": "Interpretación de perfil intestinal; correcta."
+    },
+    {
+      "id": "A0209",
+      "topic_ok": false,
+      "suggested_topic": "D05",
+      "marked_answer_ok": true,
+      "correct_options": [
+        "d"
+      ],
+      "comment": "Enteropatías crónicas (D05)."
+    },
+    {
+      "id": "A0219",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Okanishi 2019: evidencia limitada."
+    },
+    {
+      "id": "A0220",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": null,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "a correcta; d (obesidad) cierta en perro, no en gato: ambigua."
+    },
+    {
+      "id": "A0221",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0222",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": false,
+      "correct_options": [
+        "d"
+      ],
+      "comment": "d (DD) es correcta; c no se ajusta al gato (letargia/anorexia)."
+    },
+    {
+      "id": "A0223",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta; IPE felina infradiagnosticada (Xenoulis 2016)."
+    },
+    {
+      "id": "A0224",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b",
+        "d"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0225",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b",
+        "h"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0226",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0227",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "e",
+        "g"
+      ],
+      "comment": "Correcta; hoy se prefiere optimizar enzimas/B12 antes de antibióticos."
+    },
+    {
+      "id": "A0228",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "g",
+        "h"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0229",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "B0456",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "B0457",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "B0458",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "B0459",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "B0460",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Correcta."
+    }
+  ],
+  "videos": [],
+  "multi_questions": [
+    {
+      "id": "D08-M01",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "Respecto a la pancreatitis en el perro, ¿cuáles son verdaderas?",
+      "options": [
+        "La alimentación enteral precoz es recomendable",
+        "La ecografía abdominal es útil pero depende del operador",
+        "La cPLI (Spec cPL) es la prueba sanguínea más sensible y específica",
+        "La analgesia es un pilar del tratamiento",
+        "El ayuno prolongado es obligatorio",
+        "La amilasa y la lipasa clásicas son específicas de páncreas"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "cPLI, analgesia, nutrición precoz.",
+      "why": [
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. No.",
+        "F. Poco específicas."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0222",
+        "A0224",
+        "B0457"
+      ]
+    },
+    {
+      "id": "D08-M02",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "En relación con la pancreatitis aguda canina, señala las FALSAS:",
+      "options": [
+        "La fluidoterapia está contraindicada por riesgo de edema pancreático",
+        "Los corticoides están absolutamente contraindicados en cualquier caso",
+        "Los antibióticos están indicados en todos los casos",
+        "Schnauzer miniatura es raza predispuesta",
+        "Los antieméticos como maropitant están indicados",
+        "La hipertrigliceridemia es factor de riesgo"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Fluidos, analgesia, antieméticos; antibióticos no rutinarios.",
+      "why": [
+        "F. Indicada.",
+        "F. Discutido; se usan en algunos.",
+        "F. No.",
+        "V. Correcto.",
+        "V. A0221.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0181",
+        "A0221"
+      ]
+    },
+    {
+      "id": "D08-M03",
+      "subtopic": "D08-pancreatitis",
+      "species": "gato",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "Señala las verdaderas acerca de la pancreatitis felina:",
+      "options": [
+        "Es una enfermedad rara",
+        "Los signos son a menudo inespecíficos (anorexia, letargia)",
+        "La fPLI es útil en el diagnóstico",
+        "El vómito es menos frecuente que en el perro",
+        "El dolor abdominal es casi siempre evidente",
+        "Puede asociarse a colangitis y enteropatía"
+      ],
+      "answers": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "explanation": "Gato: signos vagos; triaditis.",
+      "why": [
+        "F. Frecuente.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Poco evidente.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "B0456"
+      ]
+    },
+    {
+      "id": "D08-M04",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "caso",
+      "stem": "Un perro de 11 años con pancreatitis aguda leve presenta vómitos y dolor abdominal. Indica las correctas:",
+      "options": [
+        "Antibióticos de amplio espectro de rutina",
+        "Antiemético (maropitant)",
+        "Dieta rica en grasa para aportar calorías",
+        "Nutrición enteral en cuanto sea posible",
+        "Analgesia (por ejemplo, opioides)",
+        "Ayuno absoluto de 5 días",
+        "Fluidoterapia con cristaloides"
+      ],
+      "answers": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "explanation": "Pancreatitis leve: soporte, analgesia, antiemético, alimentación precoz.",
+      "why": [
+        "F. No.",
+        "V. Correcto.",
+        "F. Baja en grasa.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. No.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0181"
+      ]
+    },
+    {
+      "id": "D08-M05",
+      "subtopic": "D08-ipe",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "Respecto a la insuficiencia pancreática exocrina (IPE), ¿cuáles son verdaderas?",
+      "options": [
+        "El Pastor Alemán está predispuesto por atrofia acinar",
+        "La hipocobalaminemia es frecuente",
+        "La TLI sérica baja es diagnóstica",
+        "Cursa con pérdida de peso pese a polifagia",
+        "La IPE felina se debe sobre todo a atrofia acinar",
+        "La TLI se eleva en la IPE"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "TLI baja; Pastor Alemán; B12.",
+      "why": [
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. A pancreatitis crónica.",
+        "F. Baja."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0227",
+        "A0228",
+        "A0229",
+        "B0460"
+      ]
+    },
+    {
+      "id": "D08-M06",
+      "subtopic": "D08-ipe",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "En el tratamiento de la IPE, señala las FALSAS:",
+      "options": [
+        "Las enzimas deben administrarse solo una vez al día, en ayunas",
+        "Se suplementa cobalamina si está baja",
+        "Se suplementan enzimas pancreáticas con cada comida",
+        "La dieta rica en fibra mejora la respuesta",
+        "El tratamiento puede suspenderse tras la respuesta",
+        "Algunos pacientes necesitan antibiótico por disbiosis"
+      ],
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Enzimas con cada comida, B12, de por vida.",
+      "why": [
+        "F. Con cada comida.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Baja en fibra.",
+        "F. De por vida.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0227"
+      ]
+    },
+    {
+      "id": "D08-M07",
+      "subtopic": "D08-ipe",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "caso",
+      "stem": "Resultados de un perro con diarrea crónica de ID: TLI 1,5 µg/L, cobalamina baja, folato elevado. Indica las correctas:",
+      "options": [
+        "Se suplementa cobalamina",
+        "El diagnóstico es IPE",
+        "Se pautan enzimas pancreáticas",
+        "La disbiosis explica el folato alto",
+        "Es necesaria biopsia pancreática para confirmar",
+        "El resultado indica enteropatía con pérdida de proteínas"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "TLI baja = IPE.",
+      "why": [
+        "V. Correcto.",
+        "V. TLI < 2,5.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. No.",
+        "F. No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0205",
+        "B0458"
+      ]
+    },
+    {
+      "id": "D08-M08",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "En relación con las alteraciones pancreáticas, señala las FALSAS:",
+      "options": [
+        "La diabetes nunca coexiste con IPE",
+        "La pancreatitis siempre es aguda",
+        "La IPE aparece con pérdida del 20 % del tejido",
+        "La pancreatitis crónica puede evolucionar a IPE",
+        "El páncreas exocrino tiene gran reserva funcional",
+        "La pancreatitis crónica puede evolucionar a diabetes mellitus"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pancreatitis crónica → IPE/DM.",
+      "why": [
+        "F. Puede.",
+        "F. Existe crónica.",
+        "F. > 85–90 %.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0223",
+        "B0459"
+      ]
+    },
+    {
+      "id": "D08-M09",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "Respecto a fármacos estudiados en pancreatitis canina, ¿cuáles son verdaderas?",
+      "options": [
+        "La metoclopramida está contraindicada en todos los casos",
+        "El maropitant aporta antiemesis y cierta analgesia visceral",
+        "Los AINE son la analgesia de primera elección",
+        "Los opioides son útiles en la analgesia",
+        "Los IBP curan la pancreatitis",
+        "El fuzapladib ha sido evaluado y autorizado en algunos países para la pancreatitis canina aguda"
+      ],
+      "answers": [
+        1,
+        3,
+        5
+      ],
+      "explanation": "Analgesia opioide, antiemético, fuzapladib (según autorización).",
+      "why": [
+        "F. No.",
+        "V. Correcto.",
+        "F. Riesgo GI/renal.",
+        "V. Correcto.",
+        "F. No.",
+        "V. A0219."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0219"
+      ]
+    },
+    {
+      "id": "D08-M10",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 3,
+      "style": "falsas",
+      "stem": "En la interpretación de pruebas pancreáticas, señala las FALSAS:",
+      "options": [
+        "La TLI baja es diagnóstica de pancreatitis",
+        "La lipasa DGGR es específica al 100 %",
+        "La cPLI diagnostica IPE",
+        "La ecografía normal no descarta pancreatitis",
+        "Una cPLI normal hace poco probable la pancreatitis",
+        "La TLI elevada puede verse en pancreatitis"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "cPLI = pancreatitis; TLI = IPE.",
+      "why": [
+        "F. De IPE.",
+        "F. No.",
+        "F. TLI.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "B0458"
+      ]
+    },
+    {
+      "id": "D08-M11",
+      "subtopic": "D08-ipe",
+      "species": "gato",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "Respecto a la IPE felina, ¿cuáles son verdaderas?",
+      "options": [
+        "Suele ser secundaria a pancreatitis crónica",
+        "Es más frecuente que en el perro",
+        "Se diagnostica con cTLI canina",
+        "Puede cursar con heces voluminosas y grasientas",
+        "La hipocobalaminemia es muy frecuente",
+        "Se diagnostica con fTLI"
+      ],
+      "answers": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "explanation": "IPE felina: secundaria a pancreatitis; fTLI.",
+      "why": [
+        "V. Correcto.",
+        "F. Rara.",
+        "F. fTLI.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": []
+    },
+    {
+      "id": "D08-M12",
+      "subtopic": "D08-pancreatitis",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "Factores de riesgo de pancreatitis canina:",
+      "options": [
+        "Hipertrigliceridemia",
+        "Algunos fármacos (azatioprina, bromuro de potasio)",
+        "Obesidad",
+        "Dieta baja en grasa",
+        "Hipotiroidismo como causa exclusiva",
+        "Ingesta de alimento rico en grasa"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Grasa, obesidad, fármacos, raza.",
+      "why": [
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Protege.",
+        "F. No exclusiva.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+      "historical": [
+        "A0220",
+        "A0225",
+        "A0226"
+      ]
+    }
+  ]
 }

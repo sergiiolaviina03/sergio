@@ -1,2215 +1,2632 @@
 {
- "topic": "D03",
- "title": "Estómago: vómito, gastritis, úlcera, dilatación-vólvulo gástrico y motilidad",
- "tier": "S",
- "tier_reason": "frecuencia histórica observada (21 preguntas en los recopilatorios, 6 de DVG y 6 de úlcera) + peso curricular (tema oficial completo) + casos clínicos de urgencia",
- "subtopics": [
-  {
-   "id": "D03-vomito",
-   "name": "Aproximación al vómito y antieméticos",
-   "tier": "S"
-  },
-  {
-   "id": "D03-gastritis",
-   "name": "Gastritis aguda y crónica",
-   "tier": "S"
-  },
-  {
-   "id": "D03-ulcera",
-   "name": "Úlcera gastroduodenal y antiácidos",
-   "tier": "S"
-  },
-  {
-   "id": "D03-dvg",
-   "name": "Dilatación-vólvulo gástrico",
-   "tier": "S"
-  },
-  {
-   "id": "D03-motilidad",
-   "name": "Motilidad y vaciado gástrico",
-   "tier": "A"
-  },
-  {
-   "id": "D03-otros",
-   "name": "Lactulosa y gluten",
-   "tier": "C"
-  }
- ],
- "questions": [
-  {
-   "id": "D03-Q001",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "¿Qué rasgo distingue mejor el vómito de la regurgitación?",
-   "options": [
-    "Pródromo de náusea y contracciones abdominales activas",
-    "Aparición inmediata tras comer",
-    "Presencia de moco",
-    "Presencia de alimento no digerido"
-   ],
-   "answer": 0,
-   "explanation": "El vómito es un reflejo activo con náusea y esfuerzo abdominal; la regurgitación es pasiva.",
-   "why_wrong": [
-    "—",
-    "Ambos pueden ser inmediatos.",
-    "El moco es más típico de regurgitación/expectoración.",
-    "La regurgitación también expulsa alimento sin digerir."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q002",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "Un perro con cuerpo extraño pilórico vomita desde hace 3 días. ¿Qué alteración ácido-base es más esperable?",
-   "options": [
-    "Acidosis metabólica hiperclorémica",
-    "Alcalosis metabólica hipoclorémica e hipopotasémica",
-    "Acidosis respiratoria",
-    "Alcalosis respiratoria"
-   ],
-   "answer": 1,
-   "explanation": "La pérdida de HCl deja HCO₃⁻ sin neutralizar; hipocloremia, hipovolemia e hipopotasemia mantienen la alcalosis.",
-   "why_wrong": [
-    "Típica de diarrea.",
-    "—",
-    "No hay hipoventilación primaria.",
-    "No hay hiperventilación primaria."
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q003",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Fluido de elección en una alcalosis metabólica hipoclorémica por obstrucción pilórica:",
-   "options": [
-    "Ringer lactato",
-    "Bicarbonato sódico",
-    "NaCl 0,9 % suplementado con KCl",
-    "Glucosado 5 %"
-   ],
-   "answer": 2,
-   "explanation": "Aporta Cl⁻ y volumen; el riñón puede excretar el HCO₃⁻ sobrante. El K⁺ corrige la hipopotasemia.",
-   "why_wrong": [
-    "El lactato se metaboliza a bicarbonato.",
-    "Empeoraría la alcalosis.",
-    "—",
-    "No repone volumen extracelular ni Cl⁻ suficiente."
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [
-    "B0455"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q004",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "El maropitant es:",
-   "options": [
-    "Agonista 5-HT4",
-    "Antagonista H2",
-    "Antagonista D2 con efecto procinético",
-    "Antagonista NK1 sin efecto procinético"
-   ],
-   "answer": 3,
-   "explanation": "Bloquea la sustancia P en receptores NK1 (vía final común del vómito); no modifica la motilidad.",
-   "why_wrong": [
-    "Eso es la cisaprida.",
-    "Eso es la famotidina.",
-    "Eso es la metoclopramida.",
-    "—"
-   ],
-   "ref": "Ficha técnica Cerenia (EMA)",
-   "historical": [
-    "B0452",
-    "A0187"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q005",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "¿En qué situación está contraindicada la metoclopramida?",
-   "options": [
-    "Sospecha de obstrucción por cuerpo extraño",
-    "Vómito por uremia",
-    "Retraso funcional del vaciado gástrico",
-    "Reflujo gastroesofágico"
-   ],
-   "answer": 0,
-   "explanation": "Es procinética: aumentar las contracciones contra una obstrucción puede perforar.",
-   "why_wrong": [
-    "—",
-    "Puede usarse como antiemético.",
-    "Es una indicación.",
-    "Es una indicación."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "B0455"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q006",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Antiemético especialmente eficaz en el vómito inducido por quimioterapia:",
-   "options": [
-    "Difenhidramina",
-    "Ondansetrón",
-    "Cisaprida",
-    "Sucralfato"
-   ],
-   "answer": 1,
-   "explanation": "Antagonista 5-HT3; la quimioterapia libera serotonina de células enterocromafines que activa aferencias vagales 5-HT3.",
-   "why_wrong": [
-    "H1, útil en cinetosis.",
-    "—",
-    "Procinético, no antiemético.",
-    "Protector de mucosa."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "B0452"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q007",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "trap",
-   "stem": "Sobre la clorpromacina, señala la correcta:",
-   "options": [
-    "Es de elección en el perro deshidratado",
-    "Es procinética y está contraindicada en obstrucción",
-    "Puede producir sedación e hipotensión",
-    "Es antagonista NK1"
-   ],
-   "answer": 2,
-   "explanation": "Fenotiazina: bloqueo D2, H1, α1 (hipotensión) y muscarínico; seda.",
-   "why_wrong": [
-    "Por la hipotensión, no se usa sin reponer volumen.",
-    "Es anticolinérgica: reduce la motilidad.",
-    "—",
-    "Ese es el maropitant."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "B0452",
-    "A0196"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q008",
-   "subtopic": "D03-vomito",
-   "species": "gato",
-   "difficulty": 3,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "¿Por qué la metoclopramida es un antiemético poco eficaz en el gato?",
-   "options": [
-    "El gato metaboliza muy rápido la metoclopramida",
-    "No hay receptores 5-HT4 en el gato",
-    "El gato carece de ZQG",
-    "La ZQG felina es pobre en receptores D2 y rica en α2"
-   ],
-   "answer": 3,
-   "explanation": "La ZQG del gato depende sobre todo de receptores α2-adrenérgicos (xilacina emética).",
-   "why_wrong": [
-    "No es la razón principal.",
-    "No es cierto.",
-    "Sí tiene ZQG.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q009",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "diagnóstico",
-   "type": "case",
-   "stem": "Perro de 20 kg con vómitos 3 días, deshidratación 6 % y masa en abdomen craneal. Lo más correcto:",
-   "options": [
-    "Realizar pruebas de imagen: la masa indica causa digestiva primaria",
-    "Suero salino siempre",
-    "Metoclopramida y reevaluar en 48 h",
-    "La analítica confirmará la causa"
-   ],
-   "answer": 0,
-   "explanation": "Una masa palpable es un signo de alarma: obliga a imagen y contraindica procinéticos a ciegas.",
-   "why_wrong": [
-    "—",
-    "El fluido depende del estado ácido-base.",
-    "Procinético con posible obstrucción.",
-    "La analítica orienta, no confirma."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "B0455"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q010",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "tratamiento",
-   "type": "case",
-   "stem": "Bóxer de 2 años, 5 vómitos en 24 h tras comer restos, EF normal. Lo más adecuado:",
-   "options": [
-    "Dieta rica en grasa",
-    "Ayuno corto, dieta blanda baja en grasa y maropitant si no responde",
-    "Hospitalizar con fluidos IV",
-    "Ayuno de 48 h"
-   ],
-   "answer": 1,
-   "explanation": "Vómito agudo sin signos de alarma: tratamiento sintomático.",
-   "why_wrong": [
-    "La grasa retrasa el vaciado.",
-    "—",
-    "Sin deshidratación no es necesario.",
-    "Ayunos largos no están justificados."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0168"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q011",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Perro con vómitos, Na 128 y K 7,1 mmol/L, sin leucograma de estrés. Sospecha principal:",
-   "options": [
-    "Pancreatitis",
-    "Gastritis aguda",
-    "Hipoadrenocorticismo",
-    "Obstrucción pilórica"
-   ],
-   "answer": 2,
-   "explanation": "Na:K < 27 y ausencia de leucograma de estrés en animal enfermo sugieren Addison (causa extradigestiva).",
-   "why_wrong": [
-    "No típico.",
-    "No altera así los electrolitos.",
-    "—",
-    "Daría hipocloremia e hipopotasemia."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q012",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "tf",
-   "stem": "La aciduria paradójica en la alcalosis del vómito indica depleción importante de volumen, Cl⁻ y K⁺.",
-   "options": [
-    "Verdadero",
-    "Falso"
-   ],
-   "answer": 0,
-   "explanation": "El riñón prioriza reabsorber Na⁺ y excreta H⁺ pese a la alcalemia.",
-   "why_wrong": [
-    "—",
-    "Es verdadero."
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q013",
-   "subtopic": "D03-vomito",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Fórmula aceptada para fluidoterapia de mantenimiento en un perro de 20 kg:",
-   "options": [
-    "132 × 20^0,75 mL/día",
-    "200 mL/kg/día",
-    "30 × 20 − 70 mL/día",
-    "10 mL/kg/día"
-   ],
-   "answer": 0,
-   "explanation": "Fórmulas habituales: 132 × kg^0,75, 30 × kg + 70 o 40–60 mL/kg/día (guías AAHA/AAFP).",
-   "why_wrong": [
-    "—",
-    "Excesivo.",
-    "Es + 70, no − 70.",
-    "Muy bajo."
-   ],
-   "ref": "AAHA/AAFP Fluid Therapy Guidelines 2013/2024",
-   "historical": [
-    "B0455"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "D03-Q014",
-   "subtopic": "D03-gastritis",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Diagnóstico definitivo de la gastritis crónica:",
-   "options": [
-    "Radiografía de contraste",
-    "Biopsia gástrica",
-    "Serología",
-    "Ecografía"
-   ],
-   "answer": 1,
-   "explanation": "Solo la histología identifica el infiltrado.",
-   "why_wrong": [
-    "No muestra infiltrado.",
-    "—",
-    "No existe prueba serológica.",
-    "Orienta, no diagnostica."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0194"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q015",
-   "subtopic": "D03-gastritis",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Criterios principales en la biopsia de gastritis crónica (WSAVA):",
-   "options": [
-    "Grosor de la pared",
-    "Número de glándulas parietales",
-    "Tipo de infiltrado, alteraciones estructurales y gravedad",
-    "Solo presencia de Helicobacter"
-   ],
-   "answer": 2,
-   "explanation": "Estándar WSAVA (Day 2008): infiltrado, morfología (atrofia, fibrosis) y gravedad.",
-   "why_wrong": [
-    "Es ecográfico.",
-    "No es criterio estándar.",
-    "—",
-    "Es un dato adicional."
-   ],
-   "ref": "Day MJ et al. J Comp Pathol 2008 (WSAVA GI Standardization)",
-   "historical": [
-    "B0454"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q016",
-   "subtopic": "D03-gastritis",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Segundo inmunosupresor en perros con gastritis crónica refractaria a dieta y prednisolona:",
-   "options": [
-    "Clorambucilo en perro como primera opción",
-    "Metronidazol",
-    "Ciclofosfamida",
-    "Azatioprina"
-   ],
-   "answer": 3,
-   "explanation": "En el perro la azatioprina; en el gato se evita (mielotoxicidad) y se usa clorambucilo.",
-   "why_wrong": [
-    "Se usa sobre todo en gatos.",
-    "No es inmunosupresor.",
-    "No es estándar.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0196"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q017",
-   "subtopic": "D03-gastritis",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Tratamiento de la gastritis con Helicobacter cuando se decide tratar:",
-   "options": [
-    "Dos antibióticos y un antisecretor 14 días",
-    "Solo omeprazol",
-    "Prednisolona",
-    "Dos antiácidos y un antibiótico"
-   ],
-   "answer": 0,
-   "explanation": "Amoxicilina + metronidazol + omeprazol/famotidina (± bismuto) 14 días.",
-   "why_wrong": [
-    "—",
-    "Insuficiente.",
-    "No trata la infección.",
-    "Es al revés."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "B0454"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q018",
-   "subtopic": "D03-gastritis",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "tratamiento",
-   "type": "trap",
-   "stem": "En la gastritis aguda, ¿qué par de fármacos son antieméticos?",
-   "options": [
-    "Cisaprida y metoclopramida",
-    "Maropitant y metoclopramida",
-    "Sucralfato y omeprazol",
-    "Cisaprida y maropitant"
-   ],
-   "answer": 1,
-   "explanation": "La cisaprida es procinética; sucralfato y omeprazol no son antieméticos.",
-   "why_wrong": [
-    "Cisaprida no es antiemético.",
-    "—",
-    "Protector y antisecretor.",
-    "Cisaprida no es antiemético."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0193"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q019",
-   "subtopic": "D03-gastritis",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Dieta de la gastritis crónica:",
-   "options": [
-    "Ayuno prolongado",
-    "Dieta blanda rica en grasa",
-    "Dieta hipoalergénica (hidrolizada o proteína nueva) sin suplementos",
-    "Dieta hipercalórica"
-   ],
-   "answer": 2,
-   "explanation": "Reduce la carga antigénica que perpetúa la inflamación inmunomediada.",
-   "why_wrong": [
-    "No indicado.",
-    "La grasa retrasa el vaciado.",
-    "—",
-    "No es el objetivo."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0194"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q020",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "trap",
-   "stem": "Los AINE producen úlcera gástrica principalmente porque:",
-   "options": [
-    "Estimulan la gastrina",
-    "Bloquean receptores H2",
-    "Bloquean la COX-2 y reducen PG inflamatorias",
-    "Inhiben la COX-1 y reducen PGE₂/PGI₂ protectoras"
-   ],
-   "answer": 3,
-   "explanation": "↓ PG → ↓ moco, bicarbonato, flujo mucoso y restitución.",
-   "why_wrong": [
-    "No.",
-    "Lo contrario: los antiH2 protegen.",
-    "La COX-2 es la diana antiinflamatoria.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0195",
-    "B0454"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q021",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "interpretación",
-   "type": "lab",
-   "stem": "Perro con melena: urea 30 mmol/L (ref 2,5–9,6), creatinina 95 µmol/L (ref 44–159), densidad urinaria 1,045. Interpretación:",
-   "options": [
-    "Digestión de sangre en tracto digestivo alto",
-    "Hepatopatía",
-    "Error de laboratorio",
-    "Insuficiencia renal"
-   ],
-   "answer": 0,
-   "explanation": "La proteína de la sangre digerida aumenta la urea sin elevar la creatinina; orina concentrada descarta fallo renal.",
-   "why_wrong": [
-    "—",
-    "La hepatopatía baja la urea.",
-    "Es un patrón conocido.",
-    "Creatinina normal y orina concentrada."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0195"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q022",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "interpretación",
-   "type": "mcq",
-   "stem": "Anemia esperable en sangrado gástrico crónico:",
-   "options": [
-    "Macrocítica hipocrómica regenerativa",
-    "Microcítica hipocrómica (ferropénica)",
-    "Normocítica normocrómica hemolítica",
-    "Macrocítica normocrómica no regenerativa"
-   ],
-   "answer": 1,
-   "explanation": "El agotamiento del hierro produce microcitosis e hipocromía, a menudo con trombocitosis.",
-   "why_wrong": [
-    "Típica de sangrado agudo con reticulocitosis.",
-    "—",
-    "No es hemólisis.",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0195",
-    "B0454"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q023",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Fármacos indicados en la úlcera gástrica:",
-   "options": [
-    "Protectores de mucosa y antiinflamatorios",
-    "Procinéticos",
-    "Inhibidores de la secreción ácida y protectores de mucosa",
-    "Corticoides"
-   ],
-   "answer": 2,
-   "explanation": "IBP/antiH2 + sucralfato; AINE, corticoides y procinéticos están contraindicados.",
-   "why_wrong": [
-    "Los AINE causan úlcera.",
-    "Pueden agravar sangrado.",
-    "—",
-    "Ulcerógenos."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0197"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q024",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Antisecretor más eficaz en perros y gatos según el consenso ACVIM 2018:",
-   "options": [
-    "Cimetidina",
-    "Hidróxido de aluminio",
-    "Famotidina",
-    "Omeprazol (IBP) dos veces al día"
-   ],
-   "answer": 3,
-   "explanation": "Los IBP bloquean la vía final común (bomba H⁺/K⁺).",
-   "why_wrong": [
-    "Menos potente, interacciones.",
-    "Solo neutraliza.",
-    "Segunda elección; tolerancia.",
-    "—"
-   ],
-   "ref": "Marks SL et al. ACVIM consensus statement: gastrointestinal protectants in dogs and cats. J Vet Intern Med 2018",
-   "historical": [
-    "B0454",
-    "B0447"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q025",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "La famotidina es:",
-   "options": [
-    "Un antagonista H2, menos eficaz que el omeprazol",
-    "Un análogo de PG",
-    "Un protector de mucosa",
-    "Un IBP más eficaz que el omeprazol"
-   ],
-   "answer": 0,
-   "explanation": "Bloquea el receptor H2 de la célula parietal.",
-   "why_wrong": [
-    "—",
-    "Eso es misoprostol.",
-    "Eso es sucralfato.",
-    "No es IBP."
-   ],
-   "ref": "Marks SL et al. ACVIM consensus statement: gastrointestinal protectants in dogs and cats. J Vet Intern Med 2018",
-   "historical": [
-    "A0196"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q026",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "¿Qué afirmación sobre el sucralfato es cierta?",
-   "options": [
-    "Necesita pH alcalino para actuar",
-    "Puede interferir con la absorción de otros fármacos",
-    "Es un IBP",
-    "Está contraindicado en esofagitis"
-   ],
-   "answer": 1,
-   "explanation": "Separar ~2 h de fluoroquinolonas, doxiciclina, digoxina.",
-   "why_wrong": [
-    "Necesita pH ácido.",
-    "—",
-    "No.",
-    "Se usa en esofagitis."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "B0447"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q027",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Misoprostol:",
-   "options": [
-    "Procinético 5-HT4",
-    "Antagonista H2",
-    "Análogo de PGE₁ que aumenta moco y bicarbonato; abortivo",
-    "Agonista NK1"
-   ],
-   "answer": 2,
-   "explanation": "Sustituye las PG que inhibe el AINE.",
-   "why_wrong": [
-    "No.",
-    "No.",
-    "—",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "B0447"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q028",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "tf",
-   "stem": "Los IBP administrados más de 3–4 semanas deben retirarse de forma gradual por riesgo de hipersecreción ácida de rebote.",
-   "options": [
-    "Verdadero",
-    "Falso"
-   ],
-   "answer": 0,
-   "explanation": "La hipergastrinemia mantenida provoca hiperplasia de ECL.",
-   "why_wrong": [
-    "—",
-    "Es verdadero."
-   ],
-   "ref": "Marks SL et al. ACVIM consensus statement: gastrointestinal protectants in dogs and cats. J Vet Intern Med 2018",
-   "historical": [
-    "B0447"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q029",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Causa de úlcera por hipersecreción ácida mediada por histamina:",
-   "options": [
-    "Mastocitoma",
-    "Gastrinoma",
-    "Hipoadrenocorticismo",
-    "Uremia"
-   ],
-   "answer": 0,
-   "explanation": "La histamina estimula receptores H2 parietales.",
-   "why_wrong": [
-    "—",
-    "Mediada por gastrina.",
-    "Hipoperfusión/déficit de cortisol.",
-    "Lesión vascular."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q030",
-   "subtopic": "D03-ulcera",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Verdadero sobre úlceras gástricas:",
-   "options": [
-    "Producen anemia macrocítica en sangrado crónico",
-    "El ejercicio intenso en perros de trabajo puede producirlas por ↓ flujo mucoso",
-    "El signo típico es vómito de comida sin digerir horas después",
-    "Elevan la creatinina con urea normal"
-   ],
-   "answer": 1,
-   "explanation": "Descrito en perros de trineo (Davis 2003).",
-   "why_wrong": [
-    "Microcítica.",
-    "—",
-    "Es retraso del vaciado.",
-    "Al revés."
-   ],
-   "ref": "Davis MS et al. J Vet Intern Med 2003",
-   "historical": [
-    "A0195",
-    "A0198"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q031",
-   "subtopic": "D03-dvg",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Cuadro típico de DVG:",
-   "options": [
-    "Raza pequeña nerviosa",
-    "Vómitos profusos y bradicardia",
-    "Arcadas improductivas, timpanismo, dolor, taquicardia y pulso débil",
-    "Diarrea hemorrágica"
-   ],
-   "answer": 2,
-   "explanation": "Estómago ocluido (no puede vomitar) + shock.",
-   "why_wrong": [
-    "Razas grandes.",
-    "Taquicardia, no bradicardia.",
-    "—",
-    "No típico."
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [
-    "A0201"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q032",
-   "subtopic": "D03-dvg",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "case",
-   "stem": "Perro de 70 kg con DVG y shock. Primer paso correcto:",
-   "options": [
-    "Fluidos de mantenimiento",
-    "Radiografía lateral derecha",
-    "Catéteres en safenas",
-    "Fluidoterapia de shock por cefálicas/yugular y monitorización de lactato"
-   ],
-   "answer": 3,
-   "explanation": "Estabilizar primero; la cava caudal comprimida impide el retorno desde las safenas.",
-   "why_wrong": [
-    "Insuficiente.",
-    "Tras estabilizar.",
-    "Cava comprimida.",
-    "—"
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [
-    "A0178",
-    "A0196",
-    "B0451"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q033",
-   "subtopic": "D03-dvg",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Analgesia de elección en un perro con DVG:",
-   "options": [
-    "Opioide (metadona, fentanilo)",
-    "Dexametasona",
-    "Meloxicam",
-    "Robenacoxib"
-   ],
-   "answer": 0,
-   "explanation": "Los AINE en hipoperfusión dañan riñón y mucosa.",
-   "why_wrong": [
-    "—",
-    "Ulcerógeno, no analgésico.",
-    "Contraindicado.",
-    "Contraindicado."
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [
-    "B0451"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q034",
-   "subtopic": "D03-dvg",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "diagnóstico",
-   "type": "image_text",
-   "stem": "En la radiografía lateral derecha de una DVG se observa:",
-   "options": [
-    "Estómago lleno de líquido sin gas",
-    "Doble burbuja con compartimentalización (brazo de Popeye)",
-    "Neumotórax",
-    "Asas intestinales en escalera"
-   ],
-   "answer": 1,
-   "explanation": "El píloro desplazado craneodorsalmente se llena de gas y queda separado del fundus por una banda de tejido.",
-   "why_wrong": [
-    "No.",
-    "—",
-    "No.",
-    "Obstrucción intestinal."
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q035",
-   "subtopic": "D03-dvg",
-   "species": "perro",
-   "difficulty": 3,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "Mecanismo principal del shock obstructivo en la DVG:",
-   "options": [
-    "Insuficiencia mitral",
-    "Endotoxemia por sobrecrecimiento bacteriano",
-    "Compresión de vena cava caudal y porta con ↓ retorno venoso",
-    "Hemorragia gástrica"
-   ],
-   "answer": 2,
-   "explanation": "La distensión comprime las venas → ↓ precarga y gasto.",
-   "why_wrong": [
-    "No.",
-    "Es distributivo/secundario.",
-    "—",
-    "No."
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [
-    "A0200"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q036",
-   "subtopic": "D03-dvg",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "pronóstico",
-   "type": "mcq",
-   "stem": "Factor pronóstico negativo en DVG:",
-   "options": [
-    "Gastropexia",
-    "Ausencia de arritmias",
-    "Descenso del lactato > 50 % tras fluidos",
-    "Lactato que sube o no baja tras 24 h de fluidos"
-   ],
-   "answer": 3,
-   "explanation": "Indica hipoperfusión persistente o necrosis.",
-   "why_wrong": [
-    "Reduce recidiva.",
-    "Favorable.",
-    "Positivo.",
-    "—"
-   ],
-   "ref": "Zacher LA et al. JAVMA 2010",
-   "historical": [
-    "B0451"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q037",
-   "subtopic": "D03-dvg",
-   "species": "perro",
-   "difficulty": 3,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Taquicardia ventricular postoperatoria en DVG refractaria a lidocaína. ¿Qué revisar?",
-   "options": [
-    "Potasio (y magnesio)",
-    "Bilirrubina",
-    "Amilasa",
-    "Glucemia"
-   ],
-   "answer": 0,
-   "explanation": "La hipopotasemia reduce la eficacia de la lidocaína y favorece arritmias.",
-   "why_wrong": [
-    "—",
-    "No.",
-    "No.",
-    "Poco relevante."
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [
-    "B0451"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q038",
-   "subtopic": "D03-dvg",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Objetivo de la gastropexia:",
-   "options": [
-    "Descomprimir el estómago",
-    "Prevenir la recidiva del vólvulo",
-    "Tratar la necrosis",
-    "Evitar arritmias"
-   ],
-   "answer": 1,
-   "explanation": "Reduce la recidiva de >50–75 % a <5–10 %.",
-   "why_wrong": [
-    "Se hace con sonda.",
-    "—",
-    "Requiere gastrectomía.",
-    "No."
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q039",
-   "subtopic": "D03-dvg",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "pronóstico",
-   "type": "mcq",
-   "stem": "Complicaciones postoperatorias frecuentes en DVG:",
-   "options": [
-    "Megaesófago congénito",
-    "Bradicardia sinusal pura",
-    "Arritmias ventriculares, íleo/vómitos, CID, lesión renal aguda",
-    "Hipertiroidismo"
-   ],
-   "answer": 2,
-   "explanation": "Isquemia-reperfusión y SIRS.",
-   "why_wrong": [
-    "No.",
-    "No.",
-    "—",
-    "No."
-   ],
-   "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
-   "historical": [
-    "A0201"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q040",
-   "subtopic": "D03-motilidad",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Vómito de comida sin digerir horas después de comer sugiere:",
-   "options": [
-    "Gastritis aguda",
-    "Regurgitación esofágica",
-    "Úlcera",
-    "Retraso del vaciado gástrico"
-   ],
-   "answer": 3,
-   "explanation": "El estómago debería estar vacío a las 8–10 h.",
-   "why_wrong": [
-    "Vómito inmediato.",
-    "Es pasiva y esofágica.",
-    "Hematemesis.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0199",
-    "A0198"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q041",
-   "subtopic": "D03-motilidad",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Tratamiento de la hipomotilidad gástrica funcional (descartada obstrucción):",
-   "options": [
-    "Procinéticos (metoclopramida, cisaprida, eritromicina)",
-    "Anticolinérgicos",
-    "Opioides",
-    "Antisecretores"
-   ],
-   "answer": 0,
-   "explanation": "Aceleran el vaciado.",
-   "why_wrong": [
-    "—",
-    "Empeoran.",
-    "Empeoran.",
-    "No tratan la motilidad."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0199"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q042",
-   "subtopic": "D03-motilidad",
-   "species": "perro",
-   "difficulty": 3,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Mecanismo procinético de la eritromicina a dosis bajas:",
-   "options": [
-    "Agonista 5-HT3",
-    "Agonista de motilina",
-    "Antagonista D2",
-    "Inhibición de acetilcolinesterasa"
-   ],
-   "answer": 1,
-   "explanation": "Imita la motilina (complejo motor migratorio).",
-   "why_wrong": [
-    "No.",
-    "—",
-    "Metoclopramida.",
-    "Ranitidina/nizatidina."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [],
-   "priority": "S"
-  },
-  {
-   "id": "D03-Q043",
-   "subtopic": "D03-otros",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Uso de la lactulosa en enfermedad digestiva:",
-   "options": [
-    "Antiemético",
-    "Antidiarreico",
-    "Laxante osmótico",
-    "Antiácido"
-   ],
-   "answer": 2,
-   "explanation": "Fermentación colónica → efecto osmótico; también reduce el amoníaco en encefalopatía hepática.",
-   "why_wrong": [
-    "No.",
-    "Lo contrario.",
-    "—",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
-   "historical": [
-    "A0190"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D03-Q044",
-   "subtopic": "D03-otros",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Raza con discinesia paroxística sensible al gluten:",
-   "options": [
-    "Bull Terrier",
-    "Yorkshire Terrier",
-    "Setter Irlandés",
-    "Border Terrier"
-   ],
-   "answer": 3,
-   "explanation": "Lowrie 2015/2018; el Setter Irlandés tiene enteropatía sensible al gluten.",
-   "why_wrong": [
-    "No.",
-    "No.",
-    "Enteropatía, no discinesia.",
-    "—"
-   ],
-   "ref": "Lowrie M et al. J Vet Intern Med 2015",
-   "historical": [
-    "A0191"
-   ],
-   "priority": "C"
-  }
- ],
- "short_questions": [
-  {
-   "id": "D03-SQ01",
-   "q": "Explica por qué un perro con obstrucción pilórica desarrolla alcalosis metabólica hipoclorémica y cómo la corriges.",
-   "model_answer": "La célula parietal genera un HCO₃⁻ por cada H⁺ secretado; al perder HCl por el vómito, ese bicarbonato no se neutraliza (generación). La hipocloremia impide la excreción tubular de HCO₃⁻, la hipovolemia activa aldosterona (reabsorbe Na⁺/HCO₃⁻, excreta H⁺ y K⁺) y la hipopotasemia desplaza H⁺ al interior celular (mantenimiento). Se corrige con NaCl 0,9 % + KCl y resolviendo la obstrucción.",
-   "rubric": [
-    "Pérdida de HCl genera HCO₃⁻ (0,25)",
-    "Hipocloremia mantiene (0,25)",
-    "Hipovolemia/aldosterona e hipopotasemia (0,25)",
-    "NaCl 0,9 % + KCl y resolver causa (0,25)"
-   ]
-  },
-  {
-   "id": "D03-SQ02",
-   "q": "Perro artrósico con meloxicam y melena. Mecanismo, hallazgos laboratoriales y tratamiento.",
-   "model_answer": "Inhibición de COX-1 → ↓ PGE₂/PGI₂ → ↓ moco, bicarbonato, flujo y restitución → úlcera. Laboratorio: anemia (regenerativa aguda; microcítica hipocrómica si crónica), hipoproteinemia, urea alta con creatinina normal. Tratamiento: retirar AINE, IBP (omeprazol) + sucralfato, opioides, transfusión si precisa; nunca corticoides ni procinéticos.",
-   "rubric": [
-    "COX-1 y PG (0,25)",
-    "Anemia y ↑ urea con creatinina normal (0,25)",
-    "IBP + sucralfato, retirar AINE (0,25)",
-    "Contraindicaciones (0,25)"
-   ]
-  },
-  {
-   "id": "D03-SQ03",
-   "q": "Ordena la actuación ante un Gran Danés con sospecha de DVG y justifica dos decisiones.",
-   "model_answer": "1) Catéteres en cefálicas/yugular (cava caudal comprimida); 2) bolos de cristaloide 15–20 mL/kg; 3) opioides (no AINE por hipoperfusión renal/gástrica); 4) descompresión con sonda o trocar; 5) lactato, ECG, K⁺; 6) Rx lateral derecha (doble burbuja); 7) cirugía con gastropexia; vigilar arritmias ventriculares 12–36 h.",
-   "rubric": [
-    "Estabilizar antes de Rx (0,25)",
-    "Vía venosa craneal justificada (0,25)",
-    "Opioides/descompresión (0,25)",
-    "Cirugía + gastropexia y monitorización (0,25)"
-   ]
-  },
-  {
-   "id": "D03-SQ04",
-   "q": "¿Cuándo no usarías antieméticos o procinéticos en un perro que vomita?",
-   "model_answer": "Sospecha de obstrucción (cuerpo extraño, masa, intususcepción, DVG): procinéticos pueden perforar y antieméticos enmascaran; ingestión reciente de tóxico que interesa evacuar; vómito crónico sin diagnóstico; hipovolemia no corregida (fenotiazinas hipotensoras); perforación o úlcera sangrante (procinéticos).",
-   "rubric": [
-    "Obstrucción (0,25)",
-    "Tóxico reciente (0,25)",
-    "Crónico sin diagnóstico (0,25)",
-    "Hipovolemia/fenotiazinas o úlcera (0,25)"
-   ]
-  },
-  {
-   "id": "D03-SQ05",
-   "q": "Diagnóstico y tratamiento escalonado de la gastritis crónica en el perro.",
-   "model_answer": "Descartar extradigestivas y parásitos; ecografía; endoscopia con biopsias múltiples (infiltrado, estructura, gravedad). Tratamiento: dieta hipoalergénica/hidrolizada 2–3 semanas → prednisolona inmunosupresora → azatioprina si refractaria; Helicobacter solo si procede con 2 antibióticos + antisecretor.",
-   "rubric": [
-    "Descartar otras causas (0,25)",
-    "Biopsia y criterios (0,25)",
-    "Dieta → prednisolona (0,25)",
-    "Azatioprina / Helicobacter (0,25)"
-   ]
-  }
- ],
- "flashcards": [
-  {
-   "id": "D03-F001",
-   "type": "basic",
-   "front": "¿Receptor que bloquea el maropitant?",
-   "back": "NK1 (sustancia P); no es procinético.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F002",
-   "type": "basic",
-   "front": "¿Receptor principal de la metoclopramida como antiemético?",
-   "back": "D2 en la ZQG (+ 5-HT4 periférico: procinético).",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F003",
-   "type": "basic",
-   "front": "¿Indicación estrella del ondansetrón?",
-   "back": "Vómito por quimioterapia (antagonista 5-HT3).",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F004",
-   "type": "basic",
-   "front": "Efectos adversos de la clorpromacina",
-   "back": "Sedación e hipotensión (bloqueo α1); anticolinérgica.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F005",
-   "type": "cloze",
-   "front": "El vómito de contenido gástrico produce alcalosis metabólica {{c1::hipoclorémica}} e {{c2::hipopotasémica}}.",
-   "back": "hipoclorémica; hipopotasémica",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F006",
-   "type": "reasoning",
-   "front": "¿Por qué NaCl 0,9 % corrige la alcalosis del vómito?",
-   "back": "Aporta Cl⁻ y volumen: el riñón vuelve a poder excretar HCO₃⁻.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F007",
-   "type": "basic",
-   "front": "Signos que diferencian vómito de regurgitación",
-   "back": "Náusea, contracciones abdominales, bilis, pH ácido.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F008",
-   "type": "basic",
-   "front": "Causas extradigestivas de vómito",
-   "back": "Renal, hepática, pancreática, Addison, CAD, hipertiroidismo, hipercalcemia, tóxicos, SNC/vestibular, piometra.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F009",
-   "type": "basic",
-   "front": "Prueba diagnóstica definitiva de gastritis crónica",
-   "back": "Biopsia (endoscópica).",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F010",
-   "type": "basic",
-   "front": "Criterios WSAVA de la biopsia gástrica",
-   "back": "Tipo de infiltrado, alteraciones estructurales, gravedad.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F011",
-   "type": "sequence",
-   "front": "Escalón terapéutico de la gastritis crónica canina",
-   "back": "Dieta hipoalergénica → prednisolona → azatioprina.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F012",
-   "type": "basic",
-   "front": "Tratamiento de Helicobacter",
-   "back": "2 antibióticos (amoxicilina + metronidazol) + 1 antisecretor, 14 días.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F013",
-   "type": "cloze",
-   "front": "Los AINE ulceran al inhibir la {{c1::COX-1}} y reducir {{c2::PGE₂/PGI₂}}.",
-   "back": "COX-1; PGE₂/PGI₂",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F014",
-   "type": "basic",
-   "front": "Funciones protectoras de las prostaglandinas gástricas",
-   "back": "↑ moco, ↑ HCO₃⁻, ↑ flujo mucoso, restitución, ↓ ácido.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F015",
-   "type": "reasoning",
-   "front": "¿Por qué sube la urea y no la creatinina en el sangrado digestivo alto?",
-   "back": "Se digiere la proteína de la sangre → amoníaco → urea.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F016",
-   "type": "basic",
-   "front": "Anemia del sangrado gástrico crónico",
-   "back": "Microcítica hipocrómica (ferropénica), trombocitosis.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F017",
-   "type": "basic",
-   "front": "Antisecretor más eficaz",
-   "back": "IBP (omeprazol 2 veces/día; ACVIM 2018).",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F018",
-   "type": "basic",
-   "front": "Grupo de la famotidina",
-   "back": "Antagonista H2 (segunda elección).",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F019",
-   "type": "basic",
-   "front": "Precaución con el sucralfato",
-   "back": "Interfiere con la absorción de otros fármacos: separar ~2 h.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F020",
-   "type": "basic",
-   "front": "Misoprostol: mecanismo y contraindicación",
-   "back": "Análogo PGE₁: ↑ moco/HCO₃⁻; abortivo.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F021",
-   "type": "basic",
-   "front": "Por qué retirar gradualmente un IBP",
-   "back": "Hipersecreción ácida de rebote (hipergastrinemia).",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F022",
-   "type": "dd",
-   "front": "Mastocitoma vs gastrinoma como causa de úlcera",
-   "back": "Histamina (H2) vs gastrina.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F023",
-   "type": "basic",
-   "front": "Vena para fluidos en DVG",
-   "back": "Cefálicas o yugular (no safenas).",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F024",
-   "type": "basic",
-   "front": "Analgesia en DVG",
-   "back": "Opioides; nunca AINE.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F025",
-   "type": "basic",
-   "front": "Imagen radiográfica de DVG",
-   "back": "Lateral derecha: doble burbuja / brazo de Popeye.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F026",
-   "type": "basic",
-   "front": "Sentido de rotación del píloro en DVG",
-   "back": "Horario visto desde caudal con el perro en decúbito dorsal.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F027",
-   "type": "reasoning",
-   "front": "Tipos de shock en DVG",
-   "back": "Obstructivo (cava/porta), hipovolémico, distributivo, ± cardiogénico.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F028",
-   "type": "basic",
-   "front": "Lactato en DVG: buen pronóstico",
-   "back": "Descenso marcado (> 40–50 %) tras la fluidoterapia.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F029",
-   "type": "basic",
-   "front": "Arritmias post-DVG: cuándo y qué",
-   "back": "Ventriculares, 12–36 h; lidocaína; corregir K⁺.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F030",
-   "type": "cloze",
-   "front": "La {{c1::gastropexia}} reduce la recidiva de DVG a menos del 5–10 %.",
-   "back": "gastropexia",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F031",
-   "type": "basic",
-   "front": "Signo de retraso del vaciado gástrico",
-   "back": "Comida sin digerir > 8 h después de comer.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F032",
-   "type": "basic",
-   "front": "Procinéticos",
-   "back": "Metoclopramida, cisaprida, eritromicina, ranitidina/nizatidina.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F033",
-   "type": "basic",
-   "front": "Lactulosa",
-   "back": "Laxante osmótico; también ↓ amoníaco (encefalopatía hepática).",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F034",
-   "type": "dd",
-   "front": "Gluten: Setter Irlandés vs Border Terrier",
-   "back": "Enteropatía sensible al gluten vs discinesia paroxística.",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  },
-  {
-   "id": "D03-F035",
-   "type": "basic",
-   "front": "Antiácidos en gastritis aguda no erosiva",
-   "back": "No de rutina (ACVIM 2018).",
-   "tags": [
-    "D03",
-    "S"
-   ]
-  }
- ],
- "postits": [
-  {
-   "id": "D03-PI01",
-   "title": "VÓMITO ≠ REGURGITACIÓN",
-   "body": "Náusea + esfuerzo abdominal + bilis = vómito; pasivo = esófago.",
-   "tier": "S"
-  },
-  {
-   "id": "D03-PI02",
-   "title": "ALCALOSIS DEL VÓMITO",
-   "body": "Pérdida HCl → ↑ HCO₃⁻; ↓ Cl⁻, ↓ volumen, ↓ K⁺ la mantienen → NaCl 0,9 % + KCl.",
-   "tier": "S"
-  },
-  {
-   "id": "D03-PI03",
-   "title": "ANTIEMÉTICOS",
-   "body": "Maropitant NK1 · metoclopramida D2 · ondansetrón 5-HT3 · clorpromacina seda/hipotensa.",
-   "tier": "S"
-  },
-  {
-   "id": "D03-PI04",
-   "title": "NO PROCINÉTICOS SI",
-   "body": "Obstrucción, masa, cuerpo extraño, perforación, úlcera sangrante.",
-   "tier": "S"
-  },
-  {
-   "id": "D03-PI05",
-   "title": "ÚLCERA POR AINE",
-   "body": "COX-1 ⊣ → ↓ PG → ↓ moco/HCO₃⁻/flujo → úlcera; IBP + sucralfato.",
-   "tier": "S"
-  },
-  {
-   "id": "D03-PI06",
-   "title": "SANGRE ARRIBA",
-   "body": "Hematemesis, melena, ↑ urea con creatinina normal, anemia microcítica si crónica.",
-   "tier": "S"
-  },
-  {
-   "id": "D03-PI07",
-   "title": "DVG: ORDEN",
-   "body": "Cefálicas → bolos → opioides → descomprimir → Rx → cirugía + gastropexia.",
-   "tier": "S"
-  },
-  {
-   "id": "D03-PI08",
-   "title": "GASTRITIS CRÓNICA",
-   "body": "Biopsia → dieta hipoalergénica → prednisolona → azatioprina.",
-   "tier": "S"
-  }
- ],
- "glossary": [
-  {
-   "term": "Hematemesis",
-   "simple": "Vómito con sangre",
-   "academic": "Vómito con sangre fresca o digerida («posos de café»)",
-   "context": "Úlcera, erosión, coagulopatía",
-   "example": "Perro con AINE",
-   "related": [
-    "Melena"
-   ]
-  },
-  {
-   "term": "Melena",
-   "simple": "Heces negras",
-   "academic": "Heces alquitranadas por sangre digerida del tracto alto",
-   "context": "Sangrado gastroduodenal",
-   "example": "Úlcera por AINE",
-   "related": [
-    "Hematemesis"
-   ]
-  },
-  {
-   "term": "Zona quimiorreceptora gatillo",
-   "simple": "Detector de tóxicos",
-   "academic": "Área postrema sin barrera hematoencefálica que activa el centro del vómito",
-   "context": "Uremia, fármacos",
-   "example": "Vómito urémico",
-   "related": [
-    "Centro del vómito"
-   ]
-  },
-  {
-   "term": "Maropitant",
-   "simple": "Antiemético NK1",
-   "academic": "Antagonista NK1 de amplio espectro",
-   "context": "Vómito agudo, cinetosis",
-   "example": "Gastroenteritis",
-   "related": [
-    "Sustancia P"
-   ]
-  },
-  {
-   "term": "Alcalosis hipoclorémica",
-   "simple": "pH alto con Cl bajo",
-   "academic": "Alcalosis metabólica por pérdida de HCl",
-   "context": "Obstrucción pilórica",
-   "example": "Cuerpo extraño pilórico",
-   "related": [
-    "Aciduria paradójica"
-   ]
-  },
-  {
-   "term": "Gastritis linfoplasmocitaria",
-   "simple": "Inflamación crónica",
-   "academic": "Infiltrado de linfocitos y células plasmáticas en la mucosa",
-   "context": "Vómito crónico",
-   "example": "Perro con vómitos intermitentes",
-   "related": [
-    "Biopsia"
-   ]
-  },
-  {
-   "term": "IBP",
-   "simple": "Bloqueador de la bomba",
-   "academic": "Inhibidor irreversible de la H⁺/K⁺-ATPasa",
-   "context": "Úlcera, esofagitis",
-   "example": "Omeprazol",
-   "related": [
-    "AntiH2"
-   ]
-  },
-  {
-   "term": "Sucralfato",
-   "simple": "Tirita gástrica",
-   "academic": "Sal de sacarosa sulfatada-aluminio que se adhiere al lecho ulcerado en pH ácido",
-   "context": "Úlcera, esofagitis",
-   "example": "Úlcera por AINE",
-   "related": [
-    "Misoprostol"
-   ]
-  },
-  {
-   "term": "DVG",
-   "simple": "Torsión de estómago",
-   "academic": "Dilatación gástrica por gas con rotación del píloro",
-   "context": "Razas grandes de tórax profundo",
-   "example": "Gran Danés",
-   "related": [
-    "Gastropexia"
-   ]
-  },
-  {
-   "term": "Gastropexia",
-   "simple": "Fijar el estómago",
-   "academic": "Fijación quirúrgica del antro pilórico a la pared abdominal derecha",
-   "context": "Tratamiento/profilaxis DVG",
-   "example": "Gastropexia incisional",
-   "related": [
-    "DVG"
-   ]
-  }
- ],
- "comparisons": [
-  {
-   "title": "Vómito vs regurgitación",
-   "columns": [
-    "Rasgo",
-    "Vómito",
-    "Regurgitación",
-    "La pista que me permite distinguirlas en un examen"
-   ],
-   "rows": [
-    [
-     "Pródromo",
-     "Náusea, salivación",
-     "No",
-     "Náusea = vómito"
-    ],
-    [
-     "Esfuerzo",
-     "Contracciones abdominales",
-     "Pasivo",
-     "Esfuerzo abdominal = vómito"
-    ],
-    [
-     "Contenido",
-     "Digerido, bilis",
-     "No digerido, tubular",
-     "Bilis = pasó el píloro"
-    ],
-    [
-     "Complicación",
-     "Desequilibrio hidroelectrolítico",
-     "Neumonía por aspiración",
-     "Aspiración → esófago"
-    ]
-   ]
-  }
- ],
- "cases": [
-  {
-   "id": "D03-CASE1",
-   "title": "Pastor Alemán con arcadas improductivas",
-   "species": "perro",
-   "difficulty": 2,
-   "steps": [
+  "topic": "D03",
+  "title": "Estómago: vómito, gastritis, úlcera, dilatación-vólvulo gástrico y motilidad",
+  "tier": "S",
+  "tier_reason": "frecuencia histórica observada (21 preguntas en los recopilatorios, 6 de DVG y 6 de úlcera) + peso curricular (tema oficial completo) + casos clínicos de urgencia",
+  "subtopics": [
     {
-     "title": "Llega el paciente",
-     "text": "Pastor Alemán macho, 9 años, 38 kg; arcadas sin expulsar nada desde hace 1 h tras comer y correr."
+      "id": "D03-vomito",
+      "name": "Aproximación al vómito y antieméticos",
+      "tier": "S"
     },
     {
-     "title": "Anamnesis",
-     "text": "Una comida diaria abundante; inquieto, saliva mucho."
+      "id": "D03-gastritis",
+      "name": "Gastritis aguda y crónica",
+      "tier": "S"
     },
     {
-     "title": "Datos relevantes",
-     "question": "¿Qué datos son relevantes?",
-     "options": [
-      "Raza grande de tórax profundo",
-      "Arcadas improductivas",
-      "Edad de 9 años",
-      "Color del pelo"
-     ],
-     "answer": [
-      0,
-      1,
-      2
-     ],
-     "explanation": "Raza, edad y arcadas improductivas tras comer son factores y signos de DVG."
+      "id": "D03-ulcera",
+      "name": "Úlcera gastroduodenal y antiácidos",
+      "tier": "S"
     },
     {
-     "title": "Diagnóstico diferencial",
-     "question": "¿Cuál es la sospecha principal?",
-     "options": [
-      "Gastritis aguda",
-      "Dilatación-vólvulo gástrico",
-      "Megaesófago",
-      "Pancreatitis"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation": "Arcadas improductivas + timpanismo + shock."
+      "id": "D03-dvg",
+      "name": "Dilatación-vólvulo gástrico",
+      "tier": "S"
     },
     {
-     "title": "Pruebas",
-     "question": "¿Qué haces primero?",
-     "options": [
-      "Estabilizar: catéteres cefálicos, bolos de cristaloide, opioide, descompresión, lactato",
-      "Radiografía lateral derecha",
-      "Endoscopia",
-      "Ecografía completa"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Estabilizar antes de diagnosticar por imagen."
+      "id": "D03-motilidad",
+      "name": "Motilidad y vaciado gástrico",
+      "tier": "A"
     },
     {
-     "title": "Resultados",
-     "text": "FC 180 lpm, pulso débil, TRC 3 s.",
-     "lab": [
-      [
-       "Lactato",
-       "7,8",
-       "mmol/L",
-       "< 2,5"
-      ],
-      [
-       "K⁺",
-       "3,3",
-       "mmol/L",
-       "3,6–5,5"
-      ],
-      [
-       "Hematocrito",
-       "55",
-       "%",
-       "37–55"
-      ]
-     ]
-    },
-    {
-     "title": "Interpretación",
-     "question": "¿Qué indica el lactato?",
-     "options": [
-      "Normal",
-      "Hipoperfusión con riesgo de necrosis; valorar su descenso",
-      "Insuficiencia hepática",
-      "Error"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation": "Lactato elevado = metabolismo anaerobio; lo pronóstico es su aclaramiento."
-    },
-    {
-     "title": "Diagnóstico",
-     "question": "La Rx lateral derecha muestra doble burbuja. Diagnóstico:",
-     "options": [
-      "DVG",
-      "Dilatación simple",
-      "Obstrucción intestinal",
-      "Neumoperitoneo"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Píloro dorsal con gas y compartimentalización."
-    },
-    {
-     "title": "Tratamiento",
-     "question": "Tras la cirugía aparece taquicardia ventricular a 200 lpm. ¿Qué haces?",
-     "options": [
-      "Meloxicam",
-      "Corregir K⁺ y administrar lidocaína",
-      "Metoclopramida",
-      "Nada"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation": "La hipopotasemia reduce la eficacia de la lidocaína."
+      "id": "D03-otros",
+      "name": "Lactulosa y gluten",
+      "tier": "C"
     }
-   ],
-   "take_home": "Estabilizar antes de radiografiar, opioides, gastropexia y vigilar K⁺ y lactato.",
-   "simulated": true
-  }
- ],
- "historical_audit": [
-  {
-   "id": "A0168",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Correcta. El ayuno largo y la dieta grasa son falsos; sin deshidratación no se hospitaliza."
-  },
-  {
-   "id": "A0178",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "d"
-   ],
-   "comment": "Correcta; estabilizar primero, cefálicas, fluidos de shock."
-  },
-  {
-   "id": "A0187",
-   "topic_ok": false,
-   "suggested_topic": "D02",
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c",
-    "e"
-   ],
-   "comment": "Esofagitis (D02). Correcto; la f (corticoides para estenosis) es controvertida."
-  },
-  {
-   "id": "A0189",
-   "topic_ok": false,
-   "suggested_topic": "D02",
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Cuerpo extraño esofágico (D02)."
-  },
-  {
-   "id": "A0190",
-   "topic_ok": false,
-   "suggested_topic": "D05",
-   "marked_answer_ok": true,
-   "correct_options": [
-    "e"
-   ],
-   "comment": "Laxante esperado; la b (↓ amoníaco, encefalopatía) también es farmacológicamente cierta."
-  },
-  {
-   "id": "A0191",
-   "topic_ok": false,
-   "suggested_topic": "D05",
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Border Terrier: discinesia paroxística sensible al gluten (Lowrie 2015)."
-  },
-  {
-   "id": "A0192",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": false,
-   "correct_options": [
-    "a?"
-   ],
-   "comment": "Ambigua; la c marcada por descarte no tiene apoyo bibliográfico."
-  },
-  {
-   "id": "A0193",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0194",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0195",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Correcta (perros de trineo, Davis 2003)."
-  },
-  {
-   "id": "A0196",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Correcta; azatioprina solo en perro."
-  },
-  {
-   "id": "A0197",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0198",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta (pide la falsa)."
-  },
-  {
-   "id": "A0199",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta; la d (procinéticos en reflujo biliar) es defendible según Nelson & Couto."
-  },
-  {
-   "id": "A0200",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b",
-    "c",
-    "d",
-    "f"
-   ],
-   "comment": "Pide 3: b, c, f las más seguras; d depende de redacción."
-  },
-  {
-   "id": "A0201",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b",
-    "d",
-    "f",
-    "h"
-   ],
-   "comment": "Aceptable; f simplifica (isquemia también importante)."
-  },
-  {
-   "id": "B0447",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": null,
-   "correct_options": [
-    "a",
-    "b",
-    "c",
-    "d"
-   ],
-   "comment": "Sin marcar; todas verdaderas."
-  },
-  {
-   "id": "B0451",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a",
-    "d",
-    "e"
-   ],
-   "comment": "Correcta (pide falsas)."
-  },
-  {
-   "id": "B0452",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": null,
-   "correct_options": [
-    "a",
-    "b",
-    "c",
-    "d"
-   ],
-   "comment": "Sin marcar; todas verdaderas."
-  },
-  {
-   "id": "B0454",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": false,
-   "correct_options": [
-    "a",
-    "b",
-    "f"
-   ],
-   "comment": "Falta b: los IBP son los antiácidos más eficaces (ACVIM 2018)."
-  },
-  {
-   "id": "B0455",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "d",
-    "e",
-    "f"
-   ],
-   "comment": "Correcta."
-  }
- ],
- "videos": []
+  ],
+  "questions": [
+    {
+      "id": "D03-Q001",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "¿Qué rasgo distingue mejor el vómito de la regurgitación?",
+      "options": [
+        "Pródromo de náusea y contracciones abdominales activas",
+        "Aparición inmediata tras comer",
+        "Presencia de moco",
+        "Presencia de alimento no digerido"
+      ],
+      "answer": 0,
+      "explanation": "El vómito es un reflejo activo con náusea y esfuerzo abdominal; la regurgitación es pasiva.",
+      "why_wrong": [
+        "—",
+        "Ambos pueden ser inmediatos.",
+        "El moco es más típico de regurgitación/expectoración.",
+        "La regurgitación también expulsa alimento sin digerir."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q002",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "Un perro con cuerpo extraño pilórico vomita desde hace 3 días. ¿Qué alteración ácido-base es más esperable?",
+      "options": [
+        "Acidosis metabólica hiperclorémica",
+        "Alcalosis metabólica hipoclorémica e hipopotasémica",
+        "Acidosis respiratoria",
+        "Alcalosis respiratoria"
+      ],
+      "answer": 1,
+      "explanation": "La pérdida de HCl deja HCO₃⁻ sin neutralizar; hipocloremia, hipovolemia e hipopotasemia mantienen la alcalosis.",
+      "why_wrong": [
+        "Típica de diarrea.",
+        "—",
+        "No hay hipoventilación primaria.",
+        "No hay hiperventilación primaria."
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q003",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Fluido de elección en una alcalosis metabólica hipoclorémica por obstrucción pilórica:",
+      "options": [
+        "Ringer lactato",
+        "Bicarbonato sódico",
+        "NaCl 0,9 % suplementado con KCl",
+        "Glucosado 5 %"
+      ],
+      "answer": 2,
+      "explanation": "Aporta Cl⁻ y volumen; el riñón puede excretar el HCO₃⁻ sobrante. El K⁺ corrige la hipopotasemia.",
+      "why_wrong": [
+        "El lactato se metaboliza a bicarbonato.",
+        "Empeoraría la alcalosis.",
+        "—",
+        "No repone volumen extracelular ni Cl⁻ suficiente."
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [
+        "B0455"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q004",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "El maropitant es:",
+      "options": [
+        "Agonista 5-HT4",
+        "Antagonista H2",
+        "Antagonista D2 con efecto procinético",
+        "Antagonista NK1 sin efecto procinético"
+      ],
+      "answer": 3,
+      "explanation": "Bloquea la sustancia P en receptores NK1 (vía final común del vómito); no modifica la motilidad.",
+      "why_wrong": [
+        "Eso es la cisaprida.",
+        "Eso es la famotidina.",
+        "Eso es la metoclopramida.",
+        "—"
+      ],
+      "ref": "Ficha técnica Cerenia (EMA)",
+      "historical": [
+        "B0452",
+        "A0187"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q005",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "¿En qué situación está contraindicada la metoclopramida?",
+      "options": [
+        "Sospecha de obstrucción por cuerpo extraño",
+        "Vómito por uremia",
+        "Retraso funcional del vaciado gástrico",
+        "Reflujo gastroesofágico"
+      ],
+      "answer": 0,
+      "explanation": "Es procinética: aumentar las contracciones contra una obstrucción puede perforar.",
+      "why_wrong": [
+        "—",
+        "Puede usarse como antiemético.",
+        "Es una indicación.",
+        "Es una indicación."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "B0455"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q006",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Antiemético especialmente eficaz en el vómito inducido por quimioterapia:",
+      "options": [
+        "Difenhidramina",
+        "Ondansetrón",
+        "Cisaprida",
+        "Sucralfato"
+      ],
+      "answer": 1,
+      "explanation": "Antagonista 5-HT3; la quimioterapia libera serotonina de células enterocromafines que activa aferencias vagales 5-HT3.",
+      "why_wrong": [
+        "H1, útil en cinetosis.",
+        "—",
+        "Procinético, no antiemético.",
+        "Protector de mucosa."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "B0452"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q007",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "trap",
+      "stem": "Sobre la clorpromacina, señala la correcta:",
+      "options": [
+        "Es de elección en el perro deshidratado",
+        "Es procinética y está contraindicada en obstrucción",
+        "Puede producir sedación e hipotensión",
+        "Es antagonista NK1"
+      ],
+      "answer": 2,
+      "explanation": "Fenotiazina: bloqueo D2, H1, α1 (hipotensión) y muscarínico; seda.",
+      "why_wrong": [
+        "Por la hipotensión, no se usa sin reponer volumen.",
+        "Es anticolinérgica: reduce la motilidad.",
+        "—",
+        "Ese es el maropitant."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "B0452",
+        "A0196"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q008",
+      "subtopic": "D03-vomito",
+      "species": "gato",
+      "difficulty": 3,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "¿Por qué la metoclopramida es un antiemético poco eficaz en el gato?",
+      "options": [
+        "El gato metaboliza muy rápido la metoclopramida",
+        "No hay receptores 5-HT4 en el gato",
+        "El gato carece de ZQG",
+        "La ZQG felina es pobre en receptores D2 y rica en α2"
+      ],
+      "answer": 3,
+      "explanation": "La ZQG del gato depende sobre todo de receptores α2-adrenérgicos (xilacina emética).",
+      "why_wrong": [
+        "No es la razón principal.",
+        "No es cierto.",
+        "Sí tiene ZQG.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q009",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "diagnóstico",
+      "type": "case",
+      "stem": "Perro de 20 kg con vómitos 3 días, deshidratación 6 % y masa en abdomen craneal. Lo más correcto:",
+      "options": [
+        "Realizar pruebas de imagen: la masa indica causa digestiva primaria",
+        "Suero salino siempre",
+        "Metoclopramida y reevaluar en 48 h",
+        "La analítica confirmará la causa"
+      ],
+      "answer": 0,
+      "explanation": "Una masa palpable es un signo de alarma: obliga a imagen y contraindica procinéticos a ciegas.",
+      "why_wrong": [
+        "—",
+        "El fluido depende del estado ácido-base.",
+        "Procinético con posible obstrucción.",
+        "La analítica orienta, no confirma."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "B0455"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q010",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "tratamiento",
+      "type": "case",
+      "stem": "Bóxer de 2 años, 5 vómitos en 24 h tras comer restos, EF normal. Lo más adecuado:",
+      "options": [
+        "Dieta rica en grasa",
+        "Ayuno corto, dieta blanda baja en grasa y maropitant si no responde",
+        "Hospitalizar con fluidos IV",
+        "Ayuno de 48 h"
+      ],
+      "answer": 1,
+      "explanation": "Vómito agudo sin signos de alarma: tratamiento sintomático.",
+      "why_wrong": [
+        "La grasa retrasa el vaciado.",
+        "—",
+        "Sin deshidratación no es necesario.",
+        "Ayunos largos no están justificados."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0168"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q011",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Perro con vómitos, Na 128 y K 7,1 mmol/L, sin leucograma de estrés. Sospecha principal:",
+      "options": [
+        "Pancreatitis",
+        "Gastritis aguda",
+        "Hipoadrenocorticismo",
+        "Obstrucción pilórica"
+      ],
+      "answer": 2,
+      "explanation": "Na:K < 27 y ausencia de leucograma de estrés en animal enfermo sugieren Addison (causa extradigestiva).",
+      "why_wrong": [
+        "No típico.",
+        "No altera así los electrolitos.",
+        "—",
+        "Daría hipocloremia e hipopotasemia."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q012",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "tf",
+      "stem": "La aciduria paradójica en la alcalosis del vómito indica depleción importante de volumen, Cl⁻ y K⁺.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 0,
+      "explanation": "El riñón prioriza reabsorber Na⁺ y excreta H⁺ pese a la alcalemia.",
+      "why_wrong": [
+        "—",
+        "Es verdadero."
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q013",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Fórmula aceptada para fluidoterapia de mantenimiento en un perro de 20 kg:",
+      "options": [
+        "132 × 20^0,75 mL/día",
+        "200 mL/kg/día",
+        "30 × 20 − 70 mL/día",
+        "10 mL/kg/día"
+      ],
+      "answer": 0,
+      "explanation": "Fórmulas habituales: 132 × kg^0,75, 30 × kg + 70 o 40–60 mL/kg/día (guías AAHA/AAFP).",
+      "why_wrong": [
+        "—",
+        "Excesivo.",
+        "Es + 70, no − 70.",
+        "Muy bajo."
+      ],
+      "ref": "AAHA/AAFP Fluid Therapy Guidelines 2013/2024",
+      "historical": [
+        "B0455"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "D03-Q014",
+      "subtopic": "D03-gastritis",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Diagnóstico definitivo de la gastritis crónica:",
+      "options": [
+        "Radiografía de contraste",
+        "Biopsia gástrica",
+        "Serología",
+        "Ecografía"
+      ],
+      "answer": 1,
+      "explanation": "Solo la histología identifica el infiltrado.",
+      "why_wrong": [
+        "No muestra infiltrado.",
+        "—",
+        "No existe prueba serológica.",
+        "Orienta, no diagnostica."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0194"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q015",
+      "subtopic": "D03-gastritis",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Criterios principales en la biopsia de gastritis crónica (WSAVA):",
+      "options": [
+        "Grosor de la pared",
+        "Número de glándulas parietales",
+        "Tipo de infiltrado, alteraciones estructurales y gravedad",
+        "Solo presencia de Helicobacter"
+      ],
+      "answer": 2,
+      "explanation": "Estándar WSAVA (Day 2008): infiltrado, morfología (atrofia, fibrosis) y gravedad.",
+      "why_wrong": [
+        "Es ecográfico.",
+        "No es criterio estándar.",
+        "—",
+        "Es un dato adicional."
+      ],
+      "ref": "Day MJ et al. J Comp Pathol 2008 (WSAVA GI Standardization)",
+      "historical": [
+        "B0454"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q016",
+      "subtopic": "D03-gastritis",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Segundo inmunosupresor en perros con gastritis crónica refractaria a dieta y prednisolona:",
+      "options": [
+        "Clorambucilo en perro como primera opción",
+        "Metronidazol",
+        "Ciclofosfamida",
+        "Azatioprina"
+      ],
+      "answer": 3,
+      "explanation": "En el perro la azatioprina; en el gato se evita (mielotoxicidad) y se usa clorambucilo.",
+      "why_wrong": [
+        "Se usa sobre todo en gatos.",
+        "No es inmunosupresor.",
+        "No es estándar.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0196"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q017",
+      "subtopic": "D03-gastritis",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Tratamiento de la gastritis con Helicobacter cuando se decide tratar:",
+      "options": [
+        "Dos antibióticos y un antisecretor 14 días",
+        "Solo omeprazol",
+        "Prednisolona",
+        "Dos antiácidos y un antibiótico"
+      ],
+      "answer": 0,
+      "explanation": "Amoxicilina + metronidazol + omeprazol/famotidina (± bismuto) 14 días.",
+      "why_wrong": [
+        "—",
+        "Insuficiente.",
+        "No trata la infección.",
+        "Es al revés."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "B0454"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q018",
+      "subtopic": "D03-gastritis",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "tratamiento",
+      "type": "trap",
+      "stem": "En la gastritis aguda, ¿qué par de fármacos son antieméticos?",
+      "options": [
+        "Cisaprida y metoclopramida",
+        "Maropitant y metoclopramida",
+        "Sucralfato y omeprazol",
+        "Cisaprida y maropitant"
+      ],
+      "answer": 1,
+      "explanation": "La cisaprida es procinética; sucralfato y omeprazol no son antieméticos.",
+      "why_wrong": [
+        "Cisaprida no es antiemético.",
+        "—",
+        "Protector y antisecretor.",
+        "Cisaprida no es antiemético."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0193"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q019",
+      "subtopic": "D03-gastritis",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Dieta de la gastritis crónica:",
+      "options": [
+        "Ayuno prolongado",
+        "Dieta blanda rica en grasa",
+        "Dieta hipoalergénica (hidrolizada o proteína nueva) sin suplementos",
+        "Dieta hipercalórica"
+      ],
+      "answer": 2,
+      "explanation": "Reduce la carga antigénica que perpetúa la inflamación inmunomediada.",
+      "why_wrong": [
+        "No indicado.",
+        "La grasa retrasa el vaciado.",
+        "—",
+        "No es el objetivo."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0194"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q020",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "trap",
+      "stem": "Los AINE producen úlcera gástrica principalmente porque:",
+      "options": [
+        "Estimulan la gastrina",
+        "Bloquean receptores H2",
+        "Bloquean la COX-2 y reducen PG inflamatorias",
+        "Inhiben la COX-1 y reducen PGE₂/PGI₂ protectoras"
+      ],
+      "answer": 3,
+      "explanation": "↓ PG → ↓ moco, bicarbonato, flujo mucoso y restitución.",
+      "why_wrong": [
+        "No.",
+        "Lo contrario: los antiH2 protegen.",
+        "La COX-2 es la diana antiinflamatoria.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0195",
+        "B0454"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q021",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "interpretación",
+      "type": "lab",
+      "stem": "Perro con melena: urea 30 mmol/L (ref 2,5–9,6), creatinina 95 µmol/L (ref 44–159), densidad urinaria 1,045. Interpretación:",
+      "options": [
+        "Digestión de sangre en tracto digestivo alto",
+        "Hepatopatía",
+        "Error de laboratorio",
+        "Insuficiencia renal"
+      ],
+      "answer": 0,
+      "explanation": "La proteína de la sangre digerida aumenta la urea sin elevar la creatinina; orina concentrada descarta fallo renal.",
+      "why_wrong": [
+        "—",
+        "La hepatopatía baja la urea.",
+        "Es un patrón conocido.",
+        "Creatinina normal y orina concentrada."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0195"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q022",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "interpretación",
+      "type": "mcq",
+      "stem": "Anemia esperable en sangrado gástrico crónico:",
+      "options": [
+        "Macrocítica hipocrómica regenerativa",
+        "Microcítica hipocrómica (ferropénica)",
+        "Normocítica normocrómica hemolítica",
+        "Macrocítica normocrómica no regenerativa"
+      ],
+      "answer": 1,
+      "explanation": "El agotamiento del hierro produce microcitosis e hipocromía, a menudo con trombocitosis.",
+      "why_wrong": [
+        "Típica de sangrado agudo con reticulocitosis.",
+        "—",
+        "No es hemólisis.",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0195",
+        "B0454"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q023",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Fármacos indicados en la úlcera gástrica:",
+      "options": [
+        "Protectores de mucosa y antiinflamatorios",
+        "Procinéticos",
+        "Inhibidores de la secreción ácida y protectores de mucosa",
+        "Corticoides"
+      ],
+      "answer": 2,
+      "explanation": "IBP/antiH2 + sucralfato; AINE, corticoides y procinéticos están contraindicados.",
+      "why_wrong": [
+        "Los AINE causan úlcera.",
+        "Pueden agravar sangrado.",
+        "—",
+        "Ulcerógenos."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0197"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q024",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Antisecretor más eficaz en perros y gatos según el consenso ACVIM 2018:",
+      "options": [
+        "Cimetidina",
+        "Hidróxido de aluminio",
+        "Famotidina",
+        "Omeprazol (IBP) dos veces al día"
+      ],
+      "answer": 3,
+      "explanation": "Los IBP bloquean la vía final común (bomba H⁺/K⁺).",
+      "why_wrong": [
+        "Menos potente, interacciones.",
+        "Solo neutraliza.",
+        "Segunda elección; tolerancia.",
+        "—"
+      ],
+      "ref": "Marks SL et al. ACVIM consensus statement: gastrointestinal protectants in dogs and cats. J Vet Intern Med 2018",
+      "historical": [
+        "B0454",
+        "B0447"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q025",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "La famotidina es:",
+      "options": [
+        "Un antagonista H2, menos eficaz que el omeprazol",
+        "Un análogo de PG",
+        "Un protector de mucosa",
+        "Un IBP más eficaz que el omeprazol"
+      ],
+      "answer": 0,
+      "explanation": "Bloquea el receptor H2 de la célula parietal.",
+      "why_wrong": [
+        "—",
+        "Eso es misoprostol.",
+        "Eso es sucralfato.",
+        "No es IBP."
+      ],
+      "ref": "Marks SL et al. ACVIM consensus statement: gastrointestinal protectants in dogs and cats. J Vet Intern Med 2018",
+      "historical": [
+        "A0196"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q026",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "¿Qué afirmación sobre el sucralfato es cierta?",
+      "options": [
+        "Necesita pH alcalino para actuar",
+        "Puede interferir con la absorción de otros fármacos",
+        "Es un IBP",
+        "Está contraindicado en esofagitis"
+      ],
+      "answer": 1,
+      "explanation": "Separar ~2 h de fluoroquinolonas, doxiciclina, digoxina.",
+      "why_wrong": [
+        "Necesita pH ácido.",
+        "—",
+        "No.",
+        "Se usa en esofagitis."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "B0447"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q027",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Misoprostol:",
+      "options": [
+        "Procinético 5-HT4",
+        "Antagonista H2",
+        "Análogo de PGE₁ que aumenta moco y bicarbonato; abortivo",
+        "Agonista NK1"
+      ],
+      "answer": 2,
+      "explanation": "Sustituye las PG que inhibe el AINE.",
+      "why_wrong": [
+        "No.",
+        "No.",
+        "—",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "B0447"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q028",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "tf",
+      "stem": "Los IBP administrados más de 3–4 semanas deben retirarse de forma gradual por riesgo de hipersecreción ácida de rebote.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 0,
+      "explanation": "La hipergastrinemia mantenida provoca hiperplasia de ECL.",
+      "why_wrong": [
+        "—",
+        "Es verdadero."
+      ],
+      "ref": "Marks SL et al. ACVIM consensus statement: gastrointestinal protectants in dogs and cats. J Vet Intern Med 2018",
+      "historical": [
+        "B0447"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q029",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Causa de úlcera por hipersecreción ácida mediada por histamina:",
+      "options": [
+        "Mastocitoma",
+        "Gastrinoma",
+        "Hipoadrenocorticismo",
+        "Uremia"
+      ],
+      "answer": 0,
+      "explanation": "La histamina estimula receptores H2 parietales.",
+      "why_wrong": [
+        "—",
+        "Mediada por gastrina.",
+        "Hipoperfusión/déficit de cortisol.",
+        "Lesión vascular."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q030",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Verdadero sobre úlceras gástricas:",
+      "options": [
+        "Producen anemia macrocítica en sangrado crónico",
+        "El ejercicio intenso en perros de trabajo puede producirlas por ↓ flujo mucoso",
+        "El signo típico es vómito de comida sin digerir horas después",
+        "Elevan la creatinina con urea normal"
+      ],
+      "answer": 1,
+      "explanation": "Descrito en perros de trineo (Davis 2003).",
+      "why_wrong": [
+        "Microcítica.",
+        "—",
+        "Es retraso del vaciado.",
+        "Al revés."
+      ],
+      "ref": "Davis MS et al. J Vet Intern Med 2003",
+      "historical": [
+        "A0195",
+        "A0198"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q031",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Cuadro típico de DVG:",
+      "options": [
+        "Raza pequeña nerviosa",
+        "Vómitos profusos y bradicardia",
+        "Arcadas improductivas, timpanismo, dolor, taquicardia y pulso débil",
+        "Diarrea hemorrágica"
+      ],
+      "answer": 2,
+      "explanation": "Estómago ocluido (no puede vomitar) + shock.",
+      "why_wrong": [
+        "Razas grandes.",
+        "Taquicardia, no bradicardia.",
+        "—",
+        "No típico."
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [
+        "A0201"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q032",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "case",
+      "stem": "Perro de 70 kg con DVG y shock. Primer paso correcto:",
+      "options": [
+        "Fluidos de mantenimiento",
+        "Radiografía lateral derecha",
+        "Catéteres en safenas",
+        "Fluidoterapia de shock por cefálicas/yugular y monitorización de lactato"
+      ],
+      "answer": 3,
+      "explanation": "Estabilizar primero; la cava caudal comprimida impide el retorno desde las safenas.",
+      "why_wrong": [
+        "Insuficiente.",
+        "Tras estabilizar.",
+        "Cava comprimida.",
+        "—"
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [
+        "A0178",
+        "A0196",
+        "B0451"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q033",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Analgesia de elección en un perro con DVG:",
+      "options": [
+        "Opioide (metadona, fentanilo)",
+        "Dexametasona",
+        "Meloxicam",
+        "Robenacoxib"
+      ],
+      "answer": 0,
+      "explanation": "Los AINE en hipoperfusión dañan riñón y mucosa.",
+      "why_wrong": [
+        "—",
+        "Ulcerógeno, no analgésico.",
+        "Contraindicado.",
+        "Contraindicado."
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [
+        "B0451"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q034",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "diagnóstico",
+      "type": "image_text",
+      "stem": "En la radiografía lateral derecha de una DVG se observa:",
+      "options": [
+        "Estómago lleno de líquido sin gas",
+        "Doble burbuja con compartimentalización (brazo de Popeye)",
+        "Neumotórax",
+        "Asas intestinales en escalera"
+      ],
+      "answer": 1,
+      "explanation": "El píloro desplazado craneodorsalmente se llena de gas y queda separado del fundus por una banda de tejido.",
+      "why_wrong": [
+        "No.",
+        "—",
+        "No.",
+        "Obstrucción intestinal."
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q035",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 3,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "Mecanismo principal del shock obstructivo en la DVG:",
+      "options": [
+        "Insuficiencia mitral",
+        "Endotoxemia por sobrecrecimiento bacteriano",
+        "Compresión de vena cava caudal y porta con ↓ retorno venoso",
+        "Hemorragia gástrica"
+      ],
+      "answer": 2,
+      "explanation": "La distensión comprime las venas → ↓ precarga y gasto.",
+      "why_wrong": [
+        "No.",
+        "Es distributivo/secundario.",
+        "—",
+        "No."
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [
+        "A0200"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q036",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "pronóstico",
+      "type": "mcq",
+      "stem": "Factor pronóstico negativo en DVG:",
+      "options": [
+        "Gastropexia",
+        "Ausencia de arritmias",
+        "Descenso del lactato > 50 % tras fluidos",
+        "Lactato que sube o no baja tras 24 h de fluidos"
+      ],
+      "answer": 3,
+      "explanation": "Indica hipoperfusión persistente o necrosis.",
+      "why_wrong": [
+        "Reduce recidiva.",
+        "Favorable.",
+        "Positivo.",
+        "—"
+      ],
+      "ref": "Zacher LA et al. JAVMA 2010",
+      "historical": [
+        "B0451"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q037",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 3,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Taquicardia ventricular postoperatoria en DVG refractaria a lidocaína. ¿Qué revisar?",
+      "options": [
+        "Potasio (y magnesio)",
+        "Bilirrubina",
+        "Amilasa",
+        "Glucemia"
+      ],
+      "answer": 0,
+      "explanation": "La hipopotasemia reduce la eficacia de la lidocaína y favorece arritmias.",
+      "why_wrong": [
+        "—",
+        "No.",
+        "No.",
+        "Poco relevante."
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [
+        "B0451"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q038",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Objetivo de la gastropexia:",
+      "options": [
+        "Descomprimir el estómago",
+        "Prevenir la recidiva del vólvulo",
+        "Tratar la necrosis",
+        "Evitar arritmias"
+      ],
+      "answer": 1,
+      "explanation": "Reduce la recidiva de >50–75 % a <5–10 %.",
+      "why_wrong": [
+        "Se hace con sonda.",
+        "—",
+        "Requiere gastrectomía.",
+        "No."
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q039",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "pronóstico",
+      "type": "mcq",
+      "stem": "Complicaciones postoperatorias frecuentes en DVG:",
+      "options": [
+        "Megaesófago congénito",
+        "Bradicardia sinusal pura",
+        "Arritmias ventriculares, íleo/vómitos, CID, lesión renal aguda",
+        "Hipertiroidismo"
+      ],
+      "answer": 2,
+      "explanation": "Isquemia-reperfusión y SIRS.",
+      "why_wrong": [
+        "No.",
+        "No.",
+        "—",
+        "No."
+      ],
+      "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades gástricas",
+      "historical": [
+        "A0201"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q040",
+      "subtopic": "D03-motilidad",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Vómito de comida sin digerir horas después de comer sugiere:",
+      "options": [
+        "Gastritis aguda",
+        "Regurgitación esofágica",
+        "Úlcera",
+        "Retraso del vaciado gástrico"
+      ],
+      "answer": 3,
+      "explanation": "El estómago debería estar vacío a las 8–10 h.",
+      "why_wrong": [
+        "Vómito inmediato.",
+        "Es pasiva y esofágica.",
+        "Hematemesis.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0199",
+        "A0198"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q041",
+      "subtopic": "D03-motilidad",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Tratamiento de la hipomotilidad gástrica funcional (descartada obstrucción):",
+      "options": [
+        "Procinéticos (metoclopramida, cisaprida, eritromicina)",
+        "Anticolinérgicos",
+        "Opioides",
+        "Antisecretores"
+      ],
+      "answer": 0,
+      "explanation": "Aceleran el vaciado.",
+      "why_wrong": [
+        "—",
+        "Empeoran.",
+        "Empeoran.",
+        "No tratan la motilidad."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0199"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q042",
+      "subtopic": "D03-motilidad",
+      "species": "perro",
+      "difficulty": 3,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Mecanismo procinético de la eritromicina a dosis bajas:",
+      "options": [
+        "Agonista 5-HT3",
+        "Agonista de motilina",
+        "Antagonista D2",
+        "Inhibición de acetilcolinesterasa"
+      ],
+      "answer": 1,
+      "explanation": "Imita la motilina (complejo motor migratorio).",
+      "why_wrong": [
+        "No.",
+        "—",
+        "Metoclopramida.",
+        "Ranitidina/nizatidina."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [],
+      "priority": "S"
+    },
+    {
+      "id": "D03-Q043",
+      "subtopic": "D03-otros",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Uso de la lactulosa en enfermedad digestiva:",
+      "options": [
+        "Antiemético",
+        "Antidiarreico",
+        "Laxante osmótico",
+        "Antiácido"
+      ],
+      "answer": 2,
+      "explanation": "Fermentación colónica → efecto osmótico; también reduce el amoníaco en encefalopatía hepática.",
+      "why_wrong": [
+        "No.",
+        "Lo contrario.",
+        "—",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0190"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D03-Q044",
+      "subtopic": "D03-otros",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Raza con discinesia paroxística sensible al gluten:",
+      "options": [
+        "Bull Terrier",
+        "Yorkshire Terrier",
+        "Setter Irlandés",
+        "Border Terrier"
+      ],
+      "answer": 3,
+      "explanation": "Lowrie 2015/2018; el Setter Irlandés tiene enteropatía sensible al gluten.",
+      "why_wrong": [
+        "No.",
+        "No.",
+        "Enteropatía, no discinesia.",
+        "—"
+      ],
+      "ref": "Lowrie M et al. J Vet Intern Med 2015",
+      "historical": [
+        "A0191"
+      ],
+      "priority": "C"
+    }
+  ],
+  "short_questions": [
+    {
+      "id": "D03-SQ01",
+      "q": "Explica por qué un perro con obstrucción pilórica desarrolla alcalosis metabólica hipoclorémica y cómo la corriges.",
+      "model_answer": "La célula parietal genera un HCO₃⁻ por cada H⁺ secretado; al perder HCl por el vómito, ese bicarbonato no se neutraliza (generación). La hipocloremia impide la excreción tubular de HCO₃⁻, la hipovolemia activa aldosterona (reabsorbe Na⁺/HCO₃⁻, excreta H⁺ y K⁺) y la hipopotasemia desplaza H⁺ al interior celular (mantenimiento). Se corrige con NaCl 0,9 % + KCl y resolviendo la obstrucción.",
+      "rubric": [
+        "Pérdida de HCl genera HCO₃⁻ (0,25)",
+        "Hipocloremia mantiene (0,25)",
+        "Hipovolemia/aldosterona e hipopotasemia (0,25)",
+        "NaCl 0,9 % + KCl y resolver causa (0,25)"
+      ]
+    },
+    {
+      "id": "D03-SQ02",
+      "q": "Perro artrósico con meloxicam y melena. Mecanismo, hallazgos laboratoriales y tratamiento.",
+      "model_answer": "Inhibición de COX-1 → ↓ PGE₂/PGI₂ → ↓ moco, bicarbonato, flujo y restitución → úlcera. Laboratorio: anemia (regenerativa aguda; microcítica hipocrómica si crónica), hipoproteinemia, urea alta con creatinina normal. Tratamiento: retirar AINE, IBP (omeprazol) + sucralfato, opioides, transfusión si precisa; nunca corticoides ni procinéticos.",
+      "rubric": [
+        "COX-1 y PG (0,25)",
+        "Anemia y ↑ urea con creatinina normal (0,25)",
+        "IBP + sucralfato, retirar AINE (0,25)",
+        "Contraindicaciones (0,25)"
+      ]
+    },
+    {
+      "id": "D03-SQ03",
+      "q": "Ordena la actuación ante un Gran Danés con sospecha de DVG y justifica dos decisiones.",
+      "model_answer": "1) Catéteres en cefálicas/yugular (cava caudal comprimida); 2) bolos de cristaloide 15–20 mL/kg; 3) opioides (no AINE por hipoperfusión renal/gástrica); 4) descompresión con sonda o trocar; 5) lactato, ECG, K⁺; 6) Rx lateral derecha (doble burbuja); 7) cirugía con gastropexia; vigilar arritmias ventriculares 12–36 h.",
+      "rubric": [
+        "Estabilizar antes de Rx (0,25)",
+        "Vía venosa craneal justificada (0,25)",
+        "Opioides/descompresión (0,25)",
+        "Cirugía + gastropexia y monitorización (0,25)"
+      ]
+    },
+    {
+      "id": "D03-SQ04",
+      "q": "¿Cuándo no usarías antieméticos o procinéticos en un perro que vomita?",
+      "model_answer": "Sospecha de obstrucción (cuerpo extraño, masa, intususcepción, DVG): procinéticos pueden perforar y antieméticos enmascaran; ingestión reciente de tóxico que interesa evacuar; vómito crónico sin diagnóstico; hipovolemia no corregida (fenotiazinas hipotensoras); perforación o úlcera sangrante (procinéticos).",
+      "rubric": [
+        "Obstrucción (0,25)",
+        "Tóxico reciente (0,25)",
+        "Crónico sin diagnóstico (0,25)",
+        "Hipovolemia/fenotiazinas o úlcera (0,25)"
+      ]
+    },
+    {
+      "id": "D03-SQ05",
+      "q": "Diagnóstico y tratamiento escalonado de la gastritis crónica en el perro.",
+      "model_answer": "Descartar extradigestivas y parásitos; ecografía; endoscopia con biopsias múltiples (infiltrado, estructura, gravedad). Tratamiento: dieta hipoalergénica/hidrolizada 2–3 semanas → prednisolona inmunosupresora → azatioprina si refractaria; Helicobacter solo si procede con 2 antibióticos + antisecretor.",
+      "rubric": [
+        "Descartar otras causas (0,25)",
+        "Biopsia y criterios (0,25)",
+        "Dieta → prednisolona (0,25)",
+        "Azatioprina / Helicobacter (0,25)"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "D03-F001",
+      "type": "basic",
+      "front": "¿Receptor que bloquea el maropitant?",
+      "back": "NK1 (sustancia P); no es procinético.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F002",
+      "type": "basic",
+      "front": "¿Receptor principal de la metoclopramida como antiemético?",
+      "back": "D2 en la ZQG (+ 5-HT4 periférico: procinético).",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F003",
+      "type": "basic",
+      "front": "¿Indicación estrella del ondansetrón?",
+      "back": "Vómito por quimioterapia (antagonista 5-HT3).",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F004",
+      "type": "basic",
+      "front": "Efectos adversos de la clorpromacina",
+      "back": "Sedación e hipotensión (bloqueo α1); anticolinérgica.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F005",
+      "type": "cloze",
+      "front": "El vómito de contenido gástrico produce alcalosis metabólica {{c1::hipoclorémica}} e {{c2::hipopotasémica}}.",
+      "back": "hipoclorémica; hipopotasémica",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F006",
+      "type": "reasoning",
+      "front": "¿Por qué NaCl 0,9 % corrige la alcalosis del vómito?",
+      "back": "Aporta Cl⁻ y volumen: el riñón vuelve a poder excretar HCO₃⁻.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F007",
+      "type": "basic",
+      "front": "Signos que diferencian vómito de regurgitación",
+      "back": "Náusea, contracciones abdominales, bilis, pH ácido.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F008",
+      "type": "basic",
+      "front": "Causas extradigestivas de vómito",
+      "back": "Renal, hepática, pancreática, Addison, CAD, hipertiroidismo, hipercalcemia, tóxicos, SNC/vestibular, piometra.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F009",
+      "type": "basic",
+      "front": "Prueba diagnóstica definitiva de gastritis crónica",
+      "back": "Biopsia (endoscópica).",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F010",
+      "type": "basic",
+      "front": "Criterios WSAVA de la biopsia gástrica",
+      "back": "Tipo de infiltrado, alteraciones estructurales, gravedad.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F011",
+      "type": "sequence",
+      "front": "Escalón terapéutico de la gastritis crónica canina",
+      "back": "Dieta hipoalergénica → prednisolona → azatioprina.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F012",
+      "type": "basic",
+      "front": "Tratamiento de Helicobacter",
+      "back": "2 antibióticos (amoxicilina + metronidazol) + 1 antisecretor, 14 días.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F013",
+      "type": "cloze",
+      "front": "Los AINE ulceran al inhibir la {{c1::COX-1}} y reducir {{c2::PGE₂/PGI₂}}.",
+      "back": "COX-1; PGE₂/PGI₂",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F014",
+      "type": "basic",
+      "front": "Funciones protectoras de las prostaglandinas gástricas",
+      "back": "↑ moco, ↑ HCO₃⁻, ↑ flujo mucoso, restitución, ↓ ácido.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F015",
+      "type": "reasoning",
+      "front": "¿Por qué sube la urea y no la creatinina en el sangrado digestivo alto?",
+      "back": "Se digiere la proteína de la sangre → amoníaco → urea.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F016",
+      "type": "basic",
+      "front": "Anemia del sangrado gástrico crónico",
+      "back": "Microcítica hipocrómica (ferropénica), trombocitosis.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F017",
+      "type": "basic",
+      "front": "Antisecretor más eficaz",
+      "back": "IBP (omeprazol 2 veces/día; ACVIM 2018).",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F018",
+      "type": "basic",
+      "front": "Grupo de la famotidina",
+      "back": "Antagonista H2 (segunda elección).",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F019",
+      "type": "basic",
+      "front": "Precaución con el sucralfato",
+      "back": "Interfiere con la absorción de otros fármacos: separar ~2 h.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F020",
+      "type": "basic",
+      "front": "Misoprostol: mecanismo y contraindicación",
+      "back": "Análogo PGE₁: ↑ moco/HCO₃⁻; abortivo.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F021",
+      "type": "basic",
+      "front": "Por qué retirar gradualmente un IBP",
+      "back": "Hipersecreción ácida de rebote (hipergastrinemia).",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F022",
+      "type": "dd",
+      "front": "Mastocitoma vs gastrinoma como causa de úlcera",
+      "back": "Histamina (H2) vs gastrina.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F023",
+      "type": "basic",
+      "front": "Vena para fluidos en DVG",
+      "back": "Cefálicas o yugular (no safenas).",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F024",
+      "type": "basic",
+      "front": "Analgesia en DVG",
+      "back": "Opioides; nunca AINE.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F025",
+      "type": "basic",
+      "front": "Imagen radiográfica de DVG",
+      "back": "Lateral derecha: doble burbuja / brazo de Popeye.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F026",
+      "type": "basic",
+      "front": "Sentido de rotación del píloro en DVG",
+      "back": "Horario visto desde caudal con el perro en decúbito dorsal.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F027",
+      "type": "reasoning",
+      "front": "Tipos de shock en DVG",
+      "back": "Obstructivo (cava/porta), hipovolémico, distributivo, ± cardiogénico.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F028",
+      "type": "basic",
+      "front": "Lactato en DVG: buen pronóstico",
+      "back": "Descenso marcado (> 40–50 %) tras la fluidoterapia.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F029",
+      "type": "basic",
+      "front": "Arritmias post-DVG: cuándo y qué",
+      "back": "Ventriculares, 12–36 h; lidocaína; corregir K⁺.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F030",
+      "type": "cloze",
+      "front": "La {{c1::gastropexia}} reduce la recidiva de DVG a menos del 5–10 %.",
+      "back": "gastropexia",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F031",
+      "type": "basic",
+      "front": "Signo de retraso del vaciado gástrico",
+      "back": "Comida sin digerir > 8 h después de comer.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F032",
+      "type": "basic",
+      "front": "Procinéticos",
+      "back": "Metoclopramida, cisaprida, eritromicina, ranitidina/nizatidina.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F033",
+      "type": "basic",
+      "front": "Lactulosa",
+      "back": "Laxante osmótico; también ↓ amoníaco (encefalopatía hepática).",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F034",
+      "type": "dd",
+      "front": "Gluten: Setter Irlandés vs Border Terrier",
+      "back": "Enteropatía sensible al gluten vs discinesia paroxística.",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    },
+    {
+      "id": "D03-F035",
+      "type": "basic",
+      "front": "Antiácidos en gastritis aguda no erosiva",
+      "back": "No de rutina (ACVIM 2018).",
+      "tags": [
+        "D03",
+        "S"
+      ]
+    }
+  ],
+  "postits": [
+    {
+      "id": "D03-PI01",
+      "title": "VÓMITO ≠ REGURGITACIÓN",
+      "body": "Náusea + esfuerzo abdominal + bilis = vómito; pasivo = esófago.",
+      "tier": "S"
+    },
+    {
+      "id": "D03-PI02",
+      "title": "ALCALOSIS DEL VÓMITO",
+      "body": "Pérdida HCl → ↑ HCO₃⁻; ↓ Cl⁻, ↓ volumen, ↓ K⁺ la mantienen → NaCl 0,9 % + KCl.",
+      "tier": "S"
+    },
+    {
+      "id": "D03-PI03",
+      "title": "ANTIEMÉTICOS",
+      "body": "Maropitant NK1 · metoclopramida D2 · ondansetrón 5-HT3 · clorpromacina seda/hipotensa.",
+      "tier": "S"
+    },
+    {
+      "id": "D03-PI04",
+      "title": "NO PROCINÉTICOS SI",
+      "body": "Obstrucción, masa, cuerpo extraño, perforación, úlcera sangrante.",
+      "tier": "S"
+    },
+    {
+      "id": "D03-PI05",
+      "title": "ÚLCERA POR AINE",
+      "body": "COX-1 ⊣ → ↓ PG → ↓ moco/HCO₃⁻/flujo → úlcera; IBP + sucralfato.",
+      "tier": "S"
+    },
+    {
+      "id": "D03-PI06",
+      "title": "SANGRE ARRIBA",
+      "body": "Hematemesis, melena, ↑ urea con creatinina normal, anemia microcítica si crónica.",
+      "tier": "S"
+    },
+    {
+      "id": "D03-PI07",
+      "title": "DVG: ORDEN",
+      "body": "Cefálicas → bolos → opioides → descomprimir → Rx → cirugía + gastropexia.",
+      "tier": "S"
+    },
+    {
+      "id": "D03-PI08",
+      "title": "GASTRITIS CRÓNICA",
+      "body": "Biopsia → dieta hipoalergénica → prednisolona → azatioprina.",
+      "tier": "S"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Hematemesis",
+      "simple": "Vómito con sangre",
+      "academic": "Vómito con sangre fresca o digerida («posos de café»)",
+      "context": "Úlcera, erosión, coagulopatía",
+      "example": "Perro con AINE",
+      "related": [
+        "Melena"
+      ]
+    },
+    {
+      "term": "Melena",
+      "simple": "Heces negras",
+      "academic": "Heces alquitranadas por sangre digerida del tracto alto",
+      "context": "Sangrado gastroduodenal",
+      "example": "Úlcera por AINE",
+      "related": [
+        "Hematemesis"
+      ]
+    },
+    {
+      "term": "Zona quimiorreceptora gatillo",
+      "simple": "Detector de tóxicos",
+      "academic": "Área postrema sin barrera hematoencefálica que activa el centro del vómito",
+      "context": "Uremia, fármacos",
+      "example": "Vómito urémico",
+      "related": [
+        "Centro del vómito"
+      ]
+    },
+    {
+      "term": "Maropitant",
+      "simple": "Antiemético NK1",
+      "academic": "Antagonista NK1 de amplio espectro",
+      "context": "Vómito agudo, cinetosis",
+      "example": "Gastroenteritis",
+      "related": [
+        "Sustancia P"
+      ]
+    },
+    {
+      "term": "Alcalosis hipoclorémica",
+      "simple": "pH alto con Cl bajo",
+      "academic": "Alcalosis metabólica por pérdida de HCl",
+      "context": "Obstrucción pilórica",
+      "example": "Cuerpo extraño pilórico",
+      "related": [
+        "Aciduria paradójica"
+      ]
+    },
+    {
+      "term": "Gastritis linfoplasmocitaria",
+      "simple": "Inflamación crónica",
+      "academic": "Infiltrado de linfocitos y células plasmáticas en la mucosa",
+      "context": "Vómito crónico",
+      "example": "Perro con vómitos intermitentes",
+      "related": [
+        "Biopsia"
+      ]
+    },
+    {
+      "term": "IBP",
+      "simple": "Bloqueador de la bomba",
+      "academic": "Inhibidor irreversible de la H⁺/K⁺-ATPasa",
+      "context": "Úlcera, esofagitis",
+      "example": "Omeprazol",
+      "related": [
+        "AntiH2"
+      ]
+    },
+    {
+      "term": "Sucralfato",
+      "simple": "Tirita gástrica",
+      "academic": "Sal de sacarosa sulfatada-aluminio que se adhiere al lecho ulcerado en pH ácido",
+      "context": "Úlcera, esofagitis",
+      "example": "Úlcera por AINE",
+      "related": [
+        "Misoprostol"
+      ]
+    },
+    {
+      "term": "DVG",
+      "simple": "Torsión de estómago",
+      "academic": "Dilatación gástrica por gas con rotación del píloro",
+      "context": "Razas grandes de tórax profundo",
+      "example": "Gran Danés",
+      "related": [
+        "Gastropexia"
+      ]
+    },
+    {
+      "term": "Gastropexia",
+      "simple": "Fijar el estómago",
+      "academic": "Fijación quirúrgica del antro pilórico a la pared abdominal derecha",
+      "context": "Tratamiento/profilaxis DVG",
+      "example": "Gastropexia incisional",
+      "related": [
+        "DVG"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Vómito vs regurgitación",
+      "columns": [
+        "Rasgo",
+        "Vómito",
+        "Regurgitación",
+        "La pista que me permite distinguirlas en un examen"
+      ],
+      "rows": [
+        [
+          "Pródromo",
+          "Náusea, salivación",
+          "No",
+          "Náusea = vómito"
+        ],
+        [
+          "Esfuerzo",
+          "Contracciones abdominales",
+          "Pasivo",
+          "Esfuerzo abdominal = vómito"
+        ],
+        [
+          "Contenido",
+          "Digerido, bilis",
+          "No digerido, tubular",
+          "Bilis = pasó el píloro"
+        ],
+        [
+          "Complicación",
+          "Desequilibrio hidroelectrolítico",
+          "Neumonía por aspiración",
+          "Aspiración → esófago"
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "D03-CASE1",
+      "title": "Pastor Alemán con arcadas improductivas",
+      "species": "perro",
+      "difficulty": 2,
+      "steps": [
+        {
+          "title": "Llega el paciente",
+          "text": "Pastor Alemán macho, 9 años, 38 kg; arcadas sin expulsar nada desde hace 1 h tras comer y correr."
+        },
+        {
+          "title": "Anamnesis",
+          "text": "Una comida diaria abundante; inquieto, saliva mucho."
+        },
+        {
+          "title": "Datos relevantes",
+          "question": "¿Qué datos son relevantes?",
+          "options": [
+            "Raza grande de tórax profundo",
+            "Arcadas improductivas",
+            "Edad de 9 años",
+            "Color del pelo"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Raza, edad y arcadas improductivas tras comer son factores y signos de DVG."
+        },
+        {
+          "title": "Diagnóstico diferencial",
+          "question": "¿Cuál es la sospecha principal?",
+          "options": [
+            "Gastritis aguda",
+            "Dilatación-vólvulo gástrico",
+            "Megaesófago",
+            "Pancreatitis"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation": "Arcadas improductivas + timpanismo + shock."
+        },
+        {
+          "title": "Pruebas",
+          "question": "¿Qué haces primero?",
+          "options": [
+            "Estabilizar: catéteres cefálicos, bolos de cristaloide, opioide, descompresión, lactato",
+            "Radiografía lateral derecha",
+            "Endoscopia",
+            "Ecografía completa"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Estabilizar antes de diagnosticar por imagen."
+        },
+        {
+          "title": "Resultados",
+          "text": "FC 180 lpm, pulso débil, TRC 3 s.",
+          "lab": [
+            [
+              "Lactato",
+              "7,8",
+              "mmol/L",
+              "< 2,5"
+            ],
+            [
+              "K⁺",
+              "3,3",
+              "mmol/L",
+              "3,6–5,5"
+            ],
+            [
+              "Hematocrito",
+              "55",
+              "%",
+              "37–55"
+            ]
+          ]
+        },
+        {
+          "title": "Interpretación",
+          "question": "¿Qué indica el lactato?",
+          "options": [
+            "Normal",
+            "Hipoperfusión con riesgo de necrosis; valorar su descenso",
+            "Insuficiencia hepática",
+            "Error"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation": "Lactato elevado = metabolismo anaerobio; lo pronóstico es su aclaramiento."
+        },
+        {
+          "title": "Diagnóstico",
+          "question": "La Rx lateral derecha muestra doble burbuja. Diagnóstico:",
+          "options": [
+            "DVG",
+            "Dilatación simple",
+            "Obstrucción intestinal",
+            "Neumoperitoneo"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Píloro dorsal con gas y compartimentalización."
+        },
+        {
+          "title": "Tratamiento",
+          "question": "Tras la cirugía aparece taquicardia ventricular a 200 lpm. ¿Qué haces?",
+          "options": [
+            "Meloxicam",
+            "Corregir K⁺ y administrar lidocaína",
+            "Metoclopramida",
+            "Nada"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation": "La hipopotasemia reduce la eficacia de la lidocaína."
+        }
+      ],
+      "take_home": "Estabilizar antes de radiografiar, opioides, gastropexia y vigilar K⁺ y lactato.",
+      "simulated": true
+    }
+  ],
+  "historical_audit": [
+    {
+      "id": "A0168",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Correcta. El ayuno largo y la dieta grasa son falsos; sin deshidratación no se hospitaliza."
+    },
+    {
+      "id": "A0178",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "d"
+      ],
+      "comment": "Correcta; estabilizar primero, cefálicas, fluidos de shock."
+    },
+    {
+      "id": "A0187",
+      "topic_ok": false,
+      "suggested_topic": "D02",
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c",
+        "e"
+      ],
+      "comment": "Esofagitis (D02). Correcto; la f (corticoides para estenosis) es controvertida."
+    },
+    {
+      "id": "A0189",
+      "topic_ok": false,
+      "suggested_topic": "D02",
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Cuerpo extraño esofágico (D02)."
+    },
+    {
+      "id": "A0190",
+      "topic_ok": false,
+      "suggested_topic": "D05",
+      "marked_answer_ok": true,
+      "correct_options": [
+        "e"
+      ],
+      "comment": "Laxante esperado; la b (↓ amoníaco, encefalopatía) también es farmacológicamente cierta."
+    },
+    {
+      "id": "A0191",
+      "topic_ok": false,
+      "suggested_topic": "D05",
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Border Terrier: discinesia paroxística sensible al gluten (Lowrie 2015)."
+    },
+    {
+      "id": "A0192",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": false,
+      "correct_options": [
+        "a?"
+      ],
+      "comment": "Ambigua; la c marcada por descarte no tiene apoyo bibliográfico."
+    },
+    {
+      "id": "A0193",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0194",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0195",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Correcta (perros de trineo, Davis 2003)."
+    },
+    {
+      "id": "A0196",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Correcta; azatioprina solo en perro."
+    },
+    {
+      "id": "A0197",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0198",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta (pide la falsa)."
+    },
+    {
+      "id": "A0199",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta; la d (procinéticos en reflujo biliar) es defendible según Nelson & Couto."
+    },
+    {
+      "id": "A0200",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b",
+        "c",
+        "d",
+        "f"
+      ],
+      "comment": "Pide 3: b, c, f las más seguras; d depende de redacción."
+    },
+    {
+      "id": "A0201",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b",
+        "d",
+        "f",
+        "h"
+      ],
+      "comment": "Aceptable; f simplifica (isquemia también importante)."
+    },
+    {
+      "id": "B0447",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": null,
+      "correct_options": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "comment": "Sin marcar; todas verdaderas."
+    },
+    {
+      "id": "B0451",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a",
+        "d",
+        "e"
+      ],
+      "comment": "Correcta (pide falsas)."
+    },
+    {
+      "id": "B0452",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": null,
+      "correct_options": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "comment": "Sin marcar; todas verdaderas."
+    },
+    {
+      "id": "B0454",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": false,
+      "correct_options": [
+        "a",
+        "b",
+        "f"
+      ],
+      "comment": "Falta b: los IBP son los antiácidos más eficaces (ACVIM 2018)."
+    },
+    {
+      "id": "B0455",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "d",
+        "e",
+        "f"
+      ],
+      "comment": "Correcta."
+    }
+  ],
+  "videos": [],
+  "multi_questions": [
+    {
+      "id": "D03-M01",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 1,
+      "style": "verdaderas",
+      "stem": "En relación con la aproximación al perro con vómitos, ¿cuáles son verdaderas?",
+      "options": [
+        "La presencia de alimento sin digerir excluye el vómito y confirma regurgitación",
+        "Hematemesis, dolor abdominal intenso, fiebre o deshidratación marcada son signos de alarma",
+        "El vómito es un proceso activo precedido de náuseas, sialorrea y contracciones abdominales",
+        "El vómito agudo sin signos de alarma suele manejarse con tratamiento sintomático y pocas pruebas",
+        "Las enfermedades extradigestivas (renal, hepática, Addison, pancreatitis) pueden causar vómito",
+        "El vómito siempre indica enfermedad primaria del estómago"
+      ],
+      "answers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Clasificar en agudo/crónico y buscar signos de alarma y causas extragástricas.",
+      "why": [
+        "F. Puede vomitarse alimento sin digerir.",
+        "V. Correcto.",
+        "V. Definición.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Muchas causas extragástricas."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": []
+    },
+    {
+      "id": "D03-M02",
+      "subtopic": "D03-vomito",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "Respecto a los antieméticos en pequeños animales, ¿cuáles son verdaderas?",
+      "options": [
+        "La metoclopramida tiene efecto antiemético central y procinético",
+        "El ondansetrón es un antagonista 5-HT3",
+        "El maropitant es un antagonista de los receptores NK1",
+        "La metoclopramida está indicada en la obstrucción pilórica para favorecer el vaciado",
+        "Los antieméticos están contraindicados si se sospecha obstrucción gastrointestinal hasta descartarla",
+        "El maropitant es además un procinético potente"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Conocer el mecanismo y no usar procinéticos con obstrucción.",
+      "why": [
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Contraindicada.",
+        "V. Pueden enmascararla.",
+        "F. No es procinético."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": []
+    },
+    {
+      "id": "D03-M03",
+      "subtopic": "D03-gastritis",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "En relación con la gastritis aguda en carnívoros, señala las FALSAS:",
+      "options": [
+        "Helicobacter spp. es la causa demostrada de la mayoría de las gastritis agudas caninas",
+        "La causa más frecuente es la indiscreción alimentaria",
+        "Puede asociarse a fármacos como AINE o corticoides",
+        "Requiere siempre endoscopia y biopsia para su diagnóstico",
+        "Suele ser autolimitante con tratamiento de soporte",
+        "Los antibióticos son la base del tratamiento"
+      ],
+      "answers": [
+        0,
+        3,
+        5
+      ],
+      "explanation": "Gastritis aguda: clínica, autolimitante, soporte.",
+      "why": [
+        "F. Su papel es incierto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Diagnóstico de exclusión clínico.",
+        "V. Correcto.",
+        "F. No indicados de rutina."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0192",
+        "A0193"
+      ]
+    },
+    {
+      "id": "D03-M04",
+      "subtopic": "D03-gastritis",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con la gastritis crónica, ¿cuáles son verdaderas?",
+      "options": [
+        "Se define por vómitos de más de 1–2 semanas de evolución",
+        "La radiografía simple permite el diagnóstico definitivo",
+        "El diagnóstico definitivo requiere biopsia gástrica",
+        "Nunca se asocia a parásitos como Physaloptera",
+        "Es necesario descartar causas extragástricas antes de la endoscopia",
+        "La hipersensibilidad alimentaria puede ser una causa, por lo que se ensaya una dieta"
+      ],
+      "answers": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "explanation": "Gastritis crónica: descartar extragástricas → dieta → biopsia.",
+      "why": [
+        "V. Correcto.",
+        "F. No.",
+        "V. Correcto.",
+        "F. Puede.",
+        "V. Correcto.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0194"
+      ]
+    },
+    {
+      "id": "D03-M05",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "Señala las afirmaciones FALSAS acerca de la úlcera gastroduodenal en carnívoros:",
+      "options": [
+        "Los mastocitomas y gastrinomas nunca producen úlceras",
+        "Los AINE y los corticoides (sobre todo combinados) son causas importantes",
+        "El omeprazol es el antiácido más eficaz en perros",
+        "La insuficiencia renal y hepática pueden favorecer la ulceración",
+        "La melena y la hematemesis son signos posibles",
+        "El sucralfato actúa neutralizando el ácido de forma sistémica",
+        "Los antagonistas H2 son más eficaces que los IBP para curar úlceras"
+      ],
+      "answers": [
+        0,
+        5,
+        6
+      ],
+      "explanation": "IBP > anti-H2; pensar en AINE, mastocitoma, gastrinoma.",
+      "why": [
+        "F. Hiperclorhidria por histamina/gastrina.",
+        "V. Correcto.",
+        "V. ACVIM 2018.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Protector local.",
+        "F. Los IBP son superiores."
+      ],
+      "ref": "Marks SL et al. ACVIM consensus statement: gastrointestinal protectants in dogs and cats. J Vet Intern Med 2018",
+      "historical": [
+        "A0195",
+        "A0197",
+        "A0198"
+      ]
+    },
+    {
+      "id": "D03-M06",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "caso",
+      "stem": "Un Mastín de 7 años presenta distensión abdominal aguda, arcadas improductivas y taquicardia tras comer. Indica las correctas:",
+      "options": [
+        "Las arcadas productivas con vómito abundante son el signo típico",
+        "El lactato no tiene valor pronóstico en la DVG",
+        "Si la descompresión por sonda tiene éxito, la cirugía es innecesaria",
+        "Debe monitorizarse el ECG por riesgo de arritmias ventriculares",
+        "La estabilización con fluidoterapia IV de alto volumen y descompresión gástrica es prioritaria",
+        "La gastropexia evita la recidiva del vólvulo",
+        "La radiografía lateral derecha mostrando el signo de la «doble burbuja» o «brazo de Popeye» apoya DVG"
+      ],
+      "answers": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "explanation": "DVG: estabilizar, descomprimir, cirugía con gastropexia, vigilar arritmias.",
+      "why": [
+        "F. Son improductivas.",
+        "F. Tiene valor orientativo.",
+        "F. La cirugía corrige y fija.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0178",
+        "B0451",
+        "A0201"
+      ]
+    },
+    {
+      "id": "D03-M07",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "En relación con la dilatación-vólvulo gástrico, señala las FALSAS:",
+      "options": [
+        "El vólvulo gástrico es frecuente en el gato",
+        "La gastropexia profiláctica en razas de riesgo es una medida preventiva",
+        "Afecta sobre todo a razas grandes y gigantes de tórax profundo",
+        "Comer rápido una única comida diaria es factor de riesgo",
+        "El comedero elevado es una medida preventiva demostrada",
+        "La necrosis gástrica nunca requiere gastrectomía parcial"
+      ],
+      "answers": [
+        0,
+        4,
+        5
+      ],
+      "explanation": "Prevención: varias tomas, gastropexia; el comedero elevado no protege.",
+      "why": [
+        "F. Raro.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Se asoció a más riesgo.",
+        "F. Puede requerirla."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0201"
+      ]
+    },
+    {
+      "id": "D03-M08",
+      "subtopic": "D03-motilidad",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con los trastornos de evacuación gástrica, ¿cuáles son verdaderas?",
+      "options": [
+        "El vómito inmediato tras la ingesta es el signo más característico de retraso del vaciado",
+        "Los procinéticos están indicados en hipomotilidad tras descartar obstrucción",
+        "La gastropatía pilórica hipertrófica crónica es más frecuente en razas pequeñas de mediana edad",
+        "Cursan típicamente con vómito de alimento más de 8–10 h después de comer",
+        "La metoclopramida es útil en la obstrucción pilórica mecánica",
+        "La estenosis pilórica congénita afecta a razas braquicéfalas jóvenes"
+      ],
+      "answers": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "explanation": "Vómito tardío de alimento = retraso de vaciado; descartar obstrucción antes de procinéticos.",
+      "why": [
+        "F. Es tardío.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Contraindicada.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0199"
+      ]
+    },
+    {
+      "id": "D03-M09",
+      "subtopic": "D03-ulcera",
+      "species": "perro",
+      "difficulty": 3,
+      "style": "caso",
+      "stem": "Un perro con artrosis tratado con meloxicam recibe además prednisolona por una dermatitis; presenta melena y anemia. Indica las correctas:",
+      "options": [
+        "La combinación AINE + corticoide aumenta mucho el riesgo de úlcera",
+        "Está indicado un IBP como omeprazol",
+        "La melena indica sangrado del colon distal",
+        "El sucralfato puede añadirse como protector local",
+        "Debe suspenderse el AINE",
+        "El misoprostol está contraindicado en este caso"
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "AINE + corticoide = úlcera; retirar, IBP ± sucralfato/misoprostol.",
+      "why": [
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Indica sangrado alto.",
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Es útil en úlceras por AINE."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0197"
+      ]
+    },
+    {
+      "id": "D03-M10",
+      "subtopic": "D03-vomito",
+      "species": "gato",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "En relación con el vómito en el gato, señala las FALSAS:",
+      "options": [
+        "La metoclopramida es el antiemético más eficaz en el gato",
+        "Las bolas de pelo explican siempre el vómito crónico del gato",
+        "La pancreatitis y la colangitis pueden coexistir con enfermedad intestinal",
+        "Los gatos toleran bien el ayuno prolongado",
+        "El hipertiroidismo puede cursar con vómitos",
+        "El vómito crónico felino debe hacer pensar en enteropatía crónica o linfoma"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Vómito crónico felino no es «normal».",
+      "why": [
+        "F. El maropitant es preferible.",
+        "F. Error clásico.",
+        "V. Triaditis.",
+        "F. Riesgo de lipidosis.",
+        "V. Correcto.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": []
+    },
+    {
+      "id": "D03-M11",
+      "subtopic": "D03-otros",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con la lactulosa y fármacos de uso digestivo, ¿cuáles son verdaderas?",
+      "options": [
+        "La lactulosa es un disacárido no absorbible con efecto laxante osmótico",
+        "En la encefalopatía hepática acidifica el colon y reduce la absorción de amonio",
+        "La lactulosa es un antiácido",
+        "El omeprazol alcanza su efecto máximo desde la primera dosis",
+        "El sucralfato puede reducir la absorción de otros fármacos orales",
+        "La lactulosa es un antiemético de acción central"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Fármacos digestivos: mecanismo e interacciones.",
+      "why": [
+        "V. A0190.",
+        "V. Correcto.",
+        "F. No.",
+        "F. Necesita 2–4 días.",
+        "V. Separar tomas.",
+        "F. No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": [
+        "A0190"
+      ]
+    },
+    {
+      "id": "D03-M12",
+      "subtopic": "D03-dvg",
+      "species": "perro",
+      "difficulty": 3,
+      "style": "falsas",
+      "stem": "En el periodo postoperatorio de una DVG, señala las FALSAS:",
+      "options": [
+        "Las arritmias ventriculares son frecuentes en las primeras 24–72 h",
+        "Deben vigilarse hipopotasemia y CID",
+        "Las arritmias ventriculares postoperatorias siempre requieren tratamiento aunque sean aisladas",
+        "El ayuno de una semana es necesario tras la cirugía",
+        "Una vez realizada la gastropexia, la dilatación gástrica simple ya no puede volver a aparecer",
+        "La lidocaína puede utilizarse para arritmias ventriculares significativas"
+      ],
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Monitorización, electrolitos y alimentación precoz.",
+      "why": [
+        "V. Correcto.",
+        "V. Correcto.",
+        "F. Solo si son significativas.",
+        "F. Alimentación precoz.",
+        "F. Puede dilatarse sin vólvulo.",
+        "V. Correcto."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 31 (trastornos gástricos)",
+      "historical": []
+    }
+  ]
 }

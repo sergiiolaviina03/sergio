@@ -1,865 +1,1150 @@
 {
- "topic": "D01",
- "title": "Afecciones orofaríngeas. Aproximación al paciente con disfagia",
- "tier": "B",
- "tier_reason": "frecuencia histórica observada (3 preguntas en los recopilatorios) + peso curricular",
- "subtopics": [
-  {
-   "id": "D01-aproximacion",
-   "name": "Aproximación a la disfagia",
-   "tier": "B"
-  },
-  {
-   "id": "D01-oral",
-   "name": "Disfagia oral",
-   "tier": "B"
-  },
-  {
-   "id": "D01-mmm",
-   "name": "Miositis de músculos masticadores",
-   "tier": "A"
-  },
-  {
-   "id": "D01-faringea",
-   "name": "Disfagia faríngea",
-   "tier": "B"
-  },
-  {
-   "id": "D01-cricofaringea",
-   "name": "Disfagia cricofaríngea",
-   "tier": "A"
-  },
-  {
-   "id": "D01-aspiracion",
-   "name": "Neumonía por aspiración",
-   "tier": "B"
-  }
- ],
- "questions": [
-  {
-   "id": "D01-Q001",
-   "subtopic": "D01-aproximacion",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Disfagia es:",
-   "options": [
-    "Dificultad para prender, masticar, formar el bolo o tragar",
-    "Expulsión pasiva de contenido esofágico",
-    "Expulsión activa de contenido gástrico",
-    "Dolor abdominal"
-   ],
-   "answer": 0,
-   "explanation": "Se observa mientras el animal come.",
-   "why_wrong": [
-    "—",
-    "Regurgitación.",
-    "Vómito.",
-    "Cólico."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q002",
-   "subtopic": "D01-aproximacion",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Fases en que se localiza la disfagia:",
-   "options": [
-    "Solo oral",
-    "Oral, faríngea, cricofaríngea",
-    "Cefálica, gástrica, intestinal",
-    "Esofágica y gástrica"
-   ],
-   "answer": 1,
-   "explanation": "Clasificación funcional.",
-   "why_wrong": [
-    "No.",
-    "—",
-    "Fases de secreción.",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q003",
-   "subtopic": "D01-cricofaringea",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Técnica de imagen de elección en disfagia cricofaríngea:",
-   "options": [
-    "Ecografía",
-    "TC",
-    "Videofluoroscopia",
-    "Radiografía simple"
-   ],
-   "answer": 2,
-   "explanation": "Valora dinámicamente la coordinación faringe-esfínter.",
-   "why_wrong": [
-    "No.",
-    "Estática.",
-    "—",
-    "Estática."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "A0185"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q004",
-   "subtopic": "D01-cricofaringea",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "Disfagia cricofaríngea:",
-   "options": [
-    "Debilidad de la lengua",
-    "Megaesófago",
-    "Obstrucción pilórica",
-    "Falta de relajación del EES (acalasia) o incoordinación con la faringe (asincronía)"
-   ],
-   "answer": 3,
-   "explanation": "Enfermedad neuromuscular del esfínter esofágico superior.",
-   "why_wrong": [
-    "Oral.",
-    "Esófago.",
-    "Estómago.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "A0186"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q005",
-   "subtopic": "D01-cricofaringea",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Tratamientos de la acalasia cricofaríngea:",
-   "options": [
-    "Miotomía/miectomía cricofaríngea o toxina botulínica",
-    "Toxina tetánica",
-    "Metoclopramida",
-    "Prednisolona"
-   ],
-   "answer": 0,
-   "explanation": "Ambos reducen el tono del EES.",
-   "why_wrong": [
-    "—",
-    "Produce espasmo, no relajación.",
-    "No.",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "B0449",
-    "A0185",
-    "A0186"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q006",
-   "subtopic": "D01-cricofaringea",
-   "species": "perro",
-   "difficulty": 3,
-   "competence": "tratamiento",
-   "type": "trap",
-   "stem": "Riesgo de la miotomía en la asincronía cricofaríngea:",
-   "options": [
-    "Produce trismo",
-    "Puede empeorar la aspiración",
-    "Ninguno",
-    "Causa megaesófago siempre"
-   ],
-   "answer": 1,
-   "explanation": "Con la faringe descoordinada, abrir el esfínter facilita la aspiración.",
-   "why_wrong": [
-    "No.",
-    "—",
-    "Falso.",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q007",
-   "subtopic": "D01-cricofaringea",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Signo típico de la disfagia cricofaríngea:",
-   "options": [
-    "Vómito biliar",
-    "Melena",
-    "Múltiples intentos de deglución y salida de alimento por la nariz",
-    "Imposibilidad de abrir la boca"
-   ],
-   "answer": 2,
-   "explanation": "El bolo no pasa el EES.",
-   "why_wrong": [
-    "No.",
-    "No.",
-    "—",
-    "MMM."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "B0449"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q008",
-   "subtopic": "D01-mmm",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Presentación típica de la miositis de los músculos masticadores:",
-   "options": [
-    "Imposibilidad de cerrar la boca",
-    "Debilidad de extremidades",
-    "Megaesófago",
-    "Imposibilidad de abrir la boca (trismo) y dolor"
-   ],
-   "answer": 3,
-   "explanation": "Inflamación de músculos con fibras 2M.",
-   "why_wrong": [
-    "Neuropatía del trigémino.",
-    "No.",
-    "No.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "A0186"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q009",
-   "subtopic": "D01-mmm",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Prueba de elección en MMM:",
-   "options": [
-    "Anticuerpos frente a fibras tipo 2M",
-    "Anticuerpos frente a fibras 2C",
-    "AChR",
-    "CK sola"
-   ],
-   "answer": 0,
-   "explanation": "Falsos negativos tras corticoides.",
-   "why_wrong": [
-    "—",
-    "No.",
-    "Miastenia.",
-    "Inespecífica."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "A0186",
-    "B0449"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q010",
-   "subtopic": "D01-mmm",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Tratamiento de la MMM:",
-   "options": [
-    "Antibióticos",
-    "Prednisolona inmunosupresora con reducción lenta",
-    "Bedinvetmab",
-    "Forzar la apertura bajo anestesia"
-   ],
-   "answer": 1,
-   "explanation": "Proceso inmunomediado.",
-   "why_wrong": [
-    "No.",
-    "—",
-    "Anti-NGF para artrosis.",
-    "Daña."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "B0449"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q011",
-   "subtopic": "D01-oral",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Disfagia oral:",
-   "options": [
-    "Fallo del EES",
-    "Regurgitación",
-    "Dificultad para prender, masticar o llevar el bolo a la base de la lengua",
-    "Dificultad para pasar el bolo de la base de la lengua a la faringe"
-   ],
-   "answer": 2,
-   "explanation": "El paso a faringe es fase faríngea.",
-   "why_wrong": [
-    "Cricofaríngea.",
-    "Esófago.",
-    "—",
-    "Faríngea."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "B0449"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q012",
-   "subtopic": "D01-aspiracion",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Consistencia del alimento en disfagia faríngea/cricofaríngea:",
-   "options": [
-    "Líquidos",
-    "Pienso seco duro",
-    "Ayuno",
-    "Paté o bolos blandos, ajustando al paciente"
-   ],
-   "answer": 3,
-   "explanation": "Los líquidos se aspiran más fácilmente.",
-   "why_wrong": [
-    "Aumentan aspiración.",
-    "Difícil.",
-    "No.",
-    "—"
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "A0185"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q013",
-   "subtopic": "D01-faringea",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "Para el diagnóstico etiológico de la disfagia faríngea:",
-   "options": [
-    "Vídeo + exploración neurológica + videofluoroscopia y pruebas de la causa",
-    "Basta un vídeo",
-    "Solo radiografía",
-    "Solo CK"
-   ],
-   "answer": 0,
-   "explanation": "El vídeo localiza la fase, no la causa.",
-   "why_wrong": [
-    "—",
-    "Insuficiente.",
-    "No.",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "B0449"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q014",
-   "subtopic": "D01-aspiracion",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "pronóstico",
-   "type": "mcq",
-   "stem": "Complicación principal de la disfagia faríngea:",
-   "options": [
-    "Hepatitis",
-    "Neumonía por aspiración",
-    "Úlcera gástrica",
-    "Pancreatitis"
-   ],
-   "answer": 1,
-   "explanation": "Paso de alimento a vías aéreas.",
-   "why_wrong": [
-    "No.",
-    "—",
-    "No.",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [],
-   "priority": "B"
-  },
-  {
-   "id": "D01-Q015",
-   "subtopic": "D01-cricofaringea",
-   "species": "perro",
-   "difficulty": 3,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "Toxina botulínica vs tetánica:",
-   "options": [
-    "La tetánica relaja el EES",
-    "La botulínica causa trismo",
-    "Botulínica bloquea liberación de ACh (parálisis flácida); tetánica bloquea interneuronas inhibidoras (espasmo)",
-    "Ambas relajan"
-   ],
-   "answer": 2,
-   "explanation": "Por eso se usa la botulínica.",
-   "why_wrong": [
-    "Al revés.",
-    "No.",
-    "—",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
-   "historical": [
-    "A0185",
-    "A0186"
-   ],
-   "priority": "B"
-  }
- ],
- "short_questions": [
-  {
-   "id": "D01-SQ01",
-   "q": "Diferencia acalasia y asincronía cricofaríngea y su tratamiento.",
-   "model_answer": "Acalasia: el EES no se relaja → miectomía o toxina botulínica, buen pronóstico. Asincronía: relaja a destiempo; la miectomía puede empeorar la aspiración. Diagnóstico por videofluoroscopia.",
-   "rubric": [
-    "Acalasia (0,25)",
-    "Asincronía (0,25)",
-    "Videofluoroscopia (0,25)",
-    "Tratamiento/riesgo (0,25)"
-   ]
-  },
-  {
-   "id": "D01-SQ02",
-   "q": "Diagnóstico y tratamiento de la MMM.",
-   "model_answer": "Trismo y dolor, atrofia temporal; anticuerpos anti-2M (falsos negativos con corticoides), CK, biopsia; prednisolona inmunosupresora con reducción lenta, dieta en papilla; no forzar apertura.",
-   "rubric": [
-    "Clínica (0,25)",
-    "Anti-2M (0,25)",
-    "Corticoides (0,25)",
-    "Manejo (0,25)"
-   ]
-  },
-  {
-   "id": "D01-SQ03",
-   "q": "¿Qué consistencia de alimento das a un perro con disfagia faríngea y por qué?",
-   "model_answer": "Paté o bolos blandos; los líquidos se aspiran con más facilidad; ajustar al paciente y vigilar neumonía por aspiración.",
-   "rubric": [
-    "Consistencia (0,5)",
-    "Aspiración (0,5)"
-   ]
-  }
- ],
- "flashcards": [
-  {
-   "id": "D01-F001",
-   "type": "basic",
-   "front": "Disfagia",
-   "back": "Dificultad para prender, masticar o tragar.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F002",
-   "type": "basic",
-   "front": "Fases",
-   "back": "Oral, faríngea, cricofaríngea.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F003",
-   "type": "basic",
-   "front": "Imagen cricofaríngea",
-   "back": "Videofluoroscopia.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F004",
-   "type": "basic",
-   "front": "Acalasia vs asincronía",
-   "back": "No relaja vs relaja a destiempo.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F005",
-   "type": "basic",
-   "front": "Tratamiento acalasia",
-   "back": "Miectomía o toxina botulínica.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F006",
-   "type": "basic",
-   "front": "Miotomía en asincronía",
-   "back": "Riesgo de aspiración.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F007",
-   "type": "basic",
-   "front": "MMM signo",
-   "back": "Trismo (no abre la boca).",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F008",
-   "type": "basic",
-   "front": "MMM prueba",
-   "back": "Anticuerpos anti-2M.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F009",
-   "type": "basic",
-   "front": "Falso negativo 2M",
-   "back": "Tras corticoides.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F010",
-   "type": "basic",
-   "front": "MMM tratamiento",
-   "back": "Prednisolona inmunosupresora.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F011",
-   "type": "basic",
-   "front": "Consistencia",
-   "back": "Paté/bolos blandos, no líquidos.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  },
-  {
-   "id": "D01-F012",
-   "type": "basic",
-   "front": "Complicación",
-   "back": "Neumonía por aspiración.",
-   "tags": [
-    "D01",
-    "B"
-   ]
-  }
- ],
- "postits": [
-  {
-   "id": "D01-PI01",
-   "title": "FASES",
-   "body": "Oral, faríngea, cricofaríngea.",
-   "tier": "B"
-  },
-  {
-   "id": "D01-PI02",
-   "title": "CRICOFARÍNGEA",
-   "body": "Videofluoroscopia → miectomía o toxina botulínica.",
-   "tier": "B"
-  },
-  {
-   "id": "D01-PI03",
-   "title": "MMM",
-   "body": "Trismo → anti-2M → prednisolona.",
-   "tier": "B"
-  },
-  {
-   "id": "D01-PI04",
-   "title": "CORTICOIDES",
-   "body": "Falsos negativos de anti-2M.",
-   "tier": "B"
-  },
-  {
-   "id": "D01-PI05",
-   "title": "ALIMENTO",
-   "body": "Paté, no líquidos.",
-   "tier": "B"
-  },
-  {
-   "id": "D01-PI06",
-   "title": "ASPIRACIÓN",
-   "body": "Complicación principal.",
-   "tier": "B"
-  }
- ],
- "glossary": [
-  {
-   "term": "Disfagia",
-   "simple": "Dificultad para tragar",
-   "academic": "Alteración de la prensión, masticación o deglución",
-   "context": "Perro",
-   "example": "MMM",
-   "related": [
-    "Regurgitación"
-   ]
-  },
-  {
-   "term": "Acalasia cricofaríngea",
-   "simple": "Esfínter que no se abre",
-   "academic": "Falta de relajación del EES",
-   "context": "Cachorro",
-   "example": "Múltiples degluciones",
-   "related": [
-    "Miectomía"
-   ]
-  },
-  {
-   "term": "Asincronía cricofaríngea",
-   "simple": "Esfínter a destiempo",
-   "academic": "Relajación del EES descoordinada con la faringe",
-   "context": "Perro",
-   "example": "Riesgo de aspiración",
-   "related": [
-    "Videofluoroscopia"
-   ]
-  },
-  {
-   "term": "MMM",
-   "simple": "Miositis de la mandíbula",
-   "academic": "Miositis inmunomediada de músculos con fibras 2M",
-   "context": "Perro",
-   "example": "Trismo",
-   "related": [
-    "Anti-2M"
-   ]
-  },
-  {
-   "term": "Fibras 2M",
-   "simple": "Fibras de masticación",
-   "academic": "Isoforma de miosina exclusiva de músculos masticadores",
-   "context": "MMM",
-   "example": "Anticuerpos",
-   "related": [
-    "MMM"
-   ]
-  },
-  {
-   "term": "Videofluoroscopia",
-   "simple": "Rayos X en vídeo",
-   "academic": "Fluoroscopia dinámica con contraste",
-   "context": "Disfagia",
-   "example": "Cricofaríngea",
-   "related": [
-    "Disfagia"
-   ]
-  },
-  {
-   "term": "Toxina botulínica",
-   "simple": "Paraliza el músculo",
-   "academic": "Bloquea liberación presináptica de ACh",
-   "context": "Acalasia",
-   "example": "Prueba terapéutica",
-   "related": [
-    "Miectomía"
-   ]
-  },
-  {
-   "term": "Trismo",
-   "simple": "No abre la boca",
-   "academic": "Incapacidad de abrir la mandíbula",
-   "context": "MMM",
-   "example": "Dolor al abrir",
-   "related": [
-    "MMM"
-   ]
-  }
- ],
- "comparisons": [
-  {
-   "title": "Acalasia vs asincronía cricofaríngea",
-   "columns": [
-    "Rasgo",
-    "Acalasia",
-    "Asincronía",
-    "La pista que me permite distinguirlas en un examen"
-   ],
-   "rows": [
-    [
-     "Defecto",
-     "EES no se relaja",
-     "Relaja a destiempo",
-     "Videofluoroscopia"
-    ],
-    [
-     "Miectomía",
-     "Indicada",
-     "Riesgo de aspiración",
-     "Asincronía = cuidado con cirugía"
-    ]
-   ]
-  }
- ],
- "cases": [
-  {
-   "id": "D01-CASE1",
-   "title": "Cachorro que no consigue tragar",
-   "species": "perro",
-   "difficulty": 2,
-   "steps": [
+  "topic": "D01",
+  "title": "Afecciones orofaríngeas. Aproximación al paciente con disfagia",
+  "tier": "B",
+  "tier_reason": "frecuencia histórica observada (3 preguntas en los recopilatorios) + peso curricular",
+  "subtopics": [
     {
-     "title": "Llega el paciente",
-     "text": "Cocker de 4 meses con degluciones repetidas y alimento por la nariz."
+      "id": "D01-aproximacion",
+      "name": "Aproximación a la disfagia",
+      "tier": "B"
     },
     {
-     "title": "Datos relevantes",
-     "question": "¿Qué datos son relevantes?",
-     "options": [
-      "Edad",
-      "Degluciones repetidas",
-      "Alimento por la nariz",
-      "Color"
-     ],
-     "answer": [
-      0,
-      1,
-      2
-     ],
-     "explanation": "Típico de disfagia cricofaríngea congénita."
+      "id": "D01-oral",
+      "name": "Disfagia oral",
+      "tier": "B"
     },
     {
-     "title": "Pruebas",
-     "question": "¿Qué pides?",
-     "options": [
-      "Videofluoroscopia",
-      "Ecografía abdominal",
-      "CK",
-      "Biopsia"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Prueba de elección."
+      "id": "D01-mmm",
+      "name": "Miositis de músculos masticadores",
+      "tier": "A"
     },
     {
-     "title": "Diagnóstico",
-     "question": "Fallo de apertura del EES con faringe normal:",
-     "options": [
-      "Acalasia cricofaríngea",
-      "Asincronía",
-      "MMM",
-      "Megaesófago"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "El esfínter no se relaja."
+      "id": "D01-faringea",
+      "name": "Disfagia faríngea",
+      "tier": "B"
     },
     {
-     "title": "Tratamiento",
-     "question": "Plan",
-     "options": [
-      "Miectomía cricofaríngea (± prueba con toxina botulínica)",
-      "Toxina tetánica",
-      "Prednisolona",
-      "Metoclopramida"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Resuelve la mayoría."
+      "id": "D01-cricofaringea",
+      "name": "Disfagia cricofaríngea",
+      "tier": "A"
+    },
+    {
+      "id": "D01-aspiracion",
+      "name": "Neumonía por aspiración",
+      "tier": "B"
     }
-   ],
-   "take_home": "Videofluoroscopia → acalasia → miectomía/botulínica.",
-   "simulated": true
-  }
- ],
- "historical_audit": [
-  {
-   "id": "A0185",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "e"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0186",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "B0449",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a",
-    "b",
-    "e"
-   ],
-   "comment": "Correcta; c probablemente cierta; d falsa (eso es fase faríngea)."
-  }
- ],
- "videos": []
+  ],
+  "questions": [
+    {
+      "id": "D01-Q001",
+      "subtopic": "D01-aproximacion",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Disfagia es:",
+      "options": [
+        "Dificultad para prender, masticar, formar el bolo o tragar",
+        "Expulsión pasiva de contenido esofágico",
+        "Expulsión activa de contenido gástrico",
+        "Dolor abdominal"
+      ],
+      "answer": 0,
+      "explanation": "Se observa mientras el animal come.",
+      "why_wrong": [
+        "—",
+        "Regurgitación.",
+        "Vómito.",
+        "Cólico."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q002",
+      "subtopic": "D01-aproximacion",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Fases en que se localiza la disfagia:",
+      "options": [
+        "Solo oral",
+        "Oral, faríngea, cricofaríngea",
+        "Cefálica, gástrica, intestinal",
+        "Esofágica y gástrica"
+      ],
+      "answer": 1,
+      "explanation": "Clasificación funcional.",
+      "why_wrong": [
+        "No.",
+        "—",
+        "Fases de secreción.",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q003",
+      "subtopic": "D01-cricofaringea",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Técnica de imagen de elección en disfagia cricofaríngea:",
+      "options": [
+        "Ecografía",
+        "TC",
+        "Videofluoroscopia",
+        "Radiografía simple"
+      ],
+      "answer": 2,
+      "explanation": "Valora dinámicamente la coordinación faringe-esfínter.",
+      "why_wrong": [
+        "No.",
+        "Estática.",
+        "—",
+        "Estática."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0185"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q004",
+      "subtopic": "D01-cricofaringea",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "Disfagia cricofaríngea:",
+      "options": [
+        "Debilidad de la lengua",
+        "Megaesófago",
+        "Obstrucción pilórica",
+        "Falta de relajación del EES (acalasia) o incoordinación con la faringe (asincronía)"
+      ],
+      "answer": 3,
+      "explanation": "Enfermedad neuromuscular del esfínter esofágico superior.",
+      "why_wrong": [
+        "Oral.",
+        "Esófago.",
+        "Estómago.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0186"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q005",
+      "subtopic": "D01-cricofaringea",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Tratamientos de la acalasia cricofaríngea:",
+      "options": [
+        "Miotomía/miectomía cricofaríngea o toxina botulínica",
+        "Toxina tetánica",
+        "Metoclopramida",
+        "Prednisolona"
+      ],
+      "answer": 0,
+      "explanation": "Ambos reducen el tono del EES.",
+      "why_wrong": [
+        "—",
+        "Produce espasmo, no relajación.",
+        "No.",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "B0449",
+        "A0185",
+        "A0186"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q006",
+      "subtopic": "D01-cricofaringea",
+      "species": "perro",
+      "difficulty": 3,
+      "competence": "tratamiento",
+      "type": "trap",
+      "stem": "Riesgo de la miotomía en la asincronía cricofaríngea:",
+      "options": [
+        "Produce trismo",
+        "Puede empeorar la aspiración",
+        "Ninguno",
+        "Causa megaesófago siempre"
+      ],
+      "answer": 1,
+      "explanation": "Con la faringe descoordinada, abrir el esfínter facilita la aspiración.",
+      "why_wrong": [
+        "No.",
+        "—",
+        "Falso.",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q007",
+      "subtopic": "D01-cricofaringea",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Signo típico de la disfagia cricofaríngea:",
+      "options": [
+        "Vómito biliar",
+        "Melena",
+        "Múltiples intentos de deglución y salida de alimento por la nariz",
+        "Imposibilidad de abrir la boca"
+      ],
+      "answer": 2,
+      "explanation": "El bolo no pasa el EES.",
+      "why_wrong": [
+        "No.",
+        "No.",
+        "—",
+        "MMM."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "B0449"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q008",
+      "subtopic": "D01-mmm",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Presentación típica de la miositis de los músculos masticadores:",
+      "options": [
+        "Imposibilidad de cerrar la boca",
+        "Debilidad de extremidades",
+        "Megaesófago",
+        "Imposibilidad de abrir la boca (trismo) y dolor"
+      ],
+      "answer": 3,
+      "explanation": "Inflamación de músculos con fibras 2M.",
+      "why_wrong": [
+        "Neuropatía del trigémino.",
+        "No.",
+        "No.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0186"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q009",
+      "subtopic": "D01-mmm",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Prueba de elección en MMM:",
+      "options": [
+        "Anticuerpos frente a fibras tipo 2M",
+        "Anticuerpos frente a fibras 2C",
+        "AChR",
+        "CK sola"
+      ],
+      "answer": 0,
+      "explanation": "Falsos negativos tras corticoides.",
+      "why_wrong": [
+        "—",
+        "No.",
+        "Miastenia.",
+        "Inespecífica."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0186",
+        "B0449"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q010",
+      "subtopic": "D01-mmm",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Tratamiento de la MMM:",
+      "options": [
+        "Antibióticos",
+        "Prednisolona inmunosupresora con reducción lenta",
+        "Bedinvetmab",
+        "Forzar la apertura bajo anestesia"
+      ],
+      "answer": 1,
+      "explanation": "Proceso inmunomediado.",
+      "why_wrong": [
+        "No.",
+        "—",
+        "Anti-NGF para artrosis.",
+        "Daña."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "B0449"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q011",
+      "subtopic": "D01-oral",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Disfagia oral:",
+      "options": [
+        "Fallo del EES",
+        "Regurgitación",
+        "Dificultad para prender, masticar o llevar el bolo a la base de la lengua",
+        "Dificultad para pasar el bolo de la base de la lengua a la faringe"
+      ],
+      "answer": 2,
+      "explanation": "El paso a faringe es fase faríngea.",
+      "why_wrong": [
+        "Cricofaríngea.",
+        "Esófago.",
+        "—",
+        "Faríngea."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "B0449"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q012",
+      "subtopic": "D01-aspiracion",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Consistencia del alimento en disfagia faríngea/cricofaríngea:",
+      "options": [
+        "Líquidos",
+        "Pienso seco duro",
+        "Ayuno",
+        "Paté o bolos blandos, ajustando al paciente"
+      ],
+      "answer": 3,
+      "explanation": "Los líquidos se aspiran más fácilmente.",
+      "why_wrong": [
+        "Aumentan aspiración.",
+        "Difícil.",
+        "No.",
+        "—"
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0185"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q013",
+      "subtopic": "D01-faringea",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "Para el diagnóstico etiológico de la disfagia faríngea:",
+      "options": [
+        "Vídeo + exploración neurológica + videofluoroscopia y pruebas de la causa",
+        "Basta un vídeo",
+        "Solo radiografía",
+        "Solo CK"
+      ],
+      "answer": 0,
+      "explanation": "El vídeo localiza la fase, no la causa.",
+      "why_wrong": [
+        "—",
+        "Insuficiente.",
+        "No.",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "B0449"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q014",
+      "subtopic": "D01-aspiracion",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "pronóstico",
+      "type": "mcq",
+      "stem": "Complicación principal de la disfagia faríngea:",
+      "options": [
+        "Hepatitis",
+        "Neumonía por aspiración",
+        "Úlcera gástrica",
+        "Pancreatitis"
+      ],
+      "answer": 1,
+      "explanation": "Paso de alimento a vías aéreas.",
+      "why_wrong": [
+        "No.",
+        "—",
+        "No.",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [],
+      "priority": "B"
+    },
+    {
+      "id": "D01-Q015",
+      "subtopic": "D01-cricofaringea",
+      "species": "perro",
+      "difficulty": 3,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "Toxina botulínica vs tetánica:",
+      "options": [
+        "La tetánica relaja el EES",
+        "La botulínica causa trismo",
+        "Botulínica bloquea liberación de ACh (parálisis flácida); tetánica bloquea interneuronas inhibidoras (espasmo)",
+        "Ambas relajan"
+      ],
+      "answer": 2,
+      "explanation": "Por eso se usa la botulínica.",
+      "why_wrong": [
+        "Al revés.",
+        "No.",
+        "—",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0185",
+        "A0186"
+      ],
+      "priority": "B"
+    }
+  ],
+  "short_questions": [
+    {
+      "id": "D01-SQ01",
+      "q": "Diferencia acalasia y asincronía cricofaríngea y su tratamiento.",
+      "model_answer": "Acalasia: el EES no se relaja → miectomía o toxina botulínica, buen pronóstico. Asincronía: relaja a destiempo; la miectomía puede empeorar la aspiración. Diagnóstico por videofluoroscopia.",
+      "rubric": [
+        "Acalasia (0,25)",
+        "Asincronía (0,25)",
+        "Videofluoroscopia (0,25)",
+        "Tratamiento/riesgo (0,25)"
+      ]
+    },
+    {
+      "id": "D01-SQ02",
+      "q": "Diagnóstico y tratamiento de la MMM.",
+      "model_answer": "Trismo y dolor, atrofia temporal; anticuerpos anti-2M (falsos negativos con corticoides), CK, biopsia; prednisolona inmunosupresora con reducción lenta, dieta en papilla; no forzar apertura.",
+      "rubric": [
+        "Clínica (0,25)",
+        "Anti-2M (0,25)",
+        "Corticoides (0,25)",
+        "Manejo (0,25)"
+      ]
+    },
+    {
+      "id": "D01-SQ03",
+      "q": "¿Qué consistencia de alimento das a un perro con disfagia faríngea y por qué?",
+      "model_answer": "Paté o bolos blandos; los líquidos se aspiran con más facilidad; ajustar al paciente y vigilar neumonía por aspiración.",
+      "rubric": [
+        "Consistencia (0,5)",
+        "Aspiración (0,5)"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "D01-F001",
+      "type": "basic",
+      "front": "Disfagia",
+      "back": "Dificultad para prender, masticar o tragar.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F002",
+      "type": "basic",
+      "front": "Fases",
+      "back": "Oral, faríngea, cricofaríngea.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F003",
+      "type": "basic",
+      "front": "Imagen cricofaríngea",
+      "back": "Videofluoroscopia.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F004",
+      "type": "basic",
+      "front": "Acalasia vs asincronía",
+      "back": "No relaja vs relaja a destiempo.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F005",
+      "type": "basic",
+      "front": "Tratamiento acalasia",
+      "back": "Miectomía o toxina botulínica.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F006",
+      "type": "basic",
+      "front": "Miotomía en asincronía",
+      "back": "Riesgo de aspiración.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F007",
+      "type": "basic",
+      "front": "MMM signo",
+      "back": "Trismo (no abre la boca).",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F008",
+      "type": "basic",
+      "front": "MMM prueba",
+      "back": "Anticuerpos anti-2M.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F009",
+      "type": "basic",
+      "front": "Falso negativo 2M",
+      "back": "Tras corticoides.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F010",
+      "type": "basic",
+      "front": "MMM tratamiento",
+      "back": "Prednisolona inmunosupresora.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F011",
+      "type": "basic",
+      "front": "Consistencia",
+      "back": "Paté/bolos blandos, no líquidos.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    },
+    {
+      "id": "D01-F012",
+      "type": "basic",
+      "front": "Complicación",
+      "back": "Neumonía por aspiración.",
+      "tags": [
+        "D01",
+        "B"
+      ]
+    }
+  ],
+  "postits": [
+    {
+      "id": "D01-PI01",
+      "title": "FASES",
+      "body": "Oral, faríngea, cricofaríngea.",
+      "tier": "B"
+    },
+    {
+      "id": "D01-PI02",
+      "title": "CRICOFARÍNGEA",
+      "body": "Videofluoroscopia → miectomía o toxina botulínica.",
+      "tier": "B"
+    },
+    {
+      "id": "D01-PI03",
+      "title": "MMM",
+      "body": "Trismo → anti-2M → prednisolona.",
+      "tier": "B"
+    },
+    {
+      "id": "D01-PI04",
+      "title": "CORTICOIDES",
+      "body": "Falsos negativos de anti-2M.",
+      "tier": "B"
+    },
+    {
+      "id": "D01-PI05",
+      "title": "ALIMENTO",
+      "body": "Paté, no líquidos.",
+      "tier": "B"
+    },
+    {
+      "id": "D01-PI06",
+      "title": "ASPIRACIÓN",
+      "body": "Complicación principal.",
+      "tier": "B"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Disfagia",
+      "simple": "Dificultad para tragar",
+      "academic": "Alteración de la prensión, masticación o deglución",
+      "context": "Perro",
+      "example": "MMM",
+      "related": [
+        "Regurgitación"
+      ]
+    },
+    {
+      "term": "Acalasia cricofaríngea",
+      "simple": "Esfínter que no se abre",
+      "academic": "Falta de relajación del EES",
+      "context": "Cachorro",
+      "example": "Múltiples degluciones",
+      "related": [
+        "Miectomía"
+      ]
+    },
+    {
+      "term": "Asincronía cricofaríngea",
+      "simple": "Esfínter a destiempo",
+      "academic": "Relajación del EES descoordinada con la faringe",
+      "context": "Perro",
+      "example": "Riesgo de aspiración",
+      "related": [
+        "Videofluoroscopia"
+      ]
+    },
+    {
+      "term": "MMM",
+      "simple": "Miositis de la mandíbula",
+      "academic": "Miositis inmunomediada de músculos con fibras 2M",
+      "context": "Perro",
+      "example": "Trismo",
+      "related": [
+        "Anti-2M"
+      ]
+    },
+    {
+      "term": "Fibras 2M",
+      "simple": "Fibras de masticación",
+      "academic": "Isoforma de miosina exclusiva de músculos masticadores",
+      "context": "MMM",
+      "example": "Anticuerpos",
+      "related": [
+        "MMM"
+      ]
+    },
+    {
+      "term": "Videofluoroscopia",
+      "simple": "Rayos X en vídeo",
+      "academic": "Fluoroscopia dinámica con contraste",
+      "context": "Disfagia",
+      "example": "Cricofaríngea",
+      "related": [
+        "Disfagia"
+      ]
+    },
+    {
+      "term": "Toxina botulínica",
+      "simple": "Paraliza el músculo",
+      "academic": "Bloquea liberación presináptica de ACh",
+      "context": "Acalasia",
+      "example": "Prueba terapéutica",
+      "related": [
+        "Miectomía"
+      ]
+    },
+    {
+      "term": "Trismo",
+      "simple": "No abre la boca",
+      "academic": "Incapacidad de abrir la mandíbula",
+      "context": "MMM",
+      "example": "Dolor al abrir",
+      "related": [
+        "MMM"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Acalasia vs asincronía cricofaríngea",
+      "columns": [
+        "Rasgo",
+        "Acalasia",
+        "Asincronía",
+        "La pista que me permite distinguirlas en un examen"
+      ],
+      "rows": [
+        [
+          "Defecto",
+          "EES no se relaja",
+          "Relaja a destiempo",
+          "Videofluoroscopia"
+        ],
+        [
+          "Miectomía",
+          "Indicada",
+          "Riesgo de aspiración",
+          "Asincronía = cuidado con cirugía"
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "D01-CASE1",
+      "title": "Cachorro que no consigue tragar",
+      "species": "perro",
+      "difficulty": 2,
+      "steps": [
+        {
+          "title": "Llega el paciente",
+          "text": "Cocker de 4 meses con degluciones repetidas y alimento por la nariz."
+        },
+        {
+          "title": "Datos relevantes",
+          "question": "¿Qué datos son relevantes?",
+          "options": [
+            "Edad",
+            "Degluciones repetidas",
+            "Alimento por la nariz",
+            "Color"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Típico de disfagia cricofaríngea congénita."
+        },
+        {
+          "title": "Pruebas",
+          "question": "¿Qué pides?",
+          "options": [
+            "Videofluoroscopia",
+            "Ecografía abdominal",
+            "CK",
+            "Biopsia"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Prueba de elección."
+        },
+        {
+          "title": "Diagnóstico",
+          "question": "Fallo de apertura del EES con faringe normal:",
+          "options": [
+            "Acalasia cricofaríngea",
+            "Asincronía",
+            "MMM",
+            "Megaesófago"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "El esfínter no se relaja."
+        },
+        {
+          "title": "Tratamiento",
+          "question": "Plan",
+          "options": [
+            "Miectomía cricofaríngea (± prueba con toxina botulínica)",
+            "Toxina tetánica",
+            "Prednisolona",
+            "Metoclopramida"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Resuelve la mayoría."
+        }
+      ],
+      "take_home": "Videofluoroscopia → acalasia → miectomía/botulínica.",
+      "simulated": true
+    }
+  ],
+  "historical_audit": [
+    {
+      "id": "A0185",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "e"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0186",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "B0449",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a",
+        "b",
+        "e"
+      ],
+      "comment": "Correcta; c probablemente cierta; d falsa (eso es fase faríngea)."
+    }
+  ],
+  "videos": [],
+  "multi_questions": [
+    {
+      "id": "D01-M01",
+      "subtopic": "D01-aproximacion",
+      "species": "perro",
+      "difficulty": 1,
+      "style": "verdaderas",
+      "stem": "En relación con la disfagia en el perro, ¿cuáles de las siguientes afirmaciones son verdaderas?",
+      "options": [
+        "La disfagia y la regurgitación son sinónimos, ya que ambas cursan con expulsión pasiva de alimento",
+        "La disfagia se define como la dificultad para prender, masticar, formar el bolo o deglutir el alimento",
+        "La disfagia siempre tiene un origen neuromuscular",
+        "La disfagia de origen faríngeo nunca se asocia a neumonía por aspiración",
+        "La disfagia se clasifica funcionalmente en oral, faríngea y cricofaríngea",
+        "Observar comer al animal (o un vídeo del propietario) ayuda a localizar la fase afectada"
+      ],
+      "answers": [
+        1,
+        4,
+        5
+      ],
+      "explanation": "Disfagia = trastorno orofaríngeo; se localiza por fases y la complicación clave es la aspiración.",
+      "why": [
+        "F. La regurgitación es esofágica; la disfagia es orofaríngea.",
+        "V. Definición.",
+        "F. También estructural (cuerpos extraños, masas, dolor).",
+        "F. La aspiración es su complicación principal.",
+        "V. Clasificación por fases.",
+        "V. Primer paso práctico."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": []
+    },
+    {
+      "id": "D01-M02",
+      "subtopic": "D01-oral",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "Señala las afirmaciones FALSAS en relación con la disfagia oral:",
+      "options": [
+        "La disfagia oral cursa típicamente con múltiples intentos de deglución y salida de alimento por la nariz",
+        "El dolor oral (enfermedad periodontal, fracturas, abscesos) es causa frecuente de disfagia oral",
+        "Los animales con disfagia oral suelen deglutir normalmente una vez que el bolo llega a la faringe",
+        "La dificultad para pasar el bolo desde la base de la lengua a la faringe define la disfagia oral",
+        "La disfagia oral se diagnostica obligatoriamente por videofluoroscopia",
+        "En la disfagia oral el problema está en la prensión, la masticación o el transporte del bolo hasta la base de la lengua"
+      ],
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Trampa habitual: confundir el paso base de lengua→faringe (fase faríngea) con la fase oral.",
+      "why": [
+        "F. Eso es típico de la disfagia cricofaríngea.",
+        "V. Correcta.",
+        "V. Correcta: la deglución está conservada.",
+        "F. Eso es fase faríngea (trampa de B0449).",
+        "F. Suele bastar la exploración oral y la observación.",
+        "V. Correcta."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "B0449"
+      ]
+    },
+    {
+      "id": "D01-M03",
+      "subtopic": "D01-cricofaringea",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con la disfagia cricofaríngea, ¿cuáles son las respuestas verdaderas?",
+      "options": [
+        "La toxina tetánica es una alternativa a la botulínica para relajar el esfínter",
+        "La videofluoroscopia es la técnica de elección para su diagnóstico",
+        "La miectomía está especialmente indicada en la asincronía cricofaríngea",
+        "La radiografía simple es suficiente para diferenciar acalasia de asincronía",
+        "La toxina botulínica inyectada en el músculo cricofaríngeo puede usarse como tratamiento o prueba terapéutica",
+        "La miotomía/miectomía cricofaríngea es el tratamiento de la acalasia cricofaríngea",
+        "Puede deberse a falta de relajación del esfínter esofágico superior (acalasia) o a falta de coordinación con la contracción faríngea (asincronía)"
+      ],
+      "answers": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "explanation": "Acalasia vs asincronía solo se distinguen dinámicamente; la cirugía es segura solo en la acalasia.",
+      "why": [
+        "F. La tetánica produce espasmo.",
+        "V. A0185.",
+        "F. En la asincronía puede empeorar la aspiración.",
+        "F. Es estática; se necesita fluoroscopia.",
+        "V. B0449.",
+        "V. Correcto.",
+        "V. A0186."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0185",
+        "A0186",
+        "B0449"
+      ]
+    },
+    {
+      "id": "D01-M04",
+      "subtopic": "D01-mmm",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con la miositis de los músculos masticadores (MMM), indica las afirmaciones verdaderas:",
+      "options": [
+        "El tratamiento se basa en prednisolona a dosis inmunosupresoras con reducción lenta",
+        "La detección de anticuerpos frente a fibras tipo 2M es la prueba diagnóstica de elección",
+        "La característica es la imposibilidad de cerrar la boca (mandíbula caída)",
+        "Forzar la apertura de la boca bajo anestesia es el tratamiento de elección en la fase aguda",
+        "Se trata con bedinvetmab por su efecto antiinflamatorio muscular",
+        "Cursa típicamente con trismo (imposibilidad de abrir la boca) y dolor",
+        "El tratamiento con corticoides previo a la toma de muestra puede dar falsos negativos en la serología"
+      ],
+      "answers": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "explanation": "MMM: trismo → anti-2M (antes de corticoides) → prednisolona.",
+      "why": [
+        "V. Proceso inmunomediado.",
+        "V. A0186.",
+        "F. Eso sugiere neuropatía del trigémino.",
+        "F. Puede causar lesiones; no es el tratamiento.",
+        "F. Bedinvetmab es anti-NGF para dolor artrósico (trampa de B0449).",
+        "V. Clásico.",
+        "V. Importante."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0186",
+        "B0449"
+      ]
+    },
+    {
+      "id": "D01-M05",
+      "subtopic": "D01-cricofaringea",
+      "species": "perro",
+      "difficulty": 3,
+      "style": "caso",
+      "stem": "Un Cocker Spaniel de 3 meses presenta desde el destete varios intentos de deglución con cada bocado, tos al comer y salida de alimento por los ollares. La exploración oral es normal. Indica las correctas:",
+      "options": [
+        "Conviene descartar neumonía por aspiración con radiografía de tórax",
+        "Si se confirma acalasia cricofaríngea, la miectomía tiene en general buen pronóstico",
+        "La localización más probable de la disfagia es cricofaríngea",
+        "Se recomienda alimentar con líquidos para facilitar la deglución",
+        "Debe solicitarse una videofluoroscopia con contraste",
+        "El cuadro es compatible con MMM y debe solicitarse anti-2M en primer lugar",
+        "Dado que es congénito, la cirugía está siempre contraindicada"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Cachorro + degluciones repetidas + reflujo nasal = cricofaríngea; fluoroscopia antes de operar.",
+      "why": [
+        "V. Complicación frecuente.",
+        "V. Correcto.",
+        "V. Signos típicos.",
+        "F. Los líquidos se aspiran más.",
+        "V. Diagnóstico de elección.",
+        "F. Ni edad ni clínica (no hay trismo).",
+        "F. La acalasia congénita se opera."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0185",
+        "A0186"
+      ]
+    },
+    {
+      "id": "D01-M06",
+      "subtopic": "D01-faringea",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "En relación con la disfagia faríngea, señala las FALSAS:",
+      "options": [
+        "Los animales afectados presentan riesgo elevado de neumonía por aspiración",
+        "Un vídeo de la ingesta permite por sí solo establecer la causa",
+        "El pronóstico es siempre excelente aunque no se identifique la causa",
+        "La miotomía cricofaríngea es el tratamiento de elección de la disfagia faríngea",
+        "Suele tener origen neuromuscular (neuropatías, miopatías, miastenia gravis)",
+        "El reflejo nauseoso puede estar disminuido o ausente"
+      ],
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "La disfagia faríngea suele ser neuromuscular y su riesgo principal es la aspiración.",
+      "why": [
+        "V. Correcta.",
+        "F. Solo localiza la fase; la causa requiere más pruebas.",
+        "F. Es reservado, sobre todo con aspiración.",
+        "F. No: empeora la aspiración.",
+        "V. Correcta.",
+        "V. Correcta."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "B0449"
+      ]
+    },
+    {
+      "id": "D01-M07",
+      "subtopic": "D01-aspiracion",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En el manejo del paciente con disfagia faríngea o cricofaríngea, ¿qué medidas son correctas?",
+      "options": [
+        "Ofrecer alimento en consistencia de paté o bolos blandos, ajustada a cada paciente",
+        "Restringir el agua totalmente durante semanas",
+        "Ofrecer preferentemente líquidos porque se tragan con menos esfuerzo",
+        "Vigilar tos, fiebre y taquipnea como signos de neumonía por aspiración",
+        "Considerar sonda de gastrostomía si la aspiración es recurrente",
+        "Administrar metoclopramida como tratamiento de la disfagia faríngea"
+      ],
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Consistencia adecuada, alimentación enteral alternativa y vigilancia de la aspiración.",
+      "why": [
+        "V. Reduce aspiración.",
+        "F. Riesgo de deshidratación; se adapta la forma de ofrecerla.",
+        "F. Los líquidos se aspiran más.",
+        "V. Correcto.",
+        "V. Evita la vía oral.",
+        "F. No actúa sobre músculo estriado faríngeo."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0185"
+      ]
+    },
+    {
+      "id": "D01-M08",
+      "subtopic": "D01-mmm",
+      "species": "perro",
+      "difficulty": 3,
+      "style": "falsas",
+      "stem": "En relación con el diagnóstico diferencial de un perro que no puede abrir la boca, señala las afirmaciones FALSAS:",
+      "options": [
+        "La MMM afecta selectivamente a los músculos con fibras tipo 2M",
+        "La MMM es una miopatía generalizada que afecta igualmente a los músculos de las extremidades",
+        "La CK puede estar normal o solo moderadamente elevada en la MMM",
+        "La atrofia de los músculos temporales nunca aparece en la MMM crónica",
+        "Un resultado negativo de anti-2M descarta la MMM aunque el perro haya recibido prednisolona",
+        "Las alteraciones de la articulación temporomandibular y los procesos retrobulbares son diagnósticos diferenciales"
+      ],
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "La biopsia y la historia de corticoides son claves para interpretar la serología.",
+      "why": [
+        "V. Correcta.",
+        "F. Es focal; la generalizada es polimiositis.",
+        "V. Correcta.",
+        "F. Es típica de la fase crónica.",
+        "F. Falsos negativos tras corticoides.",
+        "V. Correcta."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+      "historical": [
+        "A0186"
+      ]
+    }
+  ]
 }
