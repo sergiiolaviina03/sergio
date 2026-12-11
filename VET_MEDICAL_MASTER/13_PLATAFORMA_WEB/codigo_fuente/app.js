@@ -29,7 +29,56 @@ let S; try { S = Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY) || 
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { console.warn(e); } };
 const topicState = id => (S.topics[id] = S.topics[id] || { status: 'pend', visits: 0, last: 0 });
 function recent(type, id, title) { S.recent = [{ type, id, title, t: Date.now() }, ...S.recent.filter(r => !(r.type === type && r.id === id))].slice(0, 12); save(); }
-function logAnswer(qid, chosen, ok) { (S.answers[qid] = S.answers[qid] || []).push({ t: Date.now(), c: chosen, ok }); }
+function logAnswer(qid, chosen, ok, silent) { (S.answers[qid] = S.answers[qid] || []).push({ t: Date.now(), c: chosen, ok }); gain(ok ? 10 : 2, silent ? null : (ok ? '✔ +10 XP' : '+2 XP · ¡de los errores se aprende!'), 'q'); }
+
+/* ---------------- motivación: XP, racha, nivel, logros ---------------- */
+const today = () => new Date().toISOString().slice(0, 10);
+S.xp = S.xp || 0; S.days = S.days || {}; S.goal = S.goal || 30; S.badges = S.badges || {};
+const LEVELS = [[0, 'Estudiante de 5º'], [300, 'Alumno interno'], [900, 'Interno de clínica'], [2000, 'Residente junior'], [3500, 'Residente senior'], [5500, 'Clínico de referencia'], [8000, 'Diplomado ECVIM'], [12000, 'Leyenda de Médica']];
+function levelInfo(xp = S.xp) { let i = 0; while (i + 1 < LEVELS.length && xp >= LEVELS[i + 1][0]) i++; const a = LEVELS[i][0], b = (LEVELS[i + 1] || [a + 1])[0]; return { n: i + 1, name: LEVELS[i][1], next: LEVELS[i + 1] ? LEVELS[i + 1][1] : null, p: LEVELS[i + 1] ? Math.round(100 * (xp - a) / (b - a)) : 100, toNext: Math.max(0, b - xp) }; }
+function streak() { let n = 0; const d = new Date(); if (!S.days[today()]) d.setDate(d.getDate() - 1); while (S.days[d.toISOString().slice(0, 10)]) { n++; d.setDate(d.getDate() - 1); } return n; }
+const todayCount = () => (S.days[today()] || {}).q || 0;
+function toast(msg) { if (!msg) return; let el = $('#toast'); if (!el) { el = document.createElement('div'); el.id = 'toast'; el.className = 'toast'; document.body.appendChild(el); } el.textContent = msg; el.classList.add('on'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('on'), 1600); }
+function confetti() {
+  const c = document.createElement('canvas'); c.className = 'confetti'; c.width = innerWidth; c.height = innerHeight; document.body.appendChild(c); const x = c.getContext('2d');
+  const cols = ['#5B4BFF', '#00B3A4', '#F59E0B', '#E0344B', '#16A34A', '#8E5CFF']; const ps = Array.from({ length: 140 }, () => ({ x: innerWidth / 2, y: innerHeight / 3, vx: (Math.random() - .5) * 14, vy: Math.random() * -12 - 3, r: Math.random() * 6 + 3, c: cols[Math.random() * 6 | 0], a: Math.random() * 6 }));
+  let f = 0; (function tick() { x.clearRect(0, 0, c.width, c.height); ps.forEach(p => { p.x += p.vx; p.y += p.vy; p.vy += .35; p.a += .2; x.fillStyle = p.c; x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); x.restore(); }); if (++f < 120) requestAnimationFrame(tick); else c.remove(); })();
+}
+const BADGES = [
+  ['first', '🐣', 'Primer paso', 'Responde tu primera pregunta', () => Object.keys(S.answers).length >= 1],
+  ['q50', '🎯', 'Calentando', '50 preguntas respondidas', () => Object.keys(S.answers).length >= 50],
+  ['q200', '🔥', 'Imparable', '200 preguntas respondidas', () => Object.keys(S.answers).length >= 200],
+  ['q500', '🧠', 'Banco devorado', '500 preguntas respondidas', () => Object.keys(S.answers).length >= 500],
+  ['goal', '✅', 'Objetivo diario', 'Cumple el objetivo de un día', () => Object.values(S.days).some(d => d.q >= S.goal)],
+  ['s3', '📆', 'Racha de 3', '3 días seguidos estudiando', () => streak() >= 3],
+  ['s7', '🏃', 'Semana perfecta', '7 días seguidos', () => streak() >= 7],
+  ['fc100', '🃏', 'Memoria de elefante', '100 repasos de flashcards', () => Object.values(S.days).reduce((s, d) => s + (d.f || 0), 0) >= 100],
+  ['case', '🩺', 'Clínico', 'Completa un caso clínico', () => Object.keys(S.caseDone).length >= 1],
+  ['case5', '🏥', 'Jefe de planta', '5 casos clínicos', () => Object.keys(S.caseDone).length >= 5],
+  ['sim', '📝', 'Simulacro superado', 'Aprueba un examen o simulacro', () => S.attempts.some(a => a.blocksPass && a.score / a.max >= .5)],
+  ['dom1', '🥇', 'Tema dominado', 'Domina tu primer tema', () => TOPICS.some(t => topicStatus(t.id) === 'dom')],
+  ['domS', '👑', 'Rey de la S', 'Domina todos los temas S', () => TOPICS.filter(t => t.tier === 'S').every(t => topicStatus(t.id) === 'dom')],
+  ['lvl5', '🎓', 'Residente senior', 'Alcanza el nivel 5', () => levelInfo().n >= 5],
+];
+function gain(xp, msg, kind) {
+  const d = (S.days[today()] = S.days[today()] || {}); if (kind) d[kind] = (d[kind] || 0) + 1;
+  const before = levelInfo().n; S.xp += xp; save(); toast(msg);
+  if (kind === 'q' && d.q === S.goal) { toast('🎉 ¡Objetivo diario cumplido!'); confetti(); }
+  if (levelInfo().n > before) { setTimeout(() => { toast(`🎓 ¡Nivel ${levelInfo().n}: ${levelInfo().name}!`); confetti(); }, 900); }
+  BADGES.forEach(([id, e, n, , test]) => { if (!S.badges[id]) { let ok = false; try { ok = test(); } catch (er) {} if (ok) { S.badges[id] = Date.now(); save(); setTimeout(() => toast(`${e} Logro desbloqueado: ${n}`), 1700); } } });
+  updateChip();
+}
+function updateChip() { const el = $('#xpChip'); if (el) el.innerHTML = `<span class="fire">🔥</span>${streak()}<span class="lbl"> días</span> · ⭐ ${S.xp}<span class="lbl"> XP</span>`; }
+const QUOTES = ['Cada pregunta fallada hoy es una que aciertas el día del examen.', 'No hace falta saberlo todo: hace falta saber lo que cae. Y eso ya lo tienes priorizado.', 'Entender el porqué vale más que memorizar diez listas.', '20 minutos al día ganan a 5 horas la víspera.', 'Los bloques se aprueban por separado: ninguno se queda atrás.', 'Hoy un tema, mañana otro. Así se domina Médica.', 'Si te cuesta, vas por buen camino: así se fija la memoria.'];
+const BLOCK_COLOR = { D: 'var(--bD)', R: 'var(--bR)', E: 'var(--bE)', P: 'var(--bP)', C: 'var(--bC)' };
+const IMG = D.images || {}; IMG.hero = IMG.hero || IMG.block_D;
+const coverCache = {};
+function cover(t) { if (coverCache[t.id] != null) return coverCache[t.id]; const m = (t.html || '').match(/<svg[\s\S]*?<\/svg>/); return (coverCache[t.id] = m ? m[0].replace(/<marker[\s\S]*?<\/marker>/g, '') : ''); }
+function topicCard(t) {
+  const s = topicStatus(t.id), q = topicQStats(t.id), p = pct(q.ok, q.total);
+  return `<a class="tcard" href="#/tema/${t.id}" style="--bc:${BLOCK_COLOR[t.block] || 'var(--brand)'}"><div class="cover">${cover(t)}<span class="tid">${t.id}</span>${tierBadge(t.tier)}</div>
+  <div class="b"><div class="tt">${esc(t.title)}</div><div class="bar"><i style="width:${p}%"></i></div><div class="meta"><span>${q.done}/${q.total} preguntas · ${p}% aciertos</span><span class="status ${s}">${STATUS_LABEL[s]}</span></div></div></a>`;
+}
 
 /* ---------------- tema claro/oscuro ---------------- */
 const applyTheme = th => { document.documentElement.dataset.theme = th; };
@@ -67,45 +116,65 @@ function render() {
   $('#sidebar').classList.remove('open');
   for (const [re, fn] of routes) { const m = h.match(re); if (m) { fn(...m.slice(1).map(decodeURIComponent)); break; } }
   const sec = h.split('/')[1] || 'dash';
-  $$('.sidebar a').forEach(a => a.classList.toggle('active', a.dataset.nav === ({ tema: 'biblioteca', caso: 'casos', examrun: 'examen' }[sec] || sec || 'dash')));
+  const navk = ({ tema: 'estudio', caso: 'casos', examrun: 'examen' }[sec.split('?')[0]] || sec.split('?')[0] || 'dash');
+  $$('.sidebar a, .bottomnav a').forEach(a => a.classList.toggle('active', a.dataset.nav === navk));
   main.focus({ preventScroll: true });
 }
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+setTimeout(updateChip, 0);
 
 /* ================= PANEL ================= */
 route(/^\/$/, () => {
   const st = TOPICS.map(t => topicStatus(t.id));
-  const nDom = st.filter(s => s === 'dom').length, nEst = st.filter(s => s === 'est').length, nPend = st.filter(s => s === 'pend').length;
+  const nDom = st.filter(x => x === 'dom').length, nEst = st.filter(x => x === 'est').length;
   const answered = Object.keys(S.answers).filter(k => Q[k]).length;
+  const okN = Object.entries(S.answers).filter(([k, a]) => Q[k] && a[a.length - 1].ok).length;
   const sims = S.attempts.filter(a => a.max);
-  const avg = sims.length ? (sims.reduce((s, a) => s + Math.max(0, a.score) / a.max * 10, 0) / sims.length).toFixed(2) : '—';
-  const errs = TOPICS.map(t => ({ t, w: (t.questions || []).reduce((s, q) => s + qStats(q.id).wrong, 0) })).filter(x => x.w).sort((a, b) => b.w - a.w).slice(0, 6);
+  const avg = sims.length ? (sims.reduce((x, a) => x + Math.max(0, a.score) / a.max * 10, 0) / sims.length).toFixed(1) : '—';
   const order = { S: 0, A: 1, B: 2, C: 3, D: 4 };
-  const reco = TOPICS.filter(t => topicStatus(t.id) !== 'dom').sort((a, b) => (order[a.tier] ?? 5) - (order[b.tier] ?? 5) || topicQStats(b.id).wrong - topicQStats(a.id).wrong).slice(0, 6);
+  const reco = TOPICS.filter(t => topicStatus(t.id) !== 'dom').sort((a, b) => (order[a.tier] ?? 5) - (order[b.tier] ?? 5) || topicQStats(b.id).wrong - topicQStats(a.id).wrong);
+  const next = reco[0];
   const dueFC = Object.values(FC).filter(f => S.flash[f.id] && S.flash[f.id].due <= Date.now()).length;
+  const newFC = Object.values(FC).filter(f => !S.flash[f.id]).length;
+  const wrongN = Object.entries(S.answers).filter(([k, a]) => Q[k] && !a[a.length - 1].ok).length;
+  const L = levelInfo(), tq = todayCount(), prog = pct(nDom + nEst * 0.5, TOPICS.length);
+  const h = new Date().getHours(), hi = h < 7 ? 'Buenas noches' : h < 14 ? 'Buenos días' : h < 21 ? 'Buenas tardes' : 'Buenas noches';
+  const quote = QUOTES[new Date().getDate() % QUOTES.length];
+  const last = S.recent[0];
+  const blocks = ['D', 'R', 'P', 'C'].map(b => { const ts = TOPICS.filter(t => examBlock(t.id) === b); const done = ts.reduce((x, t) => x + topicQStats(t.id).ok, 0), tot = ts.reduce((x, t) => x + topicQStats(t.id).total, 0); return { b, ts, p: pct(done, tot) }; });
+  const bimg = { D: IMG.block_D, R: IMG.block_R, P: IMG.block_P, C: IMG.block_C };
   main.innerHTML = `
-  <h1 class="page">Panel de estudio</h1>
-  ${D.notice ? `<div class="warn-banner">${D.notice}</div>` : ''}
-  <div class="grid g4">
-    <div class="card"><div class="kpi">${pct(nDom + nEst * 0.5, TOPICS.length)}%</div><div class="kpi-l">Progreso de la asignatura</div><div class="bar" style="margin-top:8px"><i style="width:${pct(nDom + nEst * 0.5, TOPICS.length)}%"></i></div></div>
-    <div class="card"><div class="kpi">${nDom}<small> / ${TOPICS.length}</small></div><div class="kpi-l">Temas dominados · ${nEst} estudiados · ${nPend} pendientes</div></div>
-    <div class="card"><div class="kpi">${answered}<small> / ${ALLQ.length}</small></div><div class="kpi-l">Preguntas del banco respondidas</div></div>
-    <div class="card"><div class="kpi">${avg}</div><div class="kpi-l">Media de simulacros/exámenes (sobre 10) · ${sims.length} intentos</div></div>
+  <section class="hero ${IMG.hero ? 'has-img' : ''}" ${IMG.hero ? `style="--img:url('${IMG.hero}')"` : ''}>
+    <h1>${hi} 👋</h1>
+    <p><b>Clínica Médica Veterinaria II · USC</b> — ${prog}% de la asignatura en marcha. Nivel ${L.n}: <b>${esc(L.name)}</b>${L.next ? ` · te faltan ${L.toNext} XP para «${esc(L.next)}»` : ''}.</p>
+    <p class="quote">«${esc(quote)}»</p>
+    <div class="row">${next ? `<a class="btn big" href="#/tema/${next.id}">▶ Seguir con ${next.id}</a>` : ''}<a class="btn big ghost" href="#/examen">⏱ Test rápido</a>${last ? `<a class="btn ghost" href="${last.type === 'tema' ? '#/tema/' + last.id : last.type === 'caso' ? '#/caso/' + last.id : '#/' + last.type}">↩ ${esc(last.title.slice(0, 40))}</a>` : ''}</div>
+  </section>
+  <div class="stats">
+    <div class="stat"><div class="ic" style="background:#FFF1E6">🔥</div><div><div class="v">${streak()} días</div><div class="l">Racha de estudio</div></div></div>
+    <div class="stat"><div class="ic" style="background:#EEEBFF">⭐</div><div><div class="v">${S.xp} XP</div><div class="l">Nivel ${L.n} · ${esc(L.name)}</div><div class="bar" style="margin-top:6px;width:120px"><i style="width:${L.p}%"></i></div></div></div>
+    <div class="stat"><div class="ic" style="background:#E6FBF4">🎯</div><div><div class="v">${answered}<small style="font-size:.55em;color:var(--text2)"> / ${ALLQ.length}</small></div><div class="l">Preguntas hechas · ${pct(okN, answered)}% aciertos</div></div></div>
+    <div class="stat"><div class="ic" style="background:#E6F3FF">📝</div><div><div class="v">${avg}</div><div class="l">Nota media simulacros (${sims.length})</div></div></div>
   </div>
   <div class="grid g2">
-    <div class="card"><h3>Prioridades de estudio recomendadas</h3>
-      <p class="hint">Orden: prioridad histórica (S→D) y número de fallos. Recuerda que cada bloque se aprueba por separado (≥50%).</p>
-      <div class="topic-list">${reco.map(t => topicRow(t)).join('') || '<p class="empty">¡Todo dominado!</p>'}</div></div>
-    <div class="card"><h3>Temas con más errores</h3>
-      ${errs.length ? `<div class="topic-list">${errs.map(x => `<a class="topic-item" href="#/errores?t=${x.t.id}"><span class="tid">${x.t.id}</span><span class="tt">${esc(x.t.title)}</span><span class="pill">${x.w} fallos</span></a>`).join('')}</div>` : '<p class="empty">Aún no hay errores registrados.</p>'}
-      <h3>Repaso pendiente</h3><p>${dueFC ? `<a class="btn primary" href="#/flashcards">🃏 ${dueFC} flashcards para repasar hoy</a>` : '<span class="empty">No hay flashcards vencidas.</span>'}</p>
-      <h3>Últimos materiales consultados</h3>
-      ${S.recent.length ? `<ul>${S.recent.slice(0, 8).map(r => `<li><a href="${r.type === 'tema' ? '#/tema/' + r.id : r.type === 'caso' ? '#/caso/' + r.id : '#/' + r.type}">${esc(r.title)}</a> <small class="muted">${fmtDate(r.t)}</small></li>`).join('')}</ul>` : '<p class="empty">Nada todavía.</p>'}
-    </div>
+    <div class="card"><h3>📋 Tu plan de hoy</h3>
+      <div class="row" style="gap:18px;align-items:center;margin-bottom:12px"><div class="ring" style="--p:${Math.min(100, pct(tq, S.goal))}"><div><b>${tq}/${S.goal}</b><small>preguntas</small></div></div>
+      <div><b>${tq >= S.goal ? '¡Objetivo cumplido! 🎉' : `Te faltan ${S.goal - tq} preguntas`}</b><p class="hint">Objetivo diario: <select id="goalSel">${[15, 30, 50, 80, 120].map(n => `<option ${n === S.goal ? 'selected' : ''}>${n}</option>`).join('')}</select> preguntas</p></div></div>
+      <div class="plan">
+        ${next ? `<a href="#/tema/${next.id}"><span class="ic">📖</span><span><div class="t">Estudia ${next.id} · ${esc(next.title.slice(0, 48))}</div><div class="d">Prioridad ${next.tier} · lo que más cae primero</div></span></a>` : ''}
+        ${next ? `<a href="#/tema/${next.id}?tab=preguntas"><span class="ic">❓</span><span><div class="t">Test del tema ${next.id}</div><div class="d">${topicQStats(next.id).total} preguntas con explicación</div></span></a>` : ''}
+        <a href="#/flashcards" class="${dueFC ? '' : 'done'}"><span class="ic">🃏</span><span><div class="t">${dueFC ? `${dueFC} flashcards para repasar` : 'Flashcards al día'}</div><div class="d">${newFC} nuevas disponibles · repetición espaciada</div></span></a>
+        ${wrongN ? `<a href="#/errores"><span class="ic">🔁</span><span><div class="t">Recupera ${wrongN} fallos</div><div class="d">Lo que fallas es lo que más rinde repasar</div></span></a>` : ''}
+        <a href="#/videos"><span class="ic">🎬</span><span><div class="t">Vídeo del tema</div><div class="d">Lo esencial en ~7 minutos, con subtítulos</div></span></a>
+      </div></div>
+    <div class="card"><h3>🏅 Logros</h3><div class="badges">${BADGES.slice(0, 8).map(([id, e, n, d]) => `<div class="badge ${S.badges[id] ? '' : 'locked'}"><div class="e">${e}</div><div class="n">${n}</div><div class="d">${d}</div></div>`).join('')}</div><p><a class="btn small" href="#/logros">Ver todos</a></p></div>
   </div>
-  <div class="card"><h3>Estado por bloque</h3>
-    ${BLOCKS.map(b => `<h4>${esc(b.nombre)}</h4><div class="topic-list">${b.temas.map(tt => T[tt.id] ? topicRow(T[tt.id]) : `<div class="topic-item"><span class="tid">${tt.id}</span><span class="tt">${esc(tt.titulo)}</span><span class="pill">sin contenido</span></div>`).join('')}</div>`).join('')}
-  </div>`;
+  <h2 style="border:0;margin:8px 0 12px">Bloques del examen <span class="hint">· cada uno se aprueba por separado (≥ 50%)</span></h2>
+  <div class="blocks">${blocks.map(x => `<a class="block-card" href="#/estudio?b=${x.b}" style="--bc:${BLOCK_COLOR[x.b]};${bimg[x.b] ? `--img:url('${bimg[x.b]}')` : ''}"><h3>${esc(BLOCK_NAME[x.b])}</h3><div class="m">${x.ts.length} temas · ${x.p}% de aciertos</div><div class="bar"><i style="width:${x.p}%"></i></div></a>`).join('')}</div>
+  <h2 style="border:0;margin:8px 0 12px">Lo siguiente que más rinde</h2>
+  <div class="tcards">${reco.slice(0, 6).map(topicCard).join('') || '<p class="empty">¡Todo dominado! 👑</p>'}</div>
+  ${IMG._credits ? `<p class="credit" style="margin-top:20px">Fotos: ${IMG._credits}</p>` : ''}`;
+  $('#goalSel').onchange = e => { S.goal = +e.target.value; save(); render(); };
 });
 function topicRow(t) {
   const s = topicStatus(t.id), q = topicQStats(t.id);
@@ -162,19 +231,22 @@ route(/^\/biblioteca\/pdf$/, () => {
 });
 
 /* ================= TEMA (modo estudio) ================= */
-route(/^\/estudio$/, () => {
-  main.innerHTML = `<h1 class="page">Modo estudio</h1><p class="hint">Elige un tema. Cada tema se puede estudiar en lectura (3 niveles), esquemas, resumen rápido, flashcards, preguntas, casos clínicos y vídeos.</p>${BLOCKS.map(b => `<div class="card"><h3>${esc(b.nombre)}</h3><div class="topic-list">${b.temas.map(tt => T[tt.id] ? topicRow(T[tt.id]) : '').join('')}</div></div>`).join('')}`;
+route(/^\/estudio(?:\?b=([A-Z]))?$/, (fb) => {
+  main.innerHTML = `<h1 class="page">Modo estudio</h1><p class="hint">Elige un tema: lectura en 3 niveles, esquemas, resumen, flashcards, test, casos y vídeo.</p>${BLOCKS.map(b => { const ts = b.temas.map(tt => T[tt.id]).filter(Boolean); if (fb && !ts.some(t => examBlock(t.id) === fb)) return ''; return `<h2 style="border:0;margin:18px 0 12px">${esc(b.nombre)}</h2><div class="tcards">${ts.map(topicCard).join('')}</div>`; }).join('')}`;
 });
 route(/^\/tema\/([A-Z]\d\d)(?:\?(.*))?$/, (id, qs) => {
   const t = T[id]; if (!t) { main.innerHTML = '<p>Tema no encontrado.</p>'; return; }
   const st = topicState(id); st.visits++; st.last = Date.now(); if (st.status === 'pend') st.status = 'est'; save(); recent('tema', id, `${id} · ${t.title}`);
   const params = new URLSearchParams(qs || ''); const tab = params.get('tab') || 'lectura';
-  const tabs = [['lectura', '📖 Lectura'], ['resumen', '⚡ Resumen'], ['esquemas', '🖼 Esquemas y dibujos'], ['tablas', '⚖ Tablas'], ['postits', '🟨 Post-its'], ['flash', '🃏 Flashcards'], ['preguntas', '❓ Preguntas'], ['cortas', '✍ Razonamiento clínico'], ['casos', '🩺 Casos'], ['historico', '🗂 Histórico'], ['videos', '🎬 Vídeos']];
+  const tabs = [['lectura', '📖 Lectura'], ['resumen', '⚡ Resumen'], ['esquemas', '🖼 Esquemas y dibujos'], ['tablas', '⚖ Tablas'], ['postits', '🟨 Post-its'], ['flash', '🃏 Flashcards'], ['preguntas', '❓ Preguntas'], ['cortas', '✍ Razonamiento clínico'], ['casos', '🩺 Casos'], ['historico', '🗂 Histórico'], ['videos', '🎬 Vídeo']];
   const s = topicQStats(id);
-  main.innerHTML = `<div class="row" style="justify-content:space-between"><div><span class="pill">${BLOCK_NAME[examBlock(id)]}</span> ${tierBadge(t.tier)} <span class="hint">${esc(t.tier_reason || '')}</span></div>
-    <div class="row"><label class="hint">Estado: <select id="stSel">${Object.entries(STATUS_LABEL).map(([k, v]) => `<option value="${k}" ${topicStatus(id) === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label><span class="hint">${s.done}/${s.total} preguntas · ${s.ok} aciertos</span></div></div>
+  const hasVid = (D.videos || []).some(v => v.topic === id);
+  main.innerHTML = `<section class="thero" style="--bc:${BLOCK_COLOR[t.block] || 'var(--brand)'}"><div class="ring" style="--p:${pct(s.ok, s.total)}"><div><b>${pct(s.ok, s.total)}%</b><small>aciertos</small></div></div>
+    <div><span class="pill">${t.id} · ${BLOCK_NAME[examBlock(id)]}</span> ${tierBadge(t.tier)}</div><h1>${esc(t.title)}</h1><p style="margin:0;opacity:.9;max-width:640px;font-size:.9em">${esc(t.tier_reason || '')}</p>
+    <div class="row">${hasVid ? `<a class="btn" href="#/tema/${id}?tab=videos">🎬 Ver vídeo</a>` : ''}<a class="btn ghost" href="#/tema/${id}?tab=preguntas">❓ Test (${s.total})</a><a class="btn ghost" href="#/tema/${id}?tab=flash">🃏 Flashcards</a>
+    <label class="hint" style="color:#fff">Estado <select id="stSel">${Object.entries(STATUS_LABEL).map(([k, v]) => `<option value="${k}" ${topicStatus(id) === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label></div></section>
     <div class="tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" class="${k === tab ? 'on' : ''}" data-tab="${k}">${l}</button>`).join('')}</div><div id="tabBody"></div>`;
-  $('#stSel').onchange = e => { topicState(id).status = e.target.value; save(); };
+  $('#stSel').onchange = e => { topicState(id).status = e.target.value; save(); if (e.target.value === 'dom') { confetti(); gain(50, '🥇 Tema dominado · +50 XP', 'd'); } };
   $$('.tabs button').forEach(b => b.onclick = () => { location.hash = `#/tema/${id}?tab=${b.dataset.tab}`; });
   const body = $('#tabBody');
   const div = document.createElement('div'); div.innerHTML = t.html || '';
@@ -314,11 +386,11 @@ function runExam(cfg) {
     if (finished) return; finished = true; clearInterval(timer);
     let correct = 0, wrong = 0, blank = 0; const byB = {};
     qs.forEach((q, i) => { const b = examBlock(q.topic); byB[b] = byB[b] || { n: 0, ok: 0, wrong: 0 }; byB[b].n++;
-      if (ans[i] == null) blank++; else { const ok = ans[i] === q.answer; logAnswer(q.id, ans[i], ok); if (ok) { correct++; byB[b].ok++; } else { wrong++; byB[b].wrong++; } } });
+      if (ans[i] == null) blank++; else { const ok = ans[i] === q.answer; logAnswer(q.id, ans[i], ok, true); if (ok) { correct++; byB[b].ok++; } else { wrong++; byB[b].wrong++; } } });
     const score = correct - wrong * cfg.penalty; const max = qs.length;
     const blocksPass = Object.values(byB).every(b => b.ok / b.n >= 0.5);
     const passed = blocksPass && score / max >= 0.5;
-    S.attempts.push({ date: Date.now(), title: cfg.title, mode: cfg.mode, simId: cfg.simId || null, score, max, correct, wrong, blank, blocksPass, dur: Math.round((Date.now() - t0) / 1000), items: qs.map((q, i) => ({ q: q.id, c: ans[i] })) });
+    gain(20, "📝 Examen entregado · +20 XP", "e"); S.attempts.push({ date: Date.now(), title: cfg.title, mode: cfg.mode, simId: cfg.simId || null, score, max, correct, wrong, blank, blocksPass, dur: Math.round((Date.now() - t0) / 1000), items: qs.map((q, i) => ({ q: q.id, c: ans[i] })) });
     save();
     $('#tm').textContent = '';
     $('#qa').insertAdjacentHTML('beforebegin', `<div class="card" id="res"><h3>${passed ? '✔ Aprobado' : '✘ No aprobado'} — ${(Math.max(0, score) / max * 10).toFixed(2)} / 10</h3>
@@ -380,7 +452,7 @@ function flashSession(container, ids, simple) {
     if (g === 'again') { c.rep = 0; c.int = 0; c.lapses++; c.ef = Math.max(1.3, c.ef - .2); c.due = Date.now() + 10 * 60000; ids.push(id); }
     else { const q = { hard: 3, good: 4, easy: 5 }[g]; c.ef = Math.max(1.3, c.ef + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02))); c.rep++;
       c.int = c.rep === 1 ? (g === 'easy' ? 3 : 1) : c.rep === 2 ? (g === 'hard' ? 3 : 6) : Math.round(c.int * (g === 'hard' ? 1.2 : c.ef) * (g === 'easy' ? 1.3 : 1)); c.due = Date.now() + c.int * day; }
-    S.flash[id] = c; save(); i++; flipped = false; show();
+    S.flash[id] = c; gain(3, null, 'f'); i++; flipped = false; show();
   };
   const key = e => { if (!container.isConnected) { document.removeEventListener('keydown', key); return; } if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
     if (e.code === 'Space') { e.preventDefault(); flipped = !flipped; show(); } else if (flipped && '1234'.includes(e.key)) { const b = $$('[data-g]', container)[+e.key - 1]; if (b) b.click(); } };
@@ -413,7 +485,7 @@ route(/^\/caso\/(.+)$/, (cid) => {
       $('.cfb', el).innerHTML = `<div class="expl"><b>${ok ? '✔ Bien razonado' : '✘ Revisa'}</b><p style="white-space:pre-wrap">${esc(s.explanation || '')}</p></div>`; chk.remove(); $('#cNext').disabled = false; }; }
     el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
-  $('#cNext').onclick = () => { k++; if (k < c.steps.length) step(); else { S.caseDone[cid] = { t: Date.now(), score, asked }; save(); cs.insertAdjacentHTML('beforeend', `<div class="card"><h3>Caso completado: ${score}/${asked} decisiones correctas</h3><div class="box exam"><h4>Mensaje para el examen</h4><p>${esc(c.take_home || '')}</p></div></div>`); $('#cNext').remove(); } };
+  $('#cNext').onclick = () => { k++; if (k < c.steps.length) step(); else { S.caseDone[cid] = { t: Date.now(), score, asked }; gain(30, '🩺 Caso completado · +30 XP', 'c'); confetti(); cs.insertAdjacentHTML('beforeend', `<div class="card"><h3>Caso completado: ${score}/${asked} decisiones correctas</h3><div class="box exam"><h4>Mensaje para el examen</h4><p>${esc(c.take_home || '')}</p></div></div>`); $('#cNext').remove(); } };
   step();
 });
 
@@ -469,18 +541,29 @@ route(/^\/glosario(?:\/(.+))?$/, (term) => {
 
 /* ================= VÍDEOS ================= */
 function videoList(vs) {
-  if (!vs.length) return '<p class="empty">No hay vídeos renderizados para esta selección.</p>';
-  return `<div class="grid g2">${vs.map(v => `<div class="card"><h3>${esc(v.title)}</h3><video controls preload="none" style="width:100%;border-radius:10px" ${v.poster ? `poster="${esc(v.poster)}"` : ''}><source src="${esc(v.file)}" type="video/mp4">${v.vtt ? `<track kind="subtitles" srclang="es" label="Español" src="${esc(v.vtt)}" default>` : ''}</video><p class="hint">${esc(v.kind || '')} · ${esc(v.duration || '')} · ${v.topic}</p></div>`).join('')}</div>`;
+  if (!vs.length) return '<p class="empty">Vídeo en preparación para este tema.</p>';
+  return `<div class="grid g2">${vs.map(v => `<div class="vcard"><video controls preload="none" playsinline ${v.poster ? `poster="${esc(v.poster)}"` : ''}><source src="${esc(v.file)}" type="video/mp4">${v.vtt ? `<track kind="subtitles" srclang="es" label="Español" src="${esc(v.vtt)}">` : ''}</video><div class="b"><h3>${v.topic} · ${esc(v.title)}</h3><span class="pill">⏱ ${esc(v.duration || '')}</span><span class="pill">💬 subtítulos</span><a class="pill" href="#/tema/${v.topic}">abrir tema →</a></div></div>`).join('')}</div>
+  <p class="hint">Voz sintética y diapositivas generadas a partir de los apuntes del tema. Los subtítulos van incrustados.</p>`;
 }
-route(/^\/videos$/, () => { main.innerHTML = `<h1 class="page">Vídeos</h1>${videoList(D.videos || [])}`; });
+route(/^\/videos$/, () => { main.innerHTML = `<h1 class="page">🎬 Vídeos por tema</h1>${videoList(D.videos || [])}`; });
+route(/^\/logros$/, () => {
+  const L = levelInfo();
+  main.innerHTML = `<h1 class="page">🏅 Logros y progreso</h1>
+  <div class="card"><h3>Nivel ${L.n} · ${esc(L.name)}</h3><div class="bar"><i style="width:${L.p}%"></i></div><p class="hint">${S.xp} XP${L.next ? ` · ${L.toNext} XP para «${esc(L.next)}»` : ' · nivel máximo'}. Acierto +10 XP · fallo +2 · flashcard +3 · caso +30 · tema dominado +50.</p>
+  <div class="row">${LEVELS.map(([x, n], i) => `<span class="pill" style="${i + 1 <= L.n ? 'background:var(--sel);color:var(--brand)' : ''}">${i + 1}. ${esc(n)} (${x})</span>`).join('')}</div></div>
+  <div class="card"><h3>Insignias</h3><div class="badges">${BADGES.map(([id, e, n, d]) => `<div class="badge ${S.badges[id] ? '' : 'locked'}"><div class="e">${e}</div><div class="n">${n}</div><div class="d">${d}</div></div>`).join('')}</div></div>
+  <div class="card"><h3>Últimos 14 días</h3><div class="row" style="align-items:flex-end;gap:6px;height:120px">${Array.from({ length: 14 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - 13 + i); const k = d.toISOString().slice(0, 10); const q = (S.days[k] || {}).q || 0; return `<div title="${k}: ${q} preguntas" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px"><div style="width:100%;border-radius:8px 8px 3px 3px;background:var(--grad);height:${Math.min(100, q / Math.max(1, S.goal) * 100)}px;min-height:3px"></div><small class="hint">${d.getDate()}</small></div>`; }).join('')}</div></div>`;
+});
 
 /* ================= AJUSTES / DATOS ================= */
 route(/^\/ajustes$/, () => {
   main.innerHTML = `<h1 class="page">Datos y ajustes</h1>
+  <div class="card"><h3>Apariencia</h3><button class="btn" id="thm2">◐ Cambiar modo claro / oscuro</button></div>
   <div class="card"><h3>Exportar / importar progreso</h3><p class="hint">Tu progreso se guarda solo en este navegador (localStorage). Exporta un archivo para copiarlo a otro dispositivo.</p>
    <div class="row"><button class="btn primary" id="exp">⬇ Exportar progreso (JSON)</button><label class="btn">⬆ Importar <input type="file" id="imp" accept="application/json" hidden></label><button class="btn danger" id="rst">Borrar todo el progreso</button></div></div>
   <div class="card"><h3>Contenido</h3><p>Generado: ${esc(D.generated || '')}. ${TOPICS.length} temas · ${ALLQ.length} preguntas · ${Object.keys(FC).length} flashcards · ${Object.keys(CASES).length} casos · ${H.length} preguntas históricas · ${GLOSS.length} términos.</p></div>
   <div class="card"><h3>Atajos</h3><p><span class="kbd">/</span> buscar · <span class="kbd">Espacio</span> voltear flashcard · <span class="kbd">1–4</span> calificar flashcard</p></div>`;
+  $('#thm2').onclick = () => $('#themeBtn').click();
   $('#exp').onclick = () => { const b = new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `vmm_progreso_${new Date().toISOString().slice(0, 10)}.json`; a.click(); };
   $('#imp').onchange = e => { const f = e.target.files[0]; if (!f) return; f.text().then(t => { try { const o = JSON.parse(t); if (!o || o.v !== 1) throw new Error('formato'); S = Object.assign(fresh(), o); save(); alert('Progreso importado.'); render(); } catch (err) { alert('Archivo no válido.'); } }); };
   $('#rst').onclick = () => { if (confirm('¿Borrar todo el progreso de este navegador? No se puede deshacer.')) { S = fresh(); save(); render(); } };

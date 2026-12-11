@@ -1,0 +1,772 @@
+1
+00:00:00,500 --> 00:00:01,070
+Tema C 2.
+
+2
+00:00:01,070 --> 00:00:01,766
+Endocardio:
+
+3
+00:00:01,766 --> 00:00:06,767
+degeneración valvular mitral crónica
+(endocardiosis) y endocarditis infecciosa.
+
+4
+00:00:06,767 --> 00:00:10,376
+En este vídeo vas a ver lo más
+importante para el examen:
+
+5
+00:00:10,376 --> 00:00:13,415
+la idea general, los mecanismos
+que lo explican,
+
+6
+00:00:13,415 --> 00:00:16,580
+las claves que siempre caen y
+las trampas típicas.
+
+7
+00:00:16,580 --> 00:00:17,276
+Vamos allá.
+
+8
+00:00:18,476 --> 00:00:22,185
+El endocardio valvular puede enfermar
+de dos formas opuestas.
+
+9
+00:00:22,185 --> 00:00:25,589
+En la degeneración valvular crónica
+(DVC, endocardiosis,
+
+10
+00:00:25,589 --> 00:00:28,203
+enfermedad mixomatosa de la válvula mitral,
+
+11
+00:00:28,203 --> 00:00:31,243
+EMVM) la válvula se degenera
+sola (sin infección):
+
+12
+00:00:31,243 --> 00:00:33,674
+sus valvas se engrosan de forma nodular,
+
+13
+00:00:33,674 --> 00:00:37,504
+no cierran bien y aparece
+insuficiencia (regurgitación) mitral.
+
+14
+00:00:37,504 --> 00:00:41,881
+En la endocarditis infecciosa (EI) unas
+bacterias que circulan en sangre
+
+15
+00:00:41,881 --> 00:00:45,529
+colonizan la válvula y forman
+vegetaciones que la destruyen,
+
+16
+00:00:45,529 --> 00:00:48,082
+sueltan émbolos y generan inmunocomplejos.
+
+17
+00:00:49,282 --> 00:00:53,083
+Esquema del corazón izquierdo en sístole
+(eje largo simplificado).
+
+18
+00:00:53,083 --> 00:00:53,198
+A:
+
+19
+00:00:53,198 --> 00:00:56,365
+la mitral cierra herméticamente
+gracias a valvas finas,
+
+20
+00:00:56,365 --> 00:00:59,187
+cuerdas tendinosas íntegras y
+músculos papilares;
+
+21
+00:00:59,187 --> 00:01:01,721
+todo el volumen sistólico sale por la aorta.
+
+22
+00:01:01,721 --> 00:01:01,836
+B:
+
+23
+00:01:01,836 --> 00:01:04,946
+en la DVC las valvas se engrosan
+en sus bordes libres,
+
+24
+00:01:04,946 --> 00:01:08,171
+prolapsan hacia el AI y las cuerdas
+se elongan o rompen;
+
+25
+00:01:08,171 --> 00:01:10,993
+parte del volumen vuelve al AI
+(chorro naranja) →
+
+26
+00:01:10,993 --> 00:01:15,485
+soplo sistólico, dilatación de AI y VI
+(sobrecarga de volumen) y aumento de la
+
+27
+00:01:15,485 --> 00:01:16,867
+presión venosa pulmonar.
+
+28
+00:01:18,067 --> 00:01:19,602
+Secuencia de remodelado.
+
+29
+00:01:19,602 --> 00:01:23,185
+La aorta sirve de «regla interna»
+(no cambia de tamaño),
+
+30
+00:01:23,185 --> 00:01:26,063
+por eso el AI se expresa como
+cociente LA:Ao;
+
+31
+00:01:26,063 --> 00:01:30,925
+el VI se normaliza al peso (LVIDDN) para
+comparar perros de distinto tamaño.
+
+32
+00:01:30,925 --> 00:01:34,699
+El paso de B1 a B2 lo define el
+remodelado (no los signos);
+
+33
+00:01:34,699 --> 00:01:37,386
+el paso a C lo define la aparición de ICC.
+
+34
+00:01:38,586 --> 00:01:40,134
+Dónde y qué se ausculta.
+
+35
+00:01:40,134 --> 00:01:45,165
+El soplo de la DVC se localiza en el foco
+mitral (ápex izquierdo) y ocupa toda
+
+36
+00:01:45,165 --> 00:01:46,906
+la sístole (entre S1 y S2).
+
+37
+00:01:46,906 --> 00:01:51,485
+La insuficiencia aórtica de la
+endocarditis produce un soplo diastólico
+
+38
+00:01:51,485 --> 00:01:53,613
+decreciente en la base izquierda.
+
+39
+00:01:53,613 --> 00:01:58,128
+El soplo continuo en maquinaria es del
+conducto arterioso persistente,
+
+40
+00:01:58,128 --> 00:01:58,966
+no de la DVC.
+
+41
+00:01:58,966 --> 00:02:03,674
+En perros pequeños con DVC la intensidad
+del soplo se correlaciona con la
+
+42
+00:02:03,674 --> 00:02:06,706
+gravedad (≥ 3/6 es uno de los
+criterios de B2).
+
+43
+00:02:07,906 --> 00:02:12,158
+Radiografía lateral esquemática de un
+perro con DVC en estadio B2–C.
+
+44
+00:02:12,158 --> 00:02:16,410
+El VHS suma el eje largo y el corto de la
+silueta medidos en cuerpos
+
+45
+00:02:16,410 --> 00:02:17,724
+vertebrales desde T4.
+
+46
+00:02:17,724 --> 00:02:19,787
+El AI agrandado eleva la tráquea,
+
+47
+00:02:19,787 --> 00:02:24,665
+comprime el bronquio principal izquierdo (tos)
+y es el origen de la congestión
+
+48
+00:02:24,665 --> 00:02:25,103
+venosa;
+
+49
+00:02:25,103 --> 00:02:29,981
+el edema cardiogénico canino empieza
+perihiliar y se extiende caudodorsalmente
+
+50
+00:02:29,981 --> 00:02:32,169
+(no en lóbulos craneales ventrales,
+
+51
+00:02:32,169 --> 00:02:35,421
+eso es más típico de
+bronconeumonía por aspiración).
+
+52
+00:02:36,621 --> 00:02:41,118
+Algoritmo de estadificación ACVIM (Keene
+et al., consenso ACVIM 2019).
+
+53
+00:02:41,118 --> 00:02:45,744
+La pregunta clave en un perro sin síntomas
+es si cumple los criterios de
+
+54
+00:02:45,744 --> 00:02:49,728
+remodelado (B2, se trata con
+pimobendan) o no (B1, se vigila).
+
+55
+00:02:49,728 --> 00:02:54,096
+Un perro que ha tenido ICC sigue siendo C
+aunque esté compensado con
+
+56
+00:02:54,096 --> 00:02:54,867
+tratamiento:
+
+57
+00:02:54,867 --> 00:02:56,602
+los estadios no retroceden.
+
+58
+00:02:57,802 --> 00:03:00,183
+DVC = insuficiencia, NO estenosis.
+
+59
+00:03:00,183 --> 00:03:03,195
+La válvula no cierra (problema al cerrar) →
+
+60
+00:03:03,195 --> 00:03:08,657
+soplo sistólico de regurgitación en el ápex
+izquierdo (5.º espacio intercostal
+
+61
+00:03:08,657 --> 00:03:10,828
+izquierdo, unión costocondral).
+
+62
+00:03:12,028 --> 00:03:13,323
+Válvula más afectada:
+
+63
+00:03:13,323 --> 00:03:13,755
+mitral;
+
+64
+00:03:13,755 --> 00:03:15,481
+después mitral + tricúspide;
+
+65
+00:03:15,481 --> 00:03:17,145
+la tricúspide sola es rara.
+
+66
+00:03:17,145 --> 00:03:21,769
+Razas pequeñas (< 20 kg), pero también razas
+grandes (progresa más rápido).
+
+67
+00:03:22,969 --> 00:03:23,428
+Lesión:
+
+68
+00:03:23,428 --> 00:03:28,470
+engrosamiento nodular de los bordes libres +
+afectación de cuerdas tendinosas
+
+69
+00:03:28,470 --> 00:03:29,845
+(elongación, rotura).
+
+70
+00:03:29,845 --> 00:03:30,565
+Histología:
+
+71
+00:03:30,565 --> 00:03:34,822
+degeneración mixomatosa (↑
+glucosaminoglucanos/mucopolisacáridos,
+
+72
+00:03:34,822 --> 00:03:38,817
+colágeno desorganizado y disminuido,
+elastina desorganizada).
+
+73
+00:03:40,017 --> 00:03:41,108
+Regurgitación →
+
+74
+00:03:41,108 --> 00:03:42,781
+sobrecarga de volumen →
+
+75
+00:03:42,781 --> 00:03:46,273
+hipertrofia excéntrica y
+dilatación de AI y VI →
+
+76
+00:03:46,273 --> 00:03:47,509
+↑ presión en AI →
+
+77
+00:03:47,509 --> 00:03:49,546
+congestión venosa pulmonar →
+
+78
+00:03:49,546 --> 00:03:53,984
+edema pulmonar (ICC izquierda,
+congestiva, no «anterógrada»).
+
+79
+00:03:55,184 --> 00:03:56,663
+Estadios ACVIM:
+
+80
+00:03:56,663 --> 00:04:04,353
+A = en riesgo, sin soplo · B1 = soplo sin
+remodelado suficiente · B2 = soplo +
+
+81
+00:04:04,353 --> 00:04:10,861
+cardiomegalia (soplo ≥ 3/6, LA:Ao ≥ 1,6,
+LVIDDN ≥ 1,7, VHS > 10,5;
+
+82
+00:04:10,861 --> 00:04:18,453
+sin ecocardiografía, VHS > 11,5) · C = signos
+de ICC actuales o pasados · D =
+
+83
+00:04:18,453 --> 00:04:22,003
+refractario al tratamiento estándar.
+
+84
+00:04:23,203 --> 00:04:26,461
+Pimobendan desde B2 (estudio
+EPIC), nunca en B1.
+
+85
+00:04:26,461 --> 00:04:26,800
+En C:
+
+86
+00:04:26,800 --> 00:04:30,127
+furosemida + pimobendan + IECA
++ espironolactona.
+
+87
+00:04:30,127 --> 00:04:33,861
+En D se puede dar pimobendan cada
+8 h (fuera de ficha).
+
+88
+00:04:35,061 --> 00:04:35,303
+Tos:
+
+89
+00:04:35,303 --> 00:04:39,967
+sobre todo por compresión del bronquio
+principal izquierdo por el AI dilatado
+
+90
+00:04:39,967 --> 00:04:42,692
+(más enfermedad de vías
+aéreas concomitante);
+
+91
+00:04:42,692 --> 00:04:45,115
+el edema da sobre todo taquipnea/disnea.
+
+92
+00:04:46,315 --> 00:04:47,674
+Hipertensión pulmonar:
+
+93
+00:04:47,674 --> 00:04:50,639
+complicación tardía (DVC
+avanzada), postcapilar,
+
+94
+00:04:50,639 --> 00:04:53,604
+por transmisión retrógrada de
+la presión del AI;
+
+95
+00:04:53,604 --> 00:04:55,951
+da signos derechos (ascitis), síncope.
+
+96
+00:04:57,151 --> 00:04:57,370
+EI:
+
+97
+00:04:57,370 --> 00:04:57,880
+perro →
+
+98
+00:04:57,880 --> 00:04:59,120
+mitral y aórtica;
+
+99
+00:04:59,120 --> 00:04:59,557
+vaca →
+
+100
+00:04:59,557 --> 00:05:00,359
+tricúspide;
+
+101
+00:05:00,359 --> 00:05:01,015
+caballo →
+
+102
+00:05:01,015 --> 00:05:01,599
+aórtica.
+
+103
+00:05:01,599 --> 00:05:02,328
+Bacterias:
+
+104
+00:05:02,328 --> 00:05:04,661
+estafilococos, estreptococos, E.
+
+105
+00:05:04,661 --> 00:05:08,234
+coli, Bartonella (aórtica,
+hemocultivo negativo).
+
+106
+00:05:08,234 --> 00:05:10,421
+En vaca, Trueperella pyogenes.
+
+107
+00:05:11,621 --> 00:05:14,152
+Criterios mayores (Duke modificados):
+
+108
+00:05:14,152 --> 00:05:19,488
+ecocardiografía con vegetaciones/lesión
+erosiva o insuficiencia valvular nueva
+
+109
+00:05:19,488 --> 00:05:22,634
+(sobre todo aórtica) +
+hemocultivos positivos.
+
+110
+00:05:22,634 --> 00:05:24,891
+La ecocardiografía sola NO basta.
+
+111
+00:05:26,091 --> 00:05:29,900
+Ahora, la tabla para
+diferenciarlas en el examen.
+
+112
+00:05:29,900 --> 00:05:30,755
+Naturaleza:
+
+113
+00:05:30,755 --> 00:05:31,687
+la pista es:
+
+114
+00:05:31,687 --> 00:05:33,941
+«Sin infección previa» = DVC;
+
+115
+00:05:33,941 --> 00:05:35,962
+«bacteriemia/fiebre» = EI.
+
+116
+00:05:35,962 --> 00:05:36,972
+Perro típico:
+
+117
+00:05:36,972 --> 00:05:37,905
+la pista es:
+
+118
+00:05:37,905 --> 00:05:39,459
+Caniche viejo = DVC;
+
+119
+00:05:39,459 --> 00:05:42,257
+Pastor alemán/Bóxer con fiebre = EI.
+
+120
+00:05:42,257 --> 00:05:43,501
+Válvula (perro):
+
+121
+00:05:43,501 --> 00:05:44,433
+la pista es:
+
+122
+00:05:44,433 --> 00:05:47,076
+La DVC casi nunca toca la aórtica;
+
+123
+00:05:47,076 --> 00:05:47,775
+la EI sí.
+
+124
+00:05:47,775 --> 00:05:48,242
+Soplo:
+
+125
+00:05:48,242 --> 00:05:49,174
+la pista es:
+
+126
+00:05:49,174 --> 00:05:53,216
+Soplo diastólico en un perro =
+piensa en EI aórtica.
+
+127
+00:05:53,216 --> 00:05:53,838
+Clínica:
+
+128
+00:05:53,838 --> 00:05:54,770
+la pista es:
+
+129
+00:05:54,770 --> 00:05:57,490
+Cojera + fiebre + soplo nuevo = EI.
+
+130
+00:05:57,490 --> 00:05:58,889
+Diagnóstico clave:
+
+131
+00:05:58,889 --> 00:05:59,822
+la pista es:
+
+132
+00:05:59,822 --> 00:06:01,687
+Estadios ACVIM para DVC;
+
+133
+00:06:01,687 --> 00:06:02,698
+Duke para EI.
+
+134
+00:06:03,898 --> 00:06:08,730
+Atención a las trampas que más se
+repiten en el examen.
+
+135
+00:06:08,730 --> 00:06:12,332
+«Válvula más afectada en la DVC canina» →
+
+136
+00:06:12,332 --> 00:06:13,650
+mitral (trampa:
+
+137
+00:06:13,650 --> 00:06:15,582
+tricúspide, aórtica)..
+
+138
+00:06:15,582 --> 00:06:17,252
+«Criterios de B2» →
+
+139
+00:06:17,252 --> 00:06:18,306
+LA:Ao ≥ 1,6;
+
+140
+00:06:18,306 --> 00:06:19,448
+LVIDDN ≥ 1,7;
+
+141
+00:06:19,448 --> 00:06:23,050
+VHS > 10,5 (> 11,5 solo con radiografía);
+
+142
+00:06:23,050 --> 00:06:23,665
+trampa:
+
+143
+00:06:23,665 --> 00:06:27,531
+patrón intersticial pulmonar (eso ya es C)..
+
+144
+00:06:27,531 --> 00:06:29,288
+«Pimobendan en B1» →
+
+145
+00:06:29,288 --> 00:06:29,815
+falso;
+
+146
+00:06:29,815 --> 00:06:30,694
+en B2 sí..
+
+147
+00:06:31,894 --> 00:06:32,757
+Más trampas.
+
+148
+00:06:32,757 --> 00:06:35,419
+«Soplo diastólico/estenosis en DVC» →
+
+149
+00:06:35,419 --> 00:06:35,850
+falso;
+
+150
+00:06:35,850 --> 00:06:38,152
+«soplo continuo en maquinaria» →
+
+151
+00:06:38,152 --> 00:06:41,174
+eso es el conducto arterioso persistente..
+
+152
+00:06:41,174 --> 00:06:46,857
+«La DVC predispone a la endocarditis» / «la
+DVC procede de infecciones bucales»
+
+153
+00:06:46,857 --> 00:06:46,929
+→
+
+154
+00:06:46,929 --> 00:06:47,432
+falso..
+
+155
+00:06:47,432 --> 00:06:50,238
+«Válvula más afectada por EI en vaca» →
+
+156
+00:06:50,238 --> 00:06:51,101
+tricúspide →
+
+157
+00:06:51,101 --> 00:06:54,986
+ICC derecha (no edema pulmonar) y
+émbolos pulmonares..
+
+158
+00:06:56,186 --> 00:07:01,632
+Para terminar, los post-its que tienes
+que llevar en la cabeza.
+
+159
+00:07:01,632 --> 00:07:02,496
+SOPLO DVC:
+
+160
+00:07:02,496 --> 00:07:04,744
+Sistólico, ápex izquierdo.
+
+161
+00:07:04,744 --> 00:07:07,164
+Insuficiencia, no estenosis.
+
+162
+00:07:07,164 --> 00:07:09,066
+B2 = 1,6 / 1,7 / 10,5:
+
+163
+00:07:09,066 --> 00:07:13,907
+LA:Ao ≥ 1,6 · LVIDDN ≥ 1,7 · VHS >
+10,5 (11,5 sin eco) →
+
+164
+00:07:13,907 --> 00:07:14,858
+pimobendan.
+
+165
+00:07:14,858 --> 00:07:15,722
+ESTADIO C:
+
+166
+00:07:15,722 --> 00:07:19,958
+Furosemida + pimobendan + IECA
++ espironolactona.
+
+167
+00:07:19,958 --> 00:07:20,822
+ESTADIO D:
+
+168
+00:07:20,822 --> 00:07:25,058
+Torasemida, pimobendan cada 8
+h, vasodilatadores.
+
+169
+00:07:25,058 --> 00:07:25,750
+TOS DVC:
+
+170
+00:07:25,750 --> 00:07:29,899
+AI grande comprime bronquio
+principal izquierdo.
+
+171
+00:07:29,899 --> 00:07:31,195
+EI POR ESPECIE:
+
+172
+00:07:31,195 --> 00:07:36,728
+Perro/gato mitral + aórtica · vaca
+tricúspide · caballo aórtica.
+
+173
+00:07:37,928 --> 00:07:39,690
+Y esto es lo esencial del tema.
+
+174
+00:07:39,690 --> 00:07:43,555
+Repasa ahora las flashcards y haz el test
+del tema en la plataforma.
+
+175
+00:07:43,555 --> 00:07:47,364
+Cada pregunta que fallas hoy es una que
+aciertas el día del examen.
+
+176
+00:07:47,364 --> 00:07:47,761
+¡Ánimo!
+

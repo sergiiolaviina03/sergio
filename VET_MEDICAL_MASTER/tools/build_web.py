@@ -49,7 +49,31 @@ for q in hist:
 
 sims = json.load(open(C('data', 'simulacros.json'))) if os.path.exists(C('data', 'simulacros.json')) else []
 hard = json.load(open(C('data', 'hard_concepts.json'))) if os.path.exists(C('data', 'hard_concepts.json')) else []
-videos = json.load(open(C('data', 'videos.json'))) if os.path.exists(C('data', 'videos.json')) else []
+videos = []
+vidx_p = os.path.join(ROOT, '11_VIDEOS', 'videos_index.json')
+if os.path.exists(vidx_p):
+    os.makedirs(os.path.join(DAT, 'videos'), exist_ok=True)
+    for tid, v in sorted(json.load(open(vidx_p)).items()):
+        mp4 = os.path.join(ROOT, v['file'])
+        if not os.path.exists(mp4): continue
+        dst = os.path.join(DAT, 'videos', f'{tid}.mp4')
+        if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(mp4): shutil.copy(mp4, dst)
+        srt = open(os.path.join(ROOT, v['srt']), encoding='utf-8').read()
+        open(os.path.join(DAT, 'videos', f'{tid}.vtt'), 'w', encoding='utf-8').write('WEBVTT\n\n' + re.sub(r'(\d\d:\d\d:\d\d),(\d\d\d)', r'\1.\2', srt))
+        shutil.copy(os.path.join(ROOT, v['thumb']), os.path.join(DAT, 'videos', f'{tid}.jpg'))
+        videos.append({'topic': tid, 'title': v['title'], 'file': f'../datos/videos/{tid}.mp4', 'vtt': f'../datos/videos/{tid}.vtt',
+                       'poster': f'../datos/videos/{tid}.jpg', 'duration': f"{v['minutes']} min", 'kind': 'Vídeo explicativo'})
+
+images = {}
+cred_p = C('img', 'creditos.json')
+if os.path.exists(cred_p):
+    cred = json.load(open(cred_p)); parts = []
+    for k, v in cred.items():
+        src = C('img', f'{k}.jpg')
+        if not os.path.exists(src): continue
+        shutil.copy(src, os.path.join(DAT, 'img', f'{k}.jpg')); images[k] = f'../datos/img/{k}.jpg'
+        parts.append(f'<a href="{v["page"]}" target="_blank" rel="noopener">{v["author"].replace("<", "&lt;")[:60]}</a> ({v["license"]}, Wikimedia Commons)')
+    if parts: images['_credits'] = ' · '.join(parts)
 
 imgs = []
 for f in sorted(glob.glob(os.path.join(ROOT, '02_INTELIGENCIA_EXAMEN', 'mapas_de_calor', '*.png'))):
@@ -78,7 +102,7 @@ for title, rel in [('Libro completo VET MEDICAL MASTER', '03_LIBRO_DEFINITIVO/VE
 notice = ''
 if missing: notice = f"Contenido en construcción: temas aún sin capítulo — {', '.join(missing)}."
 data = {'generated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'temario': tem, 'topics': topics, 'historical': H, 'stats': stats,
-        'simulacros': sims, 'hard': hard, 'videos': videos, 'intel_images': imgs, 'sources_html': sources_html, 'pdfs': pdfs, 'notice': notice,
+        'simulacros': sims, 'hard': hard, 'videos': videos, 'images': images, 'intel_images': imgs, 'sources_html': sources_html, 'pdfs': pdfs, 'notice': notice,
         'sim_notice': 'Formato provisional basado en la guía docente 2025/26 (respuesta única, +1/−0,5, aprobado por bloques). El nº de preguntas y la duración oficiales no están publicados.'}
 with open(os.path.join(DAT, 'data.js'), 'w') as f:
     f.write('window.VMM_DATA = '); json.dump(data, f, ensure_ascii=False); f.write(';\n')
