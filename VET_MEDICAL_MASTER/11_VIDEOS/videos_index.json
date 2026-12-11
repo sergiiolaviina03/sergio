@@ -7,5 +7,14 @@
   "thumb": "11_VIDEOS/C02/C02_miniatura.jpg",
   "minutes": 7.8,
   "scenes": 22
+ },
+ "P01": {
+  "topic": "P01",
+  "title": "Vías respiratorias altas: cavidad nasal y laringe (secreción nasal, estridor/estertor, BOAS, parálisis laríngea)",
+  "file": "11_VIDEOS/P01/P01_video.mp4",
+  "srt": "11_VIDEOS/P01/P01_video.srt",
+  "thumb": "11_VIDEOS/P01/P01_miniatura.jpg",
+  "minutes": 7.4,
+  "scenes": 19
  }
 }
