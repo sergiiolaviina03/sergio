@@ -1,0 +1,1183 @@
+{
+ "topic": "D06",
+ "title": "Hígado I: aproximación al paciente hepatobiliar e interpretación laboratorial",
+ "tier": "A",
+ "tier_reason": "frecuencia histórica observada (9 preguntas en los recopilatorios) + peso curricular (base de D07)",
+ "subtopics": [
+  {
+   "id": "D06-aproximacion",
+   "name": "Aproximación",
+   "tier": "A"
+  },
+  {
+   "id": "D06-marcadores",
+   "name": "Marcadores laboratoriales",
+   "tier": "S"
+  },
+  {
+   "id": "D06-bilirrubina",
+   "name": "Bilirrubina e ictericia",
+   "tier": "A"
+  },
+  {
+   "id": "D06-funcion",
+   "name": "Ácidos biliares y amoníaco",
+   "tier": "A"
+  },
+  {
+   "id": "D06-imagen",
+   "name": "Imagen y biopsia",
+   "tier": "B"
+  },
+  {
+   "id": "D06-insuficiencia",
+   "name": "Insuficiencia hepática",
+   "tier": "A"
+  },
+  {
+   "id": "D06-eh",
+   "name": "Encefalopatía hepática",
+   "tier": "A"
+  },
+  {
+   "id": "D06-terapeutica",
+   "name": "Principios terapéuticos",
+   "tier": "A"
+  }
+ ],
+ "questions": [
+  {
+   "id": "D06-Q001",
+   "subtopic": "D06-marcadores",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "interpretación",
+   "type": "mcq",
+   "stem": "Marcadores de daño hepatocelular (escape):",
+   "options": [
+    "ALT, AST, SDH",
+    "FA y GGT",
+    "Ácidos biliares y amoníaco",
+    "Albúmina y urea"
+   ],
+   "answer": 0,
+   "explanation": "Enzimas citosólicas/mitocondriales que salen al romperse la membrana.",
+   "why_wrong": [
+    "—",
+    "Colestasis/inducción.",
+    "Circulación portal y función.",
+    "Síntesis."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0233"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q002",
+   "subtopic": "D06-marcadores",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "interpretación",
+   "type": "mcq",
+   "stem": "Marcadores de colestasis:",
+   "options": [
+    "Glucosa",
+    "FA y GGT",
+    "ALT y AST",
+    "Amoníaco"
+   ],
+   "answer": 1,
+   "explanation": "Enzimas de membrana inducidas por la colestasis.",
+   "why_wrong": [
+    "Síntesis.",
+    "—",
+    "Daño hepatocelular.",
+    "Función portal."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0233"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q003",
+   "subtopic": "D06-funcion",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Pruebas que valoran la circulación enterohepática/aclaramiento portal:",
+   "options": [
+    "Bilirrubina",
+    "GGT y FA",
+    "Amoníaco y ácidos biliares",
+    "ALT y SDH"
+   ],
+   "answer": 2,
+   "explanation": "Ambos llegan por la porta y el hígado los extrae.",
+   "why_wrong": [
+    "Captación/conjugación.",
+    "Colestasis.",
+    "—",
+    "Daño."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0230",
+    "A0233"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q004",
+   "subtopic": "D06-marcadores",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "interpretación",
+   "type": "mcq",
+   "stem": "FA muy elevada en un perro con ALT normal y poliuria/polidipsia. Causa más probable:",
+   "options": [
+    "Necrosis hepática aguda",
+    "Shunt",
+    "Lipidosis",
+    "Inducción por cortisol (Cushing o corticoides)"
+   ],
+   "answer": 3,
+   "explanation": "Isoenzima inducida por glucocorticoides, propia del perro.",
+   "why_wrong": [
+    "Subiría la ALT.",
+    "FA normal/leve.",
+    "Felina.",
+    "—"
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0234"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q005",
+   "subtopic": "D06-marcadores",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "interpretación",
+   "type": "mcq",
+   "stem": "Por qué cualquier aumento de FA en el gato es significativo:",
+   "options": [
+    "Vida media corta y menor actividad hepática de FA",
+    "El gato no tiene FA",
+    "Se induce por corticoides",
+    "Es la isoenzima ósea"
+   ],
+   "answer": 0,
+   "explanation": "Elevaciones pequeñas reflejan enfermedad relevante.",
+   "why_wrong": [
+    "—",
+    "Falso.",
+    "Poco en el gato.",
+    "No."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0232"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q006",
+   "subtopic": "D06-bilirrubina",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "interpretación",
+   "type": "case",
+   "stem": "Gato con ictericia, Hto 16 %, proteínas normales, ALT y FA normales. Causa más probable:",
+   "options": [
+    "Tumor hepático",
+    "Anemia hemolítica (ictericia prehepática)",
+    "Lipidosis",
+    "Colangitis"
+   ],
+   "answer": 1,
+   "explanation": "Anemia marcada + enzimas normales = sobrecarga de bilirrubina.",
+   "why_wrong": [
+    "ALT alta.",
+    "—",
+    "FA muy alta.",
+    "FA/GGT altas."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0177"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q007",
+   "subtopic": "D06-bilirrubina",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "interpretación",
+   "type": "tf",
+   "stem": "Con bilirrubina elevada y hematocrito normal se puede descartar, como regla práctica, la ictericia prehepática.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0,
+   "explanation": "La hemólisis capaz de causar ictericia produce anemia (matiz: hemólisis muy reciente o deshidratación).",
+   "why_wrong": [
+    "—",
+    "Es verdadera como regla."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0232"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q008",
+   "subtopic": "D06-bilirrubina",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Bilirrubinuria leve en un perro macho sano:",
+   "options": [
+    "Indica siempre hepatopatía",
+    "Indica hemólisis",
+    "Es imposible",
+    "Puede ser normal (umbral renal bajo y conjugación renal)"
+   ],
+   "answer": 3,
+   "explanation": "En el gato, en cambio, siempre es patológica.",
+   "why_wrong": [
+    "No.",
+    "No.",
+    "No.",
+    "—"
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q009",
+   "subtopic": "D06-funcion",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Muestra que exige procesado inmediato (≈ 30 min, en hielo):",
+   "options": [
+    "Amoníaco",
+    "Ácidos biliares",
+    "ALT",
+    "Albúmina"
+   ],
+   "answer": 0,
+   "explanation": "El amoníaco aumenta in vitro; los ácidos biliares son estables.",
+   "why_wrong": [
+    "—",
+    "Estables en suero.",
+    "Estable.",
+    "Estable."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0232"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q010",
+   "subtopic": "D06-funcion",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Prueba más útil y práctica para sospechar shunt:",
+   "options": [
+    "Bilirrubina",
+    "Ácidos biliares pre y postprandiales",
+    "ALT",
+    "FA"
+   ],
+   "answer": 1,
+   "explanation": "Muy sensible para desviación portal.",
+   "why_wrong": [
+    "Normal.",
+    "—",
+    "Normal o leve.",
+    "Normal o leve."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0234"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q011",
+   "subtopic": "D06-insuficiencia",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "interpretación",
+   "type": "mcq",
+   "stem": "Hallazgo bioquímico de fallo hepático de mal pronóstico:",
+   "options": [
+    "Hiperalbuminemia",
+    "Urea alta",
+    "Hipoglucemia",
+    "Hiperglucemia"
+   ],
+   "answer": 2,
+   "explanation": "Falla gluconeogénesis y glucogenolisis.",
+   "why_wrong": [
+    "Hipoalbuminemia.",
+    "Urea baja.",
+    "—",
+    "No."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0234"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q012",
+   "subtopic": "D06-insuficiencia",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "interpretación",
+   "type": "mcq",
+   "stem": "Marcadores de síntesis hepática:",
+   "options": [
+    "ALT y AST",
+    "FA y GGT",
+    "Lipasa",
+    "Albúmina, glucosa, urea, colesterol, factores de coagulación"
+   ],
+   "answer": 3,
+   "explanation": "Disminuyen cuando se pierde > 70 % de masa funcional.",
+   "why_wrong": [
+    "Daño.",
+    "Colestasis.",
+    "Páncreas.",
+    "—"
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0233",
+    "A0237"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q013",
+   "subtopic": "D06-insuficiencia",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Tóxico que causa hipoglucemia grave y necrosis hepática aguda en perros:",
+   "options": [
+    "Xilitol",
+    "Etilenglicol",
+    "Permetrina",
+    "Metaldehído"
+   ],
+   "answer": 0,
+   "explanation": "Liberación de insulina + hepatotoxicidad.",
+   "why_wrong": [
+    "—",
+    "Renal.",
+    "Neurológico en gatos.",
+    "Neurológico."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0231"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q014",
+   "subtopic": "D06-insuficiencia",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Hepatitis infecciosa canina:",
+   "options": [
+    "Calicivirus",
+    "Adenovirus canino tipo 1",
+    "Herpesvirus felino",
+    "Parvovirus"
+   ],
+   "answer": 1,
+   "explanation": "No causa hepatitis en gatos.",
+   "why_wrong": [
+    "Gato.",
+    "—",
+    "Gato, respiratorio.",
+    "Entérico."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0231"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q015",
+   "subtopic": "D06-insuficiencia",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Causa importante de insuficiencia hepática aguda en el perro:",
+   "options": [
+    "Ejercicio",
+    "Dieta rica en fibra",
+    "Fármacos y tóxicos (azoles, sulfamidas, paracetamol, xilitol)",
+    "Hipotiroidismo"
+   ],
+   "answer": 2,
+   "explanation": "Reacciones idiosincrásicas o dosis-dependientes.",
+   "why_wrong": [
+    "No.",
+    "No.",
+    "—",
+    "No."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0237"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q016",
+   "subtopic": "D06-imagen",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Utilidad de la PAAF hepática:",
+   "options": [
+    "Clasificar colangitis",
+    "Graduar fibrosis",
+    "Diagnosticar hepatitis crónica",
+    "Diagnóstico rápido de lipidosis felina"
+   ],
+   "answer": 3,
+   "explanation": "Vacuolas lipídicas en citología; para inflamación se necesita biopsia.",
+   "why_wrong": [
+    "Requiere biopsia.",
+    "Requiere biopsia.",
+    "Requiere biopsia.",
+    "—"
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0232"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q017",
+   "subtopic": "D06-eh",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "En coma hepático está indicado:",
+   "options": [
+    "Enemas de lactulosa (o agua tibia)",
+    "Ringer lactato a ciegas",
+    "Dieta hiperproteica",
+    "Diazepam a dosis altas"
+   ],
+   "answer": 0,
+   "explanation": "Vacía el colon y reduce absorción de amoníaco.",
+   "why_wrong": [
+    "—",
+    "Revisar ácido-base.",
+    "No.",
+    "Las benzodiacepinas empeoran EH."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0235"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q018",
+   "subtopic": "D06-eh",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Por qué la alcalosis empeora la encefalopatía hepática:",
+   "options": [
+    "Disminuye la albúmina",
+    "Aumenta la fracción NH3 que atraviesa la barrera hematoencefálica",
+    "Reduce la urea",
+    "Aumenta la glucosa"
+   ],
+   "answer": 1,
+   "explanation": "NH4+ ⇄ NH3 + H+: menos H+ desplaza a NH3.",
+   "why_wrong": [
+    "No.",
+    "—",
+    "No.",
+    "No."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0235"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q019",
+   "subtopic": "D06-terapeutica",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "La colchicina en hepatopatía es:",
+   "options": [
+    "Antiemético",
+    "Quelante de cobre",
+    "Antifibrótico",
+    "Colerético"
+   ],
+   "answer": 2,
+   "explanation": "Uso en fibrosis/cirrosis, evidencia escasa.",
+   "why_wrong": [
+    "No.",
+    "D-penicilamina.",
+    "—",
+    "Es el ursodiol."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0235"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "D06-Q020",
+   "subtopic": "D06-terapeutica",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Proteína de la dieta en hepatópatas:",
+   "options": [
+    "Muy baja siempre",
+    "Muy baja para la ascitis",
+    "Eliminar",
+    "Moderada y de alta calidad; restringir solo si hay EH"
+   ],
+   "answer": 3,
+   "explanation": "Evitar catabolismo y empeorar hipoalbuminemia.",
+   "why_wrong": [
+    "No.",
+    "La ascitis es por hipoalbuminemia/hipertensión portal.",
+    "No.",
+    "—"
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. de manifestaciones clínicas y diagnóstico de la enfermedad hepatobiliar",
+   "historical": [
+    "A0235"
+   ],
+   "priority": "A"
+  }
+ ],
+ "short_questions": [
+  {
+   "id": "D06-SQ01",
+   "q": "Clasifica las pruebas laboratoriales hepáticas según lo que miden.",
+   "model_answer": "Daño: ALT, AST, SDH. Colestasis/inducción: FA, GGT. Captación-conjugación-excreción: bilirrubina, ácidos biliares. Circulación portal: ácidos biliares, amoníaco. Síntesis: albúmina, glucosa, urea, colesterol, coagulación.",
+   "rubric": [
+    "Daño (0,25)",
+    "Colestasis (0,25)",
+    "Función/portal (0,25)",
+    "Síntesis (0,25)"
+   ]
+  },
+  {
+   "id": "D06-SQ02",
+   "q": "Gato ictérico: cómo clasificas la ictericia.",
+   "model_answer": "Prehepática (hemólisis: anemia, enzimas normales), hepática (FA/ALT ↑, ácidos biliares ↑), posthepática (obstrucción: FA/GGT muy altas, ecografía con dilatación biliar).",
+   "rubric": [
+    "Hto (0,25)",
+    "Enzimas (0,25)",
+    "Ecografía (0,25)",
+    "Clasificación (0,25)"
+   ]
+  },
+  {
+   "id": "D06-SQ03",
+   "q": "Encefalopatía hepática: fisiopatología y tratamiento.",
+   "model_answer": "Neurotoxinas intestinales (amoníaco, mercaptanos, GABA endógeno, aminoácidos aromáticos) no depuradas. Tratamiento: lactulosa, antibióticos, proteína moderada, corregir alcalosis, hipoK, hipoglucemia, sangrado digestivo.",
+   "rubric": [
+    "Amoníaco (0,25)",
+    "Otras toxinas (0,25)",
+    "Lactulosa/antibióticos (0,25)",
+    "Precipitantes (0,25)"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "D06-F001",
+   "type": "basic",
+   "front": "Daño hepatocelular",
+   "back": "ALT, AST, SDH.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F002",
+   "type": "basic",
+   "front": "Colestasis",
+   "back": "FA, GGT.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F003",
+   "type": "basic",
+   "front": "Circulación portal",
+   "back": "Ácidos biliares y amoníaco.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F004",
+   "type": "basic",
+   "front": "Síntesis hepática",
+   "back": "Albúmina, glucosa, urea, colesterol, coagulación.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F005",
+   "type": "basic",
+   "front": "FA en perro con corticoides",
+   "back": "Isoenzima inducida.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F006",
+   "type": "basic",
+   "front": "FA en gato",
+   "back": "Cualquier aumento es significativo (vida media corta).",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F007",
+   "type": "basic",
+   "front": "Ictericia prehepática",
+   "back": "Anemia + enzimas normales.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F008",
+   "type": "basic",
+   "front": "Amoníaco: muestra",
+   "back": "Procesar en ≤ 30 min, en hielo.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F009",
+   "type": "basic",
+   "front": "Ácidos biliares: muestra",
+   "back": "Estables en suero.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F010",
+   "type": "basic",
+   "front": "Hipoglucemia en hepatopatía",
+   "back": "Fallo grave, mal pronóstico.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F011",
+   "type": "basic",
+   "front": "Xilitol",
+   "back": "Hipoglucemia + necrosis hepática (perro).",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F012",
+   "type": "basic",
+   "front": "Adenovirus CAV-1",
+   "back": "Hepatitis infecciosa canina.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F013",
+   "type": "basic",
+   "front": "PAAF hepática",
+   "back": "Útil en lipidosis; no para inflamación.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F014",
+   "type": "basic",
+   "front": "Alcalosis y EH",
+   "back": "↑ NH3 que cruza la BHE.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  },
+  {
+   "id": "D06-F015",
+   "type": "basic",
+   "front": "Colchicina",
+   "back": "Antifibrótico, no colerético.",
+   "tags": [
+    "D06",
+    "A"
+   ]
+  }
+ ],
+ "postits": [
+  {
+   "id": "D06-PI01",
+   "title": "ENZIMAS",
+   "body": "ALT/AST/SDH = daño; FA/GGT = colestasis.",
+   "tier": "A"
+  },
+  {
+   "id": "D06-PI02",
+   "title": "FUNCIÓN",
+   "body": "Ácidos biliares + amoníaco = circulación portal; albúmina, glucosa, urea = síntesis.",
+   "tier": "A"
+  },
+  {
+   "id": "D06-PI03",
+   "title": "ICTERICIA",
+   "body": "Anemia + enzimas normales = prehepática.",
+   "tier": "A"
+  },
+  {
+   "id": "D06-PI04",
+   "title": "MUESTRAS",
+   "body": "Amoníaco: 30 min en hielo; ácidos biliares estables.",
+   "tier": "A"
+  },
+  {
+   "id": "D06-PI05",
+   "title": "EH",
+   "body": "Lactulosa, antibiótico, proteína moderada, evitar alcalosis e hipoK.",
+   "tier": "A"
+  },
+  {
+   "id": "D06-PI06",
+   "title": "GATO",
+   "body": "FA alta siempre significativa; bilirrubinuria siempre patológica.",
+   "tier": "A"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ALT",
+   "simple": "Enzima de daño hepatocelular",
+   "academic": "Alanina aminotransferasa citosólica",
+   "context": "Hepatitis",
+   "example": "ALT ↑ en necrosis",
+   "related": [
+    "AST"
+   ]
+  },
+  {
+   "term": "FA",
+   "simple": "Enzima de colestasis",
+   "academic": "Fosfatasa alcalina; isoenzimas hepática, ósea y esteroidea (perro)",
+   "context": "Colestasis, corticoides",
+   "example": "Cushing",
+   "related": [
+    "GGT"
+   ]
+  },
+  {
+   "term": "GGT",
+   "simple": "Enzima biliar",
+   "academic": "Gamma-glutamil transferasa de membrana",
+   "context": "Colestasis",
+   "example": "Colangitis felina",
+   "related": [
+    "FA"
+   ]
+  },
+  {
+   "term": "Ácidos biliares",
+   "simple": "Función hepatobiliar",
+   "academic": "Sales biliares con circulación enterohepática",
+   "context": "Shunt",
+   "example": "Postprandial ↑",
+   "related": [
+    "Amoníaco"
+   ]
+  },
+  {
+   "term": "Amoníaco",
+   "simple": "Toxina nitrogenada",
+   "academic": "NH3/NH4+ derivado de bacterias intestinales",
+   "context": "EH",
+   "example": "Shunt",
+   "related": [
+    "Lactulosa"
+   ]
+  },
+  {
+   "term": "Ictericia",
+   "simple": "Color amarillo",
+   "academic": "Hiperbilirrubinemia con depósito tisular",
+   "context": "Hemólisis, hepatopatía, obstrucción",
+   "example": "Gato ictérico",
+   "related": [
+    "Bilirrubina"
+   ]
+  },
+  {
+   "term": "Encefalopatía hepática",
+   "simple": "Alteración mental hepática",
+   "academic": "Síndrome neurológico por toxinas no depuradas",
+   "context": "Shunt, fallo",
+   "example": "Ptialismo en gato",
+   "related": [
+    "Amoníaco"
+   ]
+  },
+  {
+   "term": "Insuficiencia hepática",
+   "simple": "Fallo del hígado",
+   "academic": "Pérdida de > 70 % de la función hepática",
+   "context": "Tóxicos, cirrosis",
+   "example": "Hipoglucemia, hipoalbuminemia",
+   "related": [
+    "Síntesis"
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "title": "Ictericia prehepática vs hepática vs posthepática",
+   "columns": [
+    "Rasgo",
+    "Prehepática",
+    "Hepática",
+    "Posthepática",
+    "La pista que me permite distinguirlas en un examen"
+   ],
+   "rows": [
+    [
+     "Hematocrito",
+     "Bajo",
+     "Normal",
+     "Normal",
+     "Anemia = prehepática"
+    ],
+    [
+     "ALT/FA",
+     "Normales",
+     "Elevadas",
+     "FA/GGT muy elevadas",
+     "FA/GGT muy altas = obstrucción"
+    ],
+    [
+     "Ecografía",
+     "Normal",
+     "Parénquima alterado",
+     "Dilatación biliar",
+     "Vía biliar dilatada = posthepática"
+    ]
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "D06-CASE1",
+   "title": "Gato ictérico con anemia",
+   "species": "gato",
+   "difficulty": 2,
+   "steps": [
+    {
+     "title": "Llega el paciente",
+     "text": "Gato Birmano castrado, 12 años, anorexia y debilidad una semana."
+    },
+    {
+     "title": "Anamnesis",
+     "text": "Vive en interior; sin fármacos."
+    },
+    {
+     "title": "Datos relevantes",
+     "question": "¿Qué datos son relevantes?",
+     "options": [
+      "Ictericia",
+      "Anemia",
+      "Enzimas hepáticas normales",
+      "Raza"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Combinación que orienta a hemólisis."
+    },
+    {
+     "title": "Diagnóstico diferencial",
+     "question": "Tipo de ictericia",
+     "options": [
+      "Prehepática",
+      "Hepática",
+      "Posthepática",
+      "Facticia"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Anemia con enzimas normales."
+    },
+    {
+     "title": "Pruebas",
+     "question": "¿Qué pides?",
+     "options": [
+      "Frotis, reticulocitos, Coombs, PCR de Mycoplasma haemofelis",
+      "Biopsia hepática",
+      "Ácidos biliares",
+      "Ecografía biliar"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Buscar causa de hemólisis."
+    },
+    {
+     "title": "Resultados",
+     "text": "Analítica:",
+     "lab": [
+      [
+       "Hematocrito",
+       "16",
+       "%",
+       "30–45"
+      ],
+      [
+       "Bilirrubina total",
+       "68",
+       "µmol/L",
+       "< 10"
+      ],
+      [
+       "ALT",
+       "55",
+       "U/L",
+       "20–100"
+      ],
+      [
+       "FA",
+       "30",
+       "U/L",
+       "10–80"
+      ]
+     ]
+    },
+    {
+     "title": "Interpretación",
+     "question": "Interpretación",
+     "options": [
+      "Hemólisis con sobrecarga de bilirrubina",
+      "Colestasis",
+      "Necrosis hepática",
+      "Shunt"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "El hígado sano no puede conjugar todo el exceso."
+    },
+    {
+     "title": "Diagnóstico",
+     "question": "Diagnóstico más probable",
+     "options": [
+      "Anemia hemolítica",
+      "Lipidosis",
+      "Colangitis",
+      "Tumor hepático"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Lipidosis y colangitis elevarían FA/GGT."
+    },
+    {
+     "title": "Tratamiento",
+     "question": "Plan",
+     "options": [
+      "Tratar la causa de la hemólisis (doxiciclina si Mycoplasma; inmunosupresión si IMHA) ± transfusión",
+      "Ursodiol",
+      "Lactulosa",
+      "Cirugía biliar"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "La ictericia se resuelve al controlar la hemólisis."
+    }
+   ],
+   "take_home": "Ictericia + anemia + enzimas normales = prehepática.",
+   "simulated": true
+  }
+ ],
+ "historical_audit": [
+  {
+   "id": "A0177",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0230",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0231",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0232",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta: el amoníaco, no los ácidos biliares, exige procesado inmediato."
+  },
+  {
+   "id": "A0233",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": null,
+   "correct_options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "comment": "Emparejamiento: todas las asociaciones son correctas."
+  },
+  {
+   "id": "A0234",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "Correcta (hipoglucemia)."
+  },
+  {
+   "id": "A0235",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta; b falsa porque la alcalosis, no la acidosis, favorece la EH."
+  },
+  {
+   "id": "A0237",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "B0481",
+   "topic_ok": false,
+   "suggested_topic": "D05",
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c",
+    "e",
+    "f"
+   ],
+   "comment": "Disbiosis/ARE (D05)."
+  }
+ ],
+ "videos": []
+}

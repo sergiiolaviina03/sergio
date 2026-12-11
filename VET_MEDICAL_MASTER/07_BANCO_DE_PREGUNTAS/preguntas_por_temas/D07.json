@@ -1,0 +1,896 @@
+[
+ {
+  "id": "D07-Q001",
+  "subtopic": "D07-shunt",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Parámetro bioquímico más útil ante sospecha de shunt portosistémico:",
+  "options": [
+   "Ácidos biliares pre y postprandiales",
+   "GGT",
+   "Bilirrubina",
+   "ALT"
+  ],
+  "answer": 0,
+  "explanation": "Muy elevados: la sangre portal evita el hígado.",
+  "why_wrong": [
+   "—",
+   "Normal o leve.",
+   "Suele ser normal.",
+   "Normal o leve."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0170",
+   "A0172",
+   "A0182"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q002",
+  "subtopic": "D07-shunt",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Hallazgo hematológico típico del shunt congénito:",
+  "options": [
+   "Trombocitopenia",
+   "Microcitosis",
+   "Policitemia",
+   "Linfocitosis"
+  ],
+  "answer": 1,
+  "explanation": "Alteración del metabolismo/transporte del hierro.",
+  "why_wrong": [
+   "No típica.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "B0463"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q003",
+  "subtopic": "D07-shunt",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Tipo de urolitos asociados al shunt:",
+  "options": [
+   "Cistina",
+   "Estruvita",
+   "Urato amónico",
+   "Oxalato cálcico"
+  ],
+  "answer": 2,
+  "explanation": "Hiperamonemia e hiperuricemia (menos conversión hepática a alantoína).",
+  "why_wrong": [
+   "Defecto tubular.",
+   "Infección.",
+   "—",
+   "Hipercalciuria."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0249",
+   "B0464"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q004",
+  "subtopic": "D07-shunt",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "tf",
+  "stem": "Los shunts intrahepáticos son más frecuentes en perros de raza grande.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 0,
+  "explanation": "Extrahepáticos en razas pequeñas y gatos.",
+  "why_wrong": [
+   "—",
+   "Es verdadero."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0246",
+   "B0465"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q005",
+  "subtopic": "D07-shunt",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "trap",
+  "stem": "Señala la FALSA sobre el shunt:",
+  "options": [
+   "Hepatomegalia marcada en Rx",
+   "El tratamiento médico no resuelve el shunt",
+   "Retraso del crecimiento",
+   "Signos nerviosos intermitentes"
+  ],
+  "answer": 0,
+  "explanation": "El hígado es pequeño (microhepatia) por falta de factores hepatotróficos portales.",
+  "why_wrong": [
+   "—",
+   "Cierta.",
+   "Cierta.",
+   "Cierta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0247"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q006",
+  "subtopic": "D07-shunt",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fármacos para reducir el amoníaco en la encefalopatía hepática:",
+  "options": [
+   "Omeprazol",
+   "Lactulosa y metronidazol/neomicina",
+   "Furosemida",
+   "Prednisolona"
+  ],
+  "answer": 1,
+  "explanation": "Lactulosa acidifica y atrapa NH4+; antibióticos reducen bacterias ureasa+.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "Aumenta catabolismo."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0248"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q007",
+  "subtopic": "D07-shunt",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento definitivo del shunt extrahepático:",
+  "options": [
+   "Dieta sin proteína",
+   "Corticoides",
+   "Atenuación quirúrgica (constrictor ameroide, banda)",
+   "Lactulosa de por vida"
+  ],
+  "answer": 2,
+  "explanation": "Cierra gradualmente el vaso anómalo.",
+  "why_wrong": [
+   "Contraindicado.",
+   "No.",
+   "—",
+   "Paliativo."
+  ],
+  "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades hepáticas",
+  "historical": [],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q008",
+  "subtopic": "D07-shunt",
+  "species": "gato",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signo más característico de encefalopatía hepática en el gato:",
+  "options": [
+   "Presión de la cabeza",
+   "Agresividad",
+   "Convulsiones",
+   "Ptialismo"
+  ],
+  "answer": 3,
+  "explanation": "Hipersalivación muy característica.",
+  "why_wrong": [
+   "Más en perro.",
+   "Menos característico.",
+   "Menos frecuente.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0236",
+   "B0461"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q009",
+  "subtopic": "D07-shunt",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Factor que favorece el paso de amoníaco al cerebro:",
+  "options": [
+   "Alcalosis e hipopotasemia",
+   "Hiperglucemia",
+   "Hipernatremia",
+   "Acidosis"
+  ],
+  "answer": 0,
+  "explanation": "En alcalosis aumenta la fracción NH3 no ionizada; la hipopotasemia aumenta la amoniogénesis renal.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "Lo reduce."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0250"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q010",
+  "subtopic": "D07-hepatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Raza con hepatopatía por cobre por mutación de COMMD1:",
+  "options": [
+   "Galgo",
+   "Bedlington Terrier",
+   "Pastor Alemán",
+   "Border Terrier"
+  ],
+  "answer": 1,
+  "explanation": "Herencia autosómica recesiva.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Webster CRL et al. ACVIM consensus statement on the diagnosis and treatment of chronic hepatitis in dogs. J Vet Intern Med 2019",
+  "historical": [
+   "A0245"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q011",
+  "subtopic": "D07-hepatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Razas predispuestas a hepatitis asociada a cobre:",
+  "options": [
+   "Shar-pei",
+   "Chihuahua",
+   "Bedlington, Westie, Dóberman, Labrador, Dálmata",
+   "Pastor Alemán y Bóxer"
+  ],
+  "answer": 2,
+  "explanation": "Documentadas.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Webster CRL et al. ACVIM consensus statement on the diagnosis and treatment of chronic hepatitis in dogs. J Vet Intern Med 2019",
+  "historical": [
+   "A0245"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q012",
+  "subtopic": "D07-hepatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Diagnóstico definitivo de la hepatitis crónica:",
+  "options": [
+   "Ecografía",
+   "Ácidos biliares",
+   "ALT elevada",
+   "Biopsia hepática con cuantificación de cobre"
+  ],
+  "answer": 3,
+  "explanation": "Histología + cobre (tinción rodanina y cuantitativo).",
+  "why_wrong": [
+   "No.",
+   "Función, no causa.",
+   "Inespecífico.",
+   "—"
+  ],
+  "ref": "Webster CRL et al. ACVIM consensus statement on the diagnosis and treatment of chronic hepatitis in dogs. J Vet Intern Med 2019",
+  "historical": [],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q013",
+  "subtopic": "D07-hepatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Quelante de cobre en hepatitis por cobre:",
+  "options": [
+   "D-penicilamina",
+   "Ursodiol",
+   "Zinc como quelante",
+   "Lactulosa"
+  ],
+  "answer": 0,
+  "explanation": "Quela cobre y aumenta su excreción urinaria.",
+  "why_wrong": [
+   "—",
+   "Colerético.",
+   "Reduce absorción, no quela.",
+   "No."
+  ],
+  "ref": "Webster CRL et al. ACVIM consensus statement on the diagnosis and treatment of chronic hepatitis in dogs. J Vet Intern Med 2019",
+  "historical": [],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q014",
+  "subtopic": "D07-hepatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Dieta en hepatitis por cobre:",
+  "options": [
+   "Alta en grasa",
+   "Baja en cobre, proteína adecuada",
+   "Rica en cobre",
+   "Sin proteína"
+  ],
+  "answer": 1,
+  "explanation": "Reducir aporte de cobre.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "No restringir sin EH."
+  ],
+  "ref": "Webster CRL et al. ACVIM consensus statement on the diagnosis and treatment of chronic hepatitis in dogs. J Vet Intern Med 2019",
+  "historical": [],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q015",
+  "subtopic": "D07-vacuolar",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "FA muy elevada con ALT moderada en perro tratado con prednisona:",
+  "options": [
+   "Shunt",
+   "Colangitis neutrofílica",
+   "Hepatopatía vacuolar esteroidea (inducción de FA)",
+   "Lipidosis"
+  ],
+  "answer": 2,
+  "explanation": "Los glucocorticoides inducen isoenzima de FA en el perro.",
+  "why_wrong": [
+   "No.",
+   "Felina.",
+   "—",
+   "Felina."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q016",
+  "subtopic": "D07-lipidosis",
+  "species": "gato",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Factor predisponente principal de lipidosis hepática felina:",
+  "options": [
+   "Delgadez",
+   "Dieta rica en proteína",
+   "Edad < 1 año",
+   "Obesidad con anorexia prolongada"
+  ],
+  "answer": 3,
+  "explanation": "Movilización masiva de grasa periférica.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0244"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q017",
+  "subtopic": "D07-lipidosis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Patrón enzimático típico de lipidosis felina:",
+  "options": [
+   "FA muy elevada con GGT normal o ligeramente elevada",
+   "GGT muy alta con FA normal",
+   "ALT normal y FA normal",
+   "Solo amilasa"
+  ],
+  "answer": 0,
+  "explanation": "Patrón característico; GGT alta sugiere enfermedad biliar/pancreática concomitante.",
+  "why_wrong": [
+   "—",
+   "Más en colangitis.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0243",
+   "A0244"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q018",
+  "subtopic": "D07-lipidosis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "trap",
+  "stem": "Señala la FALSA sobre lipidosis felina:",
+  "options": [
+   "La alimentación forzada/sonda es crucial",
+   "La dieta debe ser muy baja en proteína",
+   "Carnitina, arginina y taurina influyen",
+   "FA muy alta, GGT casi normal"
+  ],
+  "answer": 1,
+  "explanation": "El gato necesita proteína; la restricción empeora la lipidosis.",
+  "why_wrong": [
+   "Cierta.",
+   "—",
+   "Cierta.",
+   "Cierta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0243"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q019",
+  "subtopic": "D07-lipidosis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Base del tratamiento de la lipidosis hepática:",
+  "options": [
+   "Antibióticos",
+   "Estimulantes del apetito",
+   "Alimentación por sonda con dieta rica en proteína",
+   "Corticoides"
+  ],
+  "answer": 2,
+  "explanation": "Los estimulantes no consiguen la ingesta necesaria.",
+  "why_wrong": [
+   "No.",
+   "Insuficiente.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0244"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q020",
+  "subtopic": "D07-lipidosis",
+  "species": "gato",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Complicación electrolítica tras iniciar la alimentación en un gato anoréxico:",
+  "options": [
+   "Hipercalcemia",
+   "Hipernatremia",
+   "Hiperfosfatemia",
+   "Síndrome de realimentación: hipofosfatemia, hipopotasemia"
+  ],
+  "answer": 3,
+  "explanation": "La insulina desplaza P y K al interior celular; hemólisis.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q021",
+  "subtopic": "D07-colangitis",
+  "species": "gato",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa de la colangitis neutrofílica:",
+  "options": [
+   "Bacteriana ascendente (E. coli)",
+   "Inmunomediada",
+   "Vírica",
+   "Tóxica"
+  ],
+  "answer": 0,
+  "explanation": "Bacterias entéricas.",
+  "why_wrong": [
+   "—",
+   "Linfocítica.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0239",
+   "A0240"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q022",
+  "subtopic": "D07-colangitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Más frecuente en colangitis neutrofílica que en linfocítica:",
+  "options": [
+   "Linfocitosis",
+   "Fiebre",
+   "Ascitis",
+   "Encefalopatía"
+  ],
+  "answer": 1,
+  "explanation": "Proceso agudo infeccioso.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Más en linfocítica.",
+   "Rara."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "B0462"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q023",
+  "subtopic": "D07-colangitis",
+  "species": "gato",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Especie donde la colangitis es frecuente:",
+  "options": [
+   "Caballo",
+   "Vaca",
+   "Gato",
+   "Perro"
+  ],
+  "answer": 2,
+  "explanation": "Anatomía del conducto pancreático-biliar común felino.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "Rara."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0238",
+   "A0239"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q024",
+  "subtopic": "D07-colangitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Diagnóstico y clasificación de la colangitis:",
+  "options": [
+   "Hemograma",
+   "Rx",
+   "Ácidos biliares",
+   "Biopsia hepática (± cultivo/citología de bilis)"
+  ],
+  "answer": 3,
+  "explanation": "Histología de tríadas; la PAAF de parénquima es poco fiable.",
+  "why_wrong": [
+   "Orienta.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0240",
+   "A0241",
+   "A0242"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q025",
+  "subtopic": "D07-colangitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de la colangitis neutrofílica:",
+  "options": [
+   "Antibióticos (según cultivo; amoxicilina-clavulánico) 4–6 semanas o más",
+   "Tilosina y tetraciclinas",
+   "Colchicina",
+   "Prednisolona sola"
+  ],
+  "answer": 0,
+  "explanation": "Infección bacteriana.",
+  "why_wrong": [
+   "—",
+   "No de elección.",
+   "Antifibrótico.",
+   "Para linfocítica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0238",
+   "A0240",
+   "A0242"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q026",
+  "subtopic": "D07-colangitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de la colangitis linfocítica:",
+  "options": [
+   "Cirugía",
+   "Prednisolona ± ursodiol",
+   "Amoxicilina sola",
+   "Colchicina sola"
+  ],
+  "answer": 1,
+  "explanation": "Proceso inmunomediado.",
+  "why_wrong": [
+   "Solo si obstrucción.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0239"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q027",
+  "subtopic": "D07-colangitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Triaditis felina:",
+  "options": [
+   "Lipidosis + diabetes + obesidad",
+   "Shunt + uratos + microcitosis",
+   "Colangitis + pancreatitis + enteropatía inflamatoria",
+   "Hepatitis + nefritis + cistitis"
+  ],
+  "answer": 2,
+  "explanation": "Por la desembocadura común de conductos biliar y pancreático.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q028",
+  "subtopic": "D07-hepatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "En hepatopatía con riesgo de encefalopatía, la proteína de la dieta debe ser:",
+  "options": [
+   "Muy alta",
+   "Eliminada",
+   "Restringida drásticamente siempre",
+   "Moderada y de alta calidad, restringiendo solo si hay EH"
+  ],
+  "answer": 3,
+  "explanation": "La restricción excesiva causa catabolismo muscular (el músculo detoxifica amoníaco).",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "Desaconsejado.",
+   "—"
+  ],
+  "ref": "Webster CRL et al. ACVIM consensus statement on the diagnosis and treatment of chronic hepatitis in dogs. J Vet Intern Med 2019",
+  "historical": [
+   "A0250"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q029",
+  "subtopic": "D07-hepatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Colerético usado en colestasis:",
+  "options": [
+   "Ácido ursodesoxicólico",
+   "Ácido quenodesoxicólico",
+   "Furosemida",
+   "Lactulosa"
+  ],
+  "answer": 0,
+  "explanation": "Ursodiol: colerético, citoprotector.",
+  "why_wrong": [
+   "—",
+   "No es el usado en veterinaria.",
+   "No.",
+   "No."
+  ],
+  "ref": "Ettinger, Textbook of Veterinary Internal Medicine 8ª ed., enfermedades hepáticas",
+  "historical": [
+   "A0250"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D07-Q030",
+  "subtopic": "D07-hepatitis",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fluido en hepatópata grave con alcalosis:",
+  "options": [
+   "Glucosado solo",
+   "NaCl 0,9 % con KCl (y glucosa si hipoglucemia)",
+   "Ringer lactato a ciegas",
+   "Bicarbonato"
+  ],
+  "answer": 1,
+  "explanation": "La alcalosis e hipopotasemia favorecen EH; el lactato requiere metabolismo hepático.",
+  "why_wrong": [
+   "No repone.",
+   "—",
+   "Precaución.",
+   "Empeora alcalosis."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. de enfermedad hepatobiliar en perro y gato",
+  "historical": [
+   "A0250"
+  ],
+  "priority": "A",
+  "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

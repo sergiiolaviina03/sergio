@@ -1,0 +1,1885 @@
+{
+ "topic": "C03",
+ "title": "Miocardio: CMD canina, CMH felina, CMR, miocarditis",
+ "tier": "S",
+ "tier_reason": "frecuencia histórica observada (28 preguntas en los recopilatorios, la más alta del bloque) + cardiopatías más importantes del perro grande y del gato",
+ "subtopics": [
+  {
+   "id": "C03-cmd",
+   "name": "CMD canina",
+   "tier": "S"
+  },
+  {
+   "id": "C03-oculta",
+   "name": "CMD oculta y cribado",
+   "tier": "S"
+  },
+  {
+   "id": "C03-cmh",
+   "name": "CMH felina",
+   "tier": "S"
+  },
+  {
+   "id": "C03-tea",
+   "name": "Tromboembolismo arterial felino",
+   "tier": "A"
+  },
+  {
+   "id": "C03-cmr",
+   "name": "CMR felina",
+   "tier": "B"
+  },
+  {
+   "id": "C03-cmd-felina",
+   "name": "CMD felina y taurina",
+   "tier": "B"
+  },
+  {
+   "id": "C03-clasificacion",
+   "name": "Clasificación de las cardiomiopatías felinas",
+   "tier": "B"
+  }
+ ],
+ "questions": [
+  {
+   "id": "C03-Q001",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "La cardiomiopatía dilatada canina (CMD) se caracteriza por:",
+   "options": [
+    "Aumento progresivo e inadecuado de la contractilidad",
+    "Engrosamiento severo de las paredes",
+    "Pérdida progresiva de la contractilidad miocárdica (disfunción sistólica) con dilatación ventricular",
+    "Origen vírico en la mayoría de casos"
+   ],
+   "answer": 2,
+   "explanation": "Es una miocardiopatía primaria con disfunción sistólica progresiva y dilatación de cámaras.",
+   "why_wrong": [
+    "Es lo contrario.",
+    "Eso es la CMH.",
+    "",
+    "La mayoría son genéticas/idiopáticas."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "A0029",
+    "A0031",
+    "A0033",
+    "A0036"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q002",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "¿Qué perro tiene mayor predisposición a la CMD?",
+   "options": [
+    "Dóberman",
+    "Cavalier King Charles",
+    "Caniche",
+    "Teckel"
+   ],
+   "answer": 0,
+   "explanation": "Razas grandes y gigantes (Dóberman, Gran Danés, Wolfhound, Bóxer) y el Cocker (forma taurina-dependiente).",
+   "why_wrong": [
+    "",
+    "Predispuesto a DVC.",
+    "Raza pequeña: DVC.",
+    "Raza pequeña."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "A0038",
+    "B0407"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q003",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "La arritmia más frecuente en perros de razas GIGANTES (Gran Danés, Wolfhound) con CMD es:",
+   "options": [
+    "Taquicardia ventricular",
+    "Bradicardia sinusal",
+    "Bloqueo AV de primer grado",
+    "Fibrilación auricular"
+   ],
+   "answer": 3,
+   "explanation": "La dilatación auricular favorece la FA en razas gigantes; en Dóberman y Bóxer predominan las arritmias ventriculares.",
+   "why_wrong": [
+    "Típica de Dóberman/Bóxer.",
+    "No es característica.",
+    "No es característica.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "A0029",
+    "A0031",
+    "A0033",
+    "B0409"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q004",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "En el Dóberman y el Bóxer con CMD, el hallazgo electrocardiográfico más característico es:",
+   "options": [
+    "Fibrilación auricular",
+    "Complejos ventriculares prematuros y taquicardia ventricular",
+    "Bloqueo AV de primer grado",
+    "Ondas P ausentes por fibrosis auricular"
+   ],
+   "answer": 1,
+   "explanation": "La forma 'eléctrica' con CVP/TV explica la muerte súbita en la fase oculta.",
+   "why_wrong": [
+    "Más típica de razas gigantes.",
+    "",
+    "No característico.",
+    "No característico."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "A0035",
+    "A0036",
+    "A0038"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q005",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "¿Qué hallazgo ecocardiográfico define la CMD?",
+   "options": [
+    "Aumento del grosor parietal",
+    "Movimiento sistólico anterior de la mitral",
+    "Disminución de la fracción de acortamiento con dilatación del VI y EPSS aumentado",
+    "Vegetaciones valvulares"
+   ],
+   "answer": 2,
+   "explanation": "Disfunción sistólica: FA% ↓ (grave < 15 % según el criterio docente), VI dilatado y aumento de la separación entre el punto E mitral y el septo.",
+   "why_wrong": [
+    "Típico de la CMH.",
+    "Típico de la CMH obstructiva.",
+    "",
+    "Endocarditis."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "A0030",
+    "A0036",
+    "A0037",
+    "A0038"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q006",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Según el criterio docente, una CMD se considera grave cuando la fracción de acortamiento es:",
+   "options": [
+    "< 15 %",
+    "> 15 %",
+    "> 25 %",
+    "< 35 %"
+   ],
+   "answer": 0,
+   "explanation": "Cuanto menor es la FA%, peor la función sistólica; < 15 % se considera grave.",
+   "why_wrong": [
+    "",
+    "Moderada.",
+    "Es casi normal.",
+    "Umbral inespecífico."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "A0031",
+    "A0038"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q007",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "En un perro con CMD avanzada, el pulso femoral suele ser:",
+   "options": [
+    "Fuerte e hipercinético por el simpático",
+    "Paradójico",
+    "Normal siempre",
+    "Débil, por bajo volumen sistólico (e irregular si hay FA)"
+   ],
+   "answer": 3,
+   "explanation": "La amplitud del pulso depende del volumen sistólico, que está reducido.",
+   "why_wrong": [
+    "El simpático no compensa la amplitud.",
+    "Propio del taponamiento.",
+    "No.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "A0030",
+    "A0035",
+    "A0038",
+    "B0413"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q008",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Signos que pueden verse en la CMD canina avanzada:",
+   "options": [
+    "Soplo diastólico basal por insuficiencia aórtica",
+    "Pérdida de masa muscular y signos respiratorios por edema (taquipnea, disnea)",
+    "Pulso hipercinético",
+    "Hipertensión sistémica"
+   ],
+   "answer": 1,
+   "explanation": "Caquexia cardiaca y edema pulmonar (ICC izquierda); puede haber soplo sistólico mitral suave por dilatación del anillo.",
+   "why_wrong": [
+    "No es típico.",
+    "",
+    "El pulso es débil.",
+    "No es característico."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "B0413"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q009",
+   "subtopic": "C03-oculta",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "En la fase oculta de la CMD:",
+   "options": [
+    "La función contráctil y eléctrica es normal",
+    "No hay riesgo de muerte súbita",
+    "Ya puede haber dilatación, disminución de la contractilidad o arritmias sin signos clínicos",
+    "El NT-proBNP no tiene utilidad"
+   ],
+   "answer": 2,
+   "explanation": "'Oculta' significa sin signos, no sin cambios: Holter y eco anuales en razas predispuestas.",
+   "why_wrong": [
+    "Ya hay alteraciones.",
+    "Muchos Dóberman mueren súbitamente en esta fase.",
+    "",
+    "Ayuda al cribado."
+   ],
+   "ref": "Wess et al., Guías ESVC 2017 para el diagnóstico de la CMD oculta en perros (J Vet Cardiol)",
+   "historical": [
+    "A0032",
+    "A0033",
+    "B0409"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q010",
+   "subtopic": "C03-oculta",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Hallazgo que sugiere CMD oculta en un Dóberman adulto asintomático:",
+   "options": [
+    "EPSS de 7 mm",
+    "30 CVP en 24 h en el Holter",
+    "NT-proBNP de 400 pmol/l",
+    "Volumen sistólico final indexado < 55 ml/m²"
+   ],
+   "answer": 0,
+   "explanation": "EPSS aumentado sugiere disfunción sistólica. Los demás valores están por debajo de los umbrales (> 300 CVP/24 h; volumen sistólico final indexado > 55 ml/m²; NT-proBNP: 400 pmol/l es un valor bajo para los puntos de corte usados en el cribado del Dóberman).",
+   "why_wrong": [
+    "",
+    "En Dóberman el umbral es > 300 CVP/24 h.",
+    "Está por debajo del umbral orientativo.",
+    "El criterio es > 55 ml/m²."
+   ],
+   "ref": "Wess et al., Guías ESVC 2017 para el diagnóstico de la CMD oculta en perros (J Vet Cardiol)",
+   "historical": [
+    "B0408"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C03-Q011",
+   "subtopic": "C03-oculta",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "En un Dóberman con CMD oculta (cambios ecocardiográficos sin signos), el pimobendan:",
+   "options": [
+    "Está contraindicado",
+    "Solo se usa si hay FA",
+    "Cura la enfermedad",
+    "Prolonga el tiempo hasta la aparición de ICC o muerte súbita (estudio PROTECT)"
+   ],
+   "answer": 3,
+   "explanation": "PROTECT mostró que el pimobendan retrasa la ICC/muerte súbita en Dóberman con CMD preclínica.",
+   "why_wrong": [
+    "Está indicado.",
+    "No es la indicación.",
+    "No es curativo.",
+    ""
+   ],
+   "ref": "Summerfield et al. 2012, estudio PROTECT (pimobendan en CMD oculta del Dóberman, J Vet Intern Med)",
+   "historical": [
+    "A0032",
+    "B0411"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q012",
+   "subtopic": "C03-oculta",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Sobre el NT-proBNP en la CMD canina:",
+   "options": [
+    "Es el fragmento biológicamente activo del BNP",
+    "Ayuda a detectar la CMD oculta, pero un valor alto debe confirmarse con eco/Holter",
+    "Diagnostica la CMD con alta especificidad",
+    "No tiene ninguna utilidad"
+   ],
+   "answer": 1,
+   "explanation": "Es el fragmento inactivo y estable; sensible pero poco específico (se eleva en nefropatía, hipertensión pulmonar, etc.).",
+   "why_wrong": [
+    "Es el fragmento inactivo.",
+    "",
+    "Es poco específico.",
+    "Es útil como cribado."
+   ],
+   "ref": "Wess et al., Guías ESVC 2017 para el diagnóstico de la CMD oculta en perros (J Vet Cardiol)",
+   "historical": [
+    "A0034",
+    "B0412"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q013",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Tratamiento de la CMD con ICC:",
+   "options": [
+    "Inotropos contraindicados",
+    "Pimobendan como único fármaco sustituyendo al diurético",
+    "Furosemida + pimobendan + IECA (± espironolactona)",
+    "Digoxina para las CVP"
+   ],
+   "answer": 2,
+   "explanation": "El inodilatador mejora la sistólica; el diurético quita la congestión; IECA bloquea el SRAA.",
+   "why_wrong": [
+    "Son útiles en fallo sistólico.",
+    "Con congestión hace falta diurético.",
+    "",
+    "La digoxina no trata arritmias ventriculares (puede empeorarlas)."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "A0030",
+    "A0031",
+    "A0035",
+    "A0036"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q014",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Perro con CMD y fibrilación auricular con respuesta ventricular rápida. Control de frecuencia:",
+   "options": [
+    "Diltiazem ± digoxina",
+    "Lidocaína",
+    "Sotalol a dosis altas como primera opción",
+    "Atropina"
+   ],
+   "answer": 0,
+   "explanation": "Diltiazem (bloqueante de canales de calcio) y digoxina (↑ tono vagal) frenan la conducción AV.",
+   "why_wrong": [
+    "",
+    "Antiarrítmico ventricular.",
+    "No es la primera elección en FA.",
+    "Aumentaría la FC."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "B0411"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C03-Q015",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Dóberman con CMD y arritmias ventriculares graves (TV) en el hospital:",
+   "options": [
+    "Digoxina",
+    "Atenolol a dosis altas con ICC descompensada",
+    "Diltiazem",
+    "Lidocaína IV en urgencia; sotalol o amiodarona oral a largo plazo"
+   ],
+   "answer": 3,
+   "explanation": "Lidocaína para la TV aguda; sotalol (o amiodarona) para el control crónico.",
+   "why_wrong": [
+    "No trata las arritmias ventriculares.",
+    "Contraindicado en ICC descompensada.",
+    "Para FA.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "A0031",
+    "A0038",
+    "B0411"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C03-Q016",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "La CMD del Cocker Spaniel:",
+   "options": [
+    "Se cura con teofilina",
+    "Suele responder a taurina y L-carnitina",
+    "Es siempre vírica",
+    "Afecta solo a cachorros"
+   ],
+   "answer": 1,
+   "explanation": "Forma asociada a déficit de taurina (± carnitina) que mejora con suplementación.",
+   "why_wrong": [
+    "Falso.",
+    "",
+    "No.",
+    "Adultos."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "A0028",
+    "A0035"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C03-Q017",
+   "subtopic": "C03-cmd",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "tf",
+   "stem": "Las dietas veganas pueden causar cardiomiopatía dilatada en perros y gatos.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0,
+   "explanation": "Verdadero según lo esperado: en el gato el déficit de taurina es causa demostrada; en el perro hay asociación con dietas sin cereales/ricas en legumbres, con causalidad aún en estudio.",
+   "why_wrong": [
+    "",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "B0407"
+   ],
+   "priority": "B"
+  },
+  {
+   "id": "C03-Q018",
+   "subtopic": "C03-cmd",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Histológicamente, el miocardio del Dóberman y del Bóxer con CMD/ACM muestra:",
+   "options": [
+    "Hipertrofia de miocitos con desorganización (disarray)",
+    "Vegetaciones",
+    "Infiltración fibrograsa",
+    "Amiloidosis"
+   ],
+   "answer": 2,
+   "explanation": "Sustitución fibroadiposa del miocardio (en el Bóxer, típica del VD: cardiomiopatía arritmogénica).",
+   "why_wrong": [
+    "Propio de la CMH.",
+    "Endocarditis.",
+    "",
+    "No."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 7 y 8 (enfermedades miocárdicas del perro y del gato)",
+   "historical": [
+    "B0407"
+   ],
+   "priority": "B"
+  },
+  {
+   "id": "C03-Q019",
+   "subtopic": "C03-cmh",
+   "species": "gato",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "La CMH felina produce:",
+   "options": [
+    "Rigidez ventricular con disfunción diastólica que conduce a ICC izquierda",
+    "Disfunción sistólica con dilatación",
+    "Insuficiencia tricuspídea primaria",
+    "Bradicardia"
+   ],
+   "answer": 0,
+   "explanation": "Hipertrofia concéntrica primaria inadecuada → llenado a presiones altas → AI dilatada → edema y/o derrame pleural.",
+   "why_wrong": [
+    "",
+    "Eso es la CMD.",
+    "No es primaria.",
+    "No es característica."
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0025",
+    "A0027"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q020",
+   "subtopic": "C03-cmh",
+   "species": "gato",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Sobre la etiología de la CMH felina:",
+   "options": [
+    "Se debe al déficit de taurina",
+    "Se debe a la deficiencia de carnitina",
+    "Es vírica",
+    "Tiene base genética (mutaciones sarcoméricas, p. ej. MYBPC3 en Maine Coon y Ragdoll)"
+   ],
+   "answer": 3,
+   "explanation": "La taurina se relaciona con la CMD felina, no con la CMH ni la CMR.",
+   "why_wrong": [
+    "Error clásico.",
+    "No.",
+    "No.",
+    ""
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0022",
+    "A0024",
+    "A0028"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q021",
+   "subtopic": "C03-cmh",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Antes de diagnosticar CMH en un gato con hipertrofia del VI hay que descartar:",
+   "options": [
+    "Hipotiroidismo",
+    "Hipertiroidismo e hipertensión sistémica",
+    "Déficit de taurina",
+    "Dirofilariosis únicamente"
+   ],
+   "answer": 1,
+   "explanation": "Ambas producen hipertrofia secundaria (fenocopias).",
+   "why_wrong": [
+    "Raro en gatos y no causa hipertrofia.",
+    "",
+    "No causa hipertrofia.",
+    "No es la causa principal."
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q022",
+   "subtopic": "C03-cmh",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "En la exploración del gato con CMH es frecuente:",
+   "options": [
+    "Tos crónica",
+    "Soplo altamente específico de CMH",
+    "Ritmo de galope",
+    "Pulso hipercinético"
+   ],
+   "answer": 2,
+   "explanation": "El galope (S4/S3) refleja llenado anormal; el soplo es inespecífico (también en gatos sanos) y la tos es rara.",
+   "why_wrong": [
+    "La tos es rara en el gato cardiópata.",
+    "El soplo es inespecífico.",
+    "",
+    "No."
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0026",
+    "B0414"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q023",
+   "subtopic": "C03-cmh",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "En el gato con CMH e ICC:",
+   "options": [
+    "El derrame pleural es frecuente además del edema",
+    "El derrame pleural es raro",
+    "Predomina la tos",
+    "La ascitis es lo más común"
+   ],
+   "answer": 0,
+   "explanation": "La pleura visceral felina drena a venas pulmonares.",
+   "why_wrong": [
+    "",
+    "Falso.",
+    "Rara.",
+    "Poco frecuente."
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0025"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q024",
+   "subtopic": "C03-cmh",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "Radiográficamente, la CMH felina avanzada muestra típicamente:",
+   "options": [
+    "Corazón globoso por dilatación del VI",
+    "Microcardia",
+    "Silueta normal siempre",
+    "Agrandamiento auricular que da silueta en 'corazón de San Valentín' en la proyección VD"
+   ],
+   "answer": 3,
+   "explanation": "La AI (y AD) dilatadas dan la forma de corazón de San Valentín; el VI está engrosado, no dilatado.",
+   "why_wrong": [
+    "Más propio de la CMD.",
+    "Hipovolemia.",
+    "Puede ser normal en fases precoces, no siempre.",
+    ""
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0022",
+    "A0024"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C03-Q025",
+   "subtopic": "C03-cmh",
+   "species": "gato",
+   "difficulty": 3,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Gato con CMH y edema pulmonar agudo. ¿Qué está CONTRAINDICADO, sobre todo si hay obstrucción dinámica (SAM)?",
+   "options": [
+    "Furosemida",
+    "Inotropos positivos como dobutamina o dopamina",
+    "Oxígeno",
+    "Sedación ligera"
+   ],
+   "answer": 1,
+   "explanation": "Aumentar la contractilidad empeora la obstrucción del tracto de salida en la CMH obstructiva.",
+   "why_wrong": [
+    "Pilar del tratamiento.",
+    "",
+    "Indicado.",
+    "Reduce el estrés."
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0022",
+    "A0024"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C03-Q026",
+   "subtopic": "C03-tea",
+   "species": "gato",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "El tromboembolismo arterial (TEA) asociado a la CMH se manifiesta típicamente con:",
+   "options": [
+    "Edema de extremidades",
+    "Cojera crónica progresiva",
+    "Signos hiperagudos de paresia/parálisis de las extremidades posteriores, dolor, frialdad y ausencia de pulso",
+    "Ascitis"
+   ],
+   "answer": 2,
+   "explanation": "El trombo de la AI se aloja en la trifurcación aórtica: 5P (dolor, parálisis, palidez, ausencia de pulso, frío).",
+   "why_wrong": [
+    "No.",
+    "No es crónico.",
+    "",
+    "No."
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0022",
+    "A0024"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q027",
+   "subtopic": "C03-tea",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Gato con CMH, AI muy dilatada y 'humo' espontáneo, sin signos. Tromboprofilaxis de elección:",
+   "options": [
+    "Clopidogrel",
+    "Aspirina",
+    "Heparina de por vida",
+    "Ninguna"
+   ],
+   "answer": 0,
+   "explanation": "El clopidogrel fue superior a la aspirina en FAT CAT y es el de elección (ACVIM 2020).",
+   "why_wrong": [
+    "",
+    "Inferior al clopidogrel; alternativa.",
+    "No práctico ni de elección.",
+    "Está indicada por el riesgo."
+   ],
+   "ref": "Hogan et al. 2015, estudio FAT CAT (clopidogrel vs aspirina en tromboembolismo felino, J Vet Cardiol)",
+   "historical": [
+    "A0021",
+    "B0405"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q028",
+   "subtopic": "C03-tea",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "tf",
+   "stem": "La aspirina está totalmente contraindicada en el gato porque es tóxica.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1,
+   "explanation": "Falso: a dosis bajas cada 72 h se ha usado como antiagregante; es inferior al clopidogrel.",
+   "why_wrong": [
+    "Ignora su uso a dosis bajas.",
+    ""
+   ],
+   "ref": "Hogan et al. 2015, estudio FAT CAT (clopidogrel vs aspirina en tromboembolismo felino, J Vet Cardiol)",
+   "historical": [
+    "A0025"
+   ],
+   "priority": "B"
+  },
+  {
+   "id": "C03-Q029",
+   "subtopic": "C03-cmr",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "La cardiomiopatía restrictiva felina se caracteriza por:",
+   "options": [
+    "Pérdida de fuerza contráctil como mecanismo principal",
+    "Hipertrofia concéntrica primaria",
+    "Déficit de taurina",
+    "Fibrosis endomiocárdica que dificulta el llenado diastólico"
+   ],
+   "answer": 3,
+   "explanation": "El llenado está restringido; AI muy dilatada; responde a lo mismo que la ICC de la CMH (furosemida, clopidogrel).",
+   "why_wrong": [
+    "El problema principal es diastólico.",
+    "Eso es la CMH.",
+    "No relacionada.",
+    ""
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0023",
+    "A0025",
+    "A0027"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C03-Q030",
+   "subtopic": "C03-cmd-felina",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Sobre la CMD felina, es CORRECTO:",
+   "options": [
+    "Es muy frecuente hoy",
+    "Es rara gracias a la taurina en las dietas; se trata con taurina, furosemida y pimobendan si hay ICC",
+    "Se debe a déficit de L-carnitina",
+    "El pimobendan no puede usarse en gatos"
+   ],
+   "answer": 1,
+   "explanation": "Desde la suplementación de taurina en las dietas comerciales es rara; la taurina revierte la disfunción si había déficit.",
+   "why_wrong": [
+    "Es rara.",
+    "",
+    "Es la taurina.",
+    "Se usa fuera de ficha técnica."
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0027",
+    "A0028",
+    "B0410"
+   ],
+   "priority": "B"
+  },
+  {
+   "id": "C03-Q031",
+   "subtopic": "C03-clasificacion",
+   "species": "gato",
+   "difficulty": 3,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "'Dilatación grave de AD y VD con adelgazamiento de la pared del VD y arritmias ventriculares/supraventriculares' corresponde a:",
+   "options": [
+    "CMH felina",
+    "CMR felina",
+    "Cardiomiopatía arritmogénica del VD felina",
+    "CMD felina"
+   ],
+   "answer": 2,
+   "explanation": "Es la definición de la cardiomiopatía arritmogénica (del VD).",
+   "why_wrong": [
+    "Hipertrofia concéntrica del VI.",
+    "Fibrosis endomiocárdica.",
+    "",
+    "Disfunción sistólica del VI."
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0023",
+    "B0406"
+   ],
+   "priority": "B"
+  }
+ ],
+ "short_questions": [
+  {
+   "id": "C03-SQ01",
+   "q": "Compara la fisiopatología y el tratamiento de la CMD canina y la CMH felina.",
+   "model_answer": "CMD: disfunción sistólica (no vacía), VI dilatado con pared fina, FA% ↓; razas grandes; arritmias (FA en gigantes; CVP/TV en Dóberman/Bóxer). Tto: furosemida + pimobendan + IECA; antiarrítmicos; pimobendan en fase oculta. CMH: disfunción diastólica (no llena), pared gruesa, AI dilatada, galope, edema o derrame pleural, TEA. Tto: furosemida, clopidogrel; inotropos con precaución o contraindicados si hay SAM; descartar hipertiroidismo e hipertensión.",
+   "rubric": [
+    "Mecanismo sistólico vs diastólico (0,3)",
+    "Hallazgos ecográficos (0,2)",
+    "Tratamiento CMD (0,25)",
+    "Tratamiento CMH / TEA (0,25)"
+   ]
+  },
+  {
+   "id": "C03-SQ02",
+   "q": "Dóberman de 5 años asintomático: 800 CVP/24 h en Holter y eco normal. Interpretación y manejo.",
+   "model_answer": "CMD oculta (forma eléctrica): > 300 CVP/24 h en Dóberman es diagnóstico aunque la eco sea normal. Riesgo de muerte súbita: valorar antiarrítmico (sotalol o amiodarona), repetir Holter y eco periódicamente; empezar pimobendan cuando aparezcan cambios ecográficos (PROTECT). NT-proBNP como apoyo, no diagnóstico.",
+   "rubric": [
+    "Diagnóstico de CMD oculta con umbral (0,3)",
+    "Riesgo de muerte súbita (0,2)",
+    "Antiarrítmico (0,25)",
+    "Seguimiento y pimobendan (0,25)"
+   ]
+  },
+  {
+   "id": "C03-SQ03",
+   "q": "Gato de 9 años con parálisis aguda de las extremidades posteriores y dolor. ¿Qué ocurre y qué haces?",
+   "model_answer": "TEA aórtico distal (trifurcación) secundario a cardiomiopatía (habitualmente CMH con AI dilatada). Signos: 5P (dolor, parálisis, palidez, ausencia de pulso, frío), músculos firmes. Manejo: analgesia (opioides), tratar ICC si hay, anticoagulación/antiagregación (clopidogrel), eco para la cardiopatía. Pronóstico reservado (peor si hipotermia o ambas extremidades). Prevención con clopidogrel.",
+   "rubric": [
+    "Reconocer TEA y 5P (0,3)",
+    "Origen en AI dilatada (0,2)",
+    "Analgesia y tratamiento (0,3)",
+    "Pronóstico/prevención (0,2)"
+   ]
+  },
+  {
+   "id": "C03-SQ04",
+   "q": "¿Por qué un NT-proBNP elevado no basta para diagnosticar una cardiomiopatía?",
+   "model_answer": "El NT-proBNP es el fragmento inactivo y estable del pro-BNP liberado por estiramiento miocárdico. Es sensible pero poco específico: se eleva con nefropatía (menor eliminación), hipertensión pulmonar o sistémica, hipertiroidismo. Sirve para cribar y orientar disnea cardiaca vs respiratoria; el diagnóstico de la cardiomiopatía requiere ecocardiografía (y Holter en Dóberman).",
+   "rubric": [
+    "Qué es (fragmento inactivo) (0,25)",
+    "Sensible, poco específico (0,25)",
+    "Causas no cardiacas de elevación (0,25)",
+    "Confirmación con eco/Holter (0,25)"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "C03-F001",
+   "type": "dd",
+   "front": "CMD vs CMH",
+   "back": "CMD: no vacía, cavidad grande, pared fina, inotropo útil. CMH: no llena, pared gruesa, inotropo puede empeorar (SAM).",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F002",
+   "type": "basic",
+   "front": "Razas con CMD",
+   "back": "Dóberman, Gran Danés, Wolfhound, Bóxer, Terranova; Cocker (taurina).",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F003",
+   "type": "cloze",
+   "front": "En razas gigantes con CMD la arritmia típica es la {{c1::fibrilación auricular}}; en Dóberman/Bóxer, las {{c2::arritmias ventriculares}}.",
+   "back": "En razas gigantes con CMD la arritmia típica es la fibrilación auricular; en Dóberman/Bóxer, las arritmias ventriculares.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F004",
+   "type": "basic",
+   "front": "Hallazgos ecográficos de CMD",
+   "back": "FA% ↓, VI dilatado, EPSS ↑, AI dilatada.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F005",
+   "type": "cloze",
+   "front": "CMD grave (criterio docente): fracción de acortamiento < {{c1::15}} %.",
+   "back": "CMD grave (criterio docente): fracción de acortamiento < 15 %.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F006",
+   "type": "basic",
+   "front": "Pulso en CMD avanzada",
+   "back": "Débil (volumen sistólico bajo), irregular con déficit si hay FA.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F007",
+   "type": "basic",
+   "front": "Fase oculta de la CMD",
+   "back": "Sin signos pero con dilatación, ↓ contractilidad o CVP; riesgo de muerte súbita.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F008",
+   "type": "cloze",
+   "front": "Holter en Dóberman: > {{c1::300}} CVP/24 h = CMD oculta.",
+   "back": "Holter en Dóberman: > 300 CVP/24 h = CMD oculta.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F009",
+   "type": "basic",
+   "front": "Pimobendan en CMD oculta",
+   "back": "Retrasa ICC/muerte súbita (PROTECT).",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F010",
+   "type": "basic",
+   "front": "NT-proBNP",
+   "back": "Fragmento inactivo estable; sensible, poco específico; confirmar con eco/Holter.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F011",
+   "type": "basic",
+   "front": "Tratamiento CMD con ICC",
+   "back": "Furosemida + pimobendan + IECA (± espironolactona).",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F012",
+   "type": "basic",
+   "front": "FA en CMD",
+   "back": "Diltiazem ± digoxina para controlar FC.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F013",
+   "type": "basic",
+   "front": "TV en CMD",
+   "back": "Lidocaína en urgencia; sotalol o amiodarona crónico. Nunca digoxina.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F014",
+   "type": "basic",
+   "front": "CMD del Cocker",
+   "back": "Responde a taurina + L-carnitina.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F015",
+   "type": "basic",
+   "front": "Histología CMD Dóberman/Bóxer",
+   "back": "Infiltración fibrograsa del miocardio.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F016",
+   "type": "basic",
+   "front": "CMH felina: definición",
+   "back": "Hipertrofia concéntrica primaria inadecuada del VI → disfunción diastólica.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F017",
+   "type": "basic",
+   "front": "Etiología CMH",
+   "back": "Genética (MYBPC3 en Maine Coon, Ragdoll); no taurina.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F018",
+   "type": "basic",
+   "front": "Antes de llamarla CMH",
+   "back": "Descartar hipertiroidismo (T4) e hipertensión (PA).",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F019",
+   "type": "basic",
+   "front": "Auscultación en CMH",
+   "back": "Galope frecuente; soplo inespecífico; tos rara.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F020",
+   "type": "basic",
+   "front": "Rx en CMH avanzada",
+   "back": "AI dilatada → corazón de San Valentín (VD).",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F021",
+   "type": "basic",
+   "front": "Las 5P del TEA",
+   "back": "Dolor, parálisis, palidez, ausencia de pulso, frío (poiquilotermia).",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F022",
+   "type": "basic",
+   "front": "Tromboprofilaxis felina",
+   "back": "Clopidogrel (FAT CAT) > aspirina.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F023",
+   "type": "basic",
+   "front": "CMR felina",
+   "back": "Fibrosis endomiocárdica → llenado restringido; no relacionada con taurina.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F024",
+   "type": "basic",
+   "front": "CMD felina",
+   "back": "Rara hoy; déficit de taurina; taurina + furosemida + pimobendan.",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  },
+  {
+   "id": "C03-F025",
+   "type": "reasoning",
+   "front": "¿Por qué no inotropos en CMH obstructiva?",
+   "back": "Más contractilidad = más obstrucción dinámica del tracto de salida (SAM).",
+   "tags": [
+    "C03",
+    "S"
+   ]
+  }
+ ],
+ "postits": [
+  {
+   "id": "C03-PI01",
+   "title": "GIGANTE VS DÓBERMAN",
+   "body": "Gran Danés/Wolfhound → FA. Dóberman/Bóxer → CVP, TV, muerte súbita.",
+   "tier": "S"
+  },
+  {
+   "id": "C03-PI02",
+   "title": "OCULTA ≠ NORMAL",
+   "body": "Dilatación o CVP sin signos → Holter + eco → pimobendan.",
+   "tier": "S"
+  },
+  {
+   "id": "C03-PI03",
+   "title": "FA% < 15 %",
+   "body": "CMD grave (criterio docente). EPSS ↑ = disfunción sistólica.",
+   "tier": "S"
+  },
+  {
+   "id": "C03-PI04",
+   "title": "NT-PROBNP",
+   "body": "Inactivo, sensible, poco específico → confirmar con eco.",
+   "tier": "S"
+  },
+  {
+   "id": "C03-PI05",
+   "title": "TAURINA",
+   "body": "CMD felina y Cocker (+ carnitina). Nunca CMH ni CMR.",
+   "tier": "S"
+  },
+  {
+   "id": "C03-PI06",
+   "title": "GATO: TOS NO",
+   "body": "Disnea por edema o derrame; galope sí; soplo inespecífico.",
+   "tier": "S"
+  },
+  {
+   "id": "C03-PI07",
+   "title": "CLOPIDOGREL",
+   "body": "AI dilatada o humo → clopidogrel antes que aspirina.",
+   "tier": "S"
+  },
+  {
+   "id": "C03-PI08",
+   "title": "5P",
+   "body": "Dolor, parálisis, palidez, sin pulso, frío → trifurcación aórtica.",
+   "tier": "S"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Cardiomiopatía dilatada",
+   "simple": "Corazón grande que no bombea",
+   "academic": "Miocardiopatía con disfunción sistólica y dilatación ventricular",
+   "context": "Perro de raza grande",
+   "example": "Dóberman con FA% 12 %",
+   "related": [
+    "fracción de acortamiento"
+   ]
+  },
+  {
+   "term": "Fracción de acortamiento",
+   "simple": "Cuánto se encoge el VI",
+   "academic": "(DVId − DVIs)/DVId × 100 en modo M",
+   "context": "Función sistólica",
+   "example": "FA% < 15 % en CMD grave",
+   "related": [
+    "EPSS"
+   ]
+  },
+  {
+   "term": "EPSS",
+   "simple": "Distancia mitral-septo",
+   "academic": "Separación del punto E mitral al septo interventricular",
+   "context": "Disfunción sistólica",
+   "example": "EPSS 7 mm en Dóberman",
+   "related": [
+    "CMD"
+   ]
+  },
+  {
+   "term": "Fase oculta",
+   "simple": "Enfermo sin síntomas",
+   "academic": "CMD preclínica con cambios eco o eléctricos",
+   "context": "Cribado de razas predispuestas",
+   "example": "Dóberman con > 300 CVP/24 h",
+   "related": [
+    "Holter"
+   ]
+  },
+  {
+   "term": "Holter",
+   "simple": "ECG de 24 horas",
+   "academic": "Registro electrocardiográfico ambulatorio continuo",
+   "context": "CMD oculta, síncope",
+   "example": "Recuento de CVP",
+   "related": [
+    "CVP"
+   ]
+  },
+  {
+   "term": "Cardiomiopatía hipertrófica",
+   "simple": "Pared del corazón demasiado gruesa",
+   "academic": "Hipertrofia concéntrica primaria inadecuada del VI",
+   "context": "Gato",
+   "example": "Maine Coon con MYBPC3",
+   "related": [
+    "SAM"
+   ]
+  },
+  {
+   "term": "SAM",
+   "simple": "La mitral se mueve hacia la salida",
+   "academic": "Movimiento sistólico anterior de la mitral con obstrucción dinámica",
+   "context": "CMH obstructiva",
+   "example": "Soplo dinámico en gato",
+   "related": [
+    "CMH"
+   ]
+  },
+  {
+   "term": "Tromboembolismo arterial",
+   "simple": "Coágulo que tapa la aorta",
+   "academic": "Embolia de trombo de AI en la trifurcación aórtica",
+   "context": "Gato con cardiomiopatía",
+   "example": "Parálisis aguda posterior",
+   "related": [
+    "clopidogrel"
+   ]
+  },
+  {
+   "term": "Cardiomiopatía restrictiva",
+   "simple": "Corazón que no se deja llenar",
+   "academic": "Fibrosis endomiocárdica con llenado restringido",
+   "context": "Gato",
+   "example": "AI enorme con VI normal",
+   "related": [
+    "CMH"
+   ]
+  },
+  {
+   "term": "Cardiomiopatía arritmogénica",
+   "simple": "Corazón eléctricamente inestable",
+   "academic": "Sustitución fibroadiposa del miocardio (VD) con arritmias ventriculares",
+   "context": "Bóxer",
+   "example": "Síncope con CVP",
+   "related": [
+    "Bóxer"
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "title": "CMD canina vs CMH felina",
+   "columns": [
+    "Rasgo",
+    "CMD canina",
+    "CMH felina",
+    "La pista que me permite distinguirlas en un examen"
+   ],
+   "rows": [
+    [
+     "Disfunción",
+     "Sistólica (no vacía)",
+     "Diastólica (no llena)",
+     "FA% ↓ vs pared gruesa"
+    ],
+    [
+     "Eco",
+     "VI dilatado, pared fina, EPSS ↑",
+     "VI engrosado, cavidad pequeña, AI dilatada, ± SAM",
+     "Grosor de pared"
+    ],
+    [
+     "Arritmias",
+     "FA (gigantes); CVP/TV (Dóberman, Bóxer)",
+     "Galope; arritmias menos centrales",
+     "Galope = gato"
+    ],
+    [
+     "Complicación típica",
+     "Muerte súbita, ICC",
+     "TEA (5P), derrame pleural",
+     "Parálisis posterior = gato"
+    ],
+    [
+     "Inotropos",
+     "Útiles (pimobendan)",
+     "Con precaución; contraindicados si SAM",
+     "SAM = no inotropo"
+    ],
+    [
+     "Nutrición",
+     "Taurina/carnitina en Cocker",
+     "Sin relación con taurina",
+     "Taurina ≠ CMH"
+    ]
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "C03-CASE1",
+   "title": "Gato Maine Coon con disnea tras una cirugía",
+   "species": "gato",
+   "difficulty": 3,
+   "simulated": true,
+   "steps": [
+    {
+     "title": "Llega el paciente",
+     "text": "Maine Coon macho castrado de 6 años, 7 kg. Disnea aguda 48 h después de una cirugía dental con fluidoterapia y una dosis de corticoide."
+    },
+    {
+     "title": "Anamnesis",
+     "text": "Sin signos previos. Un 'soplo suave' fue anotado hace 2 años y no se investigó."
+    },
+    {
+     "title": "Datos relevantes",
+     "question": "¿Qué datos son relevantes?",
+     "options": [
+      "Raza Maine Coon",
+      "Fluidoterapia y corticoide recientes",
+      "Castrado",
+      "Soplo previo"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "Predisposición genética a CMH, desencadenantes de descompensación (volumen, retención de Na⁺) y cardiopatía previa probable."
+    },
+    {
+     "title": "Diagnóstico diferencial",
+     "question": "¿Principal sospecha?",
+     "options": [
+      "Asma felina",
+      "ICC por CMH descompensada",
+      "Neumonía por aspiración",
+      "Linfoma mediastínico"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation": "Disnea aguda tras fluidos/corticoide en raza predispuesta con soplo."
+    },
+    {
+     "title": "Pruebas",
+     "question": "¿Qué haces primero en un gato inestable?",
+     "options": [
+      "Oxígeno y ecografía torácica rápida (POCUS) para buscar derrame pleural y AI",
+      "Radiografía en decúbito dorsal",
+      "Ecocardiografía completa de 40 minutos sin oxígeno",
+      "Lavado broncoalveolar"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Mínimo estrés; el POCUS identifica derrame pleural (toracocentesis) y AI dilatada."
+    },
+    {
+     "title": "Resultados",
+     "text": "Galope, FR 72 rpm, 37,4 °C. POCUS: derrame pleural moderado, AI:Ao 2,3, líneas B. Toracocentesis: 150 ml de trasudado modificado. Eco posterior: pared del VI 7,5 mm en diástole, SAM, 'humo' en AI.",
+     "lab": [
+      [
+       "Parámetro",
+       "Valor",
+       "Unidad",
+       "Rango ref."
+      ],
+      [
+       "NT-proBNP",
+       "1.250",
+       "pmol/l",
+       "< 100 (gato)"
+      ],
+      [
+       "T4 total",
+       "2,1",
+       "µg/dl",
+       "1,0–4,0"
+      ],
+      [
+       "PA sistólica",
+       "135",
+       "mmHg",
+       "< 160"
+      ]
+     ]
+    },
+    {
+     "title": "Interpretación",
+     "question": "¿Qué interpretas?",
+     "options": [
+      "CMH obstructiva con ICC (derrame + edema) y riesgo de TEA",
+      "CMD felina",
+      "Hipertiroidismo",
+      "Hipertensión con hipertrofia secundaria"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Pared ≥ 6 mm con T4 y PA normales = fenotipo CMH; SAM = obstrucción; AI dilatada con humo = riesgo tromboembólico."
+    },
+    {
+     "title": "Diagnóstico",
+     "question": "Diagnóstico",
+     "options": [
+      "CMH en estadio C desencadenada por fluidos y corticoide",
+      "Asma",
+      "Piotórax",
+      "CMR"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "El trasudado modificado y la AI dilatada descartan piotórax; la hipertrofia descarta CMR y asma."
+    },
+    {
+     "title": "Tratamiento",
+     "question": "¿Qué tratamiento?",
+     "options": [
+      "Furosemida, toracocentesis según necesidad y clopidogrel; evitar inotropos por el SAM",
+      "Dobutamina",
+      "Fluidoterapia",
+      "Prednisolona"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Quitar la congestión y prevenir el TEA; los inotropos empeoran la obstrucción; fluidos y corticoides precipitaron el cuadro."
+    }
+   ],
+   "take_home": "Gato predispuesto + fluidos/corticoides + disnea = sospechar CMH descompensada; POCUS, toracocentesis, furosemida y clopidogrel."
+  }
+ ],
+ "historical_audit": [
+  {
+   "id": "A0021",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta: clopidogrel de elección (FAT CAT)."
+  },
+  {
+   "id": "A0022",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "g"
+   ],
+   "comment": "Esperado: a y g; evidencia ACVIM 2020: ningún fármaco ha demostrado frenar la CMH subclínica; diltiazem/atenolol de uso individualizado."
+  },
+  {
+   "id": "A0023",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "comment": "Emparejamiento sin marcar; parejas correctas (c = cardiomiopatía arritmogénica del VD)."
+  },
+  {
+   "id": "A0024",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0025",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "e",
+    "h"
+   ],
+   "comment": "e esperada por el docente, pero sin evidencia de beneficio a largo plazo (ACVIM 2020); h correcta."
+  },
+  {
+   "id": "A0026",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0027",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0028",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0029",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta (razas gigantes)."
+  },
+  {
+   "id": "A0030",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0031",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0032",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta (PROTECT)."
+  },
+  {
+   "id": "A0033",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "A0034",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "d"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "A0035",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0036",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0037",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0038",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d",
+    "g"
+   ],
+   "comment": "Correctas según criterio docente (FA% < 15 % grave)."
+  },
+  {
+   "id": "B0405",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "B0406",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "comment": "Emparejamiento; correcto."
+  },
+  {
+   "id": "B0407",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c"
+   ],
+   "comment": "Correctas según lo esperado; c con causalidad en estudio en el perro. d: la mutación PDK4 se describe en el Dóberman, no en el Bóxer."
+  },
+  {
+   "id": "B0408",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta; los demás no alcanzan umbrales (ESVC 2017)."
+  },
+  {
+   "id": "B0409",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0410",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "comment": "Correctas según bibliografía clásica; 12 mm orientativo."
+  },
+  {
+   "id": "B0411",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "comment": "Esperado: todas; el beneficio del IECA en CMD oculta tiene evidencia retrospectiva (O'Grady 2009)."
+  },
+  {
+   "id": "B0412",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0413",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0414",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta."
+  }
+ ],
+ "videos": []
+}

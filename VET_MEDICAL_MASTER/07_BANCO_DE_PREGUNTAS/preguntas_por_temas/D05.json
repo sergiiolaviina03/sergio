@@ -1,0 +1,901 @@
+[
+ {
+  "id": "D05-Q001",
+  "subtopic": "D05-aproximacion",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Rasgo típico de diarrea de intestino grueso:",
+  "options": [
+   "Tenesmo, moco, hematoquecia y ↑ frecuencia con volumen reducido",
+   "Esteatorrea",
+   "Melena",
+   "Gran volumen fecal y pérdida de peso"
+  ],
+  "answer": 0,
+  "explanation": "El colon pierde capacidad de almacén y absorción de agua; no hay malabsorción.",
+  "why_wrong": [
+   "—",
+   "Típico de ID/IPE.",
+   "Sangrado alto.",
+   "Típico de ID."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "B0453"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q002",
+  "subtopic": "D05-aproximacion",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Orden diagnóstico recomendado en diarrea crónica del perro:",
+  "options": [
+   "Endoscopia → dieta → antibióticos",
+   "Descartar causas extraintestinales e infecciosas → prueba de dieta → (modulación microbiota) → biopsia → inmunosupresores",
+   "Antibióticos empíricos primero",
+   "Corticoides y luego pruebas"
+  ],
+  "answer": 1,
+  "explanation": "Secuencia escalonada de causas más frecuentes y tratables.",
+  "why_wrong": [
+   "Invasivo primero.",
+   "—",
+   "Ya no se recomiendan ensayos antibióticos de rutina.",
+   "Enmascara linfoma."
+  ],
+  "ref": "Dandrieux JRS. Inflammatory bowel disease versus chronic enteropathy in dogs. J Small Anim Pract 2016",
+  "historical": [
+   "A0175",
+   "B0480"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q003",
+  "subtopic": "D05-aproximacion",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Coprología en diarrea crónica:",
+  "options": [
+   "Solo en gatos",
+   "No aporta datos",
+   "Flotación de heces de 3 días (excreción intermitente)",
+   "Solo si hay sangre"
+  ],
+  "answer": 2,
+  "explanation": "Giardia y nematodos se eliminan de forma intermitente.",
+  "why_wrong": [
+   "No.",
+   "Sí aporta.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0204",
+   "B0482"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q004",
+  "subtopic": "D05-aproximacion",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "case",
+  "stem": "Pastor Alemán de 4 años, caquéctico con polifagia y heces voluminosas amarillentas. Prueba para confirmar IPE:",
+  "options": [
+   "Folato",
+   "Ecografía",
+   "Lipasa pancreática específica",
+   "TLI sérica"
+  ],
+  "answer": 3,
+  "explanation": "TLI < 2,5 µg/L confirma IPE.",
+  "why_wrong": [
+   "Orienta disbiosis.",
+   "No diagnostica IPE.",
+   "Útil en pancreatitis.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0171"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q005",
+  "subtopic": "D05-aproximacion",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de base de la IPE:",
+  "options": [
+   "Suplementación con enzimas pancreáticas de por vida (+ B12 si baja)",
+   "Prednisolona",
+   "Cirugía",
+   "Antibióticos de por vida"
+  ],
+  "answer": 0,
+  "explanation": "Sustituye la función exocrina perdida.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "Solo si disbiosis secundaria."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0171"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q006",
+  "subtopic": "D05-fre",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Duración mínima recomendada de la prueba dietética en el perro con diarrea crónica:",
+  "options": [
+   "3 días",
+   "Al menos 2 semanas",
+   "3 meses",
+   "6 meses"
+  ],
+  "answer": 1,
+  "explanation": "La mayoría mejora en 1–2 semanas; el gato en 2–3 días.",
+  "why_wrong": [
+   "Insuficiente en perro.",
+   "—",
+   "Para dermatológicas.",
+   "No."
+  ],
+  "ref": "Dandrieux JRS. Inflammatory bowel disease versus chronic enteropathy in dogs. J Small Anim Pract 2016",
+  "historical": [
+   "B0485",
+   "A0208"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q007",
+  "subtopic": "D05-fre",
+  "species": "gato",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "¿Cuándo suele mejorar un gato con enteropatía respondedora a la dieta?",
+  "options": [
+   "A los 3 meses",
+   "No mejora",
+   "A los 2–3 días",
+   "A las 4 semanas"
+  ],
+  "answer": 2,
+  "explanation": "Respuesta rápida descrita en gatos.",
+  "why_wrong": [
+   "Tarde.",
+   "No.",
+   "—",
+   "Tarde."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "B0485",
+   "A0208"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q008",
+  "subtopic": "D05-fre",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "trap",
+  "stem": "Para elegir la dieta en una enteropatía respondedora a la dieta:",
+  "options": [
+   "Test de parche",
+   "Biopsia",
+   "Medir IgE sérica frente a alimentos",
+   "Elegir proteína hidrolizada o nueva según la historia dietética"
+  ],
+  "answer": 3,
+  "explanation": "Las pruebas de IgE no son fiables.",
+  "why_wrong": [
+   "No estándar.",
+   "No.",
+   "Poco valor.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0206",
+   "B0485"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q009",
+  "subtopic": "D05-fre",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Cuál es más frecuente en el perro con diarrea crónica:",
+  "options": [
+   "Enteropatía respondedora a la dieta",
+   "Linfangiectasia",
+   "Colitis granulomatosa",
+   "Linfoma"
+  ],
+  "answer": 0,
+  "explanation": "Es el grupo más numeroso de enteropatías crónicas.",
+  "why_wrong": [
+   "—",
+   "Menos.",
+   "Rara.",
+   "Menos."
+  ],
+  "ref": "Dandrieux JRS. Inflammatory bowel disease versus chronic enteropathy in dogs. J Small Anim Pract 2016",
+  "historical": [],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q010",
+  "subtopic": "D05-are",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Folato elevado y cobalamina baja son compatibles con:",
+  "options": [
+   "Colitis",
+   "Disbiosis / «SIBO»",
+   "IPE descartada",
+   "Hepatopatía"
+  ],
+  "answer": 1,
+  "explanation": "Las bacterias sintetizan folato y consumen B12; es inespecífico.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "La IPE puede asociarse.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0218",
+   "A0208"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q011",
+  "subtopic": "D05-are",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Abordaje actual de la disbiosis/ARE:",
+  "options": [
+   "Enrofloxacina",
+   "Tilosina indefinida",
+   "Dieta, fibra, probióticos y trasplante fecal antes de antibióticos crónicos",
+   "Prednisolona"
+  ],
+  "answer": 2,
+  "explanation": "Los antibióticos alteran la microbiota y generan resistencias.",
+  "why_wrong": [
+   "No.",
+   "Desaconsejado.",
+   "—",
+   "No."
+  ],
+  "ref": "Dandrieux JRS. Inflammatory bowel disease versus chronic enteropathy in dogs. J Small Anim Pract 2016",
+  "historical": [
+   "A0218"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q012",
+  "subtopic": "D05-ire",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Base del tratamiento de la enteropatía respondedora a inmunosupresores:",
+  "options": [
+   "Metronidazol",
+   "Tilosina",
+   "Enrofloxacina",
+   "Glucocorticoides (prednisolona o budesonida)"
+  ],
+  "answer": 3,
+  "explanation": "La IRE es inflamatoria inmunomediada.",
+  "why_wrong": [
+   "No demostrado beneficio.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0210",
+   "A0216"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q013",
+  "subtopic": "D05-ire",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Segundo fármaco en IRE refractaria a glucocorticoides:",
+  "options": [
+   "Ciclosporina, clorambucilo o azatioprina",
+   "Metronidazol",
+   "Omeprazol",
+   "Loperamida"
+  ],
+  "answer": 0,
+  "explanation": "Inmunosupresores de segunda línea.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0216",
+   "B0480"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q014",
+  "subtopic": "D05-ire",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Inmunosupresor de segunda línea preferido en el gato con enteropatía crónica:",
+  "options": [
+   "Azatioprina",
+   "Clorambucilo",
+   "Ciclofosfamida",
+   "Micofenolato"
+  ],
+  "answer": 1,
+  "explanation": "La azatioprina es mielotóxica en el gato.",
+  "why_wrong": [
+   "Contraindicada.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0216"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q015",
+  "subtopic": "D05-ire",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Diagnóstico de la enteropatía inflamatoria crónica:",
+  "options": [
+   "IgE",
+   "Folato y cobalamina",
+   "Descarte + biopsia intestinal",
+   "Radiografía"
+  ],
+  "answer": 2,
+  "explanation": "Se diagnostica por exclusión y confirmación histológica.",
+  "why_wrong": [
+   "No.",
+   "Solo orientan.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0210"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q016",
+  "subtopic": "D05-ire",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Ventaja de la biopsia quirúrgica frente a la endoscópica:",
+  "options": [
+   "Más barata",
+   "No requiere anestesia",
+   "Menos invasiva",
+   "Espesor completo y acceso a yeyuno"
+  ],
+  "answer": 3,
+  "explanation": "Permite capas profundas y zonas inaccesibles al endoscopio.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "Más invasiva.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "B0480"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q017",
+  "subtopic": "D05-ire",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Índice clínico de actividad de la enteropatía crónica canina que incluye albúmina, ascitis y prurito:",
+  "options": [
+   "CCECAI",
+   "IRIS",
+   "FCEAI",
+   "CIBDAI"
+  ],
+  "answer": 0,
+  "explanation": "CCECAI añade albúmina, ascitis/edema y prurito al CIBDAI.",
+  "why_wrong": [
+   "—",
+   "Renal.",
+   "Felino.",
+   "No incluye esos."
+  ],
+  "ref": "Allenspach K et al. J Vet Intern Med 2007",
+  "historical": [
+   "B0480"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q018",
+  "subtopic": "D05-ple",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "Yorkshire con diarrea crónica: albúmina 12 g/L (25–35), globulinas 20 g/L (40–67). Sospecha:",
+  "options": [
+   "Malnutrición",
+   "Enteropatía perdedora de proteínas",
+   "Insuficiencia hepática",
+   "Glomerulopatía"
+  ],
+  "answer": 1,
+  "explanation": "Hipoalbuminemia + hipoglobulinemia = pérdida inespecífica de proteínas.",
+  "why_wrong": [
+   "No tan grave.",
+   "—",
+   "Globulinas normales/altas.",
+   "Pierde albúmina, no globulinas."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0175"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q019",
+  "subtopic": "D05-ple",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Complicaciones a manejar en la PLE:",
+  "options": [
+   "Poliglobulia",
+   "Hipertiroidismo",
+   "Trombosis, hipocalcemia/hipomagnesemia, hipocobalaminemia",
+   "Hipercalcemia"
+  ],
+  "answer": 2,
+  "explanation": "Pérdida de antitrombina, malabsorción de vitamina D y Mg, B12.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0175"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q020",
+  "subtopic": "D05-ple",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Raza asociada a linfangiectasia/PLE:",
+  "options": [
+   "Bóxer",
+   "Border Collie",
+   "Dálmata",
+   "Yorkshire Terrier y Shar-pei"
+  ],
+  "answer": 3,
+  "explanation": "Asociación racial documentada.",
+  "why_wrong": [
+   "Colitis granulomatosa.",
+   "No.",
+   "Uratos.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0207"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q021",
+  "subtopic": "D05-ple",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Dieta en la linfangiectasia:",
+  "options": [
+   "Ultra baja en grasa",
+   "Rica en fibra insoluble",
+   "Sin restricción",
+   "Rica en grasa"
+  ],
+  "answer": 0,
+  "explanation": "La grasa aumenta el flujo linfático y la pérdida.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "Empeora."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q022",
+  "subtopic": "D05-cobalamina",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "tf",
+  "stem": "Estudios recientes demuestran que la cobalamina oral NO es eficaz en perros con enteropatía crónica.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Toresson 2016/2018: la oral es eficaz.",
+  "why_wrong": [
+   "Es lo que se marcó en el recopilatorio, pero la evidencia dice lo contrario.",
+   "—"
+  ],
+  "ref": "Toresson L et al. J Vet Intern Med 2016",
+  "historical": [
+   "A0211"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q023",
+  "subtopic": "D05-cobalamina",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Lugar de absorción de la cobalamina:",
+  "options": [
+   "Estómago",
+   "Duodeno",
+   "Íleon (receptor cubam)",
+   "Colon"
+  ],
+  "answer": 2,
+  "explanation": "Por eso la B12 baja indica afectación ileal, IPE o disbiosis.",
+  "why_wrong": [
+   "No.",
+   "Folato.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q024",
+  "subtopic": "D05-colitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "La colitis ulcerativa histiocítica (granulomatosa) afecta sobre todo a:",
+  "options": [
+   "Pastor Alemán",
+   "Yorkshire",
+   "Setter Irlandés",
+   "Bóxer y Bulldog Francés"
+  ],
+  "answer": 3,
+  "explanation": "E. coli adherente-invasiva en macrófagos.",
+  "why_wrong": [
+   "IPE/ARE.",
+   "PLE.",
+   "Gluten.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0213"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q025",
+  "subtopic": "D05-colitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de la colitis granulomatosa del Bóxer:",
+  "options": [
+   "Enrofloxacina (penetración intracelular), idealmente según cultivo",
+   "Prednisolona sola",
+   "Sulfasalazina",
+   "Metronidazol"
+  ],
+  "answer": 0,
+  "explanation": "La bacteria está dentro de macrófagos.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "Ineficaz."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0206",
+   "A0208",
+   "A0213"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q026",
+  "subtopic": "D05-colitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Efecto adverso de la sulfasalazina:",
+  "options": [
+   "Hiperpotasemia",
+   "Queratoconjuntivitis seca",
+   "Hipercalcemia",
+   "Pancreatitis"
+  ],
+  "answer": 1,
+  "explanation": "Por el componente sulfamida.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0213",
+   "A0214"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q027",
+  "subtopic": "D05-megacolon",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento médico del megacolon felino:",
+  "options": [
+   "Corticoides",
+   "Biopsia obligada",
+   "Enemas, laxantes (lactulosa), procinético (cisaprida) y dieta",
+   "Metoclopramida"
+  ],
+  "answer": 2,
+  "explanation": "Evacuar y mantener heces blandas.",
+  "why_wrong": [
+   "No.",
+   "No necesaria.",
+   "—",
+   "No actúa en colon."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0212"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q028",
+  "subtopic": "D05-megacolon",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa frecuente de estreñimiento en perros machos enteros:",
+  "options": [
+   "Hipertiroidismo",
+   "Insuficiencia renal crónica",
+   "Pancreatitis",
+   "Prostatomegalia"
+  ],
+  "answer": 3,
+  "explanation": "La próstata comprime el recto.",
+  "why_wrong": [
+   "Es hipotiroidismo.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0215"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q029",
+  "subtopic": "D05-razas",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Setter Irlandés:",
+  "options": [
+   "Enteropatía sensible al gluten",
+   "Colitis granulomatosa",
+   "Linfangiectasia",
+   "IPE"
+  ],
+  "answer": 0,
+  "explanation": "Hereditaria; dieta sin gluten.",
+  "why_wrong": [
+   "—",
+   "Bóxer.",
+   "Yorkshire.",
+   "Pastor Alemán."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [
+   "A0207"
+  ],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D05-Q030",
+  "subtopic": "D05-linfoma",
+  "species": "gato",
+  "difficulty": 3,
+  "competence": "DD",
+  "type": "mcq",
+  "stem": "Diferenciar enteropatía crónica de linfoma de células pequeñas en el gato:",
+  "options": [
+   "Ecografía",
+   "Biopsia con inmunohistoquímica/clonalidad",
+   "Folato",
+   "Cobalamina"
+  ],
+  "answer": 1,
+  "explanation": "Histología e IHQ/PARR.",
+  "why_wrong": [
+   "No distingue.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 33 (trastornos del intestino)",
+  "historical": [],
+  "priority": "S",
+  "topic": "D05",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

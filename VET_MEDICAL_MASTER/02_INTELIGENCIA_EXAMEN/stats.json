@@ -2,8 +2,8 @@
  "total_items": 488,
  "items_A": 364,
  "items_B": 124,
- "conceptos_unicos": 402,
- "clusters_repetidos": 77,
+ "conceptos_unicos": 400,
+ "clusters_repetidos": 79,
  "por_tema": {
   "D01": {
    "items": 3,
@@ -14,19 +14,19 @@
    "titulo": "Afecciones orofaríngeas. Aproximación al paciente con disfagia"
   },
   "D02": {
-   "items": 5,
-   "unicos": 4,
-   "A": 3,
+   "items": 8,
+   "unicos": 6,
+   "A": 6,
    "B": 2,
-   "tier_evidencia": "D",
+   "tier_evidencia": "C",
    "titulo": "Esófago: regurgitación, megaesófago, esofagitis, obstrucción y cuerpo extraño"
   },
   "D03": {
-   "items": 21,
-   "unicos": 18,
-   "A": 16,
+   "items": 17,
+   "unicos": 14,
+   "A": 12,
    "B": 5,
-   "tier_evidencia": "A",
+   "tier_evidencia": "B",
    "titulo": "Estómago: vómito, gastritis, úlcera, dilatación-torsión gástrica, motilidad"
   },
   "D04": {
@@ -38,18 +38,18 @@
    "titulo": "Intestino I: aproximación a la diarrea y diarrea aguda"
   },
   "D05": {
-   "items": 20,
+   "items": 21,
    "unicos": 20,
    "A": 16,
-   "B": 4,
+   "B": 5,
    "tier_evidencia": "A",
    "titulo": "Intestino II: diarrea crónica, enteropatías crónicas, intestino grueso y estreñimiento"
   },
   "D06": {
-   "items": 9,
-   "unicos": 8,
+   "items": 8,
+   "unicos": 7,
    "A": 8,
-   "B": 1,
+   "B": 0,
    "tier_evidencia": "C",
    "titulo": "Hígado I: aproximación al paciente hepatobiliar e interpretación laboratorial"
   },
@@ -62,9 +62,9 @@
    "titulo": "Hígado II: hepatopatías caninas y felinas (hepatitis crónica, cobre, shunt, lipidosis, colangitis)"
   },
   "D08": {
-   "items": 19,
-   "unicos": 13,
-   "A": 14,
+   "items": 20,
+   "unicos": 14,
+   "A": 15,
    "B": 5,
    "tier_evidencia": "B",
    "titulo": "Páncreas exocrino: pancreatitis e insuficiencia pancreática exocrina"
@@ -118,18 +118,18 @@
    "titulo": "Vías altas: cavidad nasal y laringe (secreción nasal, estridor/estertor, BOAS, parálisis laríngea)"
   },
   "P02": {
-   "items": 44,
-   "unicos": 37,
+   "items": 45,
+   "unicos": 38,
    "A": 35,
-   "B": 9,
+   "B": 10,
    "tier_evidencia": "S",
    "titulo": "Vías bajas: tráquea y bronquios (tos, colapso traqueal, CIRDC, bronquitis crónica, asma felina)"
   },
   "P03": {
-   "items": 32,
-   "unicos": 28,
+   "items": 33,
+   "unicos": 29,
    "A": 25,
-   "B": 7,
+   "B": 8,
    "tier_evidencia": "S",
    "titulo": "Parénquima pulmonar: dificultad respiratoria, neumonías, edema, enfermedad vascular pulmonar"
   },
@@ -142,10 +142,10 @@
    "titulo": "Cavidad pleural: derrame pleural, quilotórax, piotórax, neumotórax"
   },
   "C01": {
-   "items": 23,
-   "unicos": 18,
+   "items": 21,
+   "unicos": 16,
    "A": 9,
-   "B": 14,
+   "B": 12,
    "tier_evidencia": "A",
    "titulo": "Insuficiencia cardiaca: fisiopatología, mecanismos compensadores y manejo general"
   },
@@ -162,7 +162,7 @@
    "unicos": 19,
    "A": 18,
    "B": 10,
-   "tier_evidencia": "A",
+   "tier_evidencia": "S",
    "titulo": "Miocardio: CMD canina, CMH felina, CMR, miocarditis"
   },
   "C04": {
@@ -193,19 +193,19 @@
  "por_bloque": {
   "I Digestivo monogástricos": {
    "items": 110,
-   "unicos": 91
+   "unicos": 89
   },
   "II Digestivo grandes animales": {
    "items": 127,
    "unicos": 112
   },
   "III Respiratorio": {
-   "items": 143,
-   "unicos": 118
+   "items": 145,
+   "unicos": 120
   },
   "IV Cardiovascular": {
-   "items": 108,
-   "unicos": 81
+   "items": 106,
+   "unicos": 79
   }
  },
  "tipos": {
@@ -316,7 +316,7 @@
   },
   "Megaesófago / esofagitis / CE esofágico": {
    "items": 38,
-   "conceptos_unicos": 29
+   "conceptos_unicos": 28
   },
   "Gastritis": {
    "items": 8,
@@ -336,7 +336,7 @@
   },
   "Diarrea crónica / enteropatías crónicas": {
    "items": 27,
-   "conceptos_unicos": 25
+   "conceptos_unicos": 24
   },
   "Colitis / megacolon / estreñimiento": {
    "items": 12,
@@ -437,7 +437,7 @@
  },
  "repetidas_mas_veces": [
   {
-   "cluster": "K201",
+   "cluster": "K200",
    "tema": "D08",
    "n": 4,
    "ids": [
@@ -493,7 +493,7 @@
    "enunciado": "En relación con la neumonía bacteriana (NB) podemos afirmar que:"
   },
   {
-   "cluster": "K288",
+   "cluster": "K287",
    "tema": "R03",
    "n": 3,
    "ids": [
@@ -504,7 +504,7 @@
    "enunciado": "En relación a las úlceras de abomaso podemos afirmar que:"
   },
   {
-   "cluster": "K291",
+   "cluster": "K290",
    "tema": "R03",
    "n": 3,
    "ids": [
@@ -515,7 +515,7 @@
    "enunciado": "Señala la respuesta correcta acerca de la úlcera de abomaso:"
   },
   {
-   "cluster": "K310",
+   "cluster": "K309",
    "tema": "R04",
    "n": 3,
    "ids": [
@@ -1006,7 +1006,17 @@
    "enunciado": "En relación a la disfagia indica cuál de las siguientes afirmaciones es VERDADERA:"
   },
   {
-   "cluster": "K176",
+   "cluster": "K170",
+   "tema": "D02",
+   "n": 2,
+   "ids": [
+    "A0187",
+    "A0188"
+   ],
+   "enunciado": "Señala la respuesta FALSA en relación a la esofagitis:"
+  },
+  {
+   "cluster": "K175",
    "tema": "D03",
    "n": 2,
    "ids": [
@@ -1016,7 +1026,7 @@
    "enunciado": "En relación a la gastritis aguda podemos afirmar:"
   },
   {
-   "cluster": "K177",
+   "cluster": "K176",
    "tema": "D03",
    "n": 2,
    "ids": [
@@ -1026,7 +1036,17 @@
    "enunciado": "En relación a las úlceras gástricas, señala cuál de las siguientes afirmaciones es VERDADERA:"
   },
   {
-   "cluster": "K204",
+   "cluster": "K188",
+   "tema": "D05",
+   "n": 2,
+   "ids": [
+    "A0208",
+    "B0481"
+   ],
+   "enunciado": "Señala cuál de las siguientes afirmaciones es VERDADERA:"
+  },
+  {
+   "cluster": "K203",
    "tema": "D08",
    "n": 2,
    "ids": [
@@ -1036,7 +1056,7 @@
    "enunciado": "En relación a las alteraciones pancreáticas podemos afirmar que:"
   },
   {
-   "cluster": "K205",
+   "cluster": "K204",
    "tema": "D08",
    "n": 2,
    "ids": [
@@ -1046,7 +1066,7 @@
    "enunciado": "Respecto a la pancreatitis en el perro podemos afirmar"
   },
   {
-   "cluster": "K206",
+   "cluster": "K205",
    "tema": "D08",
    "n": 2,
    "ids": [
@@ -1056,7 +1076,7 @@
    "enunciado": "Respecto a la insuficiencia pancreática exocrina (IPE) podemos afirmar que:"
   },
   {
-   "cluster": "K211",
+   "cluster": "K210",
    "tema": "D06",
    "n": 2,
    "ids": [
@@ -1066,7 +1086,7 @@
    "enunciado": "En relación al diagnóstico de la enfermedad hepática, señala la respuesta FALSA:"
   },
   {
-   "cluster": "K214",
+   "cluster": "K213",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1076,7 +1096,7 @@
    "enunciado": "Cuál es el signo más característico de encefalopatía hepática en gatos. Seleccione una:"
   },
   {
-   "cluster": "K218",
+   "cluster": "K217",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1086,7 +1106,7 @@
    "enunciado": "Señala la respuesta correcta en relación a la colangitis o enfermedad hepatobiliar inflamatoria:"
   },
   {
-   "cluster": "K223",
+   "cluster": "K222",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1096,7 +1116,7 @@
    "enunciado": "Los shunt intrahepáticos son más comunes en perros de raza grande"
   },
   {
-   "cluster": "K224",
+   "cluster": "K223",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1106,7 +1126,7 @@
    "enunciado": "Señala la respuesta FALSA acerca del shunt portosistémico:"
   },
   {
-   "cluster": "K232",
+   "cluster": "K231",
    "tema": "R01",
    "n": 2,
    "ids": [
@@ -1116,7 +1136,7 @@
    "enunciado": "Señala la respuesta correcta en relación al timpanismo:"
   },
   {
-   "cluster": "K235",
+   "cluster": "K234",
    "tema": "R01",
    "n": 2,
    "ids": [
@@ -1126,7 +1146,7 @@
    "enunciado": "Respecto a la rumia, marque las respuestas correctas."
   },
   {
-   "cluster": "K237",
+   "cluster": "K236",
    "tema": "R02",
    "n": 2,
    "ids": [
@@ -1136,7 +1156,7 @@
    "enunciado": "La indigestión ruminal con acidosis, desde el punto de vista fisiopatológico, se considera y clasifica como:"
   },
   {
-   "cluster": "K257",
+   "cluster": "K256",
    "tema": "R02",
    "n": 2,
    "ids": [
@@ -1146,7 +1166,7 @@
    "enunciado": "Con respecto a la indigestión ruminal con alcalosis:"
   },
   {
-   "cluster": "K278",
+   "cluster": "K277",
    "tema": "R01",
    "n": 2,
    "ids": [
@@ -1156,7 +1176,7 @@
    "enunciado": "Señala la respuesta correcta acerca de la retículo-peritonitis traumática (RPT):"
   },
   {
-   "cluster": "K289",
+   "cluster": "K288",
    "tema": "R03",
    "n": 2,
    "ids": [
@@ -1166,7 +1186,7 @@
    "enunciado": "En relación al desplazamiento de abomaso marca la cierta:"
   },
   {
-   "cluster": "K312",
+   "cluster": "K311",
    "tema": "R04",
    "n": 2,
    "ids": [
@@ -1176,7 +1196,7 @@
    "enunciado": "Señala la respuesta correcta acerca de la diarrea neonatal (infecciosa) en terneros:"
   },
   {
-   "cluster": "K315",
+   "cluster": "K314",
    "tema": "R04",
    "n": 2,
    "ids": [
@@ -1186,7 +1206,7 @@
    "enunciado": "Terneros que no maman de sus madres pueden desarrollar abomasitis por:"
   },
   {
-   "cluster": "K317",
+   "cluster": "K316",
    "tema": "R04",
    "n": 2,
    "ids": [
@@ -1196,7 +1216,7 @@
    "enunciado": "En relación a la evaluación con el examen físico del grado de acidosis podemos afirmar:"
   },
   {
-   "cluster": "K352",
+   "cluster": "K351",
    "tema": "C03",
    "n": 2,
    "ids": [
@@ -1206,7 +1226,7 @@
    "enunciado": "Señala la respuesta o respuestas verdaderas en relación con la cardiomiopatía dilatada canina."
   },
   {
-   "cluster": "K375",
+   "cluster": "K374",
    "tema": "D03",
    "n": 2,
    "ids": [

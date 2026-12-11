@@ -2,6 +2,181 @@
 #html:true
 #columns:id	Frente	Reverso	Etiquetas
 #tags column:4
+C01-F001	¿Qué es la insuficiencia cardiaca?	Síndrome clínico en el que una cardiopatía desborda los mecanismos compensadores y no se mantienen una o varias funciones básicas cardiovasculares.	C01 S C01 bloque_C tipo_basic
+C01-F002	Orden de pérdida de funciones en la cardiopatía crónica	1º presiones de llenado (congestión) → 2º flujo tisular (hipoperfusión) → 3º presión arterial (hipotensión).	C01 S C01 bloque_C tipo_sequence
+C01-F003	La hipertrofia {{c1::concéntrica}} responde a sobrecarga de presión; la {{c2::excéntrica}}, a sobrecarga de volumen.	La hipertrofia concéntrica responde a sobrecarga de presión; la excéntrica, a sobrecarga de volumen.	C01 S C01 bloque_C tipo_cloze
+C01-F004	Ejemplos de sobrecarga de presión	Estenosis aórtica/subaórtica, estenosis pulmonar, hipertensión sistémica o pulmonar.	C01 S C01 bloque_C tipo_basic
+C01-F005	Ejemplos de sobrecarga de volumen	Degeneración mitral, CAP, CIV, insuficiencia aórtica; la CMD también tiene fenotipo excéntrico.	C01 S C01 bloque_C tipo_basic
+C01-F006	¿Por qué la hipertrofia concéntrica eleva las presiones diastólicas?	Pared gruesa = rígida y menos distensible; además isquemia → fibrosis. Llenar exige más presión.	C01 S C01 bloque_C tipo_reasoning
+C01-F007	¿Por qué Frank-Starling es menos eficaz con contractilidad deprimida?	La curva se aplana: más precarga apenas sube el volumen sistólico pero eleva la presión capilar (edema).	C01 S C01 bloque_C tipo_reasoning
+C01-F008	La vasoconstricción periférica simpática se ejerce por receptores {{c1::α1}}.	La vasoconstricción periférica simpática se ejerce por receptores α1.	C01 S C01 bloque_C tipo_cloze
+C01-F009	Los receptores {{c1::β1}} median inotropismo y cronotropismo positivos y la liberación de {{c2::renina}}.	Los receptores β1 median inotropismo y cronotropismo positivos y la liberación de renina.	C01 S C01 bloque_C tipo_cloze
+C01-F010	Salbutamol y terbutalina son agonistas {{c1::β2}} (broncodilatación).	Salbutamol y terbutalina son agonistas β2 (broncodilatación).	C01 S C01 bloque_C tipo_cloze
+C01-F011	Tres estímulos de liberación de renina	↓ perfusión en arteriola aferente, ↓ NaCl en mácula densa, estimulación β1 simpática.	C01 S C01 bloque_C tipo_basic
+C01-F012	Cascada del SRAA	Angiotensinógeno →(renina) Ang I →(ECA) Ang II → vasoconstricción + aldosterona + sed + ADH.	C01 S C01 bloque_C tipo_sequence
+C01-F013	Efectos de la aldosterona	Reabsorción de Na⁺ (y agua) y excreción de K⁺ y H⁺ en túbulo distal/colector; fibrosis miocárdica.	C01 S C01 bloque_C tipo_basic
+C01-F014	Efectos de la ADH en la IC	V2: acuaporina-2 → reabsorción de agua libre (hiponatremia dilucional); V1: vasoconstricción.	C01 S C01 bloque_C tipo_basic
+C01-F015	ANP vs BNP	ANP: atrial, almacenado, liberación rápida. BNP: sobre todo ventricular en IC, síntesis a demanda; se mide NT-proBNP.	C01 S C01 bloque_C tipo_dd
+C01-F016	Efectos de los péptidos natriuréticos	Natriuresis, diuresis, vasodilatación; inhiben renina, aldosterona, ADH y simpático.	C01 S C01 bloque_C tipo_basic
+C01-F017	Alteraciones celulares del miocardio insuficiente	↓ ATP y fosfocreatina, ciclo del Ca²⁺ más lento, desensibilización β1, necrosis y fibrosis.	C01 S C01 bloque_C tipo_basic
+C01-F018	ICC izquierda: perro vs gato	Perro: edema pulmonar (perihiliar-caudodorsal). Gato: edema parcheado y/o derrame pleural.	C01 S C01 bloque_C tipo_dd
+C01-F019	ICC derecha: perro vs gato vs vaca	Perro: ascitis. Gato: derrame pleural. Vaca: edema declive (papada, esternón) + ingurgitación yugular.	C01 S C01 bloque_C tipo_dd
+C01-F020	¿Por qué el gato hace derrame pleural con ICC izquierda?	Su pleura visceral drena a venas pulmonares; ↑ presión venosa pulmonar → derrame.	C01 S C01 bloque_C tipo_reasoning
+C01-F021	Mecanismo de la tos cardiaca en el perro	AI dilatada comprime el bronquio principal izquierdo + broncomalacia concurrente; también edema.	C01 S C01 bloque_C tipo_basic
+C01-F022	Gato que tose	Pensar en vía aérea (asma/bronquitis); la tos es rara en la ICC felina.	C01 S C01 bloque_C tipo_basic
+C01-F023	Fallo agudo vs crónico	Agudo: bajo gasto (pálido, frío, débil, hipotenso). Crónico: congestión. El crónico es mucho más frecuente.	C01 S C01 bloque_C tipo_dd
+C01-F024	Causas de caquexia cardiaca	Anorexia, ↑ necesidades energéticas, citoquinas (TNF-α, IL-1), malabsorción/maladigestión.	C01 S C01 bloque_C tipo_basic
+C01-F025	Estadios ACVIM	A riesgo; B1 cardiopatía sin remodelado; B2 con remodelado; C ICC actual o pasada; D refractaria.	C01 S C01 bloque_C tipo_basic
+C02-F001	¿Qué es la DVC?	Degeneración mixomatosa idiopática de válvulas AV (sobre todo mitral) que causa insuficiencia.	C02 S C02 bloque_C tipo_basic
+C02-F002	La DVC produce {{c1::insuficiencia}} valvular, no estenosis; el soplo es {{c2::sistólico}} apical izquierdo.	La DVC produce insuficiencia valvular, no estenosis; el soplo es sistólico apical izquierdo.	C02 S C02 bloque_C tipo_cloze
+C02-F003	Lesión histológica de la DVC	↓ y desorganización del colágeno, ↑ glucosaminoglucanos; afecta bordes y cuerdas tendinosas.	C02 S C02 bloque_C tipo_basic
+C02-F004	Válvulas afectadas en la DVC	Mitral > mitral + tricúspide > tricúspide sola.	C02 S C02 bloque_C tipo_basic
+C02-F005	Perfil de la DVC	Razas pequeñas, edad media-avanzada, machos; Cavalier precoz. Puede afectar a razas grandes (progresa más rápido).	C02 S C02 bloque_C tipo_basic
+C02-F006	Fisiopatología DVC	Regurgitación → sobrecarga de volumen → hipertrofia excéntrica → ↑ P AI → edema pulmonar.	C02 S C02 bloque_C tipo_sequence
+C02-F007	Estadio A	Predispuesto sin cardiopatía (p. ej. Cavalier sin soplo).	C02 S C02 bloque_C tipo_basic
+C02-F008	Estadio B1	Soplo sin remodelado suficiente; sin tratamiento; revisar.	C02 S C02 bloque_C tipo_basic
+C02-F009	Criterios B2: LA:Ao ≥ {{c1::1,6}}, LVIDDN ≥ {{c2::1,7}}, VHS > {{c3::10,5}} (> 11,5 sin eco), soplo ≥ 3/6.	Criterios B2: LA:Ao ≥ 1,6, LVIDDN ≥ 1,7, VHS > 10,5 (> 11,5 sin eco), soplo ≥ 3/6.	C02 S C02 bloque_C tipo_cloze
+C02-F010	Estadio C	Signos actuales o pasados de ICC: furosemida + pimobendan + IECA + espironolactona.	C02 S C02 bloque_C tipo_basic
+C02-F011	Estadio D	ICC refractaria: torasemida, pimobendan cada 8 h, vasodilatadores.	C02 S C02 bloque_C tipo_basic
+C02-F012	¿Por qué el patrón intersticial no es criterio de B2?	Indica edema pulmonar = ICC = estadio C.	C02 S C02 bloque_C tipo_reasoning
+C02-F013	Tos en la DVC	Compresión del bronquio principal izquierdo por la AI dilatada (+ broncomalacia).	C02 S C02 bloque_C tipo_basic
+C02-F014	Complicaciones de la DVC	Rotura de cuerda tendinosa, HP, rotura auricular/taponamiento, FA, ICC derecha.	C02 S C02 bloque_C tipo_basic
+C02-F015	DVC vs EI	DVC: degenerativa, raza pequeña, sin fiebre. EI: bacteriemia, raza grande, fiebre, soplo nuevo, cojera.	C02 S C02 bloque_C tipo_dd
+C02-F016	Válvulas en la EI por especie	Perro/gato: mitral y aórtica · vaca: tricúspide · caballo: aórtica.	C02 S C02 bloque_C tipo_basic
+C02-F017	Focos de bacteriemia en pequeños animales	Piel, orina/próstata, pulmón, discoespondilitis.	C02 S C02 bloque_C tipo_basic
+C02-F018	Focos de bacteriemia en bovino	Abscesos podales, ruminitis, abscesos reticulares/hepáticos.	C02 S C02 bloque_C tipo_basic
+C02-F019	Causas de cojera en la EI	Artritis séptica, poliartritis por inmunocomplejos, isquemia embólica.	C02 S C02 bloque_C tipo_basic
+C02-F020	Criterios mayores de Duke: {{c1::ecocardiografía}} compatible y {{c2::hemocultivos}} positivos.	Criterios mayores de Duke: ecocardiografía compatible y hemocultivos positivos.	C02 S C02 bloque_C tipo_cloze
+C02-F021	Émbolos de mitral/aórtica vs tricúspide	Izquierda → riñón, bazo, cerebro, extremidades. Tricúspide → pulmón.	C02 S C02 bloque_C tipo_basic
+C02-F022	Tratamiento de la EI	Antibiótico bactericida IV y luego oral, ≥ 6–8 semanas, según hemocultivo.	C02 S C02 bloque_C tipo_basic
+C02-F023	Hemocultivo negativo en EI	No descarta: antibiótico previo, Bartonella, bacteriemia intermitente.	C02 S C02 bloque_C tipo_basic
+C02-F024	EI tricuspídea vs reticulopericarditis traumática (vaca)	Ambas ICC derecha; EI: soplo; RPT: ruidos apagados, chapoteo o roce, dolor xifoideo.	C02 S C02 bloque_C tipo_dd
+C02-F025	Insuficiencia aórtica en la EI	Soplo diastólico en base izquierda y pulso hipercinético.	C02 S C02 bloque_C tipo_basic
+C03-F001	CMD vs CMH	CMD: no vacía, cavidad grande, pared fina, inotropo útil. CMH: no llena, pared gruesa, inotropo puede empeorar (SAM).	C03 S C03 bloque_C tipo_dd
+C03-F002	Razas con CMD	Dóberman, Gran Danés, Wolfhound, Bóxer, Terranova; Cocker (taurina).	C03 S C03 bloque_C tipo_basic
+C03-F003	En razas gigantes con CMD la arritmia típica es la {{c1::fibrilación auricular}}; en Dóberman/Bóxer, las {{c2::arritmias ventriculares}}.	En razas gigantes con CMD la arritmia típica es la fibrilación auricular; en Dóberman/Bóxer, las arritmias ventriculares.	C03 S C03 bloque_C tipo_cloze
+C03-F004	Hallazgos ecográficos de CMD	FA% ↓, VI dilatado, EPSS ↑, AI dilatada.	C03 S C03 bloque_C tipo_basic
+C03-F005	CMD grave (criterio docente): fracción de acortamiento < {{c1::15}} %.	CMD grave (criterio docente): fracción de acortamiento < 15 %.	C03 S C03 bloque_C tipo_cloze
+C03-F006	Pulso en CMD avanzada	Débil (volumen sistólico bajo), irregular con déficit si hay FA.	C03 S C03 bloque_C tipo_basic
+C03-F007	Fase oculta de la CMD	Sin signos pero con dilatación, ↓ contractilidad o CVP; riesgo de muerte súbita.	C03 S C03 bloque_C tipo_basic
+C03-F008	Holter en Dóberman: > {{c1::300}} CVP/24 h = CMD oculta.	Holter en Dóberman: > 300 CVP/24 h = CMD oculta.	C03 S C03 bloque_C tipo_cloze
+C03-F009	Pimobendan en CMD oculta	Retrasa ICC/muerte súbita (PROTECT).	C03 S C03 bloque_C tipo_basic
+C03-F010	NT-proBNP	Fragmento inactivo estable; sensible, poco específico; confirmar con eco/Holter.	C03 S C03 bloque_C tipo_basic
+C03-F011	Tratamiento CMD con ICC	Furosemida + pimobendan + IECA (± espironolactona).	C03 S C03 bloque_C tipo_basic
+C03-F012	FA en CMD	Diltiazem ± digoxina para controlar FC.	C03 S C03 bloque_C tipo_basic
+C03-F013	TV en CMD	Lidocaína en urgencia; sotalol o amiodarona crónico. Nunca digoxina.	C03 S C03 bloque_C tipo_basic
+C03-F014	CMD del Cocker	Responde a taurina + L-carnitina.	C03 S C03 bloque_C tipo_basic
+C03-F015	Histología CMD Dóberman/Bóxer	Infiltración fibrograsa del miocardio.	C03 S C03 bloque_C tipo_basic
+C03-F016	CMH felina: definición	Hipertrofia concéntrica primaria inadecuada del VI → disfunción diastólica.	C03 S C03 bloque_C tipo_basic
+C03-F017	Etiología CMH	Genética (MYBPC3 en Maine Coon, Ragdoll); no taurina.	C03 S C03 bloque_C tipo_basic
+C03-F018	Antes de llamarla CMH	Descartar hipertiroidismo (T4) e hipertensión (PA).	C03 S C03 bloque_C tipo_basic
+C03-F019	Auscultación en CMH	Galope frecuente; soplo inespecífico; tos rara.	C03 S C03 bloque_C tipo_basic
+C03-F020	Rx en CMH avanzada	AI dilatada → corazón de San Valentín (VD).	C03 S C03 bloque_C tipo_basic
+C03-F021	Las 5P del TEA	Dolor, parálisis, palidez, ausencia de pulso, frío (poiquilotermia).	C03 S C03 bloque_C tipo_basic
+C03-F022	Tromboprofilaxis felina	Clopidogrel (FAT CAT) > aspirina.	C03 S C03 bloque_C tipo_basic
+C03-F023	CMR felina	Fibrosis endomiocárdica → llenado restringido; no relacionada con taurina.	C03 S C03 bloque_C tipo_basic
+C03-F024	CMD felina	Rara hoy; déficit de taurina; taurina + furosemida + pimobendan.	C03 S C03 bloque_C tipo_basic
+C03-F025	¿Por qué no inotropos en CMH obstructiva?	Más contractilidad = más obstrucción dinámica del tracto de salida (SAM).	C03 S C03 bloque_C tipo_reasoning
+D03-F001	¿Receptor que bloquea el maropitant?	NK1 (sustancia P); no es procinético.	D03 S D03 bloque_D tipo_basic
+D03-F002	¿Receptor principal de la metoclopramida como antiemético?	D2 en la ZQG (+ 5-HT4 periférico: procinético).	D03 S D03 bloque_D tipo_basic
+D03-F003	¿Indicación estrella del ondansetrón?	Vómito por quimioterapia (antagonista 5-HT3).	D03 S D03 bloque_D tipo_basic
+D03-F004	Efectos adversos de la clorpromacina	Sedación e hipotensión (bloqueo α1); anticolinérgica.	D03 S D03 bloque_D tipo_basic
+D03-F005	El vómito de contenido gástrico produce alcalosis metabólica {{c1::hipoclorémica}} e {{c2::hipopotasémica}}.	hipoclorémica; hipopotasémica	D03 S D03 bloque_D tipo_cloze
+D03-F006	¿Por qué NaCl 0,9 % corrige la alcalosis del vómito?	Aporta Cl⁻ y volumen: el riñón vuelve a poder excretar HCO₃⁻.	D03 S D03 bloque_D tipo_reasoning
+D03-F007	Signos que diferencian vómito de regurgitación	Náusea, contracciones abdominales, bilis, pH ácido.	D03 S D03 bloque_D tipo_basic
+D03-F008	Causas extradigestivas de vómito	Renal, hepática, pancreática, Addison, CAD, hipertiroidismo, hipercalcemia, tóxicos, SNC/vestibular, piometra.	D03 S D03 bloque_D tipo_basic
+D03-F009	Prueba diagnóstica definitiva de gastritis crónica	Biopsia (endoscópica).	D03 S D03 bloque_D tipo_basic
+D03-F010	Criterios WSAVA de la biopsia gástrica	Tipo de infiltrado, alteraciones estructurales, gravedad.	D03 S D03 bloque_D tipo_basic
+D03-F011	Escalón terapéutico de la gastritis crónica canina	Dieta hipoalergénica → prednisolona → azatioprina.	D03 S D03 bloque_D tipo_sequence
+D03-F012	Tratamiento de Helicobacter	2 antibióticos (amoxicilina + metronidazol) + 1 antisecretor, 14 días.	D03 S D03 bloque_D tipo_basic
+D03-F013	Los AINE ulceran al inhibir la {{c1::COX-1}} y reducir {{c2::PGE₂/PGI₂}}.	COX-1; PGE₂/PGI₂	D03 S D03 bloque_D tipo_cloze
+D03-F014	Funciones protectoras de las prostaglandinas gástricas	↑ moco, ↑ HCO₃⁻, ↑ flujo mucoso, restitución, ↓ ácido.	D03 S D03 bloque_D tipo_basic
+D03-F015	¿Por qué sube la urea y no la creatinina en el sangrado digestivo alto?	Se digiere la proteína de la sangre → amoníaco → urea.	D03 S D03 bloque_D tipo_reasoning
+D03-F016	Anemia del sangrado gástrico crónico	Microcítica hipocrómica (ferropénica), trombocitosis.	D03 S D03 bloque_D tipo_basic
+D03-F017	Antisecretor más eficaz	IBP (omeprazol 2 veces/día; ACVIM 2018).	D03 S D03 bloque_D tipo_basic
+D03-F018	Grupo de la famotidina	Antagonista H2 (segunda elección).	D03 S D03 bloque_D tipo_basic
+D03-F019	Precaución con el sucralfato	Interfiere con la absorción de otros fármacos: separar ~2 h.	D03 S D03 bloque_D tipo_basic
+D03-F020	Misoprostol: mecanismo y contraindicación	Análogo PGE₁: ↑ moco/HCO₃⁻; abortivo.	D03 S D03 bloque_D tipo_basic
+D03-F021	Por qué retirar gradualmente un IBP	Hipersecreción ácida de rebote (hipergastrinemia).	D03 S D03 bloque_D tipo_basic
+D03-F022	Mastocitoma vs gastrinoma como causa de úlcera	Histamina (H2) vs gastrina.	D03 S D03 bloque_D tipo_dd
+D03-F023	Vena para fluidos en DVG	Cefálicas o yugular (no safenas).	D03 S D03 bloque_D tipo_basic
+D03-F024	Analgesia en DVG	Opioides; nunca AINE.	D03 S D03 bloque_D tipo_basic
+D03-F025	Imagen radiográfica de DVG	Lateral derecha: doble burbuja / brazo de Popeye.	D03 S D03 bloque_D tipo_basic
+D03-F026	Sentido de rotación del píloro en DVG	Horario visto desde caudal con el perro en decúbito dorsal.	D03 S D03 bloque_D tipo_basic
+D03-F027	Tipos de shock en DVG	Obstructivo (cava/porta), hipovolémico, distributivo, ± cardiogénico.	D03 S D03 bloque_D tipo_reasoning
+D03-F028	Lactato en DVG: buen pronóstico	Descenso marcado (> 40–50 %) tras la fluidoterapia.	D03 S D03 bloque_D tipo_basic
+D03-F029	Arritmias post-DVG: cuándo y qué	Ventriculares, 12–36 h; lidocaína; corregir K⁺.	D03 S D03 bloque_D tipo_basic
+D03-F030	La {{c1::gastropexia}} reduce la recidiva de DVG a menos del 5–10 %.	gastropexia	D03 S D03 bloque_D tipo_cloze
+D03-F031	Signo de retraso del vaciado gástrico	Comida sin digerir > 8 h después de comer.	D03 S D03 bloque_D tipo_basic
+D03-F032	Procinéticos	Metoclopramida, cisaprida, eritromicina, ranitidina/nizatidina.	D03 S D03 bloque_D tipo_basic
+D03-F033	Lactulosa	Laxante osmótico; también ↓ amoníaco (encefalopatía hepática).	D03 S D03 bloque_D tipo_basic
+D03-F034	Gluten: Setter Irlandés vs Border Terrier	Enteropatía sensible al gluten vs discinesia paroxística.	D03 S D03 bloque_D tipo_dd
+D03-F035	Antiácidos en gastritis aguda no erosiva	No de rutina (ACVIM 2018).	D03 S D03 bloque_D tipo_basic
+D05-F001	Diarrea de ID vs IG	ID: volumen ↑, pérdida de peso; IG: tenesmo, moco, hematoquecia, frecuencia ↑.	D05 S D05 bloque_D tipo_basic
+D05-F002	Orden en diarrea crónica	Extraintestinales → infecciosas → dieta → microbiota → biopsia → inmunosupresores.	D05 S D05 bloque_D tipo_sequence
+D05-F003	Prueba de la IPE	TLI sérica.	D05 S D05 bloque_D tipo_basic
+D05-F004	Tratamiento IPE	Enzimas pancreáticas de por vida + B12.	D05 S D05 bloque_D tipo_basic
+D05-F005	Duración prueba dietética perro	≥ 2 semanas (mejoría en 1–2 semanas).	D05 S D05 bloque_D tipo_basic
+D05-F006	Respuesta a dieta en gato	2–3 días.	D05 S D05 bloque_D tipo_basic
+D05-F007	IgE alimentaria	No útil para elegir dieta.	D05 S D05 bloque_D tipo_basic
+D05-F008	Folato ↑ + B12 ↓	Compatible con disbiosis; inespecífico.	D05 S D05 bloque_D tipo_basic
+D05-F009	Tratamiento actual de la disbiosis	Dieta, fibra, probióticos, trasplante fecal.	D05 S D05 bloque_D tipo_basic
+D05-F010	Base del tratamiento de IRE	Prednisolona o budesonida.	D05 S D05 bloque_D tipo_basic
+D05-F011	Segunda línea IRE	Ciclosporina, clorambucilo, azatioprina (no en gato).	D05 S D05 bloque_D tipo_basic
+D05-F012	Inmunosupresor de 2.ª línea en gato	Clorambucilo.	D05 S D05 bloque_D tipo_basic
+D05-F013	CCECAI incluye	Actividad, apetito, vómito, heces, frecuencia, peso, albúmina, ascitis, prurito.	D05 S D05 bloque_D tipo_basic
+D05-F014	PLE: perfil	↓ albúmina + ↓ globulinas, ↓ colesterol, linfopenia.	D05 S D05 bloque_D tipo_basic
+D05-F015	Complicaciones PLE	Trombosis, hipocalcemia/hipomagnesemia, B12 baja.	D05 S D05 bloque_D tipo_basic
+D05-F016	Dieta en linfangiectasia	Ultrabaja en grasa.	D05 S D05 bloque_D tipo_basic
+D05-F017	Absorción de B12	Íleon.	D05 S D05 bloque_D tipo_basic
+D05-F018	Cobalamina oral en perros	Eficaz (Toresson 2016/2018).	D05 S D05 bloque_D tipo_basic
+D05-F019	Colitis granulomatosa: razas	Bóxer, Bulldog Francés.	D05 S D05 bloque_D tipo_basic
+D05-F020	Colitis granulomatosa: tratamiento	Enrofloxacina según cultivo.	D05 S D05 bloque_D tipo_basic
+D05-F021	Sulfasalazina: efecto adverso	Queratoconjuntivitis seca.	D05 S D05 bloque_D tipo_basic
+D05-F022	Megacolon: especie	Sobre todo gato (idiopático).	D05 S D05 bloque_D tipo_basic
+D05-F023	Megacolon: tratamiento médico	Enemas, lactulosa, cisaprida, dieta.	D05 S D05 bloque_D tipo_basic
+D05-F024	Estreñimiento en macho entero	Prostatomegalia.	D05 S D05 bloque_D tipo_basic
+D05-F025	Setter Irlandés vs Shar-pei	Gluten vs linfangiectasia/PLE.	D05 S D05 bloque_D tipo_dd
+D06-F001	Daño hepatocelular	ALT, AST, SDH.	D06 A D06 bloque_D tipo_basic
+D06-F002	Colestasis	FA, GGT.	D06 A D06 bloque_D tipo_basic
+D06-F003	Circulación portal	Ácidos biliares y amoníaco.	D06 A D06 bloque_D tipo_basic
+D06-F004	Síntesis hepática	Albúmina, glucosa, urea, colesterol, coagulación.	D06 A D06 bloque_D tipo_basic
+D06-F005	FA en perro con corticoides	Isoenzima inducida.	D06 A D06 bloque_D tipo_basic
+D06-F006	FA en gato	Cualquier aumento es significativo (vida media corta).	D06 A D06 bloque_D tipo_basic
+D06-F007	Ictericia prehepática	Anemia + enzimas normales.	D06 A D06 bloque_D tipo_basic
+D06-F008	Amoníaco: muestra	Procesar en ≤ 30 min, en hielo.	D06 A D06 bloque_D tipo_basic
+D06-F009	Ácidos biliares: muestra	Estables en suero.	D06 A D06 bloque_D tipo_basic
+D06-F010	Hipoglucemia en hepatopatía	Fallo grave, mal pronóstico.	D06 A D06 bloque_D tipo_basic
+D06-F011	Xilitol	Hipoglucemia + necrosis hepática (perro).	D06 A D06 bloque_D tipo_basic
+D06-F012	Adenovirus CAV-1	Hepatitis infecciosa canina.	D06 A D06 bloque_D tipo_basic
+D06-F013	PAAF hepática	Útil en lipidosis; no para inflamación.	D06 A D06 bloque_D tipo_basic
+D06-F014	Alcalosis y EH	↑ NH3 que cruza la BHE.	D06 A D06 bloque_D tipo_basic
+D06-F015	Colchicina	Antifibrótico, no colerético.	D06 A D06 bloque_D tipo_basic
+D07-F001	Prueba clave en shunt	Ácidos biliares pre y postprandiales.	D07 A D07 bloque_D tipo_basic
+D07-F002	Hemograma en shunt	Microcitosis.	D07 A D07 bloque_D tipo_basic
+D07-F003	Urolitos en shunt	Urato amónico.	D07 A D07 bloque_D tipo_basic
+D07-F004	Shunt intrahepático vs extrahepático	Intra: razas grandes; extra: razas pequeñas y gatos.	D07 A D07 bloque_D tipo_basic
+D07-F005	Rx en shunt	Microhepatia.	D07 A D07 bloque_D tipo_basic
+D07-F006	Signo de EH en gato	Ptialismo.	D07 A D07 bloque_D tipo_basic
+D07-F007	Lactulosa en EH	Acidifica colon, atrapa NH4+, laxante.	D07 A D07 bloque_D tipo_basic
+D07-F008	Por qué la alcalosis empeora la EH	Más NH3 no ionizado que atraviesa la BHE.	D07 A D07 bloque_D tipo_reasoning
+D07-F009	Cirugía del shunt extrahepático	Constrictor ameroide o banda de celofán.	D07 A D07 bloque_D tipo_basic
+D07-F010	COMMD1	Bedlington Terrier (cobre).	D07 A D07 bloque_D tipo_basic
+D07-F011	Razas cobre	Bedlington, Westie, Dóberman, Labrador, Dálmata, Skye.	D07 A D07 bloque_D tipo_basic
+D07-F012	Quelante de cobre	D-penicilamina.	D07 A D07 bloque_D tipo_basic
+D07-F013	Zinc en hepatitis por cobre	Reduce absorción intestinal de cobre (mantenimiento).	D07 A D07 bloque_D tipo_basic
+D07-F014	FA en perro con corticoides	Inducción de isoenzima esteroidea.	D07 A D07 bloque_D tipo_basic
+D07-F015	Lipidosis: predisponente	Obesidad + anorexia.	D07 A D07 bloque_D tipo_basic
+D07-F016	Lipidosis: enzimas	FA muy alta, GGT normal/leve.	D07 A D07 bloque_D tipo_basic
+D07-F017	Lipidosis: tratamiento	Sonda de alimentación, dieta rica en proteína.	D07 A D07 bloque_D tipo_basic
+D07-F018	Restricción proteica en gato con lipidosis	Contraindicada.	D07 A D07 bloque_D tipo_basic
+D07-F019	Síndrome de realimentación	Hipofosfatemia, hipopotasemia, hemólisis.	D07 A D07 bloque_D tipo_basic
+D07-F020	Colangitis neutrofílica: causa	Bacteriana ascendente (E. coli).	D07 A D07 bloque_D tipo_basic
+D07-F021	Colangitis neutrofílica: signo diferencial	Fiebre.	D07 A D07 bloque_D tipo_basic
+D07-F022	Colangitis linfocítica: tratamiento	Prednisolona ± ursodiol.	D07 A D07 bloque_D tipo_basic
+D07-F023	Diagnóstico de colangitis	Biopsia + cultivo/citología de bilis.	D07 A D07 bloque_D tipo_basic
+D07-F024	Triaditis	Colangitis + pancreatitis + enteropatía.	D07 A D07 bloque_D tipo_basic
+D07-F025	Proteína en hepatópatas	Moderada, de alta calidad; restringir solo si EH.	D07 A D07 bloque_D tipo_basic
 P01-F001	Secreción nasal unilateral: ¿qué tipo de causa sugiere?	Causa local: cuerpo extraño, neoplasia, aspergilosis, fístula oronasal/absceso dental, pólipo (gato).	P01 S P01 bloque_P tipo_basic
 P01-F002	Secreción nasal bilateral: ¿qué tipo de causa sugiere?	Difusa o sistémica: víricas/CIRDC, rinitis linfoplasmocitaria, rinosinusitis felina, alergia, discinesia ciliar; tumor o aspergilosis avanzados.	P01 S P01 bloque_P tipo_basic
 P01-F003	El DD de epistaxis incluye {{c1::leishmaniosis}}, {{c2::ehrlichiosis}}, {{c3::hipertensión sistémica}} y {{c4::coagulopatías}}.	El DD de epistaxis incluye leishmaniosis, ehrlichiosis, hipertensión sistémica y coagulopatías.	P01 S P01 bloque_P tipo_cloze
