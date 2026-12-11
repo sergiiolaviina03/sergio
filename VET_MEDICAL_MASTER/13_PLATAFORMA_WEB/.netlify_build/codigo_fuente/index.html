@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VET MEDICAL MASTER — Clínica Médica Veterinaria II (USC)</title>
+<link rel="stylesheet" href="vmm.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+  <a class="brand" href="#/"><span class="logo" aria-hidden="true">✚</span><span>VET MEDICAL <b>MASTER</b></span></a>
+  <div class="search">
+    <input id="globalSearch" type="search" placeholder="Buscar en temas, preguntas, glosario…  ( / )" aria-label="Buscador global" autocomplete="off">
+    <div id="searchResults" class="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" aria-label="Cambiar modo claro/oscuro" title="Modo claro/oscuro">◐</button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="Navegación principal">
+  <a href="#/" data-nav="dash">🏠 Panel</a>
+  <a href="#/biblioteca" data-nav="biblioteca">📚 Biblioteca</a>
+  <a href="#/estudio" data-nav="estudio">🎯 Modo estudio</a>
+  <a href="#/examen" data-nav="examen">⏱ Modo examen</a>
+  <a href="#/simulacros" data-nav="simulacros">📝 Simulacros</a>
+  <a href="#/errores" data-nav="errores">❗ Modo errores</a>
+  <a href="#/flashcards" data-nav="flashcards">🃏 Flashcards</a>
+  <a href="#/casos" data-nav="casos">🩺 Casos clínicos</a>
+  <a href="#/noentiendo" data-nav="noentiendo">🆘 No entiendo nada</a>
+  <a href="#/historico" data-nav="historico">🗂 Preguntas históricas</a>
+  <a href="#/inteligencia" data-nav="inteligencia">📊 Inteligencia de examen</a>
+  <a href="#/glosario" data-nav="glosario">🔤 Glosario</a>
+  <a href="#/videos" data-nav="videos">🎬 Vídeos</a>
+  <a href="#/ajustes" data-nav="ajustes">⚙ Datos y ajustes</a>
+</nav>
+<main id="main" tabindex="-1"></main>
+<script src="../datos/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

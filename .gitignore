@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 venv/
 tools/.build/
+13_PLATAFORMA_WEB/.netlify_build/
