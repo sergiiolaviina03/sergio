@@ -1,0 +1,1794 @@
+{
+ "topic": "C02",
+ "title": "Endocardio: degeneración valvular mitral crónica (endocardiosis) y endocarditis infecciosa",
+ "tier": "S",
+ "tier_reason": "frecuencia histórica observada (21 preguntas en los recopilatorios) + cardiopatía más frecuente del perro + estadios ACVIM ligados a decisiones de tratamiento",
+ "subtopics": [
+  {
+   "id": "C02-dvc",
+   "name": "DVC: etiología, fisiopatología y clínica",
+   "tier": "S"
+  },
+  {
+   "id": "C02-tos",
+   "name": "Tos en la DVC",
+   "tier": "A"
+  },
+  {
+   "id": "C02-estadios",
+   "name": "Estadios ACVIM",
+   "tier": "S"
+  },
+  {
+   "id": "C02-tratamiento",
+   "name": "Tratamiento de la DVC",
+   "tier": "S"
+  },
+  {
+   "id": "C02-complicaciones",
+   "name": "Complicaciones",
+   "tier": "B"
+  },
+  {
+   "id": "C02-ei",
+   "name": "Endocarditis infecciosa por especies",
+   "tier": "S"
+  }
+ ],
+ "questions": [
+  {
+   "id": "C02-Q001",
+   "subtopic": "C02-dvc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "La degeneración valvular crónica (DVC) canina es:",
+   "options": [
+    "Una secuela de infecciones bucales repetidas",
+    "Una estenosis mitral congénita",
+    "Una enfermedad degenerativa idiopática de las válvulas AV con engrosamiento nodular de los bordes y afección de las cuerdas tendinosas",
+    "Una endocarditis bacteriana crónica"
+   ],
+   "answer": 2,
+   "explanation": "Es una degeneración mixomatosa (no infecciosa) de las válvulas AV, sobre todo la mitral, con nódulos en los bordes libres y alteración de las cuerdas.",
+   "why_wrong": [
+    "No se ha demostrado relación causal con la enfermedad dental.",
+    "Es adquirida y produce insuficiencia, no estenosis.",
+    "",
+    "La EI es otra enfermedad (bacteriemia)."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 6 (Enfermedad valvular y endocárdica adquirida)",
+   "historical": [
+    "A0012",
+    "A0014",
+    "B0396"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q002",
+   "subtopic": "C02-dvc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Histológicamente, las válvulas con DVC muestran:",
+   "options": [
+    "Disminución y desorganización del colágeno con acúmulo de mucopolisacáridos (glucosaminoglucanos)",
+    "Infiltrado neutrofílico y bacterias",
+    "Calcificación distrófica como lesión principal",
+    "Vegetaciones fibrinosas"
+   ],
+   "answer": 0,
+   "explanation": "La degeneración mixomatosa altera la matriz: menos colágeno organizado y más glucosaminoglucanos, lo que engrosa y debilita la válvula.",
+   "why_wrong": [
+    "",
+    "Propio de la endocarditis infecciosa.",
+    "No es la lesión característica.",
+    "Propio de la endocarditis."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 6 (Enfermedad valvular y endocárdica adquirida)",
+   "historical": [
+    "B0396"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C02-Q003",
+   "subtopic": "C02-dvc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "¿Qué válvula se afecta con más frecuencia en la DVC canina?",
+   "options": [
+    "Tricúspide sola",
+    "Pulmonar",
+    "Aórtica",
+    "Mitral (a veces junto con la tricúspide)"
+   ],
+   "answer": 3,
+   "explanation": "La mitral se afecta en la mayoría de casos; la afectación combinada mitral-tricúspide es la segunda presentación; la tricúspide sola es rara.",
+   "why_wrong": [
+    "Es poco frecuente aislada.",
+    "Rara.",
+    "Las semilunares rara vez se afectan.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 6 (Enfermedad valvular y endocárdica adquirida)",
+   "historical": [
+    "A0011",
+    "A0014"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q004",
+   "subtopic": "C02-dvc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "tf",
+   "stem": "La DVC puede afectar a perros de raza grande (> 15 kg), y en ellos suele progresar más rápido.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0,
+   "explanation": "Verdadero: es mucho más frecuente en razas pequeñas, pero no exclusiva; en razas grandes se describe una progresión más rápida.",
+   "why_wrong": [
+    "",
+    "'Nunca afecta a razas grandes' es falso."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 6 (Enfermedad valvular y endocárdica adquirida)",
+   "historical": [
+    "A0014",
+    "B0396"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C02-Q005",
+   "subtopic": "C02-dvc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "El hallazgo auscultatorio típico de la DVC mitral es:",
+   "options": [
+    "Soplo diastólico apical por estenosis mitral",
+    "Soplo sistólico (holosistólico) en el ápex izquierdo",
+    "Soplo continuo en maquinaria en la base izquierda",
+    "Soplo diastólico en la base izquierda"
+   ],
+   "answer": 1,
+   "explanation": "La válvula no cierra en sístole y la sangre regurgita del VI a la AI: soplo sistólico, máxima intensidad en el ápex izquierdo (5.º espacio intercostal).",
+   "why_wrong": [
+    "La DVC produce insuficiencia, no estenosis.",
+    "",
+    "Es típico del CAP.",
+    "Sugiere insuficiencia aórtica."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 6 (Enfermedad valvular y endocárdica adquirida)",
+   "historical": [
+    "A0010",
+    "A0011",
+    "A0012"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q006",
+   "subtopic": "C02-dvc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "En la DVC mitral, la regurgitación y los mecanismos compensadores producen:",
+   "options": [
+    "Hipertrofia concéntrica del VI",
+    "Aumento de la diuresis",
+    "Sobrecarga de volumen con hipertrofia excéntrica de AI y VI",
+    "Congestión de las venas cavas como primer hallazgo"
+   ],
+   "answer": 2,
+   "explanation": "El volumen regurgitado vuelve en la diástole siguiente: sobrecarga de volumen → dilatación. SRAA y ADH retienen Na⁺ y agua (no eliminan).",
+   "why_wrong": [
+    "Esa es de sobrecarga de presión.",
+    "Los mecanismos compensadores reducen la diuresis.",
+    "",
+    "Las venas cavas son del lado derecho; primero sube la presión en AI y venas pulmonares."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 6 (Enfermedad valvular y endocárdica adquirida)",
+   "historical": [
+    "A0015",
+    "B0397"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q007",
+   "subtopic": "C02-dvc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Cuando la compensación se desborda en la DVC mitral, aparece inicialmente:",
+   "options": [
+    "Insuficiencia cardiaca congestiva izquierda (edema pulmonar)",
+    "Insuficiencia cardiaca anterógrada de bajo gasto",
+    "Ascitis",
+    "Shock cardiogénico"
+   ],
+   "answer": 0,
+   "explanation": "El aumento de presión en AI se transmite a venas y capilares pulmonares → edema pulmonar.",
+   "why_wrong": [
+    "",
+    "El bajo gasto es tardío.",
+    "La ascitis requiere fallo derecho (tricúspide o hipertensión pulmonar).",
+    "Es terminal."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 6 (Enfermedad valvular y endocárdica adquirida)",
+   "historical": [
+    "A0015"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q008",
+   "subtopic": "C02-dvc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Sobre la hipertensión pulmonar (HP) en la DVC:",
+   "options": [
+    "Es frecuente en estadios iniciales",
+    "Nunca causa signos de fallo derecho",
+    "Se produce por la insuficiencia tricuspídea",
+    "Es una complicación de la DVC avanzada por la elevación crónica de la presión en AI y venas pulmonares"
+   ],
+   "answer": 3,
+   "explanation": "La HP poscapilar aparece en fases avanzadas y puede causar ICC derecha y síncope.",
+   "why_wrong": [
+    "Es tardía.",
+    "Puede producir ascitis (fallo derecho).",
+    "La insuficiencia tricuspídea es consecuencia, no causa.",
+    ""
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [
+    "A0015",
+    "B0397"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q009",
+   "subtopic": "C02-dvc",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "tf",
+   "stem": "La afectación de la válvula tricúspide en la DVC puede producir congestión abdominal y ascitis.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0,
+   "explanation": "Verdadero: la insuficiencia tricuspídea eleva la presión de la AD y de las venas cavas → ICC derecha (en el perro, ascitis).",
+   "why_wrong": [
+    "",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 6 (Enfermedad valvular y endocárdica adquirida)",
+   "historical": [
+    "B0397"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q010",
+   "subtopic": "C02-tos",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Según el enfoque docente, la causa fundamental de la tos en la DVC es:",
+   "options": [
+    "El edema pulmonar que estimula receptores alveolares",
+    "La compresión del bronquio principal izquierdo por la AI dilatada",
+    "La insuficiencia tricuspídea",
+    "La hipertensión pulmonar"
+   ],
+   "answer": 1,
+   "explanation": "La AI dilatada comprime el bronquio principal izquierdo (con broncomalacia concurrente frecuente). El edema también puede causar tos, pero entonces hay taquipnea en reposo.",
+   "why_wrong": [
+    "Contribuye, pero no es la causa 'fundamental' esperada en el examen.",
+    "",
+    "No se relaciona con la tos.",
+    "No es la causa principal."
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [
+    "A0010",
+    "B0402"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C02-Q011",
+   "subtopic": "C02-estadios",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Un Cavalier King Charles de 1 año sin soplo pertenece al estadio ACVIM:",
+   "options": [
+    "B2",
+    "B1",
+    "A",
+    "C"
+   ],
+   "answer": 2,
+   "explanation": "Estadio A: raza predispuesta sin cardiopatía detectable.",
+   "why_wrong": [
+    "B2 requiere remodelado.",
+    "B1 requiere soplo/cardiopatía.",
+    "",
+    "C requiere signos de ICC."
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [
+    "A0013",
+    "B0400"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q012",
+   "subtopic": "C02-estadios",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Un perro en estadio B1 de DVC presenta:",
+   "options": [
+    "Soplo sin remodelado suficiente para B2 y sin signos clínicos",
+    "Soplo y leve intolerancia al ejercicio",
+    "Edema pulmonar leve",
+    "Refractariedad a la furosemida"
+   ],
+   "answer": 0,
+   "explanation": "B1: cardiopatía estructural (soplo) sin signos y sin cumplir los criterios de cardiomegalia de B2.",
+   "why_wrong": [
+    "",
+    "Si hay signos ya no es B.",
+    "Eso es C.",
+    "Eso es D."
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [
+    "A0013",
+    "B0400"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q013",
+   "subtopic": "C02-estadios",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "¿Qué hallazgo NO forma parte de los criterios de estadio B2?",
+   "options": [
+    "LA:Ao ≥ 1,6",
+    "LVIDDN ≥ 1,7",
+    "VHS aumentado (> 10,5; > 11,5 si no hay eco)",
+    "Patrón intersticial en lóbulos caudales"
+   ],
+   "answer": 3,
+   "explanation": "El patrón intersticial sugiere edema = estadio C.",
+   "why_wrong": [
+    "Criterio ecocardiográfico de B2.",
+    "Criterio ecocardiográfico de B2.",
+    "Criterio radiográfico de B2.",
+    ""
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [
+    "A0009",
+    "B0401"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q014",
+   "subtopic": "C02-estadios",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "El estadio D de la DVC corresponde a:",
+   "options": [
+    "Perros con soplo y cardiomegalia sin signos",
+    "Perros con ICC refractaria al tratamiento estándar",
+    "Perros predispuestos sin cardiopatía",
+    "Perros con primer episodio de edema"
+   ],
+   "answer": 1,
+   "explanation": "D = fase terminal: recaen o no responden a la terapia estándar del estadio C.",
+   "why_wrong": [
+    "B2.",
+    "",
+    "A.",
+    "C."
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [
+    "A0013",
+    "B0400"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q015",
+   "subtopic": "C02-tratamiento",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "¿En qué estadio de la DVC está indicado empezar pimobendan según ACVIM 2019?",
+   "options": [
+    "En cuanto se detecta el soplo (B1)",
+    "Solo en D",
+    "En B2, para retrasar la ICC (estudio EPIC)",
+    "Nunca en DVC"
+   ],
+   "answer": 2,
+   "explanation": "EPIC demostró que el pimobendan en B2 retrasa la aparición de ICC; en B1 no hay beneficio demostrado.",
+   "why_wrong": [
+    "No hay beneficio demostrado en B1.",
+    "Se usa desde B2 y en C y D.",
+    "",
+    "Es un pilar del tratamiento."
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [
+    "A0010",
+    "B0403"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q016",
+   "subtopic": "C02-tratamiento",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Perro con DVC en estadio C. Tratamiento crónico estándar:",
+   "options": [
+    "Furosemida + pimobendan + IECA + espironolactona",
+    "Pimobendan solo",
+    "Atenolol + digoxina",
+    "Ningún diurético por riesgo de shock"
+   ],
+   "answer": 0,
+   "explanation": "Terapia estándar ACVIM 2019; el diurético elimina la congestión y el resto mejora la función y bloquea la cascada neurohormonal.",
+   "why_wrong": [
+    "",
+    "Insuficiente si hay congestión.",
+    "No es el tratamiento de la ICC por DVC.",
+    "Los diuréticos están indicados para eliminar líquido."
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [
+    "A0012"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q017",
+   "subtopic": "C02-tratamiento",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "En el estadio D de la DVC, es CORRECTO:",
+   "options": [
+    "La torasemida solo puede usarse en D",
+    "Hay que suspender los diuréticos",
+    "Los sedantes están contraindicados en el edema agudo",
+    "El pimobendan puede administrarse hasta tres veces al día (fuera de ficha técnica)"
+   ],
+   "answer": 3,
+   "explanation": "En D se intensifica: torasemida, pimobendan cada 8 h, vasodilatadores. La torasemida también puede usarse en C (estudio TEST).",
+   "why_wrong": [
+    "También es alternativa en C.",
+    "Al contrario, se intensifican.",
+    "Una sedación ligera (butorfanol) reduce la ansiedad y el consumo de O₂.",
+    ""
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [
+    "B0403"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C02-Q018",
+   "subtopic": "C02-tratamiento",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Perro con DVC y edema pulmonar agudo disneico. Primera actuación adecuada:",
+   "options": [
+    "Radiografía en decúbito dorsal inmediata",
+    "Oxígeno, furosemida IV/IM, pimobendan y sedación ligera",
+    "Fluidoterapia rápida",
+    "Atenolol IV"
+   ],
+   "answer": 1,
+   "explanation": "Estabilizar con mínima manipulación: O₂, diurético repetido según FR, pimobendan y butorfanol si hay ansiedad.",
+   "why_wrong": [
+    "Estresa y puede matar al paciente.",
+    "",
+    "Empeora el edema.",
+    "Contraindicado en ICC descompensada."
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q019",
+   "subtopic": "C02-complicaciones",
+   "species": "perro",
+   "difficulty": 3,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Perro con DVC que empeora bruscamente con edema pulmonar fulminante. Causa más probable:",
+   "options": [
+    "Endocarditis por infección dental",
+    "Estenosis mitral",
+    "Rotura de cuerda tendinosa",
+    "Hipertrofia concéntrica"
+   ],
+   "answer": 2,
+   "explanation": "La rotura de una cuerda tendinosa aumenta súbitamente la regurgitación y la presión en AI.",
+   "why_wrong": [
+    "No hay relación demostrada.",
+    "La DVC no produce estenosis.",
+    "",
+    "No ocurre en la DVC."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 6 (Enfermedad valvular y endocárdica adquirida)",
+   "historical": [],
+   "priority": "A"
+  },
+  {
+   "id": "C02-Q020",
+   "subtopic": "C02-ei",
+   "species": "perro",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "La endocarditis infecciosa (EI) en el perro afecta con más frecuencia a:",
+   "options": [
+    "Válvulas mitral y aórtica",
+    "Válvula tricúspide",
+    "Válvula pulmonar",
+    "Endocardio auricular derecho"
+   ],
+   "answer": 0,
+   "explanation": "En perro y gato, mitral y aórtica (lado izquierdo, mayor presión y turbulencia).",
+   "why_wrong": [
+    "",
+    "Es la más afectada en la vaca.",
+    "Rara.",
+    "No es lo habitual."
+   ],
+   "ref": "MacDonald K., Infective endocarditis in dogs: diagnosis and therapy (Vet Clin North Am Small Anim Pract 2010) y Nelson & Couto 6ª ed., cap. 6",
+   "historical": [
+    "A0012",
+    "A0018",
+    "B0404"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q021",
+   "subtopic": "C02-ei",
+   "species": "vaca",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "En la vaca, la válvula más afectada por endocarditis infecciosa es:",
+   "options": [
+    "Mitral",
+    "Aórtica",
+    "Pulmonar",
+    "Tricúspide"
+   ],
+   "answer": 3,
+   "explanation": "La bacteriemia de origen podal, ruminal o reticular llega primero al corazón derecho: tricúspide → ICC derecha y émbolos pulmonares.",
+   "why_wrong": [
+    "Típica de perro.",
+    "Típica del caballo.",
+    "Menos frecuente.",
+    ""
+   ],
+   "ref": "Constable et al., Veterinary Medicine 11ª ed., cap. de enfermedades cardiovasculares (endocarditis bovina y equina)",
+   "historical": [
+    "A0012",
+    "A0017",
+    "B0404"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q022",
+   "subtopic": "C02-ei",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "En el caballo, la válvula más afectada por endocarditis infecciosa es:",
+   "options": [
+    "Tricúspide",
+    "Aórtica",
+    "Pulmonar",
+    "Ninguna; no existe EI equina"
+   ],
+   "answer": 1,
+   "explanation": "En el caballo predomina la afectación aórtica (seguida de la mitral).",
+   "why_wrong": [
+    "Es la de la vaca.",
+    "",
+    "Rara.",
+    "Sí existe."
+   ],
+   "ref": "Constable et al., Veterinary Medicine 11ª ed., cap. de enfermedades cardiovasculares (endocarditis bovina y equina)",
+   "historical": [
+    "A0012",
+    "B0404"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C02-Q023",
+   "subtopic": "C02-ei",
+   "species": "vaca",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "En el bovino, ¿cuál es un origen frecuente de la bacteriemia que produce endocarditis?",
+   "options": [
+    "Infecciones dentales",
+    "Degeneración valvular previa",
+    "Abscesos podales, ruminitis y abscesos reticulares",
+    "Virus de la diarrea vírica bovina"
+   ],
+   "answer": 2,
+   "explanation": "Focos sépticos crónicos (pododermatitis, ruminitis-abscesos hepáticos, reticulitis) siembran bacterias como Trueperella pyogenes.",
+   "why_wrong": [
+    "No es lo descrito en bovino.",
+    "No es predisponente relevante.",
+    "",
+    "La EI es bacteriana."
+   ],
+   "ref": "Constable et al., Veterinary Medicine 11ª ed., cap. de enfermedades cardiovasculares (endocarditis bovina y equina)",
+   "historical": [
+    "A0019",
+    "B0398"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q024",
+   "subtopic": "C02-ei",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "En pequeños animales, ¿cuál NO es un foco reconocido de bacteriemia que pueda causar EI?",
+   "options": [
+    "Degeneración valvular crónica",
+    "Infección urinaria/prostática",
+    "Discoespondilitis",
+    "Pioderma"
+   ],
+   "answer": 0,
+   "explanation": "La DVC no es una causa predisponente importante de EI; los focos son infecciones cutáneas, urinarias, prostáticas, pulmonares o discoespondilitis.",
+   "why_wrong": [
+    "",
+    "Foco reconocido.",
+    "Foco reconocido.",
+    "Foco reconocido."
+   ],
+   "ref": "MacDonald K., Infective endocarditis in dogs: diagnosis and therapy (Vet Clin North Am Small Anim Pract 2010) y Nelson & Couto 6ª ed., cap. 6",
+   "historical": [
+    "A0019",
+    "B0398"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q025",
+   "subtopic": "C02-ei",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Perfil típico del perro con endocarditis bacteriana:",
+   "options": [
+    "Hembra de raza pequeña y mayor",
+    "Gato joven",
+    "Cachorro de raza toy",
+    "Macho adulto de raza grande"
+   ],
+   "answer": 3,
+   "explanation": "Más frecuente en machos de raza mediana-grande (p. ej. Pastor Alemán), al contrario que la DVC.",
+   "why_wrong": [
+    "Ese es el perfil de la DVC (excepto el sexo).",
+    "Rara en el gato.",
+    "No es el perfil.",
+    ""
+   ],
+   "ref": "MacDonald K., Infective endocarditis in dogs: diagnosis and therapy (Vet Clin North Am Small Anim Pract 2010) y Nelson & Couto 6ª ed., cap. 6",
+   "historical": [
+    "A0016",
+    "B0395"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q026",
+   "subtopic": "C02-ei",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "En la endocarditis bacteriana canina, la cojera se explica por:",
+   "options": [
+    "Solo artritis séptica",
+    "Artritis séptica, poliartritis por inmunocomplejos o isquemia por émbolos",
+    "Hipocalcemia",
+    "Miopatía por taurina"
+   ],
+   "answer": 1,
+   "explanation": "La EI es una enfermedad sistémica: siembra séptica, depósito de inmunocomplejos (aséptica) y tromboembolismo.",
+   "why_wrong": [
+    "Es una de varias causas.",
+    "",
+    "No relacionada.",
+    "No relacionada."
+   ],
+   "ref": "MacDonald K., Infective endocarditis in dogs: diagnosis and therapy (Vet Clin North Am Small Anim Pract 2010) y Nelson & Couto 6ª ed., cap. 6",
+   "historical": [
+    "A0016",
+    "A0018",
+    "B0395"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q027",
+   "subtopic": "C02-ei",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "mcq",
+   "stem": "En los criterios de Duke modificados para EI canina, son criterios MAYORES:",
+   "options": [
+    "Fiebre y cojera",
+    "Radiografía torácica y ECG anormales",
+    "Ecocardiografía con vegetaciones/lesión valvular y hemocultivos positivos",
+    "Leucocitosis y proteinuria"
+   ],
+   "answer": 2,
+   "explanation": "Mayores: eco compatible (vegetación, lesión destructiva o insuficiencia aórtica nueva) y hemocultivos positivos. Ninguna prueba aislada basta.",
+   "why_wrong": [
+    "Son menores.",
+    "Son inespecíficos.",
+    "",
+    "Son menores/inespecíficos."
+   ],
+   "ref": "MacDonald K., Infective endocarditis in dogs: diagnosis and therapy (Vet Clin North Am Small Anim Pract 2010) y Nelson & Couto 6ª ed., cap. 6",
+   "historical": [
+    "A0016",
+    "A0017",
+    "A0020",
+    "B0395"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q028",
+   "subtopic": "C02-ei",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "tf",
+   "stem": "Si los hemocultivos son negativos, puede descartarse la endocarditis y no administrar antibióticos.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1,
+   "explanation": "Falso: los hemocultivos pueden ser negativos (antibiótico previo, Bartonella, bacteriemia intermitente). Si la sospecha es alta, se trata.",
+   "why_wrong": [
+    "Ignora la sensibilidad limitada del hemocultivo.",
+    ""
+   ],
+   "ref": "MacDonald K., Infective endocarditis in dogs: diagnosis and therapy (Vet Clin North Am Small Anim Pract 2010) y Nelson & Couto 6ª ed., cap. 6",
+   "historical": [
+    "A0018"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q029",
+   "subtopic": "C02-ei",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Los émbolos que se desprenden de una vegetación MITRAL afectan sobre todo a:",
+   "options": [
+    "Riñón, bazo, miocardio, cerebro y extremidades",
+    "Pulmón",
+    "Hígado exclusivamente",
+    "Ninguno: no embolizan"
+   ],
+   "answer": 0,
+   "explanation": "Lado izquierdo → circulación sistémica. Los de la tricúspide (vaca) van al pulmón.",
+   "why_wrong": [
+    "",
+    "Propio de la tricúspide.",
+    "No exclusivamente.",
+    "Embolizan con frecuencia."
+   ],
+   "ref": "MacDonald K., Infective endocarditis in dogs: diagnosis and therapy (Vet Clin North Am Small Anim Pract 2010) y Nelson & Couto 6ª ed., cap. 6",
+   "historical": [
+    "A0020"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q030",
+   "subtopic": "C02-ei",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Tratamiento de la endocarditis bacteriana:",
+   "options": [
+    "Antibióticos contraindicados porque no penetran",
+    "Corticoides a dosis inmunosupresoras",
+    "Solo pimobendan",
+    "Antibiótico bactericida, inicialmente IV, durante al menos 6–8 semanas, guiado por hemocultivo"
+   ],
+   "answer": 3,
+   "explanation": "Las vegetaciones protegen a las bacterias, por eso se necesitan antibióticos bactericidas a dosis altas y durante mucho tiempo.",
+   "why_wrong": [
+    "Son el tratamiento principal.",
+    "Contraindicados (infección).",
+    "No trata la infección.",
+    ""
+   ],
+   "ref": "MacDonald K., Infective endocarditis in dogs: diagnosis and therapy (Vet Clin North Am Small Anim Pract 2010) y Nelson & Couto 6ª ed., cap. 6",
+   "historical": [
+    "A0017"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C02-Q031",
+   "subtopic": "C02-ei",
+   "species": "vaca",
+   "difficulty": 3,
+   "competence": "DD",
+   "type": "mcq",
+   "stem": "Vaca con ICC derecha: ¿qué dato orienta a endocarditis tricuspídea frente a reticulopericarditis traumática?",
+   "options": [
+    "Edema pulmonar",
+    "Soplo sistólico derecho sin ruidos de chapoteo/roce y con focos sépticos (podal, ruminal)",
+    "Edema de papada",
+    "Ingurgitación yugular"
+   ],
+   "answer": 1,
+   "explanation": "Ambas dan ICC derecha (edema declive, yugular). La EI da soplo; la pericarditis, ruidos apagados, chapoteo o roce.",
+   "why_wrong": [
+    "Ninguna da típicamente edema pulmonar.",
+    "",
+    "Común a ambas.",
+    "Común a ambas."
+   ],
+   "ref": "Constable et al., Veterinary Medicine 11ª ed., cap. de enfermedades cardiovasculares (endocarditis bovina y equina)",
+   "historical": [
+    "A0018"
+   ],
+   "priority": "A"
+  }
+ ],
+ "short_questions": [
+  {
+   "id": "C02-SQ01",
+   "q": "Caniche de 11 años con soplo sistólico apical 4/6, LA:Ao 1,9, LVIDDN 1,9, VHS 11,8, sin signos. Estadio y tratamiento.",
+   "model_answer": "Cumple criterios de remodelado (LA:Ao ≥ 1,6, LVIDDN ≥ 1,7, VHS > 10,5) sin signos clínicos: estadio B2. Indicado pimobendan (estudio EPIC: retrasa la ICC). No diuréticos (no hay congestión y activarían el SRAA). Enseñar al propietario a contar la FR en reposo (< 30 rpm) y revisar en 6 meses.",
+   "rubric": [
+    "Estadio B2 justificado con criterios (0,4)",
+    "Pimobendan y motivo (EPIC) (0,3)",
+    "No diuréticos (0,15)",
+    "Seguimiento con FR (0,15)"
+   ]
+  },
+  {
+   "id": "C02-SQ02",
+   "q": "Explica la fisiopatología de la DVC mitral desde la lesión valvular hasta el edema pulmonar.",
+   "model_answer": "Degeneración mixomatosa → coaptación incompleta → regurgitación sistólica VI→AI → sobrecarga de volumen → hipertrofia excéntrica de AI y VI; SRAA/ADH retienen volumen. Al progresar, sube la presión en AI, que se transmite a venas y capilares pulmonares → edema (ICC izquierda). Complicaciones: rotura de cuerdas, HP poscapilar con fallo derecho, FA, rotura auricular.",
+   "rubric": [
+    "Lesión y regurgitación (0,25)",
+    "Sobrecarga de volumen e hipertrofia excéntrica (0,25)",
+    "Presión AI → edema (0,25)",
+    "Complicaciones (0,25)"
+   ]
+  },
+  {
+   "id": "C02-SQ03",
+   "q": "Perro Pastor Alemán con fiebre, cojera migratoria y soplo de reciente aparición. ¿Qué sospechas y cómo lo confirmas?",
+   "model_answer": "Endocarditis infecciosa: macho de raza grande, fiebre, cojera (artritis séptica, inmunocomplejos o émbolos) y soplo nuevo (vegetación). Confirmación con criterios de Duke modificados: ecocardiografía (vegetaciones mitrales/aórticas, insuficiencia aórtica nueva) y hemocultivos seriados (al menos 3); buscar foco (orina, próstata, piel, discoespondilitis). Tratar con antibiótico bactericida largo.",
+   "rubric": [
+    "Sospecha de EI razonada (0,3)",
+    "Eco + hemocultivos como mayores (0,3)",
+    "Origen de la cojera (0,2)",
+    "Tratamiento (0,2)"
+   ]
+  },
+  {
+   "id": "C02-SQ04",
+   "q": "Compara la endocarditis infecciosa en perro, vaca y caballo.",
+   "model_answer": "Perro: macho de raza grande, mitral y aórtica, émbolos sistémicos, cojeras, fiebre; focos urinarios, cutáneos, prostáticos, discoespondilitis. Vaca: tricúspide (ICC derecha con edema declive, yugular ingurgitada, émbolos pulmonares); focos podales y ruminales/reticulares, Trueperella pyogenes. Caballo: aórtica y mitral. En todos: bacteriana, eco y hemocultivo, antibióticos prolongados, pronóstico reservado.",
+   "rubric": [
+    "Perro (0,3)",
+    "Vaca (0,3)",
+    "Caballo (0,2)",
+    "Diagnóstico/pronóstico común (0,2)"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "C02-F001",
+   "type": "basic",
+   "front": "¿Qué es la DVC?",
+   "back": "Degeneración mixomatosa idiopática de válvulas AV (sobre todo mitral) que causa insuficiencia.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F002",
+   "type": "cloze",
+   "front": "La DVC produce {{c1::insuficiencia}} valvular, no estenosis; el soplo es {{c2::sistólico}} apical izquierdo.",
+   "back": "La DVC produce insuficiencia valvular, no estenosis; el soplo es sistólico apical izquierdo.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F003",
+   "type": "basic",
+   "front": "Lesión histológica de la DVC",
+   "back": "↓ y desorganización del colágeno, ↑ glucosaminoglucanos; afecta bordes y cuerdas tendinosas.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F004",
+   "type": "basic",
+   "front": "Válvulas afectadas en la DVC",
+   "back": "Mitral > mitral + tricúspide > tricúspide sola.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F005",
+   "type": "basic",
+   "front": "Perfil de la DVC",
+   "back": "Razas pequeñas, edad media-avanzada, machos; Cavalier precoz. Puede afectar a razas grandes (progresa más rápido).",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F006",
+   "type": "sequence",
+   "front": "Fisiopatología DVC",
+   "back": "Regurgitación → sobrecarga de volumen → hipertrofia excéntrica → ↑ P AI → edema pulmonar.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F007",
+   "type": "basic",
+   "front": "Estadio A",
+   "back": "Predispuesto sin cardiopatía (p. ej. Cavalier sin soplo).",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F008",
+   "type": "basic",
+   "front": "Estadio B1",
+   "back": "Soplo sin remodelado suficiente; sin tratamiento; revisar.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F009",
+   "type": "cloze",
+   "front": "Criterios B2: LA:Ao ≥ {{c1::1,6}}, LVIDDN ≥ {{c2::1,7}}, VHS > {{c3::10,5}} (> 11,5 sin eco), soplo ≥ 3/6.",
+   "back": "Criterios B2: LA:Ao ≥ 1,6, LVIDDN ≥ 1,7, VHS > 10,5 (> 11,5 sin eco), soplo ≥ 3/6.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F010",
+   "type": "basic",
+   "front": "Estadio C",
+   "back": "Signos actuales o pasados de ICC: furosemida + pimobendan + IECA + espironolactona.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F011",
+   "type": "basic",
+   "front": "Estadio D",
+   "back": "ICC refractaria: torasemida, pimobendan cada 8 h, vasodilatadores.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F012",
+   "type": "reasoning",
+   "front": "¿Por qué el patrón intersticial no es criterio de B2?",
+   "back": "Indica edema pulmonar = ICC = estadio C.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F013",
+   "type": "basic",
+   "front": "Tos en la DVC",
+   "back": "Compresión del bronquio principal izquierdo por la AI dilatada (+ broncomalacia).",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F014",
+   "type": "basic",
+   "front": "Complicaciones de la DVC",
+   "back": "Rotura de cuerda tendinosa, HP, rotura auricular/taponamiento, FA, ICC derecha.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F015",
+   "type": "dd",
+   "front": "DVC vs EI",
+   "back": "DVC: degenerativa, raza pequeña, sin fiebre. EI: bacteriemia, raza grande, fiebre, soplo nuevo, cojera.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F016",
+   "type": "basic",
+   "front": "Válvulas en la EI por especie",
+   "back": "Perro/gato: mitral y aórtica · vaca: tricúspide · caballo: aórtica.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F017",
+   "type": "basic",
+   "front": "Focos de bacteriemia en pequeños animales",
+   "back": "Piel, orina/próstata, pulmón, discoespondilitis.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F018",
+   "type": "basic",
+   "front": "Focos de bacteriemia en bovino",
+   "back": "Abscesos podales, ruminitis, abscesos reticulares/hepáticos.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F019",
+   "type": "basic",
+   "front": "Causas de cojera en la EI",
+   "back": "Artritis séptica, poliartritis por inmunocomplejos, isquemia embólica.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F020",
+   "type": "cloze",
+   "front": "Criterios mayores de Duke: {{c1::ecocardiografía}} compatible y {{c2::hemocultivos}} positivos.",
+   "back": "Criterios mayores de Duke: ecocardiografía compatible y hemocultivos positivos.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F021",
+   "type": "basic",
+   "front": "Émbolos de mitral/aórtica vs tricúspide",
+   "back": "Izquierda → riñón, bazo, cerebro, extremidades. Tricúspide → pulmón.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F022",
+   "type": "basic",
+   "front": "Tratamiento de la EI",
+   "back": "Antibiótico bactericida IV y luego oral, ≥ 6–8 semanas, según hemocultivo.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F023",
+   "type": "basic",
+   "front": "Hemocultivo negativo en EI",
+   "back": "No descarta: antibiótico previo, Bartonella, bacteriemia intermitente.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F024",
+   "type": "dd",
+   "front": "EI tricuspídea vs reticulopericarditis traumática (vaca)",
+   "back": "Ambas ICC derecha; EI: soplo; RPT: ruidos apagados, chapoteo o roce, dolor xifoideo.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  },
+  {
+   "id": "C02-F025",
+   "type": "basic",
+   "front": "Insuficiencia aórtica en la EI",
+   "back": "Soplo diastólico en base izquierda y pulso hipercinético.",
+   "tags": [
+    "C02",
+    "S"
+   ]
+  }
+ ],
+ "postits": [
+  {
+   "id": "C02-PI01",
+   "title": "SOPLO DVC",
+   "body": "Sistólico, ápex izquierdo. Insuficiencia, no estenosis.",
+   "tier": "S"
+  },
+  {
+   "id": "C02-PI02",
+   "title": "B2 = 1,6 / 1,7 / 10,5",
+   "body": "LA:Ao ≥ 1,6 · LVIDDN ≥ 1,7 · VHS > 10,5 (11,5 sin eco) → pimobendan.",
+   "tier": "S"
+  },
+  {
+   "id": "C02-PI03",
+   "title": "ESTADIO C",
+   "body": "Furosemida + pimobendan + IECA + espironolactona.",
+   "tier": "S"
+  },
+  {
+   "id": "C02-PI04",
+   "title": "ESTADIO D",
+   "body": "Torasemida, pimobendan cada 8 h, vasodilatadores.",
+   "tier": "S"
+  },
+  {
+   "id": "C02-PI05",
+   "title": "TOS DVC",
+   "body": "AI grande comprime bronquio principal izquierdo.",
+   "tier": "S"
+  },
+  {
+   "id": "C02-PI06",
+   "title": "EI POR ESPECIE",
+   "body": "Perro/gato mitral + aórtica · vaca tricúspide · caballo aórtica.",
+   "tier": "S"
+  },
+  {
+   "id": "C02-PI07",
+   "title": "DUKE",
+   "body": "Mayores: eco + hemocultivos. Ninguno aislado basta.",
+   "tier": "S"
+  },
+  {
+   "id": "C02-PI08",
+   "title": "COJERA EN EI",
+   "body": "Séptica · inmunocomplejos · isquemia embólica.",
+   "tier": "S"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Degeneración mixomatosa",
+   "simple": "Válvula 'gastada' y engrosada",
+   "academic": "Degeneración de la matriz valvular con acúmulo de glucosaminoglucanos",
+   "context": "DVC canina",
+   "example": "Mitral nodular en Cavalier",
+   "related": [
+    "DVC"
+   ]
+  },
+  {
+   "term": "Insuficiencia valvular",
+   "simple": "La válvula no cierra",
+   "academic": "Cierre incompleto con regurgitación",
+   "context": "DVC, EI",
+   "example": "Insuficiencia mitral",
+   "related": [
+    "estenosis"
+   ]
+  },
+  {
+   "term": "Estenosis valvular",
+   "simple": "La válvula no abre bien",
+   "academic": "Obstrucción al flujo por apertura reducida",
+   "context": "Congénitas",
+   "example": "Estenosis subaórtica",
+   "related": [
+    "insuficiencia"
+   ]
+  },
+  {
+   "term": "LA:Ao",
+   "simple": "Tamaño de la AI frente a la aorta",
+   "academic": "Cociente ecocardiográfico de diámetros AI/raíz aórtica",
+   "context": "Criterio B2 (≥ 1,6)",
+   "example": "LA:Ao 2,1 = AI dilatada",
+   "related": [
+    "B2"
+   ]
+  },
+  {
+   "term": "LVIDDN",
+   "simple": "Tamaño del VI corregido por peso",
+   "academic": "Diámetro diastólico del VI normalizado alométricamente",
+   "context": "Criterio B2 (≥ 1,7)",
+   "example": "LVIDDN 1,9",
+   "related": [
+    "B2"
+   ]
+  },
+  {
+   "term": "VHS",
+   "simple": "Medida del corazón en vértebras",
+   "academic": "Vertebral heart score en radiografía lateral",
+   "context": "Cardiomegalia",
+   "example": "VHS 12",
+   "related": [
+    "radiografía"
+   ]
+  },
+  {
+   "term": "Rotura de cuerda tendinosa",
+   "simple": "Se rompe un 'cable' de la válvula",
+   "academic": "Rotura de cuerdas que aumenta bruscamente la regurgitación",
+   "context": "Complicación de DVC",
+   "example": "Edema fulminante súbito",
+   "related": [
+    "DVC"
+   ]
+  },
+  {
+   "term": "Vegetación",
+   "simple": "Masa infectada en la válvula",
+   "academic": "Agregado de fibrina, plaquetas y bacterias sobre el endocardio",
+   "context": "EI",
+   "example": "Vegetación mitral en eco",
+   "related": [
+    "EI"
+   ]
+  },
+  {
+   "term": "Criterios de Duke",
+   "simple": "Lista para diagnosticar EI",
+   "academic": "Criterios mayores (eco, hemocultivo) y menores (fiebre, émbolos, predisposición)",
+   "context": "EI",
+   "example": "2 mayores = definitiva",
+   "related": [
+    "hemocultivo"
+   ]
+  },
+  {
+   "term": "Hipertensión pulmonar poscapilar",
+   "simple": "Presión pulmonar alta por el corazón izquierdo",
+   "academic": "Aumento de presión arterial pulmonar secundario a ↑ presión venosa pulmonar",
+   "context": "DVC avanzada",
+   "example": "Ascitis en DVC avanzada",
+   "related": [
+    "DVC"
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "title": "DVC vs endocarditis infecciosa (perro)",
+   "columns": [
+    "Rasgo",
+    "DVC",
+    "Endocarditis infecciosa",
+    "La pista que me permite distinguirlas en un examen"
+   ],
+   "rows": [
+    [
+     "Causa",
+     "Degenerativa idiopática",
+     "Bacteriemia",
+     "Fiebre = EI"
+    ],
+    [
+     "Reseña",
+     "Raza pequeña, mayor",
+     "Macho de raza grande",
+     "Pastor Alemán con fiebre"
+    ],
+    [
+     "Válvulas",
+     "Mitral (± tricúspide)",
+     "Mitral y aórtica",
+     "Soplo diastólico basal = aórtica → EI"
+    ],
+    [
+     "Soplo",
+     "Sistólico apical, crónico",
+     "De reciente aparición",
+     "Soplo nuevo + fiebre"
+    ],
+    [
+     "Sistémico",
+     "No",
+     "Cojera, émbolos, glomerulonefritis",
+     "Cojera + soplo"
+    ],
+    [
+     "Tratamiento",
+     "Pimobendan desde B2; ICC estándar",
+     "Antibiótico bactericida ≥ 6–8 semanas",
+     "Antibiótico solo en EI"
+    ]
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "C02-CASE1",
+   "title": "Pastor Alemán con fiebre, cojera y soplo nuevo",
+   "species": "perro",
+   "difficulty": 3,
+   "simulated": true,
+   "steps": [
+    {
+     "title": "Llega el paciente",
+     "text": "Pastor Alemán macho de 7 años, 38 kg. Apatía, anorexia y cojera que cambia de extremidad desde hace 10 días."
+    },
+    {
+     "title": "Anamnesis",
+     "text": "Hace 1 mes, prostatitis tratada 5 días con antibiótico. Sin soplo en revisiones previas."
+    },
+    {
+     "title": "Datos relevantes",
+     "question": "¿Qué datos son relevantes?",
+     "options": [
+      "Prostatitis reciente mal tratada",
+      "Cojera migratoria",
+      "Raza grande y macho",
+      "Edad de 7 años"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Foco de bacteriemia, signo sistémico típico de EI y perfil epidemiológico. La edad es poco discriminante."
+    },
+    {
+     "title": "Diagnóstico diferencial",
+     "question": "¿Cuál es el diferencial principal si se ausculta un soplo nuevo?",
+     "options": [
+      "DVC",
+      "Endocarditis infecciosa",
+      "CMD",
+      "Estenosis subaórtica congénita"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation": "Soplo nuevo + fiebre + cojera + foco infeccioso = EI hasta demostrar lo contrario."
+    },
+    {
+     "title": "Pruebas",
+     "question": "¿Qué pides primero?",
+     "options": [
+      "Hemocultivos seriados antes del antibiótico y ecocardiografía",
+      "Solo radiografía de tórax",
+      "TAC de columna",
+      "Biopsia sinovial exclusivamente"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Son los dos criterios mayores de Duke."
+    },
+    {
+     "title": "Resultados",
+     "text": "Temperatura 40,1 °C. Soplo diastólico en base izquierda 3/6. Eco: masa hiperecoica oscilante en la válvula aórtica, insuficiencia aórtica moderada. Hemocultivos: Staphylococcus pseudintermedius en 2/3.",
+     "lab": [
+      [
+       "Parámetro",
+       "Valor",
+       "Unidad",
+       "Rango ref."
+      ],
+      [
+       "Leucocitos",
+       "28,4",
+       "×10⁹/l",
+       "6–17"
+      ],
+      [
+       "Neutrófilos",
+       "24,1",
+       "×10⁹/l",
+       "3–11,5"
+      ],
+      [
+       "Albúmina",
+       "2,2",
+       "g/dl",
+       "2,6–3,9"
+      ],
+      [
+       "UPC",
+       "1,8",
+       "—",
+       "< 0,5"
+      ]
+     ]
+    },
+    {
+     "title": "Interpretación",
+     "question": "¿Qué indican los resultados?",
+     "options": [
+      "DVC aórtica",
+      "EI aórtica con 2 criterios mayores; proteinuria por glomerulonefritis por inmunocomplejos",
+      "Neoplasia cardiaca",
+      "Artritis inmunomediada primaria"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation": "Vegetación + hemocultivos positivos = EI definitiva; la proteinuria y la cojera reflejan la enfermedad sistémica."
+    },
+    {
+     "title": "Diagnóstico",
+     "question": "Diagnóstico más probable",
+     "options": [
+      "Endocarditis infecciosa aórtica por S. pseudintermedius",
+      "Estenosis subaórtica",
+      "DVC",
+      "Bartonelosis sin endocarditis"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "La DVC no afecta a la aórtica ni da fiebre; la estenosis subaórtica es congénita y da soplo sistólico."
+    },
+    {
+     "title": "Tratamiento",
+     "question": "¿Qué tratamiento?",
+     "options": [
+      "Antibiótico bactericida IV según antibiograma y luego oral, total ≥ 6–8 semanas; tratar ICC si aparece; control del foco prostático",
+      "Pimobendan solo",
+      "Corticoides",
+      "Antibiótico 7 días"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Las vegetaciones exigen tratamientos bactericidas largos; pronóstico reservado con afectación aórtica."
+    }
+   ],
+   "take_home": "Fiebre + soplo nuevo + cojera en macho de raza grande = EI; confirmar con eco y hemocultivos (Duke)."
+  }
+ ],
+ "historical_audit": [
+  {
+   "id": "A0009",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b",
+    "d"
+   ],
+   "comment": "Coincide con lo esperado; matiz: LA:Ao y LVIDDN son ecocardiográficos y los umbrales ACVIM 2019 son ≥ 1,6 y ≥ 1,7; VHS > 10,5 con eco (11,5 sin eco)."
+  },
+  {
+   "id": "A0010",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d",
+    "f",
+    "h"
+   ],
+   "comment": "Correctas; la tos también puede deberse al edema."
+  },
+  {
+   "id": "A0011",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0012",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "e"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0013",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "d"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "A0014",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0015",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "Correcta (HP en DVC avanzada)."
+  },
+  {
+   "id": "A0016",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "c",
+    "d"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "A0017",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0018",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": false,
+   "correct_options": [
+    "d",
+    "e",
+    "g"
+   ],
+   "comment": "Texto con opciones fusionadas (h, i, j); h marcada es falsa (en perro/gato mitral y aórtica). Revisar la pregunta original."
+  },
+  {
+   "id": "A0019",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c"
+   ],
+   "comment": "Correctas; la relación dental no está demostrada."
+  },
+  {
+   "id": "A0020",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "B0395",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c",
+    "d"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0396",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "c",
+    "d"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0397",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0398",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0400",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "c"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0401",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b",
+    "d"
+   ],
+   "comment": "Igual que A0009 (umbrales y modalidad)."
+  },
+  {
+   "id": "B0402",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Falso según el docente (tos por compresión de AI); en la evidencia la tos es multifactorial y el edema también la produce."
+  },
+  {
+   "id": "B0403",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta; torasemida también utilizable en C (estudio TEST)."
+  },
+  {
+   "id": "B0404",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": false,
+   "correct_options": [
+    "a",
+    "b",
+    "c"
+   ],
+   "comment": "Emparejamiento sin marcar; todas las parejas son correctas."
+  }
+ ],
+ "videos": []
+}
