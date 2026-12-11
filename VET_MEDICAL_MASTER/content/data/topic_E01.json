@@ -1,0 +1,1219 @@
+{
+ "topic": "E01",
+ "title": "Cólico equino: aproximación al caballo con dolor abdominal",
+ "tier": "A",
+ "tier_reason": "frecuencia histórica observada (13 preguntas en los recopilatorios) + único tema de digestivo equino + base de preguntas de razonamiento",
+ "subtopics": [
+  {
+   "id": "E01-definicion",
+   "name": "Concepto de cólico",
+   "tier": "A"
+  },
+  {
+   "id": "E01-anatomia",
+   "name": "Predisponentes anatómicos",
+   "tier": "A"
+  },
+  {
+   "id": "E01-clasificacion",
+   "name": "Clasificación y fisiopatología",
+   "tier": "A"
+  },
+  {
+   "id": "E01-exploracion",
+   "name": "Exploración",
+   "tier": "A"
+  },
+  {
+   "id": "E01-decision",
+   "name": "Médico vs quirúrgico",
+   "tier": "S"
+  },
+  {
+   "id": "E01-tratamiento",
+   "name": "Tratamiento médico",
+   "tier": "A"
+  },
+  {
+   "id": "E01-cuadros",
+   "name": "Cuadros concretos",
+   "tier": "B"
+  }
+ ],
+ "questions": [
+  {
+   "id": "E01-Q001",
+   "subtopic": "E01-definicion",
+   "species": "caballo",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Falso cólico es:",
+   "options": [
+    "Dolor abdominal de origen no gastrointestinal",
+    "Cólico sin dolor",
+    "Cólico que cura solo",
+    "Cólico con hiperperistaltismo"
+   ],
+   "answer": 0,
+   "explanation": "Útero, riñón, músculo, hígado, etc.",
+   "why_wrong": [
+    "—",
+    "Siempre hay dolor.",
+    "No define.",
+    "No define."
+   ],
+   "ref": "Constable, Veterinary Medicine 11ª ed., cap. 7 (enfermedades del tracto alimentario equino)",
+   "historical": [
+    "A0358"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q002",
+   "subtopic": "E01-definicion",
+   "species": "caballo",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "Cólico verdadero:",
+   "options": [
+    "Solo en equinos jóvenes",
+    "Dolor cuyo origen está en el tubo digestivo",
+    "Dolor que precisa fármacos",
+    "Cualquier dolor abdominal"
+   ],
+   "answer": 1,
+   "explanation": "Definición clásica.",
+   "why_wrong": [
+    "No.",
+    "—",
+    "No.",
+    "Es cólico en general."
+   ],
+   "ref": "Constable, Veterinary Medicine 11ª ed., cap. 7 (enfermedades del tracto alimentario equino)",
+   "historical": [
+    "A0360"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q003",
+   "subtopic": "E01-definicion",
+   "species": "caballo",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "tf",
+   "stem": "El cólico verdadero siempre cursa con incremento del peristaltismo.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1,
+   "explanation": "Suele haber hipomotilidad salvo el espasmódico.",
+   "why_wrong": [
+    "Falso.",
+    "—"
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0357",
+    "A0361"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q004",
+   "subtopic": "E01-anatomia",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Factor predisponente anatómico-fisiológico del cólico equino:",
+   "options": [
+    "Acceso continuo a agua",
+    "Comida a libre disposición",
+    "Diafragma oblicuo",
+    "Incapacidad para vomitar"
+   ],
+   "answer": 3,
+   "explanation": "Junto con longitud, cambios de diámetro y poca fijación.",
+   "why_wrong": [
+    "Protege.",
+    "Protege.",
+    "No.",
+    "—"
+   ],
+   "ref": "Constable, Veterinary Medicine 11ª ed., cap. 7 (enfermedades del tracto alimentario equino)",
+   "historical": [
+    "A0356"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q005",
+   "subtopic": "E01-clasificacion",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Diferencia de la obstrucción estrangulante:",
+   "options": [
+    "Se ocluyen la luz y los vasos",
+    "Solo se ocluye la luz",
+    "No hay dolor",
+    "Es funcional"
+   ],
+   "answer": 0,
+   "explanation": "Isquemia → endotoxemia.",
+   "why_wrong": [
+    "—",
+    "Simple.",
+    "Falso.",
+    "No."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q006",
+   "subtopic": "E01-clasificacion",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "pronóstico",
+   "type": "mcq",
+   "stem": "Causa habitual de muerte en el cólico grave:",
+   "options": [
+    "Hipoglucemia",
+    "Colapso cardiovascular por endotoxemia/hipovolemia",
+    "Dolor",
+    "Rotura del ciego siempre"
+   ],
+   "answer": 1,
+   "explanation": "SIRS.",
+   "why_wrong": [
+    "No.",
+    "—",
+    "No directamente.",
+    "Posible pero no habitual."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0361"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q007",
+   "subtopic": "E01-clasificacion",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Arteritis verminosa con infarto no estrangulante la causa:",
+   "options": [
+    "Anoplocephala",
+    "Oxyuris",
+    "Strongylus vulgaris",
+    "Parascaris equorum"
+   ],
+   "answer": 2,
+   "explanation": "Larvas en la arteria mesentérica craneal.",
+   "why_wrong": [
+    "Íleon/ciego.",
+    "Prurito perianal.",
+    "—",
+    "Obstrucción de ID."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0354"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q008",
+   "subtopic": "E01-cuadros",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Causa más frecuente de obstrucción del ciego:",
+   "options": [
+    "Parascaris",
+    "Lipoma",
+    "Enterolito",
+    "Impactación alimentaria"
+   ],
+   "answer": 3,
+   "explanation": "Acúmulo y deshidratación de ingesta.",
+   "why_wrong": [
+    "ID.",
+    "ID.",
+    "Colon menor.",
+    "—"
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0354",
+    "A0359"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q009",
+   "subtopic": "E01-cuadros",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "El timpanismo de ciego con frecuencia es:",
+   "options": [
+    "Secundario a obstrucción de colon",
+    "Primario por Parascaris",
+    "Por úlceras gástricas",
+    "Por lipoma"
+   ],
+   "answer": 0,
+   "explanation": "El gas no progresa.",
+   "why_wrong": [
+    "—",
+    "No.",
+    "No.",
+    "No."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0359"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q010",
+   "subtopic": "E01-cuadros",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Lipomas pediculados estrangulantes son típicos de:",
+   "options": [
+    "Neonatos",
+    "Caballos viejos",
+    "Potros < 1 año",
+    "Caballos de 2–3 años"
+   ],
+   "answer": 1,
+   "explanation": "> 15 años, ponis.",
+   "why_wrong": [
+    "No.",
+    "—",
+    "No.",
+    "No."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0354",
+    "A0359",
+    "B0473"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q011",
+   "subtopic": "E01-cuadros",
+   "species": "caballo",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Las úlceras gástricas equinas son frecuentes en:",
+   "options": [
+    "Neonatos sanos",
+    "Asnos",
+    "Caballos de ejercicio intenso",
+    "Viejos sedentarios"
+   ],
+   "answer": 2,
+   "explanation": "Estrés, ayunos, acidez en mucosa escamosa.",
+   "why_wrong": [
+    "Potros enfermos sí.",
+    "No.",
+    "—",
+    "No."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0354",
+    "A0359"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q012",
+   "subtopic": "E01-cuadros",
+   "species": "caballo",
+   "difficulty": 1,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "Enterolitos son más frecuentes en:",
+   "options": [
+    "Purasangres de carreras",
+    "Potros",
+    "Asnos",
+    "Caballos miniatura"
+   ],
+   "answer": 3,
+   "explanation": "También árabes y dieta de alfalfa.",
+   "why_wrong": [
+    "No.",
+    "No.",
+    "No.",
+    "—"
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "B0473"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q013",
+   "subtopic": "E01-cuadros",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "diagnóstico",
+   "type": "case",
+   "stem": "Potro de 18 meses: dolor tolerable, ruidos gaseosos aumentados, rectal y sonda normales. Diagnóstico:",
+   "options": [
+    "Cólico espasmódico",
+    "Obstrucción aguda de ID",
+    "Falso cólico",
+    "Dilatación gástrica"
+   ],
+   "answer": 0,
+   "explanation": "Hipermotilidad sin obstrucción.",
+   "why_wrong": [
+    "—",
+    "Dolor intenso y reflujo.",
+    "Habría ruidos normales y otro foco.",
+    "Sonda alterada."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0363"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q014",
+   "subtopic": "E01-exploracion",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "interpretación",
+   "type": "mcq",
+   "stem": "Reflujo abundante anaranjado-marrón y fétido indica:",
+   "options": [
+    "Úlcera gástrica",
+    "Proceso de intestino delgado",
+    "Impactación de colon",
+    "Normalidad"
+   ],
+   "answer": 1,
+   "explanation": "Contenido de ID retrógrado.",
+   "why_wrong": [
+    "No.",
+    "—",
+    "No da reflujo.",
+    "No."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "B0472"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q015",
+   "subtopic": "E01-exploracion",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "interpretación",
+   "type": "trap",
+   "stem": "NO es criterio quirúrgico:",
+   "options": [
+    "FC > 80 con extremidades frías",
+    "Líquido peritoneal sanguinolento rico en proteínas",
+    "Reflujo escaso y ácido",
+    "Dolor intratable"
+   ],
+   "answer": 2,
+   "explanation": "Es el contenido gástrico normal.",
+   "why_wrong": [
+    "Sí lo es.",
+    "Sí lo es.",
+    "—",
+    "Sí lo es."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0362"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q016",
+   "subtopic": "E01-decision",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "interpretación",
+   "type": "mcq",
+   "stem": "Sugiere tratamiento quirúrgico:",
+   "options": [
+    "Respuesta aceptable a fluidos",
+    "Dolor controlado con analgésicos",
+    "Sudoración aislada",
+    "TRC muy retardado pese a fluidoterapia"
+   ],
+   "answer": 3,
+   "explanation": "Mala perfusión persistente.",
+   "why_wrong": [
+    "Médico.",
+    "Médico.",
+    "No decide sola.",
+    "—"
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0355"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q017",
+   "subtopic": "E01-decision",
+   "species": "caballo",
+   "difficulty": 3,
+   "competence": "interpretación",
+   "type": "mcq",
+   "stem": "Lactato peritoneal mayor que el sanguíneo sugiere:",
+   "options": [
+    "Isquemia/estrangulación intestinal",
+    "Cólico espasmódico",
+    "Impactación de flexura pélvica",
+    "Normalidad"
+   ],
+   "answer": 0,
+   "explanation": "El asa isquémica produce lactato local.",
+   "why_wrong": [
+    "—",
+    "No.",
+    "No.",
+    "No."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q018",
+   "subtopic": "E01-tratamiento",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Fluidos orales en impactación:",
+   "options": [
+    "Nunca",
+    "Isotónicos (± parafina o MgSO4)",
+    "Hipertónicos para arrastrar agua",
+    "Glucosado 50 %"
+   ],
+   "answer": 1,
+   "explanation": "Hidratan el contenido sin deshidratar al caballo.",
+   "why_wrong": [
+    "Sí se usan.",
+    "—",
+    "Deshidratan.",
+    "No."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "A0361"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q019",
+   "subtopic": "E01-tratamiento",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Caballo con cólico, fiebre y diarrea:",
+   "options": [
+    "Parafina",
+    "Trocarización del ciego",
+    "Fluidos, analgesia y antibióticos si procede",
+    "Cirugía urgente"
+   ],
+   "answer": 2,
+   "explanation": "Colitis: médico.",
+   "why_wrong": [
+    "No en diarrea.",
+    "No.",
+    "—",
+    "No."
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [
+    "B0471"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "E01-Q020",
+   "subtopic": "E01-tratamiento",
+   "species": "caballo",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Espasmolítico de elección en el cólico espasmódico:",
+   "options": [
+    "Flunixina",
+    "Xilacina",
+    "Sulfato de magnesio",
+    "Butilescopolamina"
+   ],
+   "answer": 3,
+   "explanation": "Anticolinérgico.",
+   "why_wrong": [
+    "AINE.",
+    "α2.",
+    "Laxante.",
+    "—"
+   ],
+   "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+   "historical": [],
+   "priority": "A"
+  }
+ ],
+ "short_questions": [
+  {
+   "id": "E01-SQ01",
+   "q": "¿Cómo decides si un cólico es médico o quirúrgico?",
+   "model_answer": "Dolor (refractario = quirúrgico), FC y perfusión (> 80, extremidades frías, TRC alargado pese a fluidos), auscultación, reflujo NG, palpación rectal (asas de ID distendidas), abdominocentesis (sanguinolento, proteínas, lactato peritoneal > sanguíneo), lactato sanguíneo y evolución.",
+   "rubric": [
+    "Dolor (0,25)",
+    "Cardiovascular (0,25)",
+    "Sonda/rectal (0,25)",
+    "Paracentesis (0,25)"
+   ]
+  },
+  {
+   "id": "E01-SQ02",
+   "q": "¿Por qué el cólico estrangulante mata?",
+   "model_answer": "Isquemia → rotura de barrera → endotoxina → SIRS → vasodilatación, hipovolemia, CID → colapso cardiovascular.",
+   "rubric": [
+    "Isquemia (0,25)",
+    "Endotoxina (0,25)",
+    "SIRS (0,25)",
+    "Colapso (0,25)"
+   ]
+  },
+  {
+   "id": "E01-SQ03",
+   "q": "Interpretación del sondaje nasogástrico.",
+   "model_answer": "Siempre se sonda (no vomitan). Escaso y ácido = normal; > 2 L = obstrucción de ID o íleo; anaranjado fétido abundante con fiebre y alivio del dolor = enteritis anterior (médico).",
+   "rubric": [
+    "Motivo (0,25)",
+    "Normal (0,25)",
+    "Patológico (0,25)",
+    "Enteritis anterior (0,25)"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "E01-F001",
+   "type": "basic",
+   "front": "Falso cólico",
+   "back": "Dolor abdominal de origen no digestivo.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F002",
+   "type": "basic",
+   "front": "Predisponentes",
+   "back": "No vomita, tubo largo, cambios de diámetro, poca fijación.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F003",
+   "type": "basic",
+   "front": "Causa de muerte",
+   "back": "Colapso cardiovascular (endotoxemia/hipovolemia).",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F004",
+   "type": "basic",
+   "front": "Motilidad en cólico",
+   "back": "Suele estar disminuida.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F005",
+   "type": "basic",
+   "front": "FC quirúrgica",
+   "back": "> 80 lpm con mala perfusión.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F006",
+   "type": "basic",
+   "front": "Reflujo significativo",
+   "back": "> 2 L.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F007",
+   "type": "basic",
+   "front": "Reflujo de ID",
+   "back": "Abundante, anaranjado-marrón, fétido.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F008",
+   "type": "basic",
+   "front": "Paracentesis quirúrgica",
+   "back": "Serosanguinolenta, proteínas, leucocitos y lactato altos.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F009",
+   "type": "basic",
+   "front": "Fluidos orales",
+   "back": "Isotónicos.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F010",
+   "type": "basic",
+   "front": "Espasmódico",
+   "back": "Ruidos aumentados, rectal y sonda normales.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F011",
+   "type": "basic",
+   "front": "Lipoma",
+   "back": "Caballos viejos.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F012",
+   "type": "basic",
+   "front": "Enterolitos",
+   "back": "Minis, árabes.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F013",
+   "type": "basic",
+   "front": "EGUS",
+   "back": "Caballos de ejercicio intenso; omeprazol.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F014",
+   "type": "basic",
+   "front": "Strongylus vulgaris",
+   "back": "Arteritis mesentérica craneal.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  },
+  {
+   "id": "E01-F015",
+   "type": "basic",
+   "front": "Cólico + fiebre + diarrea",
+   "back": "Colitis: médico.",
+   "tags": [
+    "E01",
+    "A"
+   ]
+  }
+ ],
+ "postits": [
+  {
+   "id": "E01-PI01",
+   "title": "FALSO CÓLICO",
+   "body": "Dolor de origen no digestivo.",
+   "tier": "A"
+  },
+  {
+   "id": "E01-PI02",
+   "title": "CIRUGÍA",
+   "body": "Dolor refractario, FC > 80, frío, líquido sanguinolento.",
+   "tier": "A"
+  },
+  {
+   "id": "E01-PI03",
+   "title": "SONDA",
+   "body": "Siempre; > 2 L = ID/íleo.",
+   "tier": "A"
+  },
+  {
+   "id": "E01-PI04",
+   "title": "MUERTE",
+   "body": "Endotoxemia + hipovolemia.",
+   "tier": "A"
+  },
+  {
+   "id": "E01-PI05",
+   "title": "EDADES",
+   "body": "Potro Parascaris; viejo lipoma; mini enterolitos.",
+   "tier": "A"
+  },
+  {
+   "id": "E01-PI06",
+   "title": "FLUIDOS ORALES",
+   "body": "Isotónicos ± parafina/MgSO4.",
+   "tier": "A"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Cólico",
+   "simple": "Dolor abdominal",
+   "academic": "Síndrome de dolor abdominal de aparición generalmente súbita",
+   "context": "Caballo",
+   "example": "Revolcarse",
+   "related": [
+    "Falso cólico"
+   ]
+  },
+  {
+   "term": "Falso cólico",
+   "simple": "Dolor no digestivo",
+   "academic": "Dolor abdominal de origen extradigestivo",
+   "context": "Útero, riñón",
+   "example": "Torsión uterina",
+   "related": [
+    "Cólico"
+   ]
+  },
+  {
+   "term": "Reflujo nasogástrico",
+   "simple": "Líquido por la sonda",
+   "academic": "Contenido gastrointestinal obtenido por sondaje",
+   "context": "Obstrucción de ID",
+   "example": "> 2 L",
+   "related": [
+    "Enteritis anterior"
+   ]
+  },
+  {
+   "term": "Abdominocentesis",
+   "simple": "Punción del abdomen",
+   "academic": "Obtención de líquido peritoneal",
+   "context": "Valorar isquemia",
+   "example": "Líquido sanguinolento",
+   "related": [
+    "Lactato"
+   ]
+  },
+  {
+   "term": "Estrangulación",
+   "simple": "Asa sin riego",
+   "academic": "Obstrucción de luz y vasos",
+   "context": "Lipoma, vólvulo",
+   "example": "Cirugía",
+   "related": [
+    "Endotoxemia"
+   ]
+  },
+  {
+   "term": "Endotoxemia",
+   "simple": "Toxinas bacterianas en sangre",
+   "academic": "LPS circulante que induce SIRS",
+   "context": "Cólico grave",
+   "example": "Mucosas con línea tóxica",
+   "related": [
+    "SIRS"
+   ]
+  },
+  {
+   "term": "Enteritis anterior",
+   "simple": "Inflamación de ID proximal",
+   "academic": "Duodenitis-yeyunitis proximal",
+   "context": "Reflujo abundante",
+   "example": "Fiebre",
+   "related": [
+    "Reflujo"
+   ]
+  },
+  {
+   "term": "Atrapamiento nefroesplénico",
+   "simple": "Colon atrapado",
+   "academic": "Desplazamiento dorsal izquierdo del colon sobre el ligamento nefroesplénico",
+   "context": "Rectal/eco",
+   "example": "Fenilefrina",
+   "related": [
+    "Desplazamiento"
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "title": "Cólico médico vs quirúrgico",
+   "columns": [
+    "Rasgo",
+    "Médico",
+    "Quirúrgico",
+    "La pista que me permite distinguirlas en un examen"
+   ],
+   "rows": [
+    [
+     "Dolor",
+     "Cede con analgesia",
+     "Refractario",
+     "Vuelve pronto = cirugía"
+    ],
+    [
+     "FC/perfusión",
+     "< 60, buena",
+     "> 80, extremidades frías",
+     "Pulso débil y rápido"
+    ],
+    [
+     "Rectal",
+     "Impactación",
+     "Asas de ID distendidas",
+     "ID distendido = cirugía"
+    ],
+    [
+     "Paracentesis",
+     "Normal",
+     "Serosanguinolenta, proteínas ↑",
+     "Sangre = estrangulación"
+    ]
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "E01-CASE1",
+   "title": "Yegua vieja con dolor violento",
+   "species": "caballo",
+   "difficulty": 3,
+   "steps": [
+    {
+     "title": "Llega el paciente",
+     "text": "Yegua de 18 años, dolor abdominal violento desde hace 4 h."
+    },
+    {
+     "title": "Anamnesis",
+     "text": "Sin cambios de manejo; cólicos leves previos."
+    },
+    {
+     "title": "Datos relevantes",
+     "question": "¿Qué datos son relevantes?",
+     "options": [
+      "Edad avanzada",
+      "Dolor violento",
+      "Duración de 4 h",
+      "Color de la capa"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Edad orienta a lipoma; dolor violento a estrangulación."
+    },
+    {
+     "title": "Diagnóstico diferencial",
+     "question": "Mecanismo más probable",
+     "options": [
+      "Obstrucción estrangulante de ID",
+      "Cólico espasmódico",
+      "Impactación de flexura pélvica",
+      "Falso cólico"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Dolor violento en caballo viejo."
+    },
+    {
+     "title": "Pruebas",
+     "question": "¿Qué haces primero?",
+     "options": [
+      "Sondaje nasogástrico, FC/perfusión, rectal, paracentesis, lactato",
+      "Radiografía",
+      "Biopsia",
+      "Endoscopia"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Exploración estándar del cólico."
+    },
+    {
+     "title": "Resultados",
+     "text": "FC 88 lpm, 6 L de reflujo anaranjado, asas de ID distendidas.",
+     "lab": [
+      [
+       "Lactato sanguíneo",
+       "5,8",
+       "mmol/L",
+       "< 2"
+      ],
+      [
+       "Lactato peritoneal",
+       "9,2",
+       "mmol/L",
+       "< sanguíneo"
+      ],
+      [
+       "Proteína peritoneal",
+       "3,5",
+       "g/dL",
+       "< 2,5"
+      ],
+      [
+       "Hematocrito",
+       "52",
+       "%",
+       "32–48"
+      ]
+     ]
+    },
+    {
+     "title": "Interpretación",
+     "question": "Interpretación",
+     "options": [
+      "Isquemia intestinal con hipoperfusión",
+      "Normal",
+      "Colitis",
+      "Úlcera gástrica"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Lactato peritoneal > sanguíneo."
+    },
+    {
+     "title": "Diagnóstico",
+     "question": "Causa más probable",
+     "options": [
+      "Lipoma pediculado estrangulante",
+      "Enterolito",
+      "Parascaris",
+      "Espasmódico"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Edad y estrangulación de ID."
+    },
+    {
+     "title": "Tratamiento",
+     "question": "Plan",
+     "options": [
+      "Descompresión, fluidos IV, flunixina y cirugía urgente",
+      "Parafina y paseo",
+      "Butilescopolamina sola",
+      "Esperar 24 h"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Estrangulación = quirúrgico."
+    }
+   ],
+   "take_home": "Dolor refractario + FC > 80 + líquido peritoneal alterado = cirugía.",
+   "simulated": true
+  }
+ ],
+ "historical_audit": [
+  {
+   "id": "A0354",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0355",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "d",
+    "g",
+    "h"
+   ],
+   "comment": "Correcta; j (sangre en paracentesis) también indica cirugía."
+  },
+  {
+   "id": "A0356",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b",
+    "c",
+    "g"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0357",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0358",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0359",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0360",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": null,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Sin marcar; la a (origen digestivo) es la definición clásica."
+  },
+  {
+   "id": "A0361",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0362",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0363",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "B0471",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "B0472",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta (enteritis anterior/obstrucción de ID)."
+  },
+  {
+   "id": "B0473",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c"
+   ],
+   "comment": "Correcta."
+  }
+ ],
+ "videos": []
+}
