@@ -1,0 +1,739 @@
+1
+00:00:00,500 --> 00:00:01,083
+Tema D 3.
+
+2
+00:00:01,083 --> 00:00:01,666
+Estómago:
+
+3
+00:00:01,666 --> 00:00:06,008
+vómito, gastritis, úlcera,
+dilatación-vólvulo gástrico y motilidad.
+
+4
+00:00:06,008 --> 00:00:09,702
+En este vídeo vas a ver lo más
+importante para el examen:
+
+5
+00:00:09,702 --> 00:00:12,813
+la idea general, los mecanismos
+que lo explican,
+
+6
+00:00:12,813 --> 00:00:16,053
+las claves que siempre caen y
+las trampas típicas.
+
+7
+00:00:16,053 --> 00:00:16,766
+Vamos allá.
+
+8
+00:00:17,966 --> 00:00:22,334
+El vómito es un reflejo activo que puede
+nacer en el estómago o fuera del
+
+9
+00:00:22,334 --> 00:00:26,165
+aparato digestivo (riñón, hígado,
+páncreas, endocrino, tóxicos).
+
+10
+00:00:26,165 --> 00:00:28,618
+Primero se distingue de la regurgitación,
+
+11
+00:00:28,618 --> 00:00:32,628
+luego se clasifica en agudo o crónico y
+se buscan signos de alarma.
+
+12
+00:00:32,628 --> 00:00:36,458
+El estómago se defiende del ácido
+gracias a las prostaglandinas:
+
+13
+00:00:36,458 --> 00:00:38,852
+los AINE las bloquean y producen úlcera.
+
+14
+00:00:38,852 --> 00:00:43,460
+La dilatación-vólvulo gástrico es una
+urgencia de shock en perros grandes que
+
+15
+00:00:43,460 --> 00:00:47,350
+exige estabilizar antes de radiografiar
+y operar con gastropexia.
+
+16
+00:00:48,550 --> 00:00:53,918
+El vómito se integra en el bulbo a partir de
+cuatro aferencias (humoral vía
+
+17
+00:00:53,918 --> 00:00:56,781
+ZQG, vestibular, periférica y cortical).
+
+18
+00:00:56,781 --> 00:01:00,145
+La ZQG del perro es rica en
+receptores D2 y H1;
+
+19
+00:01:00,145 --> 00:01:05,298
+la del gato, en α2-adrenérgicos (por eso la
+xilacina/dexmedetomidina son
+
+20
+00:01:05,298 --> 00:01:09,378
+eméticas en el gato y la
+metoclopramida es menos eficaz).
+
+21
+00:01:09,378 --> 00:01:12,885
+Los números indican dónde actúa
+cada antiemético.
+
+22
+00:01:14,085 --> 00:01:15,523
+Cascada fisiopatológica:
+
+23
+00:01:15,523 --> 00:01:19,838
+el vómito de contenido gástrico genera la
+alcalosis (pérdida de H⁺) y la
+
+24
+00:01:19,838 --> 00:01:23,493
+hipocloremia, la hipovolemia y la
+hipopotasemia la mantienen.
+
+25
+00:01:23,493 --> 00:01:27,867
+Por eso se corrige con suero salino
+fisiológico suplementado con potasio,
+
+26
+00:01:27,867 --> 00:01:31,163
+no con bicarbonato ni con Ringer
+lactato «por defecto».
+
+27
+00:01:32,363 --> 00:01:34,494
+Algoritmo diagnóstico del vómito:
+
+28
+00:01:34,494 --> 00:01:37,917
+confirmar que es vómito,
+clasificar en agudo/crónico,
+
+29
+00:01:37,917 --> 00:01:42,632
+buscar signos de alarma y separar causas
+extradigestivas (laboratorio) de
+
+30
+00:01:42,632 --> 00:01:44,763
+digestivas (imagen y endoscopia).
+
+31
+00:01:45,963 --> 00:01:48,589
+Regiones gástricas y tipos celulares.
+
+32
+00:01:48,589 --> 00:01:53,487
+Las células parietales (fundus/cuerpo)
+secretan HCl mediante la bomba
+
+33
+00:01:53,487 --> 00:01:54,410
+H⁺/K⁺-ATPasa;
+
+34
+00:01:54,410 --> 00:01:58,670
+las principales, pepsinógeno, que el
+ácido activa a pepsina.
+
+35
+00:01:58,670 --> 00:02:03,071
+Las células G del antro liberan
+gastrina y las ECL, histamina:
+
+36
+00:02:03,071 --> 00:02:05,200
+ambos estimulan a la parietal.
+
+37
+00:02:06,400 --> 00:02:07,001
+Arriba:
+
+38
+00:02:07,001 --> 00:02:11,118
+barrera mucosa sana
+(moco-bicarbonato, epitelio,
+
+39
+00:02:11,118 --> 00:02:16,522
+flujo sanguíneo) mantenida por las
+prostaglandinas de la COX-1,
+
+40
+00:02:16,522 --> 00:02:19,782
+frente a la mucosa expuesta a un AINE.
+
+41
+00:02:19,782 --> 00:02:20,297
+Abajo:
+
+42
+00:02:20,297 --> 00:02:21,669
+secuencia AINE →
+
+43
+00:02:21,669 --> 00:02:22,269
+COX-1 →
+
+44
+00:02:22,269 --> 00:02:23,385
+↓ PGE₂/PGI₂ →
+
+45
+00:02:23,385 --> 00:02:25,872
+↓ moco, bicarbonato y flujo →
+
+46
+00:02:25,872 --> 00:02:26,473
+úlcera.
+
+47
+00:02:26,473 --> 00:02:32,906
+Las úlceras se producen al inhibir la COX-1,
+no la COX-2 (trampa de A0195).
+
+48
+00:02:34,106 --> 00:02:36,482
+El vómito es un signo, no un diagnóstico:
+
+49
+00:02:36,482 --> 00:02:40,713
+puede venir del estómago o de fuera del
+aparato digestivo (riñón, hígado,
+
+50
+00:02:40,713 --> 00:02:45,233
+páncreas, endocrino —Addison, cetoacidosis
+diabética, hipertiroidismo felino—,
+
+51
+00:02:45,233 --> 00:02:47,841
+tóxicos, fármacos,
+SNC/vestibular, piometra).
+
+52
+00:02:49,041 --> 00:02:49,506
+Primero:
+
+53
+00:02:49,506 --> 00:02:51,077
+¿es vómito o regurgitación?
+
+54
+00:02:51,077 --> 00:02:51,543
+Segundo:
+
+55
+00:02:51,543 --> 00:02:52,532
+¿agudo o crónico?
+
+56
+00:02:52,532 --> 00:02:52,997
+Tercero:
+
+57
+00:02:52,997 --> 00:02:56,896
+¿hay signos de alarma (deshidratación,
+sangre, dolor, masa, fiebre,
+
+58
+00:02:56,896 --> 00:02:58,932
+signos sistémicos, cuerpo extraño)?
+
+59
+00:03:00,132 --> 00:03:02,742
+Vómito agudo sin signos de alarma →
+
+60
+00:03:02,742 --> 00:03:05,649
+tratamiento sintomático y reevaluación.
+
+61
+00:03:05,649 --> 00:03:08,557
+Vómito crónico o con signos de alarma →
+
+62
+00:03:08,557 --> 00:03:09,153
+pruebas.
+
+63
+00:03:10,353 --> 00:03:16,258
+Vómito de contenido gástrico
+(obstrucción pilórica/duodenal alta) →
+
+64
+00:03:16,258 --> 00:03:18,461
+pérdida de H⁺, Cl⁻ y K⁺ →
+
+65
+00:03:18,461 --> 00:03:23,044
+alcalosis metabólica
+hipoclorémica e hipopotasémica;
+
+66
+00:03:23,044 --> 00:03:25,864
+se corrige con NaCl 0,9 % + KCl.
+
+67
+00:03:27,064 --> 00:03:32,486
+Maropitant (antagonista NK1) = antiemético de
+amplio espectro, no procinético.
+
+68
+00:03:32,486 --> 00:03:37,839
+Metoclopramida (antagonista D2 + procinético)
+y cisaprida (procinético) están
+
+69
+00:03:37,839 --> 00:03:40,272
+contraindicadas si hay obstrucción.
+
+70
+00:03:40,272 --> 00:03:43,539
+Ondansetrón (5-HT3) = vómito
+por quimioterapia.
+
+71
+00:03:44,739 --> 00:03:46,361
+Úlcera por AINE:
+
+72
+00:03:46,361 --> 00:03:48,490
+inhibición de COX-1 →
+
+73
+00:03:48,490 --> 00:03:49,807
+↓ PGE₂/PGI₂ →
+
+74
+00:03:49,807 --> 00:03:54,775
+↓ moco, ↓ bicarbonato, ↓ flujo
+sanguíneo mucoso →
+
+75
+00:03:54,775 --> 00:03:57,208
+el ácido daña la mucosa.
+
+76
+00:03:58,408 --> 00:03:58,890
+Úlcera:
+
+77
+00:03:58,890 --> 00:04:02,679
+hematemesis, melena, anemia
+(regenerativa al principio;
+
+78
+00:04:02,679 --> 00:04:07,709
+ferropénica microcítica hipocrómica si es
+crónica) y ↑ BUN con creatinina
+
+79
+00:04:07,709 --> 00:04:09,913
+normal (digestión de la sangre).
+
+80
+00:04:11,113 --> 00:04:12,908
+Tratamiento de la úlcera:
+
+81
+00:04:12,908 --> 00:04:16,568
+IBP (omeprazol) > antiH₂
+(famotidina) + sucralfato;
+
+82
+00:04:16,568 --> 00:04:20,085
+misoprostol (análogo de PGE₁)
+para prevenir/AINE.
+
+83
+00:04:20,085 --> 00:04:22,956
+Nunca AINE, corticoides ni procinéticos.
+
+84
+00:04:24,156 --> 00:04:24,433
+DVG:
+
+85
+00:04:24,433 --> 00:04:26,788
+estabilizar antes de radiografiar:
+
+86
+00:04:26,788 --> 00:04:30,460
+fluidos de shock por
+cefálicas/yugulares (no safenas:
+
+87
+00:04:30,460 --> 00:04:33,717
+la cava caudal está
+comprimida), descompresión,
+
+88
+00:04:33,717 --> 00:04:37,042
+analgesia con opioides (no
+AINE), lactato y ECG.
+
+89
+00:04:37,042 --> 00:04:39,121
+Luego cirugía con gastropexia.
+
+90
+00:04:40,321 --> 00:04:45,007
+Vómito de comida sin digerir horas después
+de comer (> 8 h) = retraso del
+
+91
+00:04:45,007 --> 00:04:48,794
+vaciado gástrico (obstrucción de
+salida o trastorno motor).
+
+92
+00:04:48,794 --> 00:04:51,619
+Si es motor y se ha descartado obstrucción →
+
+93
+00:04:51,619 --> 00:04:52,453
+procinéticos.
+
+94
+00:04:53,653 --> 00:04:57,426
+Ahora, la tabla para
+diferenciarlas en el examen.
+
+95
+00:04:57,426 --> 00:04:58,659
+Gastritis aguda:
+
+96
+00:04:58,659 --> 00:04:59,583
+la pista es:
+
+97
+00:04:59,583 --> 00:05:04,588
+Ayuno corto o alimentación precoz con
+dieta blanda baja en grasa;
+
+98
+00:05:04,588 --> 00:05:06,359
+maropitant si persiste.
+
+99
+00:05:06,359 --> 00:05:07,745
+Gastritis crónica:
+
+100
+00:05:07,745 --> 00:05:08,669
+la pista es:
+
+101
+00:05:08,669 --> 00:05:11,287
+Dieta hipoalergénica/hidrolizada →
+
+102
+00:05:11,287 --> 00:05:12,365
+prednisolona →
+
+103
+00:05:12,365 --> 00:05:13,905
+azatioprina (perro).
+
+104
+00:05:13,905 --> 00:05:14,445
+Úlcera:
+
+105
+00:05:14,445 --> 00:05:15,369
+la pista es:
+
+106
+00:05:15,369 --> 00:05:16,447
+Retirar causa;
+
+107
+00:05:16,447 --> 00:05:17,756
+IBP + sucralfato.
+
+108
+00:05:17,756 --> 00:05:18,064
+DVG:
+
+109
+00:05:18,064 --> 00:05:18,988
+la pista es:
+
+110
+00:05:18,988 --> 00:05:23,223
+Fluidos de shock, descompresión,
+cirugía + gastropexia.
+
+111
+00:05:23,223 --> 00:05:24,686
+Retraso de vaciado:
+
+112
+00:05:24,686 --> 00:05:25,610
+la pista es:
+
+113
+00:05:25,610 --> 00:05:26,611
+Tratar causa;
+
+114
+00:05:26,611 --> 00:05:27,612
+procinéticos.
+
+115
+00:05:28,812 --> 00:05:33,418
+Atención a las trampas que más se
+repiten en el examen.
+
+116
+00:05:33,418 --> 00:05:36,013
+¿Qué fármaco no es procinético?
+
+117
+00:05:36,013 --> 00:05:36,097
+→
+
+118
+00:05:36,097 --> 00:05:38,525
+maropitant (antiemético NK1).
+
+119
+00:05:38,525 --> 00:05:40,200
+¿Y la clorpromacina?
+
+120
+00:05:40,200 --> 00:05:40,284
+→
+
+121
+00:05:40,284 --> 00:05:40,954
+tampoco:
+
+122
+00:05:40,954 --> 00:05:44,554
+fenotiazina antiemética, seda e hipotensa..
+
+123
+00:05:44,554 --> 00:05:46,731
+¿Por qué los AINE ulceran?
+
+124
+00:05:46,731 --> 00:05:46,815
+→
+
+125
+00:05:46,815 --> 00:05:47,317
+COX-1.
+
+126
+00:05:47,317 --> 00:05:50,918
+¿Por qué el BUN sube con creatinina normal?
+
+127
+00:05:50,918 --> 00:05:51,002
+→
+
+128
+00:05:51,002 --> 00:05:53,681
+proteína de la sangre digerida..
+
+129
+00:05:53,681 --> 00:05:54,016
+DVG:
+
+130
+00:05:54,016 --> 00:05:56,277
+¿dónde pongo los catéteres?
+
+131
+00:05:56,277 --> 00:05:56,361
+→
+
+132
+00:05:56,361 --> 00:05:58,203
+cefálicas o yugulares.
+
+133
+00:05:58,203 --> 00:05:59,124
+¿Analgesia?
+
+134
+00:05:59,124 --> 00:05:59,208
+→
+
+135
+00:05:59,208 --> 00:05:59,961
+opioides.
+
+136
+00:05:59,961 --> 00:06:01,720
+¿Lactato que no baja?
+
+137
+00:06:01,720 --> 00:06:01,803
+→
+
+138
+00:06:01,803 --> 00:06:03,143
+mal pronóstico..
+
+139
+00:06:04,343 --> 00:06:05,086
+Más trampas.
+
+140
+00:06:05,086 --> 00:06:08,427
+¿Qué indica una masa abdominal en
+un perro que vomita?
+
+141
+00:06:08,427 --> 00:06:08,488
+→
+
+142
+00:06:08,488 --> 00:06:12,448
+causa digestiva primaria probable y
+obligación de hacer pruebas;
+
+143
+00:06:12,448 --> 00:06:14,304
+no dar procinéticos a ciegas..
+
+144
+00:06:15,504 --> 00:06:21,072
+Para terminar, los post-its que tienes
+que llevar en la cabeza.
+
+145
+00:06:21,072 --> 00:06:23,104
+VÓMITO ≠ REGURGITACIÓN:
+
+146
+00:06:23,104 --> 00:06:27,081
+Náusea + esfuerzo abdominal +
+bilis = vómito;
+
+147
+00:06:27,081 --> 00:06:28,584
+pasivo = esófago.
+
+148
+00:06:28,584 --> 00:06:30,439
+ALCALOSIS DEL VÓMITO:
+
+149
+00:06:30,439 --> 00:06:31,588
+Pérdida HCl →
+
+150
+00:06:31,588 --> 00:06:32,295
+↑ HCO₃⁻;
+
+151
+00:06:32,295 --> 00:06:35,565
+↓ Cl⁻, ↓ volumen, ↓ K⁺ la mantienen →
+
+152
+00:06:35,565 --> 00:06:37,067
+NaCl 0,9 % + KCl.
+
+153
+00:06:37,067 --> 00:06:38,216
+ANTIEMÉTICOS:
+
+154
+00:06:38,216 --> 00:06:44,402
+Maropitant NK1 · metoclopramida D2 ·
+ondansetrón 5-HT3 · clorpromacina
+
+155
+00:06:44,402 --> 00:06:45,728
+seda/hipotensa.
+
+156
+00:06:45,728 --> 00:06:47,407
+NO PROCINÉTICOS SI:
+
+157
+00:06:47,407 --> 00:06:53,151
+Obstrucción, masa, cuerpo extraño,
+perforación, úlcera sangrante.
+
+158
+00:06:53,151 --> 00:06:54,565
+ÚLCERA POR AINE:
+
+159
+00:06:54,565 --> 00:06:55,360
+COX-1 ⊣ →
+
+160
+00:06:55,360 --> 00:06:55,891
+↓ PG →
+
+161
+00:06:55,891 --> 00:06:57,658
+↓ moco/HCO₃⁻/flujo →
+
+162
+00:06:57,658 --> 00:06:58,277
+úlcera;
+
+163
+00:06:58,277 --> 00:06:59,779
+IBP + sucralfato.
+
+164
+00:06:59,779 --> 00:07:01,016
+SANGRE ARRIBA:
+
+165
+00:07:01,016 --> 00:07:05,435
+Hematemesis, melena, ↑ urea con
+creatinina normal,
+
+166
+00:07:05,435 --> 00:07:08,086
+anemia microcítica si crónica.
+
+167
+00:07:09,286 --> 00:07:11,063
+Y esto es lo esencial del tema.
+
+168
+00:07:11,063 --> 00:07:14,960
+Repasa ahora las flashcards y haz el test
+del tema en la plataforma.
+
+169
+00:07:14,960 --> 00:07:18,800
+Cada pregunta que fallas hoy es una que
+aciertas el día del examen.
+
+170
+00:07:18,800 --> 00:07:19,201
+¡Ánimo!
+

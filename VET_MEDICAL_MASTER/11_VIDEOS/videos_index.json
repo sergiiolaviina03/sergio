@@ -79,5 +79,32 @@
   "thumb": "11_VIDEOS/R04/R04_miniatura.jpg",
   "minutes": 8.1,
   "scenes": 22
+ },
+ "D02": {
+  "topic": "D02",
+  "title": "Esófago: regurgitación, megaesófago, esofagitis, obstrucción y cuerpo extraño",
+  "file": "11_VIDEOS/D02/D02_video.mp4",
+  "srt": "11_VIDEOS/D02/D02_video.srt",
+  "thumb": "11_VIDEOS/D02/D02_miniatura.jpg",
+  "minutes": 4.6,
+  "scenes": 17
+ },
+ "D08": {
+  "topic": "D08",
+  "title": "Páncreas exocrino: pancreatitis e insuficiencia pancreática exocrina",
+  "file": "11_VIDEOS/D08/D08_video.mp4",
+  "srt": "11_VIDEOS/D08/D08_video.srt",
+  "thumb": "11_VIDEOS/D08/D08_miniatura.jpg",
+  "minutes": 5.3,
+  "scenes": 17
+ },
+ "D03": {
+  "topic": "D03",
+  "title": "Estómago: vómito, gastritis, úlcera, dilatación-vólvulo gástrico y motilidad",
+  "file": "11_VIDEOS/D03/D03_video.mp4",
+  "srt": "11_VIDEOS/D03/D03_video.srt",
+  "thumb": "11_VIDEOS/D03/D03_miniatura.jpg",
+  "minutes": 7.3,
+  "scenes": 22
  }
 }

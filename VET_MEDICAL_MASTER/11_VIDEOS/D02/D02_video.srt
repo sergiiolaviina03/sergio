@@ -1,0 +1,496 @@
+1
+00:00:00,500 --> 00:00:01,056
+Tema D 2.
+
+2
+00:00:01,056 --> 00:00:01,550
+Esófago:
+
+3
+00:00:01,550 --> 00:00:05,809
+regurgitación, megaesófago, esofagitis,
+obstrucción y cuerpo extraño.
+
+4
+00:00:05,809 --> 00:00:09,328
+En este vídeo vas a ver lo más
+importante para el examen:
+
+5
+00:00:09,328 --> 00:00:12,291
+la idea general, los mecanismos
+que lo explican,
+
+6
+00:00:12,291 --> 00:00:15,378
+las claves que siempre caen y
+las trampas típicas.
+
+7
+00:00:15,378 --> 00:00:16,057
+Vamos allá.
+
+8
+00:00:17,257 --> 00:00:18,957
+El esófago solo transporta:
+
+9
+00:00:18,957 --> 00:00:20,720
+no digiere ni secreta ácido.
+
+10
+00:00:20,720 --> 00:00:22,861
+Cuando falla, el animal regurgita:
+
+11
+00:00:22,861 --> 00:00:26,638
+expulsa sin esfuerzo abdominal ni
+náusea comida sin digerir,
+
+12
+00:00:26,638 --> 00:00:28,401
+a menudo tubular y con moco.
+
+13
+00:00:28,401 --> 00:00:31,612
+La gran complicación es la
+neumonía por aspiración.
+
+14
+00:00:31,612 --> 00:00:35,767
+El megaesófago (dilatación con
+hipomotilidad) puede ser congénito,
+
+15
+00:00:35,767 --> 00:00:40,489
+idiopático adquirido o secundario a
+miastenia gravis, hipoadrenocorticismo,
+
+16
+00:00:40,489 --> 00:00:42,378
+polimiositis o hipotiroidismo.
+
+17
+00:00:42,378 --> 00:00:46,596
+Se maneja sobre todo con dieta y
+alimentación en posición vertical.
+
+18
+00:00:47,796 --> 00:00:51,698
+La esofagitis (reflujo durante la
+anestesia, irritantes, pastillas,
+
+19
+00:00:51,698 --> 00:00:55,601
+cuerpos extraños) se diagnostica por
+endoscopia y se trata con IBP,
+
+20
+00:00:55,601 --> 00:00:57,116
+sucralfato y procinéticos.
+
+21
+00:00:57,116 --> 00:01:00,377
+Los cuerpos extraños se detienen en
+la entrada torácica,
+
+22
+00:01:00,377 --> 00:01:03,872
+la base del corazón y el hiato, y se
+extraen por endoscopia.
+
+23
+00:01:03,872 --> 00:01:08,241
+El cachorro que regurgita al destete obliga
+a pensar en un anillo vascular.
+
+24
+00:01:09,441 --> 00:01:11,352
+Algoritmo de la regurgitación.
+
+25
+00:01:11,352 --> 00:01:15,875
+La radiografía de tórax separa la
+dilatación generalizada (megaesófago:
+
+26
+00:01:15,875 --> 00:01:20,207
+buscar causa secundaria), la focal
+(anillo vascular, cuerpo extraño,
+
+27
+00:01:20,207 --> 00:01:24,220
+masa) y la radiografía normal
+(endoscopia o videofluoroscopia).
+
+28
+00:01:25,420 --> 00:01:29,548
+Los cuerpos extraños se detienen donde el
+esófago no puede distenderse:
+
+29
+00:01:29,548 --> 00:01:32,048
+entrada torácica, base del corazón e hiato.
+
+30
+00:01:32,048 --> 00:01:36,466
+El anillo vascular (arco aórtico derecho
+persistente) produce una dilatación
+
+31
+00:01:36,466 --> 00:01:40,768
+limitada craneal al corazón en cachorros que
+regurgitan al empezar a comer
+
+32
+00:01:40,768 --> 00:01:41,175
+sólido.
+
+33
+00:01:42,375 --> 00:01:43,840
+Regurgitación ≠ vómito:
+
+34
+00:01:43,840 --> 00:01:48,296
+pasiva, sin náusea ni contracciones
+abdominales, sin bilis, pH neutro.
+
+35
+00:01:49,496 --> 00:01:50,311
+Primera prueba:
+
+36
+00:01:50,311 --> 00:01:54,384
+radiografía de tórax (dilatación, cuerpo
+extraño, neumonía por aspiración).
+
+37
+00:01:55,584 --> 00:01:57,020
+Megaesófago adquirido:
+
+38
+00:01:57,020 --> 00:02:01,849
+buscar miastenia gravis (anticuerpos frente
+a receptores de acetilcolina),
+
+39
+00:02:01,849 --> 00:02:04,720
+hipoadrenocorticismo (cortisol basal ± ACTH;
+
+40
+00:02:04,720 --> 00:02:09,354
+no supresión con dexametasona),
+hipotiroidismo (T4/TSH), miositis (CK).
+
+41
+00:02:10,554 --> 00:02:12,050
+Tratamiento del megaesófago:
+
+42
+00:02:12,050 --> 00:02:15,363
+comida en varias tomas, consistencia
+ajustada a cada paciente,
+
+43
+00:02:15,363 --> 00:02:19,157
+con el animal en posición vertical (silla
+de Bailey) 10–15 min después.
+
+44
+00:02:20,357 --> 00:02:23,395
+Los procinéticos no sirven en el
+megaesófago canino:
+
+45
+00:02:23,395 --> 00:02:26,959
+el esófago del perro es músculo
+estriado en toda su longitud.
+
+46
+00:02:26,959 --> 00:02:31,165
+El sildenafilo, que relaja el esfínter
+esofágico inferior, puede ayudar.
+
+47
+00:02:32,365 --> 00:02:33,209
+Esofagitis:
+
+48
+00:02:33,209 --> 00:02:35,281
+diagnóstico por endoscopia;
+
+49
+00:02:35,281 --> 00:02:38,426
+IBP (omeprazol) + sucralfato ± cisaprida;
+
+50
+00:02:38,426 --> 00:02:39,807
+vigilar estenosis.
+
+51
+00:02:41,007 --> 00:02:41,928
+Cuerpo extraño:
+
+52
+00:02:41,928 --> 00:02:44,075
+regurgitación, ptialismo, disfagia;
+
+53
+00:02:44,075 --> 00:02:45,916
+extracción endoscópica pronto;
+
+54
+00:02:45,916 --> 00:02:46,836
+complicaciones:
+
+55
+00:02:46,836 --> 00:02:50,702
+perforación, mediastinitis, fístula
+broncoesofágica, estenosis.
+
+56
+00:02:51,902 --> 00:02:55,516
+Ahora, la tabla para
+diferenciarlas en el examen.
+
+57
+00:02:55,516 --> 00:02:56,254
+Congénito:
+
+58
+00:02:56,254 --> 00:02:57,139
+la pista es:
+
+59
+00:02:57,139 --> 00:03:01,713
+Cachorro que regurgita al destete
+(descartar anillo vascular).
+
+60
+00:03:01,713 --> 00:03:03,262
+Adquirido idiopático:
+
+61
+00:03:03,262 --> 00:03:04,147
+la pista es:
+
+62
+00:03:04,147 --> 00:03:05,991
+Diagnóstico de exclusión.
+
+63
+00:03:05,991 --> 00:03:07,540
+Adquirido secundario:
+
+64
+00:03:07,540 --> 00:03:08,425
+la pista es:
+
+65
+00:03:08,425 --> 00:03:10,564
+Golden/Pastor alemán adulto →
+
+66
+00:03:10,564 --> 00:03:11,302
+anti-AChR.
+
+67
+00:03:12,502 --> 00:03:16,223
+Atención a las trampas que más se
+repiten en el examen.
+
+68
+00:03:16,223 --> 00:03:17,780
+Golden con megaesófago:
+
+69
+00:03:17,780 --> 00:03:18,659
+¿qué pruebas?
+
+70
+00:03:18,659 --> 00:03:18,727
+→
+
+71
+00:03:18,727 --> 00:03:21,298
+AChR, cortisol basal/ACTH, T4/TSH, CK.
+
+72
+00:03:21,298 --> 00:03:21,772
+Trampa:
+
+73
+00:03:21,772 --> 00:03:26,914
+«supresión con dexametasona» (es para
+Cushing) o «hiperadrenocorticismo» (es
+
+74
+00:03:26,914 --> 00:03:27,455
+hipo-)..
+
+75
+00:03:27,455 --> 00:03:28,673
+¿Manejo dietético?
+
+76
+00:03:28,673 --> 00:03:28,741
+→
+
+77
+00:03:28,741 --> 00:03:32,936
+varias tomas, consistencia
+individualizada, posición vertical.
+
+78
+00:03:32,936 --> 00:03:33,410
+Trampa:
+
+79
+00:03:33,410 --> 00:03:35,846
+«comedero elevado y una sola toma»..
+
+80
+00:03:35,846 --> 00:03:37,943
+¿Metoclopramida en megaesófago?
+
+81
+00:03:37,943 --> 00:03:38,011
+→
+
+82
+00:03:38,011 --> 00:03:38,214
+no:
+
+83
+00:03:38,214 --> 00:03:42,003
+actúa sobre músculo liso y no
+mejora el esófago canino..
+
+84
+00:03:43,203 --> 00:03:44,110
+Más trampas.
+
+85
+00:03:44,110 --> 00:03:46,981
+Signo característico del megaesófago →
+
+86
+00:03:46,981 --> 00:03:48,643
+regurgitación (trampa:
+
+87
+00:03:48,643 --> 00:03:50,230
+«vómitos profusos»)..
+
+88
+00:03:50,230 --> 00:03:52,723
+Prueba más fiable en esofagitis →
+
+89
+00:03:52,723 --> 00:03:54,159
+endoscopia (trampa:
+
+90
+00:03:54,159 --> 00:03:54,990
+contraste).
+
+91
+00:03:54,990 --> 00:03:57,256
+¿El maropitant es procinético?
+
+92
+00:03:57,256 --> 00:03:57,332
+→
+
+93
+00:03:57,332 --> 00:03:57,634
+no..
+
+94
+00:03:58,834 --> 00:04:03,916
+Para terminar, los post-its que tienes
+que llevar en la cabeza.
+
+95
+00:04:03,916 --> 00:04:05,045
+REGURGITACIÓN:
+
+96
+00:04:05,045 --> 00:04:05,690
+Pasiva →
+
+97
+00:04:05,690 --> 00:04:06,416
+esófago →
+
+98
+00:04:06,416 --> 00:04:07,142
+Rx tórax.
+
+99
+00:04:07,142 --> 00:04:08,029
+PRUEBAS ME:
+
+100
+00:04:08,029 --> 00:04:11,095
+AChR, cortisol basal/ACTH, T4/TSH, CK.
+
+101
+00:04:11,095 --> 00:04:11,821
+DIETA ME:
+
+102
+00:04:11,821 --> 00:04:15,531
+Varias tomas, consistencia
+ajustada, vertical.
+
+103
+00:04:15,531 --> 00:04:16,821
+NO PROCINÉTICOS:
+
+104
+00:04:16,821 --> 00:04:18,757
+Esófago canino estriado.
+
+105
+00:04:18,757 --> 00:04:19,645
+ESOFAGITIS:
+
+106
+00:04:19,645 --> 00:04:20,532
+Endoscopia;
+
+107
+00:04:20,532 --> 00:04:21,903
+IBP + sucralfato.
+
+108
+00:04:21,903 --> 00:04:23,113
+CUERPO EXTRAÑO:
+
+109
+00:04:23,113 --> 00:04:24,565
+Endoscopia pronto;
+
+110
+00:04:24,565 --> 00:04:26,501
+fístula broncoesofágica.
+
+111
+00:04:27,701 --> 00:04:29,488
+Y esto es lo esencial del tema.
+
+112
+00:04:29,488 --> 00:04:33,408
+Repasa ahora las flashcards y haz el test
+del tema en la plataforma.
+
+113
+00:04:33,408 --> 00:04:37,270
+Cada pregunta que fallas hoy es una que
+aciertas el día del examen.
+
+114
+00:04:37,270 --> 00:04:37,674
+¡Ánimo!
+
