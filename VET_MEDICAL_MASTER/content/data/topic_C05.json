@@ -1,1276 +1,1585 @@
 {
- "topic": "C05",
- "title": "Cardiopatías congénitas: malformaciones valvulares y derivaciones (CAP, EA, EP, CIV, tetralogía)",
- "tier": "A",
- "tier_reason": "frecuencia histórica observada (16 preguntas en los recopilatorios) + cardiopatías del cachorro con decisiones terapéuticas opuestas (cerrar / no cerrar, balón sí / no)",
- "subtopics": [
-  {
-   "id": "C05-cap",
-   "name": "Conducto arterioso persistente",
-   "tier": "S"
-  },
-  {
-   "id": "C05-esa",
-   "name": "Estenosis subaórtica",
-   "tier": "A"
-  },
-  {
-   "id": "C05-ep",
-   "name": "Estenosis pulmonar",
-   "tier": "A"
-  },
-  {
-   "id": "C05-fallot",
-   "name": "Tetralogía de Fallot",
-   "tier": "B"
-  },
-  {
-   "id": "C05-civ",
-   "name": "CIV y CIA",
-   "tier": "B"
-  },
-  {
-   "id": "C05-dx",
-   "name": "Diagnóstico (Doppler, burbujas)",
-   "tier": "B"
-  }
- ],
- "questions": [
-  {
-   "id": "C05-Q001",
-   "subtopic": "C05-cap",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Soplo característico del CAP izquierda→derecha:",
-   "options": [
-    "Sistólico de eyección en base derecha",
-    "Holosistólico apical",
-    "Continuo 'en maquinaria' en la base izquierda",
-    "Diastólico decreciente"
-   ],
-   "answer": 2,
-   "explanation": "La presión aórtica supera a la pulmonar en todo el ciclo.",
-   "why_wrong": [
-    "No.",
-    "Propio de insuficiencia mitral.",
-    "",
-    "Insuficiencia aórtica."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0051"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q002",
-   "subtopic": "C05-cap",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "El CAP izquierda→derecha produce sobrecarga de volumen de:",
-   "options": [
-    "AI y VI",
-    "AD y VD",
-    "Solo la arteria pulmonar",
-    "Ninguna cavidad"
-   ],
-   "answer": 0,
-   "explanation": "El volumen derivado recorre los pulmones y vuelve a AI y VI.",
-   "why_wrong": [
-    "",
-    "Error clásico.",
-    "También, pero el corazón afectado es el izquierdo.",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0051",
-    "A0053",
-    "A0054",
-    "B0429"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q003",
-   "subtopic": "C05-cap",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Si un CAP izquierda→derecha se descompensa, aparece:",
-   "options": [
-    "ICC derecha con ascitis",
-    "Policitemia",
-    "Cianosis diferencial",
-    "ICC izquierda con edema pulmonar"
-   ],
-   "answer": 3,
-   "explanation": "Por la sobrecarga de AI y VI.",
-   "why_wrong": [
-    "No.",
-    "Propio del invertido.",
-    "Propio del invertido.",
-    ""
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0055",
-    "A0056",
-    "B0429"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q004",
-   "subtopic": "C05-cap",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "En el CAP invertido (derecha→izquierda) es característico:",
-   "options": [
-    "Soplo continuo intenso",
-    "Cianosis caudal (diferencial) y policitemia",
-    "Anemia por hemólisis",
-    "Pulso saltón"
-   ],
-   "answer": 1,
-   "explanation": "La sangre desaturada entra en la aorta tras las ramas craneales; la hipoxemia estimula la EPO.",
-   "why_wrong": [
-    "Sin soplo o mínimo.",
-    "",
-    "Hto alto.",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0052",
-    "A0053",
-    "A0056"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q005",
-   "subtopic": "C05-cap",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Tratamiento del CAP invertido:",
-   "options": [
-    "Ligadura quirúrgica urgente",
-    "Oclusor intravascular",
-    "Cerrar el ductus está contraindicado; manejo médico (flebotomía, sildenafilo)",
-    "Valvuloplastia"
-   ],
-   "answer": 2,
-   "explanation": "El ductus es la válvula de escape del VD.",
-   "why_wrong": [
-    "Mataría al paciente.",
-    "Igualmente contraindicado.",
-    "",
-    "No aplica."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0051",
-    "A0054"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q006",
-   "subtopic": "C05-cap",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "etiología",
-   "type": "tf",
-   "stem": "Un perro operado de CAP sin secuelas puede usarse como reproductor porque el defecto es congénito pero no hereditario.",
-   "options": [
-    "Verdadero",
-    "Falso"
-   ],
-   "answer": 1,
-   "explanation": "Falso: el CAP es hereditario (p. ej. Caniche); no se debe reproducir.",
-   "why_wrong": [
-    "Ignora la heredabilidad.",
-    ""
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0052",
-    "A0053"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q007",
-   "subtopic": "C05-cap",
-   "species": "varias",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "¿Cuándo se cierra funcionalmente el conducto arterioso?",
-   "options": [
-    "En las primeras horas tras el nacimiento",
-    "2 semanas antes del parto",
-    "A los 6 meses",
-    "Nunca en el perro"
-   ],
-   "answer": 0,
-   "explanation": "↑ PaO₂ y ↓ PGE₂ contraen el músculo liso ductal; el cierre anatómico tarda días-semanas.",
-   "why_wrong": [
-    "",
-    "Falso.",
-    "Demasiado tarde.",
-    "Falso."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0051",
-    "B0429"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q008",
-   "subtopic": "C05-cap",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "Origen del CAP en el perro:",
-   "options": [
-    "Infección intrauterina",
-    "Hipertensión pulmonar",
-    "Exceso de prostaglandinas maternas",
-    "Reducción congénita del músculo liso de la pared ductal (tejido elástico tipo aórtico)"
-   ],
-   "answer": 3,
-   "explanation": "La pared no puede contraerse tras el nacimiento.",
-   "why_wrong": [
-    "No.",
-    "Es una consecuencia posible.",
-    "No es la causa en el perro.",
-    ""
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "B0429"
-   ],
-   "priority": "B"
-  },
-  {
-   "id": "C05-Q009",
-   "subtopic": "C05-esa",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "etiología",
-   "type": "mcq",
-   "stem": "El tipo de estenosis aórtica congénita más frecuente en el perro es:",
-   "options": [
-    "Valvular",
-    "Subaórtica (anillo fibroso subvalvular)",
-    "Supravalvular",
-    "Dinámica por CMH"
-   ],
-   "answer": 1,
-   "explanation": "Razas grandes: Terranova, Golden, Rottweiler, Bóxer.",
-   "why_wrong": [
-    "Rara.",
-    "",
-    "Rara.",
-    "No es congénita fija."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0046",
-    "A0048",
-    "B0430"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q010",
-   "subtopic": "C05-esa",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "diagnóstico",
-   "type": "mcq",
-   "stem": "La gravedad de una estenosis aórtica o pulmonar se estima con Doppler espectral porque:",
-   "options": [
-    "La velocidad disminuye a través de la estenosis",
-    "Mide el tamaño de la AI",
-    "La velocidad aumenta y el gradiente se calcula con ΔP = 4v²",
-    "Detecta vegetaciones"
-   ],
-   "answer": 2,
-   "explanation": "Más estenosis = más velocidad; > 80 mmHg (≈ 4,5 m/s) grave.",
-   "why_wrong": [
-    "Error repetido en exámenes.",
-    "No.",
-    "",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0046",
-    "A0049",
-    "A0054",
-    "A0055",
-    "B0430"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q011",
-   "subtopic": "C05-esa",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Signo clínico frecuente en la ESA grave:",
-   "options": [
-    "Síncope y muerte súbita",
-    "Cianosis",
-    "Ascitis precoz",
-    "Soplo diastólico"
-   ],
-   "answer": 0,
-   "explanation": "Isquemia subendocárdica y arritmias ventriculares en el ejercicio.",
-   "why_wrong": [
-    "",
-    "No.",
-    "Rara.",
-    "Es sistólico de eyección."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0048"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q012",
-   "subtopic": "C05-esa",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "En la ESA grave del perro:",
-   "options": [
-    "La dilatación con balón es muy eficaz a largo plazo",
-    "Se trata con diuréticos desde el diagnóstico",
-    "Está indicado pimobendan",
-    "La cirugía y el balón no han mejorado la supervivencia; se usa atenolol y restricción de ejercicio"
-   ],
-   "answer": 3,
-   "explanation": "El β-bloqueante reduce el consumo de O₂ y las arritmias.",
-   "why_wrong": [
-    "Falso.",
-    "Sin congestión no.",
-    "Inotropos empeoran la obstrucción.",
-    ""
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0046",
-    "A0047",
-    "A0048",
-    "A0049",
-    "B0430"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q013",
-   "subtopic": "C05-esa",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "La ESA produce:",
-   "options": [
-    "Hipertrofia concéntrica del VD",
-    "Hipertrofia concéntrica del VI",
-    "Hipertrofia excéntrica del VI",
-    "Dilatación de AD"
-   ],
-   "answer": 1,
-   "explanation": "Sobrecarga de presión del VI.",
-   "why_wrong": [
-    "Sería la EP.",
-    "",
-    "Es de volumen.",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0048",
-    "A0049"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q014",
-   "subtopic": "C05-ep",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "interpretación",
-   "type": "mcq",
-   "stem": "ECG típico de la estenosis pulmonar grave:",
-   "options": [
-    "Eje desviado a la izquierda con R altas",
-    "Bajo voltaje",
-    "Desviación del eje a la derecha con S profundas en I, II, III y aVF",
-    "Fibrilación auricular"
-   ],
-   "answer": 2,
-   "explanation": "Hipertrofia del VD.",
-   "why_wrong": [
-    "Hipertrofia del VI.",
-    "Derrame pericárdico.",
-    "",
-    "No típico."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0047",
-    "A0056",
-    "B0427"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q015",
-   "subtopic": "C05-ep",
-   "species": "perro",
-   "difficulty": 1,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Hallazgo exploratorio principal de la estenosis pulmonar:",
-   "options": [
-    "Soplo sistólico de eyección en la base izquierda",
-    "Soplo diastólico izquierdo",
-    "Soplo continuo derecho",
-    "Soplo holosistólico apical"
-   ],
-   "answer": 0,
-   "explanation": "Turbulencia en la salida del VD.",
-   "why_wrong": [
-    "",
-    "No.",
-    "No.",
-    "Mitral."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0049",
-    "A0055",
-    "A0056",
-    "B0427"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q016",
-   "subtopic": "C05-ep",
-   "species": "perro",
-   "difficulty": 3,
-   "competence": "tratamiento",
-   "type": "mcq",
-   "stem": "Bulldog inglés con EP grave y coronaria anómala (R2A):",
-   "options": [
-    "Valvuloplastia con balón convencional inmediata",
-    "Pimobendan",
-    "Ligadura",
-    "No se recomienda el balón convencional (riesgo de rotura coronaria); atenolol y técnicas alternativas"
-   ],
-   "answer": 3,
-   "explanation": "La coronaria rodea el tracto de salida del VD.",
-   "why_wrong": [
-    "Riesgo de muerte.",
-    "No.",
-    "No aplica.",
-    ""
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "B0427"
-   ],
-   "priority": "A"
-  },
-  {
-   "id": "C05-Q017",
-   "subtopic": "C05-fallot",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Hallazgo que NO corresponde a la tetralogía de Fallot:",
-   "options": [
-    "Vasculatura pulmonar reducida",
-    "Cianosis diferencial solo caudal",
-    "CIV amplia",
-    "Hematocrito elevado"
-   ],
-   "answer": 1,
-   "explanation": "En Fallot la cianosis es generalizada.",
-   "why_wrong": [
-    "Sí corresponde.",
-    "",
-    "Sí corresponde.",
-    "Sí corresponde."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0050",
-    "B0428"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q018",
-   "subtopic": "C05-fallot",
-   "species": "perro",
-   "difficulty": 2,
-   "competence": "fisiopatología",
-   "type": "mcq",
-   "stem": "Componentes de la tetralogía de Fallot:",
-   "options": [
-    "EP, estenosis aórtica, CIA e HVD",
-    "CAP, CIV, CIA e HVI",
-    "EP, CIV, dextroposición de la aorta e hipertrofia del VD",
-    "EP, CAP, CIA e HVD"
-   ],
-   "answer": 2,
-   "explanation": "Estenosis pulmonar + CIV + aorta acabalgada + HVD.",
-   "why_wrong": [
-    "Error del distractor histórico.",
-    "No.",
-    "",
-    "No."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0054"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q019",
-   "subtopic": "C05-civ",
-   "species": "varias",
-   "difficulty": 2,
-   "competence": "clínica",
-   "type": "mcq",
-   "stem": "Sobre la CIV:",
-   "options": [
-    "Suele ser alta (perimembranosa) y da soplo holosistólico en el borde esternal derecho",
-    "Suele localizarse cerca del vértice",
-    "Da cianosis siempre",
-    "El defecto pequeño da soplo débil"
-   ],
-   "answer": 0,
-   "explanation": "Defecto pequeño = soplo fuerte y poca repercusión.",
-   "why_wrong": [
-    "",
-    "Falso.",
-    "Solo si se invierte.",
-    "Al revés."
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "A0055"
-   ],
-   "priority": "S"
-  },
-  {
-   "id": "C05-Q020",
-   "subtopic": "C05-dx",
-   "species": "varias",
-   "difficulty": 1,
-   "competence": "diagnóstico",
-   "type": "tf",
-   "stem": "En el test de microburbujas, las burbujas se generan espontáneamente en el shunt.",
-   "options": [
-    "Verdadero",
-    "Falso"
-   ],
-   "answer": 1,
-   "explanation": "Falso: se crean agitando suero salino entre dos jeringas; detectan shunt derecha→izquierda.",
-   "why_wrong": [
-    "",
-    ""
-   ],
-   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
-   "historical": [
-    "B0431"
-   ],
-   "priority": "S"
-  }
- ],
- "short_questions": [
-  {
-   "id": "C05-SQ01",
-   "q": "Compara el CAP izquierda→derecha con el CAP invertido.",
-   "model_answer": "Clásico: aorta→AP, soplo continuo base izquierda, pulso saltón, sobrecarga de volumen AI-VI, ICC izquierda; tratamiento: cerrar (oclusor/ligadura). Invertido: hipertensión pulmonar grave, AP→aorta distal a las ramas craneales: cianosis caudal, policitemia, sin soplo; cerrar contraindicado; flebotomía, sildenafilo. Ambos hereditarios.",
-   "rubric": [
-    "Hemodinámica (0,3)",
-    "Signos (0,3)",
-    "Tratamiento (0,3)",
-    "Herencia (0,1)"
-   ]
-  },
-  {
-   "id": "C05-SQ02",
-   "q": "ESA y EP: semejanzas y diferencias diagnósticas y terapéuticas.",
-   "model_answer": "Ambas: sobrecarga de presión → hipertrofia concéntrica (VI en ESA, VD en EP), soplo sistólico de eyección en base izquierda, gravedad por velocidad Doppler (ΔP = 4v², > 80 mmHg grave). ESA: razas grandes, síncope y muerte súbita, soplo irradiado a carótidas; atenolol; balón sin beneficio. EP: braquicéfalos, eje a la derecha en ECG; balón de elección salvo coronaria anómala.",
-   "rubric": [
-    "Fisiopatología común (0,25)",
-    "Doppler (0,25)",
-    "Diferencias clínicas/ECG (0,25)",
-    "Tratamiento (0,25)"
-   ]
-  },
-  {
-   "id": "C05-SQ03",
-   "q": "¿Por qué la cianosis es diferencial en el CAP invertido y generalizada en Fallot?",
-   "model_answer": "En el CAP el ductus desemboca en la aorta descendente después del tronco braquiocefálico y la subclavia izquierda: cabeza y extremidades anteriores reciben sangre oxigenada y la mitad caudal, desaturada. En Fallot la sangre del VD entra por la CIV en la raíz aórtica, antes de todas las ramas: cianosis generalizada. En ambos la hipoxemia causa policitemia.",
-   "rubric": [
-    "Anatomía del CAP (0,4)",
-    "Mezcla en la raíz aórtica en Fallot (0,4)",
-    "Policitemia (0,2)"
-   ]
-  }
- ],
- "flashcards": [
-  {
-   "id": "C05-F001",
-   "type": "basic",
-   "front": "Cardiopatías congénitas más frecuentes en el perro",
-   "back": "CAP, estenosis pulmonar, estenosis subaórtica.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F002",
-   "type": "cloze",
-   "front": "El CAP clásico produce un soplo {{c1::continuo en maquinaria}} en la base {{c2::izquierda}}.",
-   "back": "El CAP clásico produce un soplo continuo en maquinaria en la base izquierda.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F003",
-   "type": "basic",
-   "front": "Sobrecarga en el CAP clásico",
-   "back": "Volumen de AI y VI → ICC izquierda.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F004",
-   "type": "basic",
-   "front": "CAP invertido",
-   "back": "Cianosis caudal, policitemia, sin soplo; no cerrar.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F005",
-   "type": "basic",
-   "front": "Cierre normal del ductus",
-   "back": "Funcional en horas tras el nacimiento; anatómico en días-semanas.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F006",
-   "type": "basic",
-   "front": "Tratamiento CAP clásico",
-   "back": "Oclusor intravascular o ligadura, precoz.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F007",
-   "type": "cloze",
-   "front": "Bernoulli simplificada: ΔP = {{c1::4 × v²}}.",
-   "back": "Bernoulli simplificada: ΔP = 4 × v².",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F008",
-   "type": "basic",
-   "front": "ESA: tratamiento",
-   "back": "Atenolol, restricción de ejercicio; balón sin beneficio a largo plazo.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F009",
-   "type": "basic",
-   "front": "EP: ECG",
-   "back": "Eje a la derecha; S profundas en I, II, III, aVF.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F010",
-   "type": "basic",
-   "front": "EP: tratamiento",
-   "back": "Valvuloplastia con balón si > 80 mmHg; no con coronaria anómala.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F011",
-   "type": "basic",
-   "front": "Tetralogía de Fallot",
-   "back": "EP + CIV + aorta dextropuesta + HVD.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F012",
-   "type": "dd",
-   "front": "Cianosis diferencial vs generalizada",
-   "back": "Diferencial: CAP invertido. Generalizada: Fallot.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F013",
-   "type": "basic",
-   "front": "CIV",
-   "back": "Alta, perimembranosa; holosistólico borde esternal derecho; pequeño = soplo fuerte.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F014",
-   "type": "basic",
-   "front": "Test de burbujas",
-   "back": "Suero agitado; burbujas en lado izquierdo/aorta = shunt dcha→izq.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  },
-  {
-   "id": "C05-F015",
-   "type": "basic",
-   "front": "Herencia",
-   "back": "CAP, ESA, EP: hereditarias → no reproducir.",
-   "tags": [
-    "C05",
-    "A"
-   ]
-  }
- ],
- "postits": [
-  {
-   "id": "C05-PI01",
-   "title": "CAP CLÁSICO",
-   "body": "Maquinaria base izq · AI+VI · ICC izq · cerrar.",
-   "tier": "A"
-  },
-  {
-   "id": "C05-PI02",
-   "title": "CAP INVERTIDO",
-   "body": "Cianosis caudal · policitemia · sin soplo · NO cerrar.",
-   "tier": "A"
-  },
-  {
-   "id": "C05-PI03",
-   "title": "ESA",
-   "body": "Raza grande · síncope · atenolol · balón no.",
-   "tier": "A"
-  },
-  {
-   "id": "C05-PI04",
-   "title": "EP",
-   "body": "Eje a la derecha · balón sí (salvo coronaria anómala).",
-   "tier": "A"
-  },
-  {
-   "id": "C05-PI05",
-   "title": "FALLOT",
-   "body": "EP + CIV + aorta acabalgada + HVD → cianosis generalizada.",
-   "tier": "A"
-  },
-  {
-   "id": "C05-PI06",
-   "title": "DOPPLER",
-   "body": "Más estenosis = más velocidad. ΔP = 4v².",
-   "tier": "A"
-  }
- ],
- "glossary": [
-  {
-   "term": "Conducto arterioso persistente",
-   "simple": "El 'tubo' fetal que no se cierra",
-   "academic": "Persistencia del ductus entre aorta y arteria pulmonar",
-   "context": "Caniche, Pomerania",
-   "example": "Soplo continuo",
-   "related": [
-    "ductus"
-   ]
-  },
-  {
-   "term": "Shunt invertido",
-   "simple": "La sangre va al revés",
-   "academic": "Derivación derecha→izquierda por hipertensión pulmonar",
-   "context": "CAP, CIV",
-   "example": "Cianosis",
-   "related": [
-    "Eisenmenger"
-   ]
-  },
-  {
-   "term": "Cianosis diferencial",
-   "simple": "Azul solo detrás",
-   "academic": "Cianosis caudal con craneal rosada",
-   "context": "CAP invertido",
-   "example": "Vulva cianótica, encías rosadas",
-   "related": [
-    "CAP"
-   ]
-  },
-  {
-   "term": "Estenosis subaórtica",
-   "simple": "Anillo bajo la aorta",
-   "academic": "Obstrucción fibrosa subvalvular del tracto de salida del VI",
-   "context": "Terranova",
-   "example": "Síncope",
-   "related": [
-    "Bernoulli"
-   ]
-  },
-  {
-   "term": "Ecuación de Bernoulli",
-   "simple": "Velocidad → presión",
-   "academic": "ΔP = 4 v²",
-   "context": "Doppler",
-   "example": "5 m/s = 100 mmHg",
-   "related": [
-    "gradiente"
-   ]
-  },
-  {
-   "term": "Coronaria anómala R2A",
-   "simple": "Arteria mal colocada",
-   "academic": "Coronaria izquierda que rodea el tracto de salida del VD",
-   "context": "Bulldog, Bóxer con EP",
-   "example": "Contraindica balón",
-   "related": [
-    "EP"
-   ]
-  },
-  {
-   "term": "Tetralogía de Fallot",
-   "simple": "Cuatro defectos juntos",
-   "academic": "EP, CIV, dextroposición aórtica, HVD",
-   "context": "Keeshond",
-   "example": "Cianosis generalizada",
-   "related": [
-    "policitemia"
-   ]
-  },
-  {
-   "term": "Policitemia secundaria",
-   "simple": "Demasiados glóbulos rojos por falta de O₂",
-   "academic": "Eritrocitosis por EPO ante hipoxemia",
-   "context": "Shunts dcha→izq",
-   "example": "Hto 70 %",
-   "related": [
-    "flebotomía"
-   ]
-  }
- ],
- "comparisons": [
-  {
-   "title": "CAP clásico vs CAP invertido vs Fallot",
-   "columns": [
-    "Rasgo",
-    "CAP izq→dcha",
-    "CAP invertido",
-    "Fallot",
-    "La pista que me permite distinguirlas en un examen"
-   ],
-   "rows": [
-    [
-     "Soplo",
-     "Continuo",
-     "Ausente/mínimo",
-     "EP (suave)",
-     "Maquinaria = CAP clásico"
-    ],
-    [
-     "Sobrecarga",
-     "AI-VI (volumen)",
-     "VD (presión)",
-     "VD (presión)",
-     "—"
-    ],
-    [
-     "Cianosis",
-     "No",
-     "Caudal",
-     "Generalizada",
-     "Dónde está la cianosis"
-    ],
-    [
-     "Hto",
-     "Normal",
-     "↑",
-     "↑",
-     "—"
-    ],
-    [
-     "Tratamiento",
-     "Cerrar",
-     "No cerrar",
-     "Flebotomía, β-bloqueante, paliativa",
-     "Ligar un invertido = error"
-    ]
-   ]
-  }
- ],
- "cases": [
-  {
-   "id": "C05-CASE1",
-   "title": "Cachorro de Pastor Alemán con debilidad posterior",
-   "species": "perro",
-   "difficulty": 3,
-   "simulated": true,
-   "steps": [
+  "topic": "C05",
+  "title": "Cardiopatías congénitas: malformaciones valvulares y derivaciones (CAP, EA, EP, CIV, tetralogía)",
+  "tier": "A",
+  "tier_reason": "frecuencia histórica observada (16 preguntas en los recopilatorios) + cardiopatías del cachorro con decisiones terapéuticas opuestas (cerrar / no cerrar, balón sí / no)",
+  "subtopics": [
     {
-     "title": "Llega el paciente",
-     "text": "Pastor Alemán hembra de 7 meses. Debilidad de extremidades posteriores con el ejercicio y un episodio convulsivo."
+      "id": "C05-cap",
+      "name": "Conducto arterioso persistente",
+      "tier": "S"
     },
     {
-     "title": "Anamnesis",
-     "text": "Vacunada; en la primera revisión (8 semanas) se anotó un 'soplo fuerte' que no se investigó."
+      "id": "C05-esa",
+      "name": "Estenosis subaórtica",
+      "tier": "A"
     },
     {
-     "title": "Datos relevantes",
-     "question": "¿Qué buscas en la exploración?",
-     "options": [
-      "Color de mucosa oral y vulvar",
-      "Soplo",
-      "Pulso femoral",
-      "Temperatura rectal"
-     ],
-     "answer": [
-      0,
-      1,
-      2
-     ],
-     "explanation": "Comparar mucosas craneal y caudal detecta cianosis diferencial."
+      "id": "C05-ep",
+      "name": "Estenosis pulmonar",
+      "tier": "A"
     },
     {
-     "title": "Diagnóstico diferencial",
-     "question": "Encías rosadas, vulva cianótica, sin soplo audible. Sospecha:",
-     "options": [
-      "CAP invertido",
-      "Tetralogía de Fallot",
-      "ESA",
-      "CIV pequeña"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Cianosis diferencial caudal."
+      "id": "C05-fallot",
+      "name": "Tetralogía de Fallot",
+      "tier": "B"
     },
     {
-     "title": "Pruebas",
-     "question": "¿Qué confirma el diagnóstico?",
-     "options": [
-      "Ecocardiografía con test de burbujas (burbujas en aorta abdominal, no en VI)",
-      "Radiografía",
-      "Holter",
-      "Biopsia"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Demuestra el shunt derecha→izquierda distal."
+      "id": "C05-civ",
+      "name": "CIV y CIA",
+      "tier": "B"
     },
     {
-     "title": "Resultados",
-     "text": "Eco: VD con hipertrofia concéntrica, AP dilatada, ductus con flujo AP→aorta. Burbujas en aorta abdominal, no en cavidades izquierdas.",
-     "lab": [
-      [
-       "Parámetro",
-       "Valor",
-       "Unidad",
-       "Rango ref."
-      ],
-      [
-       "Hematocrito",
-       "68",
-       "%",
-       "37–55"
-      ],
-      [
-       "Proteínas totales",
-       "6,5",
-       "g/dl",
-       "5,5–7,5"
-      ]
-     ]
-    },
-    {
-     "title": "Interpretación",
-     "question": "¿Qué explica la convulsión?",
-     "options": [
-      "Hiperviscosidad por policitemia",
-      "Hipoglucemia",
-      "Epilepsia idiopática",
-      "Encefalopatía hepática"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Hto 68 % → hiperviscosidad y mala perfusión cerebral."
-    },
-    {
-     "title": "Diagnóstico",
-     "question": "Diagnóstico",
-     "options": [
-      "CAP invertido con policitemia secundaria",
-      "Fallot",
-      "CAP clásico",
-      "Policitemia vera"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Cianosis diferencial y burbujas en aorta abdominal; la policitemia es secundaria a hipoxemia."
-    },
-    {
-     "title": "Tratamiento",
-     "question": "Tratamiento",
-     "options": [
-      "Flebotomías periódicas (Hto ~60 %), sildenafilo, restricción de ejercicio; NO cerrar el ductus",
-      "Ligadura urgente",
-      "Oclusor",
-      "Furosemida"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation": "Cerrar el ductus provocaría fallo del VD."
+      "id": "C05-dx",
+      "name": "Diagnóstico (Doppler, burbujas)",
+      "tier": "B"
     }
-   ],
-   "take_home": "Cianosis caudal + policitemia + sin soplo = CAP invertido: nunca cerrar."
-  }
- ],
- "historical_audit": [
-  {
-   "id": "A0046",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a",
-    "b",
-    "c"
-   ],
-   "comment": "Correctas."
-  },
-  {
-   "id": "A0047",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0048",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0049",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "d"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0050",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "d"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0051",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta; cierre funcional en horas (no 'a las 24 h' exactamente)."
-  },
-  {
-   "id": "A0052",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0053",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0054",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0055",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "A0056",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b",
-    "e",
-    "h"
-   ],
-   "comment": "Correctas; opción i fusionada en el texto."
-  },
-  {
-   "id": "B0427",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a",
-    "c",
-    "d"
-   ],
-   "comment": "Correctas."
-  },
-  {
-   "id": "B0428",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c"
-   ],
-   "comment": "Correcta."
-  },
-  {
-   "id": "B0429",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "c",
-    "d"
-   ],
-   "comment": "Correctas."
-  },
-  {
-   "id": "B0430",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "a",
-    "b",
-    "d"
-   ],
-   "comment": "Correctas."
-  },
-  {
-   "id": "B0431",
-   "topic_ok": true,
-   "suggested_topic": null,
-   "marked_answer_ok": true,
-   "correct_options": [
-    "b"
-   ],
-   "comment": "Correcta (falso)."
-  }
- ],
- "videos": []
+  ],
+  "questions": [
+    {
+      "id": "C05-Q001",
+      "subtopic": "C05-cap",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Soplo característico del CAP izquierda→derecha:",
+      "options": [
+        "Sistólico de eyección en base derecha",
+        "Holosistólico apical",
+        "Continuo 'en maquinaria' en la base izquierda",
+        "Diastólico decreciente"
+      ],
+      "answer": 2,
+      "explanation": "La presión aórtica supera a la pulmonar en todo el ciclo.",
+      "why_wrong": [
+        "No.",
+        "Propio de insuficiencia mitral.",
+        "",
+        "Insuficiencia aórtica."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0051"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q002",
+      "subtopic": "C05-cap",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "El CAP izquierda→derecha produce sobrecarga de volumen de:",
+      "options": [
+        "AI y VI",
+        "AD y VD",
+        "Solo la arteria pulmonar",
+        "Ninguna cavidad"
+      ],
+      "answer": 0,
+      "explanation": "El volumen derivado recorre los pulmones y vuelve a AI y VI.",
+      "why_wrong": [
+        "",
+        "Error clásico.",
+        "También, pero el corazón afectado es el izquierdo.",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0051",
+        "A0053",
+        "A0054",
+        "B0429"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q003",
+      "subtopic": "C05-cap",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Si un CAP izquierda→derecha se descompensa, aparece:",
+      "options": [
+        "ICC derecha con ascitis",
+        "Policitemia",
+        "Cianosis diferencial",
+        "ICC izquierda con edema pulmonar"
+      ],
+      "answer": 3,
+      "explanation": "Por la sobrecarga de AI y VI.",
+      "why_wrong": [
+        "No.",
+        "Propio del invertido.",
+        "Propio del invertido.",
+        ""
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0055",
+        "A0056",
+        "B0429"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q004",
+      "subtopic": "C05-cap",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "En el CAP invertido (derecha→izquierda) es característico:",
+      "options": [
+        "Soplo continuo intenso",
+        "Cianosis caudal (diferencial) y policitemia",
+        "Anemia por hemólisis",
+        "Pulso saltón"
+      ],
+      "answer": 1,
+      "explanation": "La sangre desaturada entra en la aorta tras las ramas craneales; la hipoxemia estimula la EPO.",
+      "why_wrong": [
+        "Sin soplo o mínimo.",
+        "",
+        "Hto alto.",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0052",
+        "A0053",
+        "A0056"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q005",
+      "subtopic": "C05-cap",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Tratamiento del CAP invertido:",
+      "options": [
+        "Ligadura quirúrgica urgente",
+        "Oclusor intravascular",
+        "Cerrar el ductus está contraindicado; manejo médico (flebotomía, sildenafilo)",
+        "Valvuloplastia"
+      ],
+      "answer": 2,
+      "explanation": "El ductus es la válvula de escape del VD.",
+      "why_wrong": [
+        "Mataría al paciente.",
+        "Igualmente contraindicado.",
+        "",
+        "No aplica."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0051",
+        "A0054"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q006",
+      "subtopic": "C05-cap",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "etiología",
+      "type": "tf",
+      "stem": "Un perro operado de CAP sin secuelas puede usarse como reproductor porque el defecto es congénito pero no hereditario.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 1,
+      "explanation": "Falso: el CAP es hereditario (p. ej. Caniche); no se debe reproducir.",
+      "why_wrong": [
+        "Ignora la heredabilidad.",
+        ""
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0052",
+        "A0053"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q007",
+      "subtopic": "C05-cap",
+      "species": "varias",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "¿Cuándo se cierra funcionalmente el conducto arterioso?",
+      "options": [
+        "En las primeras horas tras el nacimiento",
+        "2 semanas antes del parto",
+        "A los 6 meses",
+        "Nunca en el perro"
+      ],
+      "answer": 0,
+      "explanation": "↑ PaO₂ y ↓ PGE₂ contraen el músculo liso ductal; el cierre anatómico tarda días-semanas.",
+      "why_wrong": [
+        "",
+        "Falso.",
+        "Demasiado tarde.",
+        "Falso."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0051",
+        "B0429"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q008",
+      "subtopic": "C05-cap",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "Origen del CAP en el perro:",
+      "options": [
+        "Infección intrauterina",
+        "Hipertensión pulmonar",
+        "Exceso de prostaglandinas maternas",
+        "Reducción congénita del músculo liso de la pared ductal (tejido elástico tipo aórtico)"
+      ],
+      "answer": 3,
+      "explanation": "La pared no puede contraerse tras el nacimiento.",
+      "why_wrong": [
+        "No.",
+        "Es una consecuencia posible.",
+        "No es la causa en el perro.",
+        ""
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "B0429"
+      ],
+      "priority": "B"
+    },
+    {
+      "id": "C05-Q009",
+      "subtopic": "C05-esa",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "etiología",
+      "type": "mcq",
+      "stem": "El tipo de estenosis aórtica congénita más frecuente en el perro es:",
+      "options": [
+        "Valvular",
+        "Subaórtica (anillo fibroso subvalvular)",
+        "Supravalvular",
+        "Dinámica por CMH"
+      ],
+      "answer": 1,
+      "explanation": "Razas grandes: Terranova, Golden, Rottweiler, Bóxer.",
+      "why_wrong": [
+        "Rara.",
+        "",
+        "Rara.",
+        "No es congénita fija."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0046",
+        "A0048",
+        "B0430"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q010",
+      "subtopic": "C05-esa",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "diagnóstico",
+      "type": "mcq",
+      "stem": "La gravedad de una estenosis aórtica o pulmonar se estima con Doppler espectral porque:",
+      "options": [
+        "La velocidad disminuye a través de la estenosis",
+        "Mide el tamaño de la AI",
+        "La velocidad aumenta y el gradiente se calcula con ΔP = 4v²",
+        "Detecta vegetaciones"
+      ],
+      "answer": 2,
+      "explanation": "Más estenosis = más velocidad; > 80 mmHg (≈ 4,5 m/s) grave.",
+      "why_wrong": [
+        "Error repetido en exámenes.",
+        "No.",
+        "",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0046",
+        "A0049",
+        "A0054",
+        "A0055",
+        "B0430"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q011",
+      "subtopic": "C05-esa",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Signo clínico frecuente en la ESA grave:",
+      "options": [
+        "Síncope y muerte súbita",
+        "Cianosis",
+        "Ascitis precoz",
+        "Soplo diastólico"
+      ],
+      "answer": 0,
+      "explanation": "Isquemia subendocárdica y arritmias ventriculares en el ejercicio.",
+      "why_wrong": [
+        "",
+        "No.",
+        "Rara.",
+        "Es sistólico de eyección."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0048"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q012",
+      "subtopic": "C05-esa",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "En la ESA grave del perro:",
+      "options": [
+        "La dilatación con balón es muy eficaz a largo plazo",
+        "Se trata con diuréticos desde el diagnóstico",
+        "Está indicado pimobendan",
+        "La cirugía y el balón no han mejorado la supervivencia; se usa atenolol y restricción de ejercicio"
+      ],
+      "answer": 3,
+      "explanation": "El β-bloqueante reduce el consumo de O₂ y las arritmias.",
+      "why_wrong": [
+        "Falso.",
+        "Sin congestión no.",
+        "Inotropos empeoran la obstrucción.",
+        ""
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0046",
+        "A0047",
+        "A0048",
+        "A0049",
+        "B0430"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q013",
+      "subtopic": "C05-esa",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "La ESA produce:",
+      "options": [
+        "Hipertrofia concéntrica del VD",
+        "Hipertrofia concéntrica del VI",
+        "Hipertrofia excéntrica del VI",
+        "Dilatación de AD"
+      ],
+      "answer": 1,
+      "explanation": "Sobrecarga de presión del VI.",
+      "why_wrong": [
+        "Sería la EP.",
+        "",
+        "Es de volumen.",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0048",
+        "A0049"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q014",
+      "subtopic": "C05-ep",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "interpretación",
+      "type": "mcq",
+      "stem": "ECG típico de la estenosis pulmonar grave:",
+      "options": [
+        "Eje desviado a la izquierda con R altas",
+        "Bajo voltaje",
+        "Desviación del eje a la derecha con S profundas en I, II, III y aVF",
+        "Fibrilación auricular"
+      ],
+      "answer": 2,
+      "explanation": "Hipertrofia del VD.",
+      "why_wrong": [
+        "Hipertrofia del VI.",
+        "Derrame pericárdico.",
+        "",
+        "No típico."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0047",
+        "A0056",
+        "B0427"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q015",
+      "subtopic": "C05-ep",
+      "species": "perro",
+      "difficulty": 1,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Hallazgo exploratorio principal de la estenosis pulmonar:",
+      "options": [
+        "Soplo sistólico de eyección en la base izquierda",
+        "Soplo diastólico izquierdo",
+        "Soplo continuo derecho",
+        "Soplo holosistólico apical"
+      ],
+      "answer": 0,
+      "explanation": "Turbulencia en la salida del VD.",
+      "why_wrong": [
+        "",
+        "No.",
+        "No.",
+        "Mitral."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0049",
+        "A0055",
+        "A0056",
+        "B0427"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q016",
+      "subtopic": "C05-ep",
+      "species": "perro",
+      "difficulty": 3,
+      "competence": "tratamiento",
+      "type": "mcq",
+      "stem": "Bulldog inglés con EP grave y coronaria anómala (R2A):",
+      "options": [
+        "Valvuloplastia con balón convencional inmediata",
+        "Pimobendan",
+        "Ligadura",
+        "No se recomienda el balón convencional (riesgo de rotura coronaria); atenolol y técnicas alternativas"
+      ],
+      "answer": 3,
+      "explanation": "La coronaria rodea el tracto de salida del VD.",
+      "why_wrong": [
+        "Riesgo de muerte.",
+        "No.",
+        "No aplica.",
+        ""
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "B0427"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "C05-Q017",
+      "subtopic": "C05-fallot",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Hallazgo que NO corresponde a la tetralogía de Fallot:",
+      "options": [
+        "Vasculatura pulmonar reducida",
+        "Cianosis diferencial solo caudal",
+        "CIV amplia",
+        "Hematocrito elevado"
+      ],
+      "answer": 1,
+      "explanation": "En Fallot la cianosis es generalizada.",
+      "why_wrong": [
+        "Sí corresponde.",
+        "",
+        "Sí corresponde.",
+        "Sí corresponde."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0050",
+        "B0428"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q018",
+      "subtopic": "C05-fallot",
+      "species": "perro",
+      "difficulty": 2,
+      "competence": "fisiopatología",
+      "type": "mcq",
+      "stem": "Componentes de la tetralogía de Fallot:",
+      "options": [
+        "EP, estenosis aórtica, CIA e HVD",
+        "CAP, CIV, CIA e HVI",
+        "EP, CIV, dextroposición de la aorta e hipertrofia del VD",
+        "EP, CAP, CIA e HVD"
+      ],
+      "answer": 2,
+      "explanation": "Estenosis pulmonar + CIV + aorta acabalgada + HVD.",
+      "why_wrong": [
+        "Error del distractor histórico.",
+        "No.",
+        "",
+        "No."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0054"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q019",
+      "subtopic": "C05-civ",
+      "species": "varias",
+      "difficulty": 2,
+      "competence": "clínica",
+      "type": "mcq",
+      "stem": "Sobre la CIV:",
+      "options": [
+        "Suele ser alta (perimembranosa) y da soplo holosistólico en el borde esternal derecho",
+        "Suele localizarse cerca del vértice",
+        "Da cianosis siempre",
+        "El defecto pequeño da soplo débil"
+      ],
+      "answer": 0,
+      "explanation": "Defecto pequeño = soplo fuerte y poca repercusión.",
+      "why_wrong": [
+        "",
+        "Falso.",
+        "Solo si se invierte.",
+        "Al revés."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0055"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "C05-Q020",
+      "subtopic": "C05-dx",
+      "species": "varias",
+      "difficulty": 1,
+      "competence": "diagnóstico",
+      "type": "tf",
+      "stem": "En el test de microburbujas, las burbujas se generan espontáneamente en el shunt.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 1,
+      "explanation": "Falso: se crean agitando suero salino entre dos jeringas; detectan shunt derecha→izquierda.",
+      "why_wrong": [
+        "",
+        ""
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "B0431"
+      ],
+      "priority": "S"
+    }
+  ],
+  "short_questions": [
+    {
+      "id": "C05-SQ01",
+      "q": "Compara el CAP izquierda→derecha con el CAP invertido.",
+      "model_answer": "Clásico: aorta→AP, soplo continuo base izquierda, pulso saltón, sobrecarga de volumen AI-VI, ICC izquierda; tratamiento: cerrar (oclusor/ligadura). Invertido: hipertensión pulmonar grave, AP→aorta distal a las ramas craneales: cianosis caudal, policitemia, sin soplo; cerrar contraindicado; flebotomía, sildenafilo. Ambos hereditarios.",
+      "rubric": [
+        "Hemodinámica (0,3)",
+        "Signos (0,3)",
+        "Tratamiento (0,3)",
+        "Herencia (0,1)"
+      ]
+    },
+    {
+      "id": "C05-SQ02",
+      "q": "ESA y EP: semejanzas y diferencias diagnósticas y terapéuticas.",
+      "model_answer": "Ambas: sobrecarga de presión → hipertrofia concéntrica (VI en ESA, VD en EP), soplo sistólico de eyección en base izquierda, gravedad por velocidad Doppler (ΔP = 4v², > 80 mmHg grave). ESA: razas grandes, síncope y muerte súbita, soplo irradiado a carótidas; atenolol; balón sin beneficio. EP: braquicéfalos, eje a la derecha en ECG; balón de elección salvo coronaria anómala.",
+      "rubric": [
+        "Fisiopatología común (0,25)",
+        "Doppler (0,25)",
+        "Diferencias clínicas/ECG (0,25)",
+        "Tratamiento (0,25)"
+      ]
+    },
+    {
+      "id": "C05-SQ03",
+      "q": "¿Por qué la cianosis es diferencial en el CAP invertido y generalizada en Fallot?",
+      "model_answer": "En el CAP el ductus desemboca en la aorta descendente después del tronco braquiocefálico y la subclavia izquierda: cabeza y extremidades anteriores reciben sangre oxigenada y la mitad caudal, desaturada. En Fallot la sangre del VD entra por la CIV en la raíz aórtica, antes de todas las ramas: cianosis generalizada. En ambos la hipoxemia causa policitemia.",
+      "rubric": [
+        "Anatomía del CAP (0,4)",
+        "Mezcla en la raíz aórtica en Fallot (0,4)",
+        "Policitemia (0,2)"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "C05-F001",
+      "type": "basic",
+      "front": "Cardiopatías congénitas más frecuentes en el perro",
+      "back": "CAP, estenosis pulmonar, estenosis subaórtica.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F002",
+      "type": "cloze",
+      "front": "El CAP clásico produce un soplo {{c1::continuo en maquinaria}} en la base {{c2::izquierda}}.",
+      "back": "El CAP clásico produce un soplo continuo en maquinaria en la base izquierda.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F003",
+      "type": "basic",
+      "front": "Sobrecarga en el CAP clásico",
+      "back": "Volumen de AI y VI → ICC izquierda.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F004",
+      "type": "basic",
+      "front": "CAP invertido",
+      "back": "Cianosis caudal, policitemia, sin soplo; no cerrar.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F005",
+      "type": "basic",
+      "front": "Cierre normal del ductus",
+      "back": "Funcional en horas tras el nacimiento; anatómico en días-semanas.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F006",
+      "type": "basic",
+      "front": "Tratamiento CAP clásico",
+      "back": "Oclusor intravascular o ligadura, precoz.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F007",
+      "type": "cloze",
+      "front": "Bernoulli simplificada: ΔP = {{c1::4 × v²}}.",
+      "back": "Bernoulli simplificada: ΔP = 4 × v².",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F008",
+      "type": "basic",
+      "front": "ESA: tratamiento",
+      "back": "Atenolol, restricción de ejercicio; balón sin beneficio a largo plazo.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F009",
+      "type": "basic",
+      "front": "EP: ECG",
+      "back": "Eje a la derecha; S profundas en I, II, III, aVF.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F010",
+      "type": "basic",
+      "front": "EP: tratamiento",
+      "back": "Valvuloplastia con balón si > 80 mmHg; no con coronaria anómala.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F011",
+      "type": "basic",
+      "front": "Tetralogía de Fallot",
+      "back": "EP + CIV + aorta dextropuesta + HVD.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F012",
+      "type": "dd",
+      "front": "Cianosis diferencial vs generalizada",
+      "back": "Diferencial: CAP invertido. Generalizada: Fallot.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F013",
+      "type": "basic",
+      "front": "CIV",
+      "back": "Alta, perimembranosa; holosistólico borde esternal derecho; pequeño = soplo fuerte.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F014",
+      "type": "basic",
+      "front": "Test de burbujas",
+      "back": "Suero agitado; burbujas en lado izquierdo/aorta = shunt dcha→izq.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    },
+    {
+      "id": "C05-F015",
+      "type": "basic",
+      "front": "Herencia",
+      "back": "CAP, ESA, EP: hereditarias → no reproducir.",
+      "tags": [
+        "C05",
+        "A"
+      ]
+    }
+  ],
+  "postits": [
+    {
+      "id": "C05-PI01",
+      "title": "CAP CLÁSICO",
+      "body": "Maquinaria base izq · AI+VI · ICC izq · cerrar.",
+      "tier": "A"
+    },
+    {
+      "id": "C05-PI02",
+      "title": "CAP INVERTIDO",
+      "body": "Cianosis caudal · policitemia · sin soplo · NO cerrar.",
+      "tier": "A"
+    },
+    {
+      "id": "C05-PI03",
+      "title": "ESA",
+      "body": "Raza grande · síncope · atenolol · balón no.",
+      "tier": "A"
+    },
+    {
+      "id": "C05-PI04",
+      "title": "EP",
+      "body": "Eje a la derecha · balón sí (salvo coronaria anómala).",
+      "tier": "A"
+    },
+    {
+      "id": "C05-PI05",
+      "title": "FALLOT",
+      "body": "EP + CIV + aorta acabalgada + HVD → cianosis generalizada.",
+      "tier": "A"
+    },
+    {
+      "id": "C05-PI06",
+      "title": "DOPPLER",
+      "body": "Más estenosis = más velocidad. ΔP = 4v².",
+      "tier": "A"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Conducto arterioso persistente",
+      "simple": "El 'tubo' fetal que no se cierra",
+      "academic": "Persistencia del ductus entre aorta y arteria pulmonar",
+      "context": "Caniche, Pomerania",
+      "example": "Soplo continuo",
+      "related": [
+        "ductus"
+      ]
+    },
+    {
+      "term": "Shunt invertido",
+      "simple": "La sangre va al revés",
+      "academic": "Derivación derecha→izquierda por hipertensión pulmonar",
+      "context": "CAP, CIV",
+      "example": "Cianosis",
+      "related": [
+        "Eisenmenger"
+      ]
+    },
+    {
+      "term": "Cianosis diferencial",
+      "simple": "Azul solo detrás",
+      "academic": "Cianosis caudal con craneal rosada",
+      "context": "CAP invertido",
+      "example": "Vulva cianótica, encías rosadas",
+      "related": [
+        "CAP"
+      ]
+    },
+    {
+      "term": "Estenosis subaórtica",
+      "simple": "Anillo bajo la aorta",
+      "academic": "Obstrucción fibrosa subvalvular del tracto de salida del VI",
+      "context": "Terranova",
+      "example": "Síncope",
+      "related": [
+        "Bernoulli"
+      ]
+    },
+    {
+      "term": "Ecuación de Bernoulli",
+      "simple": "Velocidad → presión",
+      "academic": "ΔP = 4 v²",
+      "context": "Doppler",
+      "example": "5 m/s = 100 mmHg",
+      "related": [
+        "gradiente"
+      ]
+    },
+    {
+      "term": "Coronaria anómala R2A",
+      "simple": "Arteria mal colocada",
+      "academic": "Coronaria izquierda que rodea el tracto de salida del VD",
+      "context": "Bulldog, Bóxer con EP",
+      "example": "Contraindica balón",
+      "related": [
+        "EP"
+      ]
+    },
+    {
+      "term": "Tetralogía de Fallot",
+      "simple": "Cuatro defectos juntos",
+      "academic": "EP, CIV, dextroposición aórtica, HVD",
+      "context": "Keeshond",
+      "example": "Cianosis generalizada",
+      "related": [
+        "policitemia"
+      ]
+    },
+    {
+      "term": "Policitemia secundaria",
+      "simple": "Demasiados glóbulos rojos por falta de O₂",
+      "academic": "Eritrocitosis por EPO ante hipoxemia",
+      "context": "Shunts dcha→izq",
+      "example": "Hto 70 %",
+      "related": [
+        "flebotomía"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "CAP clásico vs CAP invertido vs Fallot",
+      "columns": [
+        "Rasgo",
+        "CAP izq→dcha",
+        "CAP invertido",
+        "Fallot",
+        "La pista que me permite distinguirlas en un examen"
+      ],
+      "rows": [
+        [
+          "Soplo",
+          "Continuo",
+          "Ausente/mínimo",
+          "EP (suave)",
+          "Maquinaria = CAP clásico"
+        ],
+        [
+          "Sobrecarga",
+          "AI-VI (volumen)",
+          "VD (presión)",
+          "VD (presión)",
+          "—"
+        ],
+        [
+          "Cianosis",
+          "No",
+          "Caudal",
+          "Generalizada",
+          "Dónde está la cianosis"
+        ],
+        [
+          "Hto",
+          "Normal",
+          "↑",
+          "↑",
+          "—"
+        ],
+        [
+          "Tratamiento",
+          "Cerrar",
+          "No cerrar",
+          "Flebotomía, β-bloqueante, paliativa",
+          "Ligar un invertido = error"
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "C05-CASE1",
+      "title": "Cachorro de Pastor Alemán con debilidad posterior",
+      "species": "perro",
+      "difficulty": 3,
+      "simulated": true,
+      "steps": [
+        {
+          "title": "Llega el paciente",
+          "text": "Pastor Alemán hembra de 7 meses. Debilidad de extremidades posteriores con el ejercicio y un episodio convulsivo."
+        },
+        {
+          "title": "Anamnesis",
+          "text": "Vacunada; en la primera revisión (8 semanas) se anotó un 'soplo fuerte' que no se investigó."
+        },
+        {
+          "title": "Datos relevantes",
+          "question": "¿Qué buscas en la exploración?",
+          "options": [
+            "Color de mucosa oral y vulvar",
+            "Soplo",
+            "Pulso femoral",
+            "Temperatura rectal"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Comparar mucosas craneal y caudal detecta cianosis diferencial."
+        },
+        {
+          "title": "Diagnóstico diferencial",
+          "question": "Encías rosadas, vulva cianótica, sin soplo audible. Sospecha:",
+          "options": [
+            "CAP invertido",
+            "Tetralogía de Fallot",
+            "ESA",
+            "CIV pequeña"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Cianosis diferencial caudal."
+        },
+        {
+          "title": "Pruebas",
+          "question": "¿Qué confirma el diagnóstico?",
+          "options": [
+            "Ecocardiografía con test de burbujas (burbujas en aorta abdominal, no en VI)",
+            "Radiografía",
+            "Holter",
+            "Biopsia"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Demuestra el shunt derecha→izquierda distal."
+        },
+        {
+          "title": "Resultados",
+          "text": "Eco: VD con hipertrofia concéntrica, AP dilatada, ductus con flujo AP→aorta. Burbujas en aorta abdominal, no en cavidades izquierdas.",
+          "lab": [
+            [
+              "Parámetro",
+              "Valor",
+              "Unidad",
+              "Rango ref."
+            ],
+            [
+              "Hematocrito",
+              "68",
+              "%",
+              "37–55"
+            ],
+            [
+              "Proteínas totales",
+              "6,5",
+              "g/dl",
+              "5,5–7,5"
+            ]
+          ]
+        },
+        {
+          "title": "Interpretación",
+          "question": "¿Qué explica la convulsión?",
+          "options": [
+            "Hiperviscosidad por policitemia",
+            "Hipoglucemia",
+            "Epilepsia idiopática",
+            "Encefalopatía hepática"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Hto 68 % → hiperviscosidad y mala perfusión cerebral."
+        },
+        {
+          "title": "Diagnóstico",
+          "question": "Diagnóstico",
+          "options": [
+            "CAP invertido con policitemia secundaria",
+            "Fallot",
+            "CAP clásico",
+            "Policitemia vera"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Cianosis diferencial y burbujas en aorta abdominal; la policitemia es secundaria a hipoxemia."
+        },
+        {
+          "title": "Tratamiento",
+          "question": "Tratamiento",
+          "options": [
+            "Flebotomías periódicas (Hto ~60 %), sildenafilo, restricción de ejercicio; NO cerrar el ductus",
+            "Ligadura urgente",
+            "Oclusor",
+            "Furosemida"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation": "Cerrar el ductus provocaría fallo del VD."
+        }
+      ],
+      "take_home": "Cianosis caudal + policitemia + sin soplo = CAP invertido: nunca cerrar."
+    }
+  ],
+  "historical_audit": [
+    {
+      "id": "A0046",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a",
+        "b",
+        "c"
+      ],
+      "comment": "Correctas."
+    },
+    {
+      "id": "A0047",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0048",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0049",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "d"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0050",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "d"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0051",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta; cierre funcional en horas (no 'a las 24 h' exactamente)."
+    },
+    {
+      "id": "A0052",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0053",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0054",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0055",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "A0056",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b",
+        "e",
+        "h"
+      ],
+      "comment": "Correctas; opción i fusionada en el texto."
+    },
+    {
+      "id": "B0427",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a",
+        "c",
+        "d"
+      ],
+      "comment": "Correctas."
+    },
+    {
+      "id": "B0428",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c"
+      ],
+      "comment": "Correcta."
+    },
+    {
+      "id": "B0429",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "c",
+        "d"
+      ],
+      "comment": "Correctas."
+    },
+    {
+      "id": "B0430",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "a",
+        "b",
+        "d"
+      ],
+      "comment": "Correctas."
+    },
+    {
+      "id": "B0431",
+      "topic_ok": true,
+      "suggested_topic": null,
+      "marked_answer_ok": true,
+      "correct_options": [
+        "b"
+      ],
+      "comment": "Correcta (falso)."
+    }
+  ],
+  "videos": [],
+  "multi_questions": [
+    {
+      "id": "C05-M01",
+      "subtopic": "C05-cap",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con el CAP izquierda→derecha, ¿cuáles son verdaderas?",
+      "options": [
+        "Es hereditario (p. ej. Caniche); no deben reproducirse los afectados.",
+        "Causa cianosis caudal.",
+        "El pulso femoral es hiperdinámico («saltón»).",
+        "Produce sobrecarga de AD y VD.",
+        "Si se descompensa causa ICC izquierda con edema pulmonar.",
+        "Produce un soplo continuo «en maquinaria» en la base izquierda.",
+        "Produce sobrecarga de volumen de AI y VI."
+      ],
+      "answers": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ],
+      "explanation": "Clásico = izquierdo, de volumen, con soplo continuo.",
+      "why": [
+        "Verdadera: A0052.",
+        "Falsa: eso es el CAP invertido.",
+        "Verdadera: escape diastólico.",
+        "Falsa: trampa clásica.",
+        "Verdadera: A0055.",
+        "Verdadera: diagnóstico clínico.",
+        "Verdadera: A0053/B0429."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0051",
+        "A0052",
+        "A0053",
+        "A0055",
+        "B0429"
+      ]
+    },
+    {
+      "id": "C05-M02",
+      "subtopic": "C05-cap",
+      "species": "perro",
+      "difficulty": 3,
+      "style": "falsas",
+      "stem": "En relación con el CAP INVERTIDO (derecha→izquierda), señala las FALSAS:",
+      "options": [
+        "El sildenafilo puede reducir la hipertensión pulmonar.",
+        "Produce policitemia secundaria.",
+        "Es tan frecuente como el CAP clásico.",
+        "La ligadura urgente es el tratamiento de elección.",
+        "Se maneja con flebotomía.",
+        "Produce cianosis diferencial caudal.",
+        "A menudo no hay soplo audible."
+      ],
+      "answers": [
+        2,
+        3
+      ],
+      "explanation": "Tipo FALSAS: cerrar un CAP invertido es un error grave.",
+      "why": [
+        "Verdadera: vasodilatador pulmonar.",
+        "Verdadera: hipoxemia → EPO.",
+        "Falsa: es mucho menos frecuente.",
+        "Falsa: contraindicada.",
+        "Verdadera: reduce la hiperviscosidad.",
+        "Verdadera: A0056.",
+        "Verdadera: presiones igualadas."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0054",
+        "A0056"
+      ]
+    },
+    {
+      "id": "C05-M03",
+      "subtopic": "C05-cap",
+      "species": "varias",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con la CIRCULACIÓN FETAL y el cierre del ductus, ¿cuáles son verdaderas?",
+      "options": [
+        "El cierre anatómico completo es inmediato al nacer.",
+        "En el feto el ductus deriva sangre de la arteria pulmonar a la aorta.",
+        "En el feto el ductus lleva sangre de la aorta a la arteria pulmonar.",
+        "El cierre funcional del ductus ocurre en las primeras horas tras el nacimiento.",
+        "En el perro el CAP se debe a una pared ductal con menos músculo liso (tejido elástico tipo aórtico).",
+        "El aumento de PaO₂ y el descenso de PGE₂ contraen el músculo liso ductal."
+      ],
+      "answers": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "explanation": "Funcional en horas, anatómico más tarde.",
+      "why": [
+        "Falsa: tarda días a semanas.",
+        "Verdadera: pulmón no ventilado.",
+        "Falsa: dirección invertida.",
+        "Verdadera: A0051 (el cierre anatómico tarda días-semanas).",
+        "Verdadera: B0429.",
+        "Verdadera: mecanismo."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0051",
+        "B0429"
+      ]
+    },
+    {
+      "id": "C05-M04",
+      "subtopic": "C05-esa",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con la ESTENOSIS SUBAÓRTICA, ¿cuáles son verdaderas?",
+      "options": [
+        "La dilatación con balón mejora claramente la supervivencia.",
+        "Se trata con atenolol y restricción de ejercicio.",
+        "Puede causar síncope y muerte súbita.",
+        "Produce sobrecarga de volumen del VI.",
+        "El soplo sistólico de eyección puede irradiarse a las carótidas.",
+        "Es el tipo más frecuente de estenosis aórtica congénita en el perro.",
+        "Predomina en razas grandes (Terranova, Golden, Rottweiler, Bóxer).",
+        "El pimobendan está indicado."
+      ],
+      "answers": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "explanation": "Sobrecarga de presión del VI con riesgo de muerte súbita.",
+      "why": [
+        "Falsa: sin beneficio a largo plazo.",
+        "Verdadera: A0046/A0047.",
+        "Verdadera: A0048.",
+        "Falsa: es de presión.",
+        "Verdadera: dirección del jet.",
+        "Verdadera: anillo fibroso.",
+        "Verdadera: predisposición.",
+        "Falsa: aumentaría el gradiente."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0046",
+        "A0047",
+        "A0048",
+        "B0430"
+      ]
+    },
+    {
+      "id": "C05-M05",
+      "subtopic": "C05-dx",
+      "species": "varias",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "En relación con el DIAGNÓSTICO de cardiopatías congénitas, señala las FALSAS:",
+      "options": [
+        "El test de burbujas detecta derivaciones derecha→izquierda.",
+        "Una menor velocidad indica estenosis más grave.",
+        "Las burbujas se forman espontáneamente en el shunt.",
+        "Un gradiente > 80 mmHg se considera grave.",
+        "En las estenosis, a mayor estenosis mayor velocidad del flujo.",
+        "El gradiente se calcula con ΔP = 4v².",
+        "El Doppler mide la presión de forma directa e invasiva."
+      ],
+      "answers": [
+        1,
+        2,
+        6
+      ],
+      "explanation": "Tipo FALSAS: velocidad-gravedad y origen de las burbujas.",
+      "why": [
+        "Verdadera: B0431.",
+        "Falsa: trampa clásica.",
+        "Falsa: B0431: falso; se crean agitando suero.",
+        "Verdadera: criterio habitual.",
+        "Verdadera: A0049.",
+        "Verdadera: Bernoulli simplificada.",
+        "Falsa: la estima de forma no invasiva."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0049",
+        "A0054",
+        "A0055",
+        "B0430",
+        "B0431"
+      ]
+    },
+    {
+      "id": "C05-M06",
+      "subtopic": "C05-ep",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con la ESTENOSIS PULMONAR, ¿cuáles son verdaderas?",
+      "options": [
+        "Una coronaria anómala (R2A) contraindica el balón convencional.",
+        "Se ausculta un soplo sistólico de eyección en la base izquierda.",
+        "Es más frecuente en gatos.",
+        "Si es grave, la valvuloplastia con balón es de elección.",
+        "Es frecuente en braquicéfalos (Bulldog, Bóxer).",
+        "Produce hipertrofia concéntrica del VI.",
+        "En el ECG hay desviación del eje a la derecha."
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "explanation": "EP = VD; el balón funciona salvo con coronaria anómala.",
+      "why": [
+        "Verdadera: riesgo de rotura.",
+        "Verdadera: B0427.",
+        "Falsa: perro.",
+        "Verdadera: buenos resultados.",
+        "Verdadera: predisposición.",
+        "Falsa: del VD.",
+        "Verdadera: A0047/B0427."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0047",
+        "A0056",
+        "B0427"
+      ]
+    },
+    {
+      "id": "C05-M07",
+      "subtopic": "C05-fallot",
+      "species": "perro",
+      "difficulty": 2,
+      "style": "falsas",
+      "stem": "En relación con la TETRALOGÍA DE FALLOT, señala las FALSAS:",
+      "options": [
+        "Combina estenosis pulmonar, CIV, dextroposición aórtica e hipertrofia del VD.",
+        "Produce policitemia.",
+        "Produce cianosis generalizada.",
+        "La vasculatura pulmonar está aumentada.",
+        "Produce cianosis diferencial solo caudal.",
+        "El Keeshond está predispuesto."
+      ],
+      "answers": [
+        3,
+        4
+      ],
+      "explanation": "Tipo FALSAS: cianosis diferencial = CAP invertido, no Fallot.",
+      "why": [
+        "Verdadera: A0054.",
+        "Verdadera: hipoxemia.",
+        "Verdadera: mezcla en la raíz aórtica.",
+        "Falsa: está reducida.",
+        "Falsa: A0050/B0428: no pertenece a Fallot.",
+        "Verdadera: raza."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0050",
+        "A0054",
+        "B0428"
+      ]
+    },
+    {
+      "id": "C05-M08",
+      "subtopic": "C05-civ",
+      "species": "varias",
+      "difficulty": 2,
+      "style": "verdaderas",
+      "stem": "En relación con la COMUNICACIÓN INTERVENTRICULAR, ¿cuáles son verdaderas?",
+      "options": [
+        "Produce siempre cianosis.",
+        "Suele ser alta (perimembranosa).",
+        "Un defecto grande puede invertirse por hipertensión pulmonar.",
+        "Un defecto pequeño da un soplo débil.",
+        "Produce un soplo holosistólico en el borde esternal derecho.",
+        "Un defecto pequeño produce soplo fuerte y tiene buen pronóstico."
+      ],
+      "answers": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "explanation": "Intensidad del soplo inversa al tamaño del defecto.",
+      "why": [
+        "Falsa: solo si se invierte.",
+        "Verdadera: localización.",
+        "Verdadera: Eisenmenger.",
+        "Falsa: al revés.",
+        "Verdadera: auscultación.",
+        "Verdadera: restrictivo."
+      ],
+      "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+      "historical": [
+        "A0055"
+      ]
+    }
+  ]
 }
