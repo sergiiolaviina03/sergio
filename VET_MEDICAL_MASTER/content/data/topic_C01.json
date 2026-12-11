@@ -1,0 +1,1856 @@
+{
+ "topic": "C01",
+ "title": "Insuficiencia cardiaca: fisiopatología, mecanismos compensadores y manejo general",
+ "tier": "S",
+ "tier_reason": "frecuencia histórica observada (23 preguntas en los recopilatorios) + base conceptual de todo el bloque cardiovascular + aplicable a preguntas de razonamiento clínico",
+ "subtopics": [
+  {
+   "id": "C01-concepto",
+   "name": "Concepto y funciones básicas",
+   "tier": "S"
+  },
+  {
+   "id": "C01-compensacion",
+   "name": "Mecanismos compensadores",
+   "tier": "S"
+  },
+  {
+   "id": "C01-icc",
+   "name": "ICC izquierda vs derecha por especies",
+   "tier": "S"
+  },
+  {
+   "id": "C01-tos",
+   "name": "Tos cardiaca",
+   "tier": "A"
+  },
+  {
+   "id": "C01-agudo",
+   "name": "Fallo agudo vs crónico",
+   "tier": "A"
+  },
+  {
+   "id": "C01-caquexia",
+   "name": "Caquexia cardiaca",
+   "tier": "B"
+  },
+  {
+   "id": "C01-dx",
+   "name": "Diagnóstico",
+   "tier": "A"
+  },
+  {
+   "id": "C01-tratamiento",
+   "name": "Clasificación y manejo general",
+   "tier": "S"
+  }
+ ],
+ "questions": [
+  {
+   "id": "C01-Q001",
+   "subtopic": "C01-concepto",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "tf",
+   "stem": "Toda insuficiencia cardiaca implica una enfermedad cardiaca, pero una enfermedad cardiaca puede no llegar nunca a producir insuficiencia cardiaca.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0,
+   "explanation": "La IC es el síndrome que aparece cuando la cardiopatía desborda los mecanismos compensadores. Muchos animales con cardiopatía (p. ej. soplo mitral en estadio B1) nunca llegan a la IC.",
+   "why_wrong": [
+    "",
+    "Falso: confunde cardiopatía (lesión) con insuficiencia (síndrome por fallo de la compensación)."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0000",
+    "B0391"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q002",
+   "subtopic": "C01-concepto",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "sequence",
+   "stem": "En una cardiopatía crónica progresiva, ¿en qué orden se pierden las funciones básicas del sistema cardiovascular?",
+   "options": [
+    "Hipotensión → hipoperfusión → congestión",
+    "Hipoperfusión → congestión → hipotensión",
+    "Congestión (presiones de llenado) → hipoperfusión tisular → hipotensión",
+    "Congestión → hipotensión → hipoperfusión"
+   ],
+   "answer": 2,
+   "explanation": "SNS, SRAA y ADH defienden la perfusión y la presión arterial reteniendo volumen, a costa de elevar las presiones de llenado. Por eso lo primero que se pierde es mantener presiones venosas bajas (congestión) y lo último la presión arterial.",
+   "why_wrong": [
+    "La presión arterial es la función más protegida: cae al final.",
+    "La hipoperfusión aparece después de la congestión.",
+    "",
+    "La hipotensión es terminal; la hipoperfusión la precede."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0004",
+    "B0392"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q003",
+   "subtopic": "C01-concepto",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "En el desarrollo de la ICC, ¿cuál es la PRIMERA función básica que el sistema cardiovascular no logra mantener?",
+   "options": [
+    "Las presiones venosas y capilares en rango normal",
+    "El flujo sanguíneo tisular",
+    "La presión arterial sistémica",
+    "La frecuencia cardiaca"
+   ],
+   "answer": 0,
+   "explanation": "La retención compensadora de Na⁺ y agua eleva la precarga y las presiones de llenado antes de que caigan el flujo tisular o la presión arterial.",
+   "why_wrong": [
+    "",
+    "Se pierde en segundo lugar.",
+    "Es la última en perderse.",
+    "No es una de las tres funciones básicas; la taquicardia es compensadora."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0004"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q004",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "La hipertrofia concéntrica se desarrolla en respuesta a:",
+   "options": [
+    "Sobrecarga crónica de volumen, como en la degeneración mitral",
+    "Bradicardia mantenida",
+    "Pérdida primaria de contractilidad",
+    "Sobrecarga crónica de presión, como en la estenosis aórtica"
+   ],
+   "answer": 3,
+   "explanation": "Ante más presión (poscarga), la tensión parietal (Laplace) se normaliza engrosando la pared: sarcómeros en paralelo.",
+   "why_wrong": [
+    "El volumen produce hipertrofia excéntrica.",
+    "La bradicardia no induce hipertrofia concéntrica.",
+    "La pérdida de contractilidad (CMD) da dilatación.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0002"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q005",
+   "subtopic": "C01-compensacion",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "etiología",
+   "type": "mcq",
+   "stem": "¿Cuál de estas enfermedades produce hipertrofia EXCÉNTRICA del corazón izquierdo?",
+   "options": [
+    "Hipertensión arterial sistémica",
+    "Degeneración mixomatosa crónica de la válvula mitral",
+    "Estenosis de la válvula pulmonar",
+    "Estenosis subaórtica"
+   ],
+   "answer": 1,
+   "explanation": "La regurgitación mitral devuelve volumen a AI y VI en cada latido: sobrecarga de volumen → sarcómeros en serie → dilatación.",
+   "why_wrong": [
+    "Sobrecarga de presión → concéntrica del VI.",
+    "",
+    "Sobrecarga de presión del VD → concéntrica.",
+    "Sobrecarga de presión → concéntrica."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "B0387"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q006",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "trap",
+   "stem": "La hipertrofia excéntrica (dilatación) se produce en respuesta a una sobrecarga crónica de presión, como la hipertensión sistémica.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1,
+   "explanation": "Falso: la hipertensión sistémica es sobrecarga de presión y produce hipertrofia concéntrica; la excéntrica responde a sobrecarga de volumen.",
+   "why_wrong": [
+    "Confunde presión con volumen.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0004"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q007",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Un aspecto negativo de la hipertrofia concéntrica es:",
+   "options": [
+    "La disminución del grosor parietal",
+    "El aumento de la distensibilidad ventricular",
+    "El aumento de rigidez de la pared, que eleva las presiones diastólicas",
+    "La dilatación del anillo mitral"
+   ],
+   "answer": 2,
+   "explanation": "La pared gruesa es menos distensible y además se vuelve isquémica (desproporción capilares/masa) → fibrosis; para llenar el ventrículo hacen falta presiones altas (disfunción diastólica).",
+   "why_wrong": [
+    "Ocurre lo contrario.",
+    "Disminuye la distensibilidad.",
+    "",
+    "Es propio de la dilatación excéntrica."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0003"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q008",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Sobre el mecanismo de Frank-Starling en la insuficiencia cardiaca, es CORRECTO que:",
+   "options": [
+    "Su eficacia disminuye cuando la contractilidad está deprimida, porque la curva se aplana",
+    "Es más eficaz cuando el fallo se debe a pérdida de contractilidad",
+    "Depende de la activación del SRAA para actuar latido a latido",
+    "Aumenta la fuerza al disminuir el volumen telediastólico"
+   ],
+   "answer": 0,
+   "explanation": "Con contractilidad deprimida la curva volumen sistólico-precarga es más baja y plana: aumentar la precarga apenas mejora el gasto y sí eleva las presiones (congestión).",
+   "why_wrong": [
+    "",
+    "Es lo contrario de lo que ocurre.",
+    "Es intrínseco del miocardio e inmediato.",
+    "Más fuerza con MÁS volumen telediastólico."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0003"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q009",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Los receptores adrenérgicos predominantes en el miocardio, responsables de los efectos inotrópico y cronotrópico positivos, son:",
+   "options": [
+    "α1",
+    "α2",
+    "β2",
+    "β1"
+   ],
+   "answer": 3,
+   "explanation": "β1 aumenta FC, contractilidad y relajación, y también la liberación de renina en el aparato yuxtaglomerular.",
+   "why_wrong": [
+    "α1 media vasoconstricción.",
+    "α2 es presináptico inhibidor.",
+    "β2 predomina en bronquios y algunos lechos vasculares.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0007",
+    "B0386"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q010",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "La vasoconstricción periférica inducida por el simpático en la IC se ejerce principalmente a través de receptores:",
+   "options": [
+    "β2",
+    "α1",
+    "β1",
+    "Muscarínicos M2"
+   ],
+   "answer": 1,
+   "explanation": "El músculo liso arterial y venoso expresa α1: su activación produce vasoconstricción arterial (mantiene PA) y venosa (↑ retorno).",
+   "why_wrong": [
+    "β2 produce vasodilatación y broncodilatación.",
+    "",
+    "β1 es cardiaco y yuxtaglomerular.",
+    "M2 es parasimpático cardiaco."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0007",
+    "B0386"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q011",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "La terbutalina y el salbutamol actúan sobre receptores:",
+   "options": [
+    "β1 cardiacos",
+    "α1 vasculares",
+    "β2 del músculo liso bronquial",
+    "V2 renales"
+   ],
+   "answer": 2,
+   "explanation": "Son agonistas β2: relajan el músculo liso bronquial (broncodilatadores).",
+   "why_wrong": [
+    "Su efecto β1 es secundario/indeseable (taquicardia).",
+    "No son agonistas α.",
+    "",
+    "V2 es el receptor de ADH."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0007",
+    "B0386"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q012",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "¿Cuál de los siguientes NO es un estímulo de liberación de renina?",
+   "options": [
+    "Aumento del péptido natriurético atrial",
+    "Disminución del NaCl que llega a la mácula densa",
+    "Estimulación β1 de las células yuxtaglomerulares",
+    "Disminución de la presión de perfusión en la arteriola aferente"
+   ],
+   "answer": 0,
+   "explanation": "Los péptidos natriuréticos INHIBEN la liberación de renina; los otros tres la estimulan.",
+   "why_wrong": [
+    "",
+    "Señal de mácula densa: estimula (por eso la furosemida activa el SRAA).",
+    "Vía simpática: estimula.",
+    "Es el barorreceptor renal: estimula."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "B0394"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q013",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Señala la afirmación CORRECTA sobre la cascada del SRAA:",
+   "options": [
+    "La renina actúa sobre la angiotensina I",
+    "La aldosterona es la responsable principal del aumento de resistencia vascular",
+    "La angiotensina II reduce la secreción de ADH",
+    "La renina transforma el angiotensinógeno en angiotensina I, y la ECA la angiotensina I en II"
+   ],
+   "answer": 3,
+   "explanation": "Renina: angiotensinógeno → Ang I; ECA: Ang I → Ang II. La Ang II vasoconstriñe; la aldosterona retiene Na⁺ y agua.",
+   "why_wrong": [
+    "Actúa sobre el angiotensinógeno.",
+    "La resistencia la aumenta la Ang II; la aldosterona aumenta el volumen.",
+    "La Ang II estimula sed y ADH.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "B0394"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q014",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "El efecto neto de la activación del SRAA en la insuficiencia cardiaca es:",
+   "options": [
+    "Vasodilatación y natriuresis",
+    "Vasoconstricción y retención renal de Na⁺ y agua",
+    "Disminución de la volemia",
+    "Aumento directo de la FC por acción de la Ang II sobre receptores β"
+   ],
+   "answer": 1,
+   "explanation": "Ang II vasoconstriñe y, a través de aldosterona, sed y ADH, aumenta el volumen sanguíneo.",
+   "why_wrong": [
+    "Son efectos de los péptidos natriuréticos.",
+    "",
+    "Aumenta la volemia.",
+    "La Ang II no actúa sobre receptores β."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0003",
+    "A0004",
+    "A0005"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q015",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "La angiotensina II contribuye a aumentar el volumen sanguíneo mediante:",
+   "options": [
+    "Inhibición de la ADH",
+    "Aumento de la natriuresis",
+    "Estímulo de la sed hipotalámica y de la secreción de aldosterona",
+    "Liberación de ANP"
+   ],
+   "answer": 2,
+   "explanation": "Además de vasoconstreñir, la Ang II estimula la sed, la ADH y la aldosterona: más ingesta y más retención de agua y Na⁺.",
+   "why_wrong": [
+    "La estimula.",
+    "Disminuye la natriuresis.",
+    "",
+    "El ANP lo libera el estiramiento atrial."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0004"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q016",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "La vasopresina (ADH) en la insuficiencia cardiaca:",
+   "options": [
+    "Promueve la reabsorción de agua libre en el túbulo colector (V2) y causa vasoconstricción (V1)",
+    "Promueve la eliminación de agua en el túbulo colector",
+    "Solo se libera por hiperosmolaridad",
+    "Produce hipernatremia"
+   ],
+   "answer": 0,
+   "explanation": "Se libera por estímulos no osmóticos (barorreceptores, Ang II); la reabsorción de agua libre puede causar hiponatremia dilucional.",
+   "why_wrong": [
+    "",
+    "Hace lo contrario.",
+    "En la IC predominan los estímulos no osmóticos.",
+    "Tiende a producir hiponatremia."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0005"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q017",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "Sobre los péptidos natriuréticos, es CORRECTO que:",
+   "options": [
+    "El BNP se secreta principalmente en el cerebro",
+    "Actúan en el túbulo colector reabsorbiendo agua",
+    "Su medición no tiene utilidad clínica",
+    "Producen natriuresis, diuresis y vasodilatación y contrarregulan SRAA y SNS"
+   ],
+   "answer": 3,
+   "explanation": "ANP (atrial) y BNP (sobre todo ventricular en la IC) se liberan por estiramiento parietal y se oponen a la cascada neurohormonal; el NT-proBNP se usa como biomarcador.",
+   "why_wrong": [
+    "El nombre 'cerebral' es histórico; en mamíferos domésticos procede del corazón.",
+    "Favorecen la eliminación de agua.",
+    "El NT-proBNP apoya el diagnóstico de cardiopatía.",
+    ""
+   ],
+   "ref": "Ettinger & Feldman, Textbook of Veterinary Internal Medicine 8ª ed., sección cardiovascular (fisiopatología de la IC)",
+   "historical": [
+    "A0005",
+    "A0008",
+    "B0388"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q018",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 3,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "¿Qué diferencia al BNP del ANP?",
+   "options": [
+    "El BNP se almacena en gránulos atriales y se libera en segundos",
+    "El BNP se sintetiza sobre todo en los ventrículos ante el estiramiento mantenido, con poca reserva almacenada",
+    "El BNP tiene efectos opuestos (antinatriuréticos)",
+    "El ANP es el biomarcador habitual en perros y gatos"
+   ],
+   "answer": 1,
+   "explanation": "El ANP es atrial y se almacena; el BNP se sintetiza 'a demanda', sobre todo ventricular en la IC. Se mide su fragmento NT-proBNP.",
+   "why_wrong": [
+    "Eso describe al ANP.",
+    "",
+    "Ambos son natriuréticos.",
+    "Se usa NT-proBNP."
+   ],
+   "ref": "Ettinger & Feldman, Textbook of Veterinary Internal Medicine 8ª ed., sección cardiovascular (fisiopatología de la IC)",
+   "historical": [
+    "A0008",
+    "B0388"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C01-Q019",
+   "subtopic": "C01-compensacion",
+   "species": "varias",
+   "difficulty": 3,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "En el miocardio insuficiente, ¿cuál de estas alteraciones celulares es FALSA?",
+   "options": [
+    "Deterioro de la fosforilación oxidativa con ↓ fosfocreatina y ATP",
+    "Desensibilización y desacoplamiento de receptores β1 por activación simpática crónica",
+    "Liberación y recaptación de Ca²⁺ más rápidas, con mejor contracción y relajación",
+    "Necrosis isquémica de miocitos sustituidos por fibrosis"
+   ],
+   "answer": 2,
+   "explanation": "En la IC el ciclo del Ca²⁺ se enlentece (↓ SERCA2a), empeorando contracción y relajación.",
+   "why_wrong": [
+    "Verdadera.",
+    "Verdadera.",
+    "",
+    "Verdadera: típica de la hipertrofia concéntrica excesiva."
+   ],
+   "ref": "Ettinger & Feldman, Textbook of Veterinary Internal Medicine 8ª ed., sección cardiovascular (fisiopatología de la IC)",
+   "historical": [
+    "A0006",
+    "B0393"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C01-Q020",
+   "subtopic": "C01-icc",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "En la ICC derecha de la vaca, la manifestación más característica es:",
+   "options": [
+    "Edema subcutáneo declive (papada, esternón, submandibular) con ingurgitación yugular",
+    "Derrame pleural aislado",
+    "Edema pulmonar con tos",
+    "Ascitis sin edema periférico"
+   ],
+   "answer": 0,
+   "explanation": "El tejido subcutáneo laxo y la gravedad hacen que el trasudado se acumule en zonas declives; se acompaña de pulso e ingurgitación yugular.",
+   "why_wrong": [
+    "",
+    "No es lo característico en la vaca.",
+    "Es manifestación izquierda y rara en el bovino.",
+    "El edema declive domina en grandes animales."
+   ],
+   "ref": "Constable et al., Veterinary Medicine 11ª ed., cap. de enfermedades del sistema cardiovascular (insuficiencia cardiaca en grandes animales)",
+   "historical": [
+    "A0001",
+    "B0389"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q021",
+   "subtopic": "C01-icc",
+   "species": "gato",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "En el gato con insuficiencia cardiaca congestiva, es CORRECTO que:",
+   "options": [
+    "Es muy raro que desarrolle derrame pleural",
+    "La ascitis es la manifestación más común",
+    "El signo principal de ICC izquierda es la tos",
+    "El derrame pleural es frecuente, tanto en ICC izquierda como derecha"
+   ],
+   "answer": 3,
+   "explanation": "La pleura visceral felina drena a las venas pulmonares, por lo que la hipertensión venosa pulmonar también produce derrame pleural.",
+   "why_wrong": [
+    "Al contrario: es frecuente.",
+    "La ascitis es poco frecuente en el gato.",
+    "La tos es rara en el gato con ICC.",
+    ""
+   ],
+   "ref": "Luis Fuentes et al., Consenso ACVIM 2020 sobre cardiomiopatías felinas (J Vet Intern Med)",
+   "historical": [
+    "A0001",
+    "A0002",
+    "A0004",
+    "B0389"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q022",
+   "subtopic": "C01-icc",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "En el perro con ICC derecha:",
+   "options": [
+    "El edema en extremidades es un signo precoz",
+    "La ascitis suele ser la primera manifestación de acumulación de líquido",
+    "El derrame pleural es más frecuente que la ascitis",
+    "El edema pulmonar es la manifestación principal"
+   ],
+   "answer": 1,
+   "explanation": "La congestión hepática produce un trasudado modificado que sale al peritoneo antes que al tórax; el edema periférico es raro y tardío.",
+   "why_wrong": [
+    "Es raro y tardío en el perro.",
+    "",
+    "Eso es el gato.",
+    "El edema pulmonar es de ICC izquierda."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0001",
+    "B0389"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q023",
+   "subtopic": "C01-icc",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "trap",
+   "stem": "La insuficiencia cardiaca congestiva derecha suele provocar edema pulmonar severo.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1,
+   "explanation": "Falso: el líquido se acumula aguas arriba del lado que falla; la ICC derecha congestiona las venas sistémicas (ascitis, derrame pleural, edema declive).",
+   "why_wrong": [
+    "Confunde izquierda con derecha.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "A0002",
+    "A0004"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q024",
+   "subtopic": "C01-tos",
+   "species": "gato",
+   "difficulty": 2,
+   "competence": "DD",
+   "type": "case",
+   "stem": "Gato de 11 años con tos crónica y esfuerzo respiratorio progresivo; la radiografía muestra un patrón bronquial difuso con focos alveolares y silueta cardiaca normal. Causa más probable:",
+   "options": [
+    "Insuficiencia cardiaca izquierda",
+    "Enfermedad de vías respiratorias altas",
+    "Bronquitis/asma felina",
+    "Neoplasia pulmonar multifocal"
+   ],
+   "answer": 2,
+   "explanation": "En el gato la tos casi nunca es cardiaca; patrón bronquial con AI normal orienta a enfermedad de vías aéreas inferiores.",
+   "why_wrong": [
+    "La ICC felina da taquipnea/disnea, AI dilatada y edema o derrame, no tos.",
+    "No explica patrón bronquial ni esfuerzo respiratorio bajo.",
+    "",
+    "Daría patrón nodular."
+   ],
+   "ref": "Nelson & Couto 6ª ed., caps. 1 y 21 (enfermedades bronquiales felinas)",
+   "historical": [
+    "B0384"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C01-Q025",
+   "subtopic": "C01-tos",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "fisiopatología",
+   "type": "mcq",
+   "stem": "La tos 'cardiaca' del perro con degeneración mitral se relaciona fundamentalmente con:",
+   "options": [
+    "Agrandamiento del atrio izquierdo que comprime el bronquio principal izquierdo, a menudo con enfermedad bronquial concurrente",
+    "Agrandamiento del atrio derecho",
+    "Hipotensión sistémica",
+    "Hipertrofia concéntrica del VD"
+   ],
+   "answer": 0,
+   "explanation": "La AI dilatada eleva la tráquea distal y comprime el bronquio principal izquierdo; la broncomalacia concurrente favorece la tos aunque no haya edema.",
+   "why_wrong": [
+    "",
+    "El AD no se relaciona anatómicamente con el bronquio principal izquierdo.",
+    "No causa tos.",
+    "No es la causa de la tos."
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [
+    "B0385"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C01-Q026",
+   "subtopic": "C01-agudo",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "clínica",
+   "type": "mcq",
+   "stem": "En el fallo cardiaco agudo predominan:",
+   "options": [
+    "Los signos congestivos: ascitis y edema declive",
+    "La caquexia",
+    "El derrame pleural en el gato",
+    "Los signos de bajo gasto: palidez, extremidades frías, TRC aumentado, debilidad, hipotermia"
+   ],
+   "answer": 3,
+   "explanation": "Sin tiempo para retener volumen ni remodelar, domina la caída del gasto y la hipoperfusión.",
+   "why_wrong": [
+    "La congestión sistémica requiere días de retención.",
+    "Es crónica.",
+    "",
+    "Requiere tiempo de retención de volumen."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "B0390"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q027",
+   "subtopic": "C01-agudo",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "clínica",
+   "type": "tf",
+   "stem": "El fallo cardiaco agudo es mucho más frecuente que el crónico como manifestación de las cardiopatías en los animales.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 1,
+   "explanation": "Falso: la mayoría de cardiopatías veterinarias (degeneración mitral, CMD, cardiomiopatías felinas) son progresivas y producen fallo crónico.",
+   "why_wrong": [
+    "Las cardiopatías crónicas predominan.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "B0390"
+   ],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q028",
+   "subtopic": "C01-caquexia",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "fisiopatología",
+   "type": "tf",
+   "stem": "La pérdida de masa corporal en el fallo cardiaco es multifactorial: anorexia, ↑ necesidades energéticas, citoquinas inflamatorias, malabsorción y maladigestión.",
+   "options": [
+    "Verdadero",
+    "Falso"
+   ],
+   "answer": 0,
+   "explanation": "Verdadero: es la caquexia cardiaca; TNF-α e IL-1 aumentan el catabolismo y la congestión intestinal reduce la absorción.",
+   "why_wrong": [
+    "",
+    ""
+   ],
+   "ref": "Freeman LM, Cardiac cachexia; Consenso ACVIM 2019 (recomendaciones nutricionales)",
+   "historical": [
+    "B0399"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C01-Q029",
+   "subtopic": "C01-dx",
+   "species": "varias",
+   "difficulty": 1,
+   "competence": "interpretación",
+   "type": "mcq",
+   "stem": "¿Qué tipo de derrame es el más típico de la insuficiencia cardiaca congestiva?",
+   "options": [
+    "Exudado séptico",
+    "Trasudado (habitualmente modificado)",
+    "Hemorrágico",
+    "Quilo en todos los casos"
+   ],
+   "answer": 1,
+   "explanation": "La congestión venosa produce un trasudado; por la permeabilidad hepática y la duración suele ser trasudado modificado. En el gato puede ser quiloso.",
+   "why_wrong": [
+    "Típico de piotórax.",
+    "",
+    "Típico de coagulopatía (cumarinas) o traumatismo.",
+    "El quilo es posible en el gato con ICC pero no es la regla."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [
+    "B0437"
+   ],
+   "priority": "A"
+  },
+  {
+   "id": "C01-Q030",
+   "subtopic": "C01-tratamiento",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Perro con DMVM en estadio ACVIM B2 (cardiomegalia, sin signos de ICC). Según el consenso ACVIM 2019, ¿qué está indicado?",
+   "options": [
+    "Furosemida",
+    "Atenolol",
+    "Pimobendan",
+    "Ningún tratamiento"
+   ],
+   "answer": 2,
+   "explanation": "El estudio EPIC (2016) mostró que el pimobendan retrasa la aparición de ICC en el estadio B2.",
+   "why_wrong": [
+    "No hay congestión que tratar y activaría el SRAA.",
+    "Los β-bloqueantes no han demostrado beneficio en DMVM.",
+    "",
+    "B2 sí se trata."
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q031",
+   "subtopic": "C01-tratamiento",
+   "species": "varias",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Mecanismo de acción del pimobendan:",
+   "options": [
+    "Sensibilización de la troponina C al calcio e inhibición de la PDE3 (inodilatador)",
+    "Antagonismo del receptor mineralocorticoide",
+    "Inhibición de la ECA",
+    "Inhibición del cotransportador NKCC2"
+   ],
+   "answer": 0,
+   "explanation": "Aumenta la contractilidad sin elevar proporcionalmente el Ca²⁺ intracelular y produce vasodilatación arterial y venosa.",
+   "why_wrong": [
+    "",
+    "Es la espironolactona.",
+    "Es el IECA.",
+    "Es la furosemida."
+   ],
+   "ref": "Keene et al., Consenso ACVIM 2019 sobre degeneración mixomatosa de la válvula mitral canina (J Vet Intern Med)",
+   "historical": [],
+   "priority": "S"
+  },
+  {
+   "id": "C01-Q032",
+   "subtopic": "C01-tratamiento",
+   "species": "varias",
+   "difficulty": 3,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "¿Por qué la furosemida no debe usarse sin congestión y se combina con bloqueo del SRAA?",
+   "options": [
+    "Porque es un inotrópico negativo",
+    "Porque inhibe la ECA",
+    "Porque produce hiperpotasemia",
+    "Porque al reducir el NaCl en la mácula densa y la volemia estimula la liberación de renina"
+   ],
+   "answer": 3,
+   "explanation": "El bloqueo del NKCC2 de la mácula densa y la contracción de volumen activan el SRAA; por eso se asocia IECA y espironolactona.",
+   "why_wrong": [
+    "No tiene efecto inotrópico.",
+    "No actúa sobre la ECA.",
+    "Produce hipopotasemia.",
+    ""
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [],
+   "priority": "A"
+  },
+  {
+   "id": "C01-Q033",
+   "subtopic": "C01-tratamiento",
+   "species": "perro",
+   "difficulty": 2,
+   "competence": "tratamiento",
+   "type": "mcq",
+   "stem": "Perro con ICC descompensada (edema pulmonar). ¿Qué fármaco está CONTRAINDICADO iniciar ahora?",
+   "options": [
+    "Furosemida",
+    "Atenolol o carvedilol",
+    "Pimobendan",
+    "Oxígeno"
+   ],
+   "answer": 1,
+   "explanation": "Los β-bloqueantes retiran el soporte simpático del que depende el corazón descompensado.",
+   "why_wrong": [
+    "Es el pilar del tratamiento.",
+    "",
+    "Indicado en ICC canina.",
+    "Indicado."
+   ],
+   "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 3 (Insuficiencia cardiaca: fisiopatología y tratamiento)",
+   "historical": [],
+   "priority": "S"
+  }
+ ],
+ "short_questions": [
+  {
+   "id": "C01-SQ01",
+   "q": "Explica por qué en una cardiopatía crónica la congestión aparece antes que la hipotensión.",
+   "model_answer": "Al caer el gasto, barorreceptores y riñón activan SNS, SRAA y ADH. Su objetivo es mantener la presión arterial y la perfusión: vasoconstricción (α1, Ang II) y retención de Na⁺ y agua (aldosterona, ADH). La retención aumenta la volemia y la precarga; por Frank-Starling se recupera parte del gasto, pero se elevan las presiones de llenado y capilares. Cuando superan el umbral (fuerzas de Starling) aparece edema/derrame. Solo cuando se agota la compensación cae el flujo tisular y, al final, la presión arterial.",
+   "rubric": [
+    "Nombra SNS, SRAA y ADH (0,25)",
+    "Retención de Na⁺/agua → ↑ precarga (0,25)",
+    "Congestión por ↑ presión capilar (0,25)",
+    "Orden: congestión → hipoperfusión → hipotensión (0,25)"
+   ]
+  },
+  {
+   "id": "C01-SQ02",
+   "q": "Compara la ICC derecha en perro, gato y vaca: dónde se acumula el líquido y por qué.",
+   "model_answer": "El líquido se acumula aguas arriba del lado que falla (venas sistémicas). Perro: ascitis primero, por la permeabilidad de los sinusoides hepáticos congestionados; derrame pleural más tarde; edema periférico raro. Gato: derrame pleural (que también aparece en la ICC izquierda porque la pleura visceral drena a venas pulmonares); ascitis poco frecuente. Vaca: edema subcutáneo declive (papada, esternón, submandibular) por tejido laxo y gravedad, con ingurgitación y pulso yugular; causa típica, pericarditis traumática.",
+   "rubric": [
+    "Perro: ascitis (0,25)",
+    "Gato: derrame pleural y explicación anatómica (0,25)",
+    "Vaca: edema declive + yugular (0,25)",
+    "Causa bovina (pericarditis traumática) (0,25)"
+   ]
+  },
+  {
+   "id": "C01-SQ03",
+   "q": "Perro con DMVM en estadio C. Justifica cada fármaco de la terapia estándar.",
+   "model_answer": "Furosemida: bloquea el NKCC2 del asa de Henle → natriuresis, reduce precarga y elimina el edema. Pimobendan: inodilatador (sensibiliza troponina C al Ca²⁺, inhibe PDE3) → más contractilidad y menos poscarga; mejora la supervivencia (QUEST). IECA (enalapril/benazepril): reducen Ang II y aldosterona, frenan la retención y el remodelado. Espironolactona: antagoniza el receptor mineralocorticoide (escape de aldosterona), antifibrótica. Monitorizar creatinina, K⁺ y FR en reposo en casa.",
+   "rubric": [
+    "Furosemida y mecanismo (0,25)",
+    "Pimobendan y mecanismo (0,25)",
+    "IECA + espironolactona: bloqueo neurohormonal (0,25)",
+    "Monitorización (0,25)"
+   ]
+  },
+  {
+   "id": "C01-SQ04",
+   "q": "Distingue fallo cardiaco agudo de crónico en signos y causas.",
+   "model_answer": "Agudo: no hay tiempo para retener volumen ni remodelar; predomina el bajo gasto (hipotensión, hipoperfusión: mucosas pálidas, extremidades frías, TRC prolongado, debilidad, hipotermia, síncope). Causas: arritmias graves, rotura de cuerda tendinosa, taponamiento, miocarditis. Crónico: la compensación neurohormonal retiene volumen; predominan los signos congestivos (edema, derrames, ascitis). Es mucho más frecuente (DMVM, CMD, cardiomiopatías felinas).",
+   "rubric": [
+    "Agudo = bajo gasto con signos (0,3)",
+    "Crónico = congestión (0,3)",
+    "Crónico más frecuente (0,2)",
+    "Ejemplos de causas (0,2)"
+   ]
+  },
+  {
+   "id": "C01-SQ05",
+   "q": "Caniche de 12 años con soplo mitral 4/6 y tos. ¿Cómo decides si la tos es por ICC?",
+   "model_answer": "La tos puede deberse a la AI dilatada comprimiendo el bronquio principal izquierdo y/o broncomalacia, o a edema pulmonar. A favor de ICC: FR en reposo/dormido > 30 rpm, taquicardia sinusal (pérdida de arritmia sinusal), disnea, edema intersticial/alveolar perihiliar-caudodorsal con venas pulmonares dilatadas en la radiografía, AI muy dilatada en eco, NT-proBNP alto y respuesta rápida a furosemida. A favor de vía aérea: FR normal, arritmia sinusal respiratoria marcada, patrón bronquial sin edema.",
+   "rubric": [
+    "Mecanismos de tos (AI + bronquios / edema) (0,25)",
+    "FR en reposo y FC/arritmia sinusal (0,25)",
+    "Radiografía: edema perihiliar-caudodorsal (0,25)",
+    "Eco/NT-proBNP/respuesta a diurético (0,25)"
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "C01-F001",
+   "type": "basic",
+   "front": "¿Qué es la insuficiencia cardiaca?",
+   "back": "Síndrome clínico en el que una cardiopatía desborda los mecanismos compensadores y no se mantienen una o varias funciones básicas cardiovasculares.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F002",
+   "type": "sequence",
+   "front": "Orden de pérdida de funciones en la cardiopatía crónica",
+   "back": "1º presiones de llenado (congestión) → 2º flujo tisular (hipoperfusión) → 3º presión arterial (hipotensión).",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F003",
+   "type": "cloze",
+   "front": "La hipertrofia {{c1::concéntrica}} responde a sobrecarga de presión; la {{c2::excéntrica}}, a sobrecarga de volumen.",
+   "back": "La hipertrofia concéntrica responde a sobrecarga de presión; la excéntrica, a sobrecarga de volumen.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F004",
+   "type": "basic",
+   "front": "Ejemplos de sobrecarga de presión",
+   "back": "Estenosis aórtica/subaórtica, estenosis pulmonar, hipertensión sistémica o pulmonar.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F005",
+   "type": "basic",
+   "front": "Ejemplos de sobrecarga de volumen",
+   "back": "Degeneración mitral, CAP, CIV, insuficiencia aórtica; la CMD también tiene fenotipo excéntrico.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F006",
+   "type": "reasoning",
+   "front": "¿Por qué la hipertrofia concéntrica eleva las presiones diastólicas?",
+   "back": "Pared gruesa = rígida y menos distensible; además isquemia → fibrosis. Llenar exige más presión.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F007",
+   "type": "reasoning",
+   "front": "¿Por qué Frank-Starling es menos eficaz con contractilidad deprimida?",
+   "back": "La curva se aplana: más precarga apenas sube el volumen sistólico pero eleva la presión capilar (edema).",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F008",
+   "type": "cloze",
+   "front": "La vasoconstricción periférica simpática se ejerce por receptores {{c1::α1}}.",
+   "back": "La vasoconstricción periférica simpática se ejerce por receptores α1.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F009",
+   "type": "cloze",
+   "front": "Los receptores {{c1::β1}} median inotropismo y cronotropismo positivos y la liberación de {{c2::renina}}.",
+   "back": "Los receptores β1 median inotropismo y cronotropismo positivos y la liberación de renina.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F010",
+   "type": "cloze",
+   "front": "Salbutamol y terbutalina son agonistas {{c1::β2}} (broncodilatación).",
+   "back": "Salbutamol y terbutalina son agonistas β2 (broncodilatación).",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F011",
+   "type": "basic",
+   "front": "Tres estímulos de liberación de renina",
+   "back": "↓ perfusión en arteriola aferente, ↓ NaCl en mácula densa, estimulación β1 simpática.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F012",
+   "type": "sequence",
+   "front": "Cascada del SRAA",
+   "back": "Angiotensinógeno →(renina) Ang I →(ECA) Ang II → vasoconstricción + aldosterona + sed + ADH.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F013",
+   "type": "basic",
+   "front": "Efectos de la aldosterona",
+   "back": "Reabsorción de Na⁺ (y agua) y excreción de K⁺ y H⁺ en túbulo distal/colector; fibrosis miocárdica.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F014",
+   "type": "basic",
+   "front": "Efectos de la ADH en la IC",
+   "back": "V2: acuaporina-2 → reabsorción de agua libre (hiponatremia dilucional); V1: vasoconstricción.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F015",
+   "type": "dd",
+   "front": "ANP vs BNP",
+   "back": "ANP: atrial, almacenado, liberación rápida. BNP: sobre todo ventricular en IC, síntesis a demanda; se mide NT-proBNP.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F016",
+   "type": "basic",
+   "front": "Efectos de los péptidos natriuréticos",
+   "back": "Natriuresis, diuresis, vasodilatación; inhiben renina, aldosterona, ADH y simpático.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F017",
+   "type": "basic",
+   "front": "Alteraciones celulares del miocardio insuficiente",
+   "back": "↓ ATP y fosfocreatina, ciclo del Ca²⁺ más lento, desensibilización β1, necrosis y fibrosis.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F018",
+   "type": "dd",
+   "front": "ICC izquierda: perro vs gato",
+   "back": "Perro: edema pulmonar (perihiliar-caudodorsal). Gato: edema parcheado y/o derrame pleural.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F019",
+   "type": "dd",
+   "front": "ICC derecha: perro vs gato vs vaca",
+   "back": "Perro: ascitis. Gato: derrame pleural. Vaca: edema declive (papada, esternón) + ingurgitación yugular.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F020",
+   "type": "reasoning",
+   "front": "¿Por qué el gato hace derrame pleural con ICC izquierda?",
+   "back": "Su pleura visceral drena a venas pulmonares; ↑ presión venosa pulmonar → derrame.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F021",
+   "type": "basic",
+   "front": "Mecanismo de la tos cardiaca en el perro",
+   "back": "AI dilatada comprime el bronquio principal izquierdo + broncomalacia concurrente; también edema.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F022",
+   "type": "basic",
+   "front": "Gato que tose",
+   "back": "Pensar en vía aérea (asma/bronquitis); la tos es rara en la ICC felina.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F023",
+   "type": "dd",
+   "front": "Fallo agudo vs crónico",
+   "back": "Agudo: bajo gasto (pálido, frío, débil, hipotenso). Crónico: congestión. El crónico es mucho más frecuente.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F024",
+   "type": "basic",
+   "front": "Causas de caquexia cardiaca",
+   "back": "Anorexia, ↑ necesidades energéticas, citoquinas (TNF-α, IL-1), malabsorción/maladigestión.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  },
+  {
+   "id": "C01-F025",
+   "type": "basic",
+   "front": "Estadios ACVIM",
+   "back": "A riesgo; B1 cardiopatía sin remodelado; B2 con remodelado; C ICC actual o pasada; D refractaria.",
+   "tags": [
+    "C01",
+    "S"
+   ]
+  }
+ ],
+ "postits": [
+  {
+   "id": "C01-PI01",
+   "title": "ORDEN DE PÉRDIDA",
+   "body": "Congestión → hipoperfusión → hipotensión. La PA cae la última.",
+   "tier": "S"
+  },
+  {
+   "id": "C01-PI02",
+   "title": "HIPERTROFIAS",
+   "body": "Presión → concéntrica (EA, EP, HTA). Volumen → excéntrica (DMVM, CMD, CAP).",
+   "tier": "S"
+  },
+  {
+   "id": "C01-PI03",
+   "title": "RECEPTORES",
+   "body": "β1 corazón + renina · β2 bronquios · α1 vasoconstricción.",
+   "tier": "S"
+  },
+  {
+   "id": "C01-PI04",
+   "title": "ANG II",
+   "body": "Vasoconstricción + aldosterona + sed + ADH → ↑ volumen y resistencia.",
+   "tier": "S"
+  },
+  {
+   "id": "C01-PI05",
+   "title": "PÉPTIDOS NATRIURÉTICOS",
+   "body": "ANP atrios, BNP ventrículos → natriuresis, diuresis, vasodilatación. NT-proBNP biomarcador.",
+   "tier": "S"
+  },
+  {
+   "id": "C01-PI06",
+   "title": "DÓNDE VA EL LÍQUIDO",
+   "body": "ICC derecha: perro ascitis · gato pleura · vaca papada.",
+   "tier": "S"
+  },
+  {
+   "id": "C01-PI07",
+   "title": "AGUDO VS CRÓNICO",
+   "body": "Agudo: bajo gasto. Crónico: congestión, mucho más frecuente.",
+   "tier": "S"
+  },
+  {
+   "id": "C01-PI08",
+   "title": "TRATAMIENTO ESTADIO C",
+   "body": "Furosemida + pimobendan + IECA + espironolactona; FR en reposo < 30 rpm.",
+   "tier": "S"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Insuficiencia cardiaca",
+   "simple": "El corazón enfermo ya no compensa",
+   "academic": "Síndrome por cardiopatía que desborda los mecanismos compensadores",
+   "context": "Definición de examen",
+   "example": "Perro con DMVM y edema pulmonar",
+   "related": [
+    "ICC",
+    "cardiopatía"
+   ]
+  },
+  {
+   "term": "Precarga",
+   "simple": "Cuánto se llena el ventrículo",
+   "academic": "Estiramiento de la fibra al final de la diástole (volumen/presión telediastólica)",
+   "context": "Frank-Starling, diuréticos",
+   "example": "La furosemida baja la precarga",
+   "related": [
+    "Frank-Starling"
+   ]
+  },
+  {
+   "term": "Poscarga",
+   "simple": "Contra qué empuja el ventrículo",
+   "academic": "Tensión parietal sistólica; depende de presión arterial y resistencia",
+   "context": "Vasodilatadores arteriales",
+   "example": "Estenosis aórtica = poscarga ↑",
+   "related": [
+    "hipertrofia concéntrica"
+   ]
+  },
+  {
+   "term": "Frank-Starling",
+   "simple": "Más llenado, más fuerza",
+   "academic": "Relación entre longitud del sarcómero/volumen telediastólico y volumen sistólico",
+   "context": "Compensación inmediata",
+   "example": "Curva aplanada en la CMD",
+   "related": [
+    "precarga"
+   ]
+  },
+  {
+   "term": "Hipertrofia concéntrica",
+   "simple": "Pared gruesa, cavidad pequeña",
+   "academic": "Sarcómeros en paralelo ante sobrecarga de presión",
+   "context": "Estenosis aórtica, HTA",
+   "example": "Rigidez ↑ → P diastólica ↑",
+   "related": [
+    "poscarga"
+   ]
+  },
+  {
+   "term": "Hipertrofia excéntrica",
+   "simple": "Corazón dilatado",
+   "academic": "Sarcómeros en serie ante sobrecarga de volumen",
+   "context": "DMVM, CAP",
+   "example": "AI y VI dilatados",
+   "related": [
+    "Laplace"
+   ]
+  },
+  {
+   "term": "SRAA",
+   "simple": "Sistema hormonal que retiene sal",
+   "academic": "Renina → Ang I → Ang II → aldosterona",
+   "context": "Compensación renal",
+   "example": "Bloqueado por IECA y espironolactona",
+   "related": [
+    "aldosterona",
+    "ECA"
+   ]
+  },
+  {
+   "term": "NT-proBNP",
+   "simple": "Análisis de 'estiramiento cardiaco'",
+   "academic": "Fragmento N-terminal del pro-BNP, estable, usado como biomarcador",
+   "context": "Disnea cardiaca vs respiratoria",
+   "example": "Gato disneico con NT-proBNP alto",
+   "related": [
+    "BNP"
+   ]
+  },
+  {
+   "term": "Caquexia cardiaca",
+   "simple": "Pérdida de músculo por la IC",
+   "academic": "Pérdida de masa magra multifactorial (anorexia, citoquinas, malabsorción)",
+   "context": "IC crónica, ICC derecha",
+   "example": "Perro con CMD y atrofia epaxial",
+   "related": [
+    "omega-3"
+   ]
+  },
+  {
+   "term": "Inodilatador",
+   "simple": "Fármaco que fortalece y dilata",
+   "academic": "Agente con efecto inotrópico positivo y vasodilatador",
+   "context": "Pimobendan",
+   "example": "Estadio B2 y C",
+   "related": [
+    "pimobendan"
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "title": "ICC izquierda vs ICC derecha",
+   "columns": [
+    "Rasgo",
+    "ICC izquierda",
+    "ICC derecha",
+    "La pista que me permite distinguirlas en un examen"
+   ],
+   "rows": [
+    [
+     "Presión elevada",
+     "AI y venas pulmonares",
+     "AD y venas cavas",
+     "El líquido aparece aguas arriba"
+    ],
+    [
+     "Perro",
+     "Edema pulmonar",
+     "Ascitis (después derrame pleural)",
+     "Edema de extremidades raro"
+    ],
+    [
+     "Gato",
+     "Edema pulmonar y/o derrame pleural",
+     "Derrame pleural",
+     "Gato: pleura en ambos lados"
+    ],
+    [
+     "Vaca",
+     "Poco frecuente",
+     "Edema declive + ingurgitación yugular",
+     "Papada edematosa"
+    ],
+    [
+     "Signos",
+     "Taquipnea, disnea, tos (perro)",
+     "Distensión abdominal, yugular ingurgitada, hepatomegalia",
+     "Yugular = derecha"
+    ]
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "C01-CASE1",
+   "title": "Caniche con tos y taquipnea nocturna",
+   "species": "perro",
+   "difficulty": 2,
+   "simulated": true,
+   "steps": [
+    {
+     "title": "Llega el paciente",
+     "text": "Caniche macho de 12 años, 6 kg. Tos desde hace 2 meses y, desde hace 3 días, respiración rápida incluso dormido."
+    },
+    {
+     "title": "Anamnesis",
+     "text": "Soplo conocido desde hace 2 años, sin tratamiento. Menos tolerancia al paseo. Come algo menos."
+    },
+    {
+     "title": "Datos relevantes",
+     "question": "¿Qué datos son relevantes?",
+     "options": [
+      "Soplo crónico en perro pequeño mayor",
+      "Taquipnea durante el sueño",
+      "Sexo macho",
+      "Tos de 2 meses"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "Raza pequeña con soplo crónico sugiere DMVM; la taquipnea en reposo sugiere edema; la tos puede ser por AI dilatada o edema. El sexo es predisponente pero no discrimina."
+    },
+    {
+     "title": "Diagnóstico diferencial",
+     "question": "¿Qué diferencial es más prioritario?",
+     "options": [
+      "Colapso traqueal aislado",
+      "ICC izquierda por DMVM",
+      "Neumonía por aspiración",
+      "Asma"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation": "La taquipnea en reposo de inicio reciente en un perro con soplo mitral apunta a edema pulmonar cardiogénico."
+    },
+    {
+     "title": "Pruebas",
+     "question": "¿Qué pides primero (paciente estable)?",
+     "options": [
+      "Radiografía de tórax",
+      "Lavado broncoalveolar",
+      "TAC",
+      "Biopsia pulmonar"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Confirma cardiomegalia (AI) y edema; es la prueba de elección para el edema pulmonar."
+    },
+    {
+     "title": "Resultados",
+     "text": "Rx: VHS 12,1 (ref. < 10,5), AI muy dilatada, venas pulmonares dilatadas, patrón intersticial-alveolar perihiliar y caudodorsal. FR en reposo 48 rpm, FC 160 lpm. Bioquímica basal normal.",
+     "lab": [
+      [
+       "Parámetro",
+       "Valor",
+       "Unidad",
+       "Rango ref."
+      ],
+      [
+       "Creatinina",
+       "1,0",
+       "mg/dl",
+       "0,5–1,5"
+      ],
+      [
+       "Potasio",
+       "4,3",
+       "mmol/l",
+       "3,5–5,5"
+      ],
+      [
+       "Sodio",
+       "146",
+       "mmol/l",
+       "140–155"
+      ]
+     ]
+    },
+    {
+     "title": "Interpretación",
+     "question": "¿Qué interpretas?",
+     "options": [
+      "Bronquitis crónica",
+      "Edema pulmonar no cardiogénico",
+      "Edema pulmonar cardiogénico por ICC izquierda (estadio C)",
+      "Neumonía"
+     ],
+     "answer": [
+      2
+     ],
+     "explanation": "Cardiomegalia con AI grande, congestión venosa y edema de distribución típica en el perro = ICC izquierda."
+    },
+    {
+     "title": "Diagnóstico",
+     "question": "Diagnóstico más probable",
+     "options": [
+      "DMVM estadio ACVIM C con ICC izquierda",
+      "DMVM estadio B2",
+      "CMD",
+      "Estenosis subaórtica"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation": "Signos de ICC presentes = estadio C; la reseña y el soplo mitral apoyan DMVM frente a CMD (razas grandes) o EA (soplo de eyección, joven)."
+    },
+    {
+     "title": "Tratamiento",
+     "question": "¿Qué tratamiento instauras?",
+     "options": [
+      "Atenolol",
+      "Furosemida + pimobendan + IECA + espironolactona, control de FR en casa y creatinina/K⁺ en pocos días",
+      "Solo antitusígenos",
+      "Furosemida sola de forma indefinida sin controles"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation": "Terapia estándar del estadio C (ACVIM 2019); los antitusígenos enmascaran el edema y los β-bloqueantes están contraindicados en la ICC descompensada."
+    }
+   ],
+   "take_home": "Taquipnea en reposo + soplo mitral + AI dilatada + edema perihiliar-caudodorsal = ICC izquierda (estadio C)."
+  }
+ ],
+ "historical_audit": [
+  {
+   "id": "A0000",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0001",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b"
+   ],
+   "comment": "Correctas a y b; notas del alumno correctas."
+  },
+  {
+   "id": "A0002",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0003",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0004",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "f"
+   ],
+   "comment": "Correctas a y f."
+  },
+  {
+   "id": "A0005",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "d"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "A0006",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b",
+    "d"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "A0007",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c"
+   ],
+   "comment": "Marcadas correctas; la nota del alumno a la opción a es inexacta: la vasoconstricción periférica es α1 (los β1 median la renina)."
+  },
+  {
+   "id": "A0008",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "c"
+   ],
+   "comment": "Correctas; la nota 'ambos atriales' es inexacta: el BNP es sobre todo ventricular (Ettinger 8ª ed.)."
+  },
+  {
+   "id": "B0384",
+   "topic_ok": false,
+   "suggested_topic": "P02",
+   "marked_answer_ok": true,
+   "correct_options": [
+    "c",
+    "b"
+   ],
+   "comment": "Caso de vía aérea felina (P02); incompleta sin imagen. Patrón bronquial con focos alveolares y bronquitis."
+  },
+  {
+   "id": "B0385",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b",
+    "d"
+   ],
+   "comment": "Coherente con evidencia (AI dilatada + enfermedad bronquial); el edema también puede causar tos."
+  },
+  {
+   "id": "B0386",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0387",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0388",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "c"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0389",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "d"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0390",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b"
+   ],
+   "comment": "Correctas según el enfoque docente; en clínica la ICC aguda descompensada suele presentarse como edema pulmonar."
+  },
+  {
+   "id": "B0391",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "B0392",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": false,
+   "correct_options": [
+    "c",
+    "a",
+    "b"
+   ],
+   "comment": "Sin respuesta marcada; la numeración del texto invierte congestión e hipotensión. Orden correcto: congestión (c) → hipoperfusión (a) → hipotensión (b)."
+  },
+  {
+   "id": "B0393",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "c",
+    "d"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0394",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a",
+    "b"
+   ],
+   "comment": "Correctas."
+  },
+  {
+   "id": "B0399",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "a"
+   ],
+   "comment": "Correcta."
+  },
+  {
+   "id": "B0424",
+   "topic_ok": false,
+   "suggested_topic": "P03",
+   "marked_answer_ok": false,
+   "correct_options": [
+    "?"
+   ],
+   "comment": "Caso de bronconeumonía en cachorro (P03); incompleto sin imagen; respuestas marcadas no legibles en el texto."
+  },
+  {
+   "id": "B0437",
+   "topic_ok": true,
+   "suggested_topic": null,
+   "marked_answer_ok": true,
+   "correct_options": [
+    "b"
+   ],
+   "comment": "Emparejamiento; fallo cardiaco = trasudado (habitualmente modificado; en gato puede ser quilo)."
+  }
+ ],
+ "videos": []
+}
