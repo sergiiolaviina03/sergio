@@ -70,5 +70,14 @@
   "thumb": "11_VIDEOS/R03/R03_miniatura.jpg",
   "minutes": 4.3,
   "scenes": 9
+ },
+ "R04": {
+  "topic": "R04",
+  "title": "Patología digestiva del ternero lactante: diarrea neonatal, ruminal drinking, abomasitis e indigestión del destete",
+  "file": "11_VIDEOS/R04/R04_video.mp4",
+  "srt": "11_VIDEOS/R04/R04_video.srt",
+  "thumb": "11_VIDEOS/R04/R04_miniatura.jpg",
+  "minutes": 8.1,
+  "scenes": 22
  }
 }
