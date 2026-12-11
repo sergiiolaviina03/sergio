@@ -1,0 +1,488 @@
+1
+00:00:00,500 --> 00:00:01,072
+Tema C 4.
+
+2
+00:00:01,072 --> 00:00:01,772
+Pericardio:
+
+3
+00:00:01,772 --> 00:00:05,524
+derrame pericárdico y pericarditis
+traumática en rumiantes.
+
+4
+00:00:05,524 --> 00:00:09,149
+En este vídeo vas a ver lo más
+importante para el examen:
+
+5
+00:00:09,149 --> 00:00:12,201
+la idea general, los mecanismos
+que lo explican,
+
+6
+00:00:12,201 --> 00:00:15,381
+las claves que siempre caen y
+las trampas típicas.
+
+7
+00:00:15,381 --> 00:00:16,081
+Vamos allá.
+
+8
+00:00:17,281 --> 00:00:19,369
+Corte esquemático de cuatro cámaras.
+
+9
+00:00:19,369 --> 00:00:19,775
+Normal:
+
+10
+00:00:19,775 --> 00:00:21,806
+pericardio ajustado y poco líquido.
+
+11
+00:00:21,806 --> 00:00:23,257
+Derrame sin taponamiento:
+
+12
+00:00:23,257 --> 00:00:27,724
+hay líquido pero la presión pericárdica no
+supera la diastólica derecha y las
+
+13
+00:00:27,724 --> 00:00:28,885
+cavidades se llenan.
+
+14
+00:00:28,885 --> 00:00:29,639
+Taponamiento:
+
+15
+00:00:29,639 --> 00:00:34,165
+la presión pericárdica supera la diastólica de
+AD/VD y su pared libre se hunde
+
+16
+00:00:34,165 --> 00:00:37,588
+en diástole (colapso de AD, signo
+ecográfico más sensible).
+
+17
+00:00:37,588 --> 00:00:40,605
+El VI, de pared gruesa y presión
+mayor, resiste más.
+
+18
+00:00:41,805 --> 00:00:43,934
+Curva presión–volumen del pericardio.
+
+19
+00:00:43,934 --> 00:00:48,192
+El taponamiento aparece cuando la curva
+cruza la presión diastólica de las
+
+20
+00:00:48,192 --> 00:00:50,436
+cavidades derechas (línea discontinua).
+
+21
+00:00:50,436 --> 00:00:53,082
+En el derrame agudo (rojo)
+basta poco volumen;
+
+22
+00:00:53,082 --> 00:00:56,650
+en el crónico (verde) el pericardio
+estirado admite mucho más.
+
+23
+00:00:56,650 --> 00:00:57,225
+Corolario:
+
+24
+00:00:57,225 --> 00:01:01,598
+extraer un poco de líquido (bajar por la
+parte empinada de la curva) produce
+
+25
+00:01:01,598 --> 00:01:03,957
+una mejora hemodinámica desproporcionada.
+
+26
+00:01:05,157 --> 00:01:06,192
+Pulso paradójico.
+
+27
+00:01:06,192 --> 00:01:08,628
+Trazado esquemático de presión arterial:
+
+28
+00:01:08,628 --> 00:01:13,257
+la presión arterial sistólica (PAS) cae en
+cada inspiración (bandas azules).
+
+29
+00:01:13,257 --> 00:01:17,338
+Abajo, la secuencia de interdependencia
+ventricular que lo explica.
+
+30
+00:01:17,338 --> 00:01:20,018
+Es un signo de taponamiento, no de arritmia.
+
+31
+00:01:21,218 --> 00:01:24,490
+Dónde buscar cada causa en la
+ecocardiografía del perro:
+
+32
+00:01:24,490 --> 00:01:27,294
+hemangiosarcoma en la
+aurícula/orejuela derecha;
+
+33
+00:01:27,294 --> 00:01:31,033
+quimiodectoma (tumor del cuerpo
+aórtico) en la base del corazón,
+
+34
+00:01:31,033 --> 00:01:32,845
+entre aorta y arteria pulmonar;
+
+35
+00:01:32,845 --> 00:01:37,402
+mesotelioma difuso, a menudo sin masa visible
+(se confunde con el idiopático).
+
+36
+00:01:38,602 --> 00:01:41,979
+ECG esquemático (DII, 50 mm/s, 10 mm/mV).
+
+37
+00:01:41,979 --> 00:01:42,144
+A:
+
+38
+00:01:42,144 --> 00:01:44,286
+perro normal con R ≈ 2 mV.
+
+39
+00:01:44,286 --> 00:01:44,450
+B:
+
+40
+00:01:44,450 --> 00:01:48,075
+derrame pericárdico con taquicardia sinusal,
+
+41
+00:01:48,075 --> 00:01:54,418
+complejos de bajo voltaje (R < 1 mV) y
+alternancia eléctrica (R alterna entre
+
+42
+00:01:54,418 --> 00:02:00,266
+más alta y más baja en latidos sucesivos
+sin cambiar el ritmo sinusal).
+
+43
+00:02:01,466 --> 00:02:02,789
+Derrame pericárdico:
+
+44
+00:02:02,789 --> 00:02:07,484
+acumulación anormal de líquido en el
+espacio pericárdico (entre la hoja
+
+45
+00:02:07,484 --> 00:02:11,188
+parietal y la visceral/epicardio
+del pericardio seroso).
+
+46
+00:02:11,188 --> 00:02:13,436
+En el perro suele ser hemorrágico.
+
+47
+00:02:14,636 --> 00:02:15,989
+Taponamiento cardiaco:
+
+48
+00:02:15,989 --> 00:02:20,538
+consecuencia hemodinámica del derrame cuando
+la presión intrapericárdica ≥
+
+49
+00:02:20,538 --> 00:02:22,259
+presión diastólica de AD/VD.
+
+50
+00:02:22,259 --> 00:02:25,886
+Depende más de la velocidad de
+acumulación que del volumen.
+
+51
+00:02:27,086 --> 00:02:27,841
+Pericarditis:
+
+52
+00:02:27,841 --> 00:02:31,672
+inflamación del pericardio (séptica en
+la vaca por cuerpo extraño;
+
+53
+00:02:31,672 --> 00:02:33,762
+idiopática o séptica en el caballo).
+
+54
+00:02:34,962 --> 00:02:36,529
+Pericarditis constrictiva:
+
+55
+00:02:36,529 --> 00:02:41,172
+pericardio engrosado y fibroso que impide el
+llenado aunque haya poco líquido
+
+56
+00:02:41,172 --> 00:02:43,945
+(secuela de pericarditis
+fibrinosa crónica, p.
+
+57
+00:02:43,945 --> 00:02:44,126
+ej.
+
+58
+00:02:44,126 --> 00:02:44,970
+en rumiantes).
+
+59
+00:02:46,170 --> 00:02:51,478
+Pulso femoral débil y pulso paradójico
+(aún más débil en inspiración) →
+
+60
+00:02:51,478 --> 00:02:52,973
+↓ volumen sistólico.
+
+61
+00:02:54,173 --> 00:02:58,050
+Sonidos cardiacos apagados y choque
+de punta disminuido →
+
+62
+00:02:58,050 --> 00:02:59,479
+el líquido amortigua.
+
+63
+00:03:00,679 --> 00:03:04,829
+Ingurgitación/pulso yugular,
+hepatomegalia, ascitis →
+
+64
+00:03:04,829 --> 00:03:07,726
+fallo derecho (taponamiento crónico).
+
+65
+00:03:08,926 --> 00:03:13,722
+Taquicardia sinusal (compensadora), mucosas
+pálidas, TRC alargado, debilidad,
+
+66
+00:03:13,722 --> 00:03:14,220
+colapso.
+
+67
+00:03:15,420 --> 00:03:19,463
+Ecocardiografía = prueba de elección
+(más sensible y específica):
+
+68
+00:03:19,463 --> 00:03:23,693
+espacio anecoico alrededor del corazón,
+colapso diastólico de la AD,
+
+69
+00:03:23,693 --> 00:03:24,813
+búsqueda de masas.
+
+70
+00:03:26,013 --> 00:03:26,334
+ECG:
+
+71
+00:03:26,334 --> 00:03:32,201
+complejos QRS de bajo voltaje (R < 1 mV en
+perro) y alternancia eléctrica
+
+72
+00:03:32,201 --> 00:03:37,425
+(altura del QRS que cambia latido a
+latido), taquicardia sinusal.
+
+73
+00:03:38,625 --> 00:03:42,007
+Ahora, la tabla para
+diferenciarlas en el examen.
+
+74
+00:03:42,007 --> 00:03:42,421
+Perro:
+
+75
+00:03:42,421 --> 00:03:43,249
+la pista es:
+
+76
+00:03:43,249 --> 00:03:45,113
+Perro = hemorragia + tumor;
+
+77
+00:03:45,113 --> 00:03:48,908
+casi nunca «peritonitis» ni
+linfoma como primera causa.
+
+78
+00:03:48,908 --> 00:03:49,253
+Gato:
+
+79
+00:03:49,253 --> 00:03:50,082
+la pista es:
+
+80
+00:03:50,082 --> 00:03:53,946
+Gato = derrame pequeño
+«acompañante» de otra enfermedad.
+
+81
+00:03:53,946 --> 00:03:54,291
+Vaca:
+
+82
+00:03:54,291 --> 00:03:55,119
+la pista es:
+
+83
+00:03:55,119 --> 00:03:59,605
+Vaca = alambre + ruidos de
+chapoteo/«lavadora» + edema de papada.
+
+84
+00:03:59,605 --> 00:04:00,157
+Caballo:
+
+85
+00:04:00,157 --> 00:04:00,986
+la pista es:
+
+86
+00:04:00,986 --> 00:04:04,643
+Caballo = idiopática/infecciosa,
+nunca «peritonitis».
+
+87
+00:04:05,843 --> 00:04:10,799
+Para terminar, los post-its que tienes
+que llevar en la cabeza.
+
+88
+00:04:10,799 --> 00:04:11,822
+TAPONAMIENTO:
+
+89
+00:04:11,822 --> 00:04:14,812
+P pericárdica ≥ P diastólica derecha →
+
+90
+00:04:14,812 --> 00:04:15,756
+colapso AD →
+
+91
+00:04:15,756 --> 00:04:17,880
+bajo gasto + fallo derecho.
+
+92
+00:04:17,880 --> 00:04:18,194
+ECG:
+
+93
+00:04:18,194 --> 00:04:23,386
+Bajo voltaje + alternancia (altura del
+QRS) + taquicardia sinusal.
+
+94
+00:04:23,386 --> 00:04:23,937
+CAUSAS:
+
+95
+00:04:23,937 --> 00:04:24,409
+Perro:
+
+96
+00:04:24,409 --> 00:04:27,398
+HSA, quimiodectoma, idiopático · gato:
+
+97
+00:04:27,398 --> 00:04:28,264
+CMH · vaca:
+
+98
+00:04:28,264 --> 00:04:29,365
+RPT · caballo:
+
+99
+00:04:29,365 --> 00:04:30,152
+influenza.
+
+100
+00:04:30,152 --> 00:04:31,647
+PERICARDIOCENTESIS:
+
+101
+00:04:31,647 --> 00:04:34,951
+Lado derecho, 4.º–6.º EIC, catéter grueso.
+
+102
+00:04:34,951 --> 00:04:36,681
+Nunca diurético antes.
+
+103
+00:04:36,681 --> 00:04:38,097
+HEMORRAGIA ACTIVA:
+
+104
+00:04:38,097 --> 00:04:40,064
+Drenar solo lo necesario.
+
+105
+00:04:40,064 --> 00:04:40,929
+IDIOPÁTICO:
+
+106
+00:04:40,929 --> 00:04:41,716
+Recidiva →
+
+107
+00:04:41,716 --> 00:04:43,761
+pericardiectomía subtotal.
+
+108
+00:04:44,961 --> 00:04:46,713
+Y esto es lo esencial del tema.
+
+109
+00:04:46,713 --> 00:04:50,556
+Repasa ahora las flashcards y haz el test
+del tema en la plataforma.
+
+110
+00:04:50,556 --> 00:04:54,342
+Cada pregunta que fallas hoy es una que
+aciertas el día del examen.
+
+111
+00:04:54,342 --> 00:04:54,737
+¡Ánimo!
+

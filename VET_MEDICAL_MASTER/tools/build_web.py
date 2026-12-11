@@ -73,7 +73,24 @@ if os.path.exists(cred_p):
         if not os.path.exists(src): continue
         shutil.copy(src, os.path.join(DAT, 'img', f'{k}.jpg')); images[k] = f'../datos/img/{k}.jpg'
         parts.append(f'<a href="{v["page"]}" target="_blank" rel="noopener">{v["author"].replace("<", "&lt;")[:60]}</a> ({v["license"]}, Wikimedia Commons)')
-    if parts: images['_credits'] = ' · '.join(parts)
+    if parts: images['_credits'] = ' · '.join(p for k, p in zip(cred, parts) if '_' not in k or k.startswith('block'))
+    for k, v in cred.items():
+        m = re.match(r'^([A-Z]\d\d)_\d$', k)
+        if m and k in images:
+            ttl = re.sub(r'^File:|\.(jpe?g|png)$', '', v['title'], flags=re.I).replace('_', ' ')
+            images.setdefault('_topic', {}).setdefault(m.group(1), []).append({'src': images[k], 'title': ttl, 'desc': v.get('desc', ''),
+                'credit': f'{v["author"][:60]} · {v["license"]} · Wikimedia Commons', 'page': v['page']})
+
+podcast = []
+pidx = os.path.join(ROOT, '11_VIDEOS', 'podcast', 'podcast_index.json')
+if os.path.exists(pidx):
+    os.makedirs(os.path.join(DAT, 'podcast'), exist_ok=True)
+    for k, v in sorted(json.load(open(pidx)).items(), key=lambda x: int(x[0])):
+        src = os.path.join(ROOT, v['file'])
+        if not os.path.exists(src): continue
+        shutil.copy(src, os.path.join(DAT, 'podcast', os.path.basename(src)))
+        tr = os.path.join(ROOT, v['transcript'])
+        podcast.append({**v, 'file': '../datos/podcast/' + os.path.basename(src), 'text': open(tr, encoding='utf-8').read() if os.path.exists(tr) else ''})
 
 imgs = []
 for f in sorted(glob.glob(os.path.join(ROOT, '02_INTELIGENCIA_EXAMEN', 'mapas_de_calor', '*.png'))):
@@ -102,7 +119,7 @@ for title, rel in [('Libro completo VET MEDICAL MASTER', '03_LIBRO_DEFINITIVO/VE
 notice = ''
 if missing: notice = f"Contenido en construcción: temas aún sin capítulo — {', '.join(missing)}."
 data = {'generated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'temario': tem, 'topics': topics, 'historical': H, 'stats': stats,
-        'simulacros': sims, 'hard': hard, 'videos': videos, 'images': images, 'intel_images': imgs, 'sources_html': sources_html, 'pdfs': pdfs, 'notice': notice,
+        'simulacros': sims, 'hard': hard, 'videos': videos, 'images': images, 'podcast': podcast, 'intel_images': imgs, 'sources_html': sources_html, 'pdfs': pdfs, 'notice': notice,
         'sim_notice': 'Formato provisional basado en la guía docente 2025/26 (respuesta única, +1/−0,5, aprobado por bloques). El nº de preguntas y la duración oficiales no están publicados.'}
 with open(os.path.join(DAT, 'data.js'), 'w') as f:
     f.write('window.VMM_DATA = '); json.dump(data, f, ensure_ascii=False); f.write(';\n')

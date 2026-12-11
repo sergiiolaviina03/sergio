@@ -1,0 +1,700 @@
+1
+00:00:00,500 --> 00:00:01,093
+Tema D 4.
+
+2
+00:00:01,093 --> 00:00:01,884
+Intestino I:
+
+3
+00:00:01,884 --> 00:00:04,652
+aproximación a la diarrea y diarrea aguda.
+
+4
+00:00:04,652 --> 00:00:08,409
+En este vídeo vas a ver lo más
+importante para el examen:
+
+5
+00:00:08,409 --> 00:00:11,573
+la idea general, los mecanismos
+que lo explican,
+
+6
+00:00:11,573 --> 00:00:14,868
+las claves que siempre caen y
+las trampas típicas.
+
+7
+00:00:14,868 --> 00:00:15,593
+Vamos allá.
+
+8
+00:00:16,793 --> 00:00:21,104
+La diarrea es un aumento del agua fecal por
+cuatro mecanismos (osmótico,
+
+9
+00:00:21,104 --> 00:00:22,841
+secretor, exudativo y motor).
+
+10
+00:00:22,841 --> 00:00:27,511
+Lo primero es decidir si es aguda o crónica y
+si procede del intestino delgado
+
+11
+00:00:27,511 --> 00:00:28,050
+o grueso.
+
+12
+00:00:28,050 --> 00:00:32,121
+La mayoría de las diarreas agudas son
+autolimitantes y se tratan con
+
+13
+00:00:32,121 --> 00:00:34,996
+hidratación y dieta digestible
+sin antibióticos.
+
+14
+00:00:34,996 --> 00:00:38,947
+Las excepciones que debes reconocer son
+la parvovirosis (cachorro,
+
+15
+00:00:38,947 --> 00:00:43,139
+leucopenia) y el síndrome de diarrea
+hemorrágica aguda (perro pequeño,
+
+16
+00:00:43,139 --> 00:00:46,851
+hematocrito muy alto), en las que los
+fluidos IV son la clave.
+
+17
+00:00:48,051 --> 00:00:49,603
+El esquema mínimo del tema:
+
+18
+00:00:49,603 --> 00:00:53,166
+la decisión clave en la diarrea aguda
+no es «qué antibiótico»,
+
+19
+00:00:53,166 --> 00:00:57,246
+sino si hay signos de alarma que
+justifiquen investigar y hospitalizar.
+
+20
+00:00:58,446 --> 00:00:59,234
+Izquierda:
+
+21
+00:00:59,234 --> 00:01:02,464
+los enterocitos nacen en la cripta (rojo,
+
+22
+00:01:02,464 --> 00:01:07,899
+secreción y mitosis) y maduran al subir
+al vértice (azul, absorción).
+
+23
+00:01:07,899 --> 00:01:08,450
+Arriba:
+
+24
+00:01:08,450 --> 00:01:14,673
+el vértice absorbe Na⁺ por SGLT1 (acoplado a
+glucosa) y por intercambio Na⁺/H⁺;
+
+25
+00:01:14,673 --> 00:01:20,502
+la Na⁺/K⁺-ATPasa basolateral mantiene el
+gradiente y el agua sigue al Na⁺.
+
+26
+00:01:20,502 --> 00:01:20,975
+Abajo:
+
+27
+00:01:20,975 --> 00:01:25,780
+la cripta capta Cl⁻ por NKCC1 y lo
+secreta a la luz por CFTR;
+
+28
+00:01:25,780 --> 00:01:29,482
+el Na⁺ y el agua lo siguen por
+vía paracelular.
+
+29
+00:01:29,482 --> 00:01:32,160
+Si se abre CFTR (AMPc/GMPc/Ca²⁺) →
+
+30
+00:01:32,160 --> 00:01:33,578
+diarrea secretora.
+
+31
+00:01:34,778 --> 00:01:38,820
+Los cuatro mecanismos de diarrea sobre
+la unidad vellosidad–cripta.
+
+32
+00:01:38,820 --> 00:01:40,328
+En la práctica coexisten:
+
+33
+00:01:40,328 --> 00:01:43,043
+la parvovirosis combina
+exudación (necrosis),
+
+34
+00:01:43,043 --> 00:01:47,387
+malabsorción osmótica (pérdida de
+vellosidad) y alteración de motilidad.
+
+35
+00:01:48,587 --> 00:01:50,648
+Localización clínica de la diarrea.
+
+36
+00:01:50,648 --> 00:01:52,474
+Si conviven rasgos de ambos (p.
+
+37
+00:01:52,474 --> 00:01:56,479
+ej., pérdida de peso + urgencia y
+tenesmo) se habla de patrón mixto,
+
+38
+00:01:56,479 --> 00:02:00,307
+que sugiere enfermedad difusa
+(enteropatía inflamatoria, linfoma,
+
+39
+00:02:00,307 --> 00:02:02,310
+histoplasmosis) — típico en gatos.
+
+40
+00:02:03,510 --> 00:02:08,278
+Diarrea = aumento del contenido de agua
+de las heces (↑ frecuencia,
+
+41
+00:02:08,278 --> 00:02:10,057
+↑ fluidez y/o ↑ volumen).
+
+42
+00:02:10,057 --> 00:02:10,484
+Aguda:
+
+43
+00:02:10,484 --> 00:02:13,901
+episodio único, de inicio
+brusco, ≤ 2–3 semanas.
+
+44
+00:02:13,901 --> 00:02:14,470
+Crónica:
+
+45
+00:02:14,470 --> 00:02:17,174
+> 2–3 semanas o recurrente (tema D05).
+
+46
+00:02:18,374 --> 00:02:19,209
+4 mecanismos:
+
+47
+00:02:19,209 --> 00:02:21,264
+osmótica (solutos no absorbidos;
+
+48
+00:02:21,264 --> 00:02:24,923
+cesa con el ayuno), secretora (Cl⁻
+por CFTR en la cripta;
+
+49
+00:02:24,923 --> 00:02:29,032
+persiste en ayuno), exudativa/↑
+permeabilidad (lesión de mucosa:
+
+50
+00:02:29,032 --> 00:02:32,563
+plasma, proteínas, sangre),
+alteración de la motilidad.
+
+51
+00:02:32,563 --> 00:02:34,489
+Casi siempre coexisten varios.
+
+52
+00:02:35,689 --> 00:02:35,861
+ID:
+
+53
+00:02:35,861 --> 00:02:39,538
+gran volumen por deposición, frecuencia
+normal o algo ↑, melena,
+
+54
+00:02:39,538 --> 00:02:42,927
+esteatorrea/alimento sin digerir,
+pérdida de peso, vómitos.
+
+55
+00:02:42,927 --> 00:02:43,099
+IG:
+
+56
+00:02:43,099 --> 00:02:46,259
+muchas deposiciones pequeñas,
+urgencia y tenesmo, moco,
+
+57
+00:02:46,259 --> 00:02:48,901
+sangre fresca (hematoquecia),
+peso conservado.
+
+58
+00:02:50,101 --> 00:02:54,699
+La mayoría de las diarreas agudas son
+autolimitantes (dieta, parásitos, virus):
+
+59
+00:02:54,699 --> 00:02:56,503
+anamnesis + exploración bastan;
+
+60
+00:02:56,503 --> 00:02:57,318
+pocas pruebas.
+
+61
+00:02:57,318 --> 00:03:01,509
+Se investiga cuando hay signos de alarma
+(apatía, deshidratación, shock,
+
+62
+00:03:01,509 --> 00:03:05,932
+fiebre, dolor, sangre abundante, vómitos
+incoercibles, cachorro no vacunado,
+
+63
+00:03:05,932 --> 00:03:07,911
+sospecha de obstrucción o tóxico).
+
+64
+00:03:09,111 --> 00:03:10,627
+Parvovirosis canina:
+
+65
+00:03:10,627 --> 00:03:16,693
+cachorro sin vacunar + vómitos + diarrea
+hemorrágica + leucopenia (neutropenia).
+
+66
+00:03:16,693 --> 00:03:19,726
+El CPV destruye las células en división:
+
+67
+00:03:19,726 --> 00:03:20,408
+criptas →
+
+68
+00:03:20,408 --> 00:03:24,275
+atrofia de vellosidades y
+translocación bacteriana;
+
+69
+00:03:24,275 --> 00:03:25,261
+médula ósea →
+
+70
+00:03:25,261 --> 00:03:26,171
+neutropenia.
+
+71
+00:03:26,171 --> 00:03:26,398
+Dx:
+
+72
+00:03:26,398 --> 00:03:28,597
+antígeno fecal (ELISA rápido;
+
+73
+00:03:28,597 --> 00:03:30,644
+falsos negativos posibles →
+
+74
+00:03:30,644 --> 00:03:31,023
+PCR).
+
+75
+00:03:31,023 --> 00:03:31,326
+Tto:
+
+76
+00:03:31,326 --> 00:03:35,118
+soporte (fluidos IV con K⁺ y
+glucosa, antiemético,
+
+77
+00:03:35,118 --> 00:03:39,136
+nutrición enteral precoz) +
+antibióticos IV (aquí sí:
+
+78
+00:03:39,136 --> 00:03:41,259
+neutropenia + barrera rota).
+
+79
+00:03:42,459 --> 00:03:45,663
+SDHA (síndrome de diarrea hemorrágica aguda,
+
+80
+00:03:45,663 --> 00:03:48,357
+antes «gastroenteritis hemorrágica»):
+
+81
+00:03:48,357 --> 00:03:52,725
+perro adulto de raza pequeña, diarrea
+hemorrágica explosiva,
+
+82
+00:03:52,725 --> 00:03:58,113
+Hto muy alto (> 57–60 %) con proteínas
+totales normales o bajas (se pierde
+
+83
+00:03:58,113 --> 00:04:00,152
+plasma entero hacia la luz).
+
+84
+00:04:00,152 --> 00:04:04,302
+Asociado a Clostridium perfringens
+con toxinas NetE/NetF.
+
+85
+00:04:04,302 --> 00:04:04,594
+Tto:
+
+86
+00:04:04,594 --> 00:04:05,904
+fluidos agresivos;
+
+87
+00:04:05,904 --> 00:04:07,943
+antibióticos solo si sepsis.
+
+88
+00:04:09,143 --> 00:04:10,927
+Antibióticos y metronidazol:
+
+89
+00:04:10,927 --> 00:04:15,896
+NO de rutina en la diarrea aguda (no acortan
+de forma clínicamente relevante y
+
+90
+00:04:15,896 --> 00:04:18,381
+alteran la microbiota durante semanas).
+
+91
+00:04:18,381 --> 00:04:21,502
+Sí si hay signos de
+sepsis/translocación (fiebre,
+
+92
+00:04:21,502 --> 00:04:25,452
+neutropenia o leucocitosis grave con
+desviación, hipoglucemia,
+
+93
+00:04:25,452 --> 00:04:26,790
+SIRS) o parvovirosis.
+
+94
+00:04:27,990 --> 00:04:29,659
+Tratamiento sintomático:
+
+95
+00:04:29,659 --> 00:04:32,648
+rehidratar (oral/SC si leve, IV si vómitos,
+
+96
+00:04:32,648 --> 00:04:35,429
+deshidratación ≥ 5–6 % o hipoperfusión),
+
+97
+00:04:35,429 --> 00:04:39,601
+dieta muy digestible en tomas
+pequeñas (alimentación precoz,
+
+98
+00:04:39,601 --> 00:04:43,008
+sin ayunos prolongados),
+antieméticos si vómitos,
+
+99
+00:04:43,008 --> 00:04:45,232
+probióticos (beneficio modesto).
+
+100
+00:04:45,232 --> 00:04:50,655
+Antidiarreicos solo a corto plazo (< 5 días)
+en casos graves que no responden;
+
+101
+00:04:50,655 --> 00:04:52,046
+no anticolinérgicos.
+
+102
+00:04:53,246 --> 00:04:53,740
+Melena:
+
+103
+00:04:53,740 --> 00:04:59,313
+heces negras, alquitranadas = sangre digerida
+(origen en estómago/ID proximal o
+
+104
+00:04:59,313 --> 00:05:00,583
+sangre deglutida).
+
+105
+00:05:01,783 --> 00:05:02,659
+Hematoquecia:
+
+106
+00:05:02,659 --> 00:05:07,847
+sangre roja fresca en heces = origen en
+colon/recto (o tránsito muy rápido en
+
+107
+00:05:07,847 --> 00:05:10,677
+hemorragia masiva de ID, como en el SDHA).
+
+108
+00:05:11,877 --> 00:05:15,111
+Ahora, la tabla para
+diferenciarlas en el examen.
+
+109
+00:05:15,111 --> 00:05:15,705
+Osmótica:
+
+110
+00:05:15,705 --> 00:05:16,498
+la pista es:
+
+111
+00:05:16,498 --> 00:05:17,686
+Cesa con el ayuno.
+
+112
+00:05:17,686 --> 00:05:21,580
+Heces voluminosas, a veces con
+alimento sin digerir/grasa..
+
+113
+00:05:21,580 --> 00:05:22,241
+Secretora:
+
+114
+00:05:22,241 --> 00:05:23,033
+la pista es:
+
+115
+00:05:23,033 --> 00:05:24,221
+Persiste en ayuno.
+
+116
+00:05:24,221 --> 00:05:26,927
+Diarrea acuosa muy abundante sin sangre..
+
+117
+00:05:26,927 --> 00:05:28,776
+Exudativa / ↑ permeabilidad:
+
+118
+00:05:28,776 --> 00:05:29,568
+la pista es:
+
+119
+00:05:29,568 --> 00:05:32,604
+Sangre, moco,
+hipoproteinemia/hipoalbuminemia,
+
+120
+00:05:32,604 --> 00:05:34,981
+riesgo de translocación bacteriana..
+
+121
+00:05:34,981 --> 00:05:36,565
+Alteración de motilidad:
+
+122
+00:05:36,565 --> 00:05:37,357
+la pista es:
+
+123
+00:05:37,357 --> 00:05:38,743
+Suele ser secundaria;
+
+124
+00:05:38,743 --> 00:05:40,658
+rara vez el mecanismo único..
+
+125
+00:05:41,858 --> 00:05:45,453
+Atención a las trampas que más se
+repiten en el examen.
+
+126
+00:05:45,453 --> 00:05:50,159
+Clasificar una diarrea como ID/IG/mixta a
+partir de volumen, frecuencia,
+
+127
+00:05:50,159 --> 00:05:53,035
+urgencia, moco, sangre y peso (Pipo, Rula)..
+
+128
+00:05:53,035 --> 00:05:56,565
+Cachorro con vómitos y diarrea, 6
+% de deshidratación:
+
+129
+00:05:56,565 --> 00:06:00,552
+vía de fluidos, tipo de cristaloide,
+componentes del cálculo,
+
+130
+00:06:00,552 --> 00:06:02,775
+cuándo antibióticos (Lola/Perla)..
+
+131
+00:06:02,775 --> 00:06:06,370
+Perro pequeño con diarrea
+hemorrágica, Hto 72 %, shock:
+
+132
+00:06:06,370 --> 00:06:11,010
+fluidos de shock, criterio de
+antibióticos, pronóstico (Runa, Brenda)..
+
+133
+00:06:12,210 --> 00:06:13,094
+Más trampas.
+
+134
+00:06:13,094 --> 00:06:18,762
+Metronidazol, antidiarreicos, fibra frente a
+grasa en colitis, sulfasalazina,
+
+135
+00:06:18,762 --> 00:06:21,191
+probióticos/posbióticos (B0487)..
+
+136
+00:06:21,191 --> 00:06:21,927
+La trampa:
+
+137
+00:06:21,927 --> 00:06:27,153
+«diarrea hemorrágica = barrera rota =
+antibióticos de amplio espectro».
+
+138
+00:06:27,153 --> 00:06:27,595
+Falso:
+
+139
+00:06:27,595 --> 00:06:30,392
+solo si hay signos de sepsis (A0179)..
+
+140
+00:06:31,592 --> 00:06:36,967
+Para terminar, los post-its que tienes
+que llevar en la cabeza.
+
+141
+00:06:36,967 --> 00:06:37,735
+ID VS IG:
+
+142
+00:06:37,735 --> 00:06:41,746
+Volumen/peso vs
+frecuencia/tenesmo/moco/sangre.
+
+143
+00:06:41,746 --> 00:06:42,343
+ALARMA:
+
+144
+00:06:42,343 --> 00:06:43,282
+Sin alarma:
+
+145
+00:06:43,282 --> 00:06:44,476
+pocas pruebas.
+
+146
+00:06:44,476 --> 00:06:45,159
+FLUIDOS:
+
+147
+00:06:45,159 --> 00:06:48,487
+Déficit + mantenimiento/día + pérdidas.
+
+148
+00:06:48,487 --> 00:06:49,596
+ANTIBIÓTICOS:
+
+149
+00:06:49,596 --> 00:06:51,729
+Solo sepsis o parvovirus.
+
+150
+00:06:51,729 --> 00:06:52,156
+SDHA:
+
+151
+00:06:52,156 --> 00:06:54,374
+Hto > 60 % con PT normal →
+
+152
+00:06:54,374 --> 00:06:55,057
+fluidos.
+
+153
+00:06:55,057 --> 00:06:55,569
+PARVO:
+
+154
+00:06:55,569 --> 00:06:57,531
+Cachorro + leucopenia →
+
+155
+00:06:57,531 --> 00:06:59,665
+soporte + antibiótico IV.
+
+156
+00:07:00,865 --> 00:07:02,627
+Y esto es lo esencial del tema.
+
+157
+00:07:02,627 --> 00:07:06,492
+Repasa ahora las flashcards y haz el test
+del tema en la plataforma.
+
+158
+00:07:06,492 --> 00:07:10,300
+Cada pregunta que fallas hoy es una que
+aciertas el día del examen.
+
+159
+00:07:10,300 --> 00:07:10,698
+¡Ánimo!
+

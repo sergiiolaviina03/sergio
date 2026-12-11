@@ -23,8 +23,8 @@
   "file": "11_VIDEOS/P02/P02_video.mp4",
   "srt": "11_VIDEOS/P02/P02_video.srt",
   "thumb": "11_VIDEOS/P02/P02_miniatura.jpg",
-  "minutes": 3.1,
-  "scenes": 9
+  "minutes": 4.6,
+  "scenes": 19
  },
  "P03": {
   "topic": "P03",
@@ -106,5 +106,59 @@
   "thumb": "11_VIDEOS/D03/D03_miniatura.jpg",
   "minutes": 7.3,
   "scenes": 22
+ },
+ "E01": {
+  "topic": "E01",
+  "title": "Cólico equino: aproximación al caballo con dolor abdominal",
+  "file": "11_VIDEOS/E01/E01_video.mp4",
+  "srt": "11_VIDEOS/E01/E01_video.srt",
+  "thumb": "11_VIDEOS/E01/E01_miniatura.jpg",
+  "minutes": 5.4,
+  "scenes": 17
+ },
+ "D04": {
+  "topic": "D04",
+  "title": "Intestino I: aproximación a la diarrea y diarrea aguda",
+  "file": "11_VIDEOS/D04/D04_video.mp4",
+  "srt": "11_VIDEOS/D04/D04_video.srt",
+  "thumb": "11_VIDEOS/D04/D04_miniatura.jpg",
+  "minutes": 7.2,
+  "scenes": 21
+ },
+ "D05": {
+  "topic": "D05",
+  "title": "Intestino II: diarrea crónica, enteropatías crónicas, intestino grueso y estreñimiento",
+  "file": "11_VIDEOS/D05/D05_video.mp4",
+  "srt": "11_VIDEOS/D05/D05_video.srt",
+  "thumb": "11_VIDEOS/D05/D05_miniatura.jpg",
+  "minutes": 5.8,
+  "scenes": 19
+ },
+ "C04": {
+  "topic": "C04",
+  "title": "Pericardio: derrame pericárdico y pericarditis traumática en rumiantes",
+  "file": "11_VIDEOS/C04/C04_video.mp4",
+  "srt": "11_VIDEOS/C04/C04_video.srt",
+  "thumb": "11_VIDEOS/C04/C04_miniatura.jpg",
+  "minutes": 4.9,
+  "scenes": 19
+ },
+ "D07": {
+  "topic": "D07",
+  "title": "Hígado II: hepatopatías caninas y felinas (hepatitis crónica, cobre, shunt, lipidosis, colangitis)",
+  "file": "11_VIDEOS/D07/D07_video.mp4",
+  "srt": "11_VIDEOS/D07/D07_video.srt",
+  "thumb": "11_VIDEOS/D07/D07_miniatura.jpg",
+  "minutes": 6.0,
+  "scenes": 20
+ },
+ "C05": {
+  "topic": "C05",
+  "title": "Cardiopatías congénitas: malformaciones valvulares y derivaciones (CAP, EA, EP, CIV, tetralogía)",
+  "file": "11_VIDEOS/C05/C05_video.mp4",
+  "srt": "11_VIDEOS/C05/C05_video.srt",
+  "thumb": "11_VIDEOS/C05/C05_miniatura.jpg",
+  "minutes": 5.9,
+  "scenes": 18
  }
 }

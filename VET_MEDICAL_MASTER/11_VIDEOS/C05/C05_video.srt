@@ -1,0 +1,618 @@
+1
+00:00:00,500 --> 00:00:01,075
+Tema C 5.
+
+2
+00:00:01,075 --> 00:00:02,607
+Cardiopatías congénitas:
+
+3
+00:00:02,607 --> 00:00:07,203
+malformaciones valvulares y derivaciones
+(CAP, EA, EP, CIV, tetralogía).
+
+4
+00:00:07,203 --> 00:00:10,841
+En este vídeo vas a ver lo más
+importante para el examen:
+
+5
+00:00:10,841 --> 00:00:13,905
+la idea general, los mecanismos
+que lo explican,
+
+6
+00:00:13,905 --> 00:00:17,097
+las claves que siempre caen y
+las trampas típicas.
+
+7
+00:00:17,097 --> 00:00:17,799
+Vamos allá.
+
+8
+00:00:18,999 --> 00:00:22,342
+Visto en exámenes/evaluaciones:
+
+9
+00:00:22,342 --> 00:00:30,432
+CAP (A0051–A0056, B0429), estenosis aórtica
+y pulmonar (A0046–A0049, A0056,
+
+10
+00:00:30,432 --> 00:00:37,227
+B0427, B0430), Fallot (A0050, B0428),
+test de burbujas (B0431).
+
+11
+00:00:38,427 --> 00:00:40,648
+Circulación fetal (A) y neonatal (B).
+
+12
+00:00:40,648 --> 00:00:45,031
+En el feto, la resistencia vascular
+pulmonar es alta y el ductus lleva la
+
+13
+00:00:45,031 --> 00:00:47,492
+sangre de la arteria pulmonar a la aorta;
+
+14
+00:00:47,492 --> 00:00:49,834
+el foramen oval comunica las aurículas.
+
+15
+00:00:49,834 --> 00:00:53,196
+Tras la primera respiración la
+resistencia pulmonar cae,
+
+16
+00:00:53,196 --> 00:00:57,699
+sube la presión en la AI (cierra el foramen
+oval) y el ductus se contrae en
+
+17
+00:00:57,699 --> 00:00:58,059
+horas.
+
+18
+00:00:59,259 --> 00:01:01,463
+CAP clásico izquierda→derecha (A):
+
+19
+00:01:01,463 --> 00:01:06,584
+la aorta (más presión) envía sangre a la
+arteria pulmonar en sístole y diástole
+
+20
+00:01:06,584 --> 00:01:07,686
+(soplo continuo);
+
+21
+00:01:07,686 --> 00:01:09,501
+el exceso vuelve a AI y VI →
+
+22
+00:01:09,501 --> 00:01:11,964
+sobrecarga de volumen e ICC izquierda.
+
+23
+00:01:11,964 --> 00:01:13,130
+CAP invertido (B):
+
+24
+00:01:13,130 --> 00:01:15,918
+la hipertensión pulmonar invierte el flujo;
+
+25
+00:01:15,918 --> 00:01:20,520
+la sangre desaturada entra en la aorta
+después de las ramas craneales →
+
+26
+00:01:20,520 --> 00:01:23,048
+cabeza rosada y mitad caudal cianótica.
+
+27
+00:01:24,248 --> 00:01:24,506
+ESA.
+
+28
+00:01:24,506 --> 00:01:24,635
+A:
+
+29
+00:01:24,635 --> 00:01:27,607
+anillo fibroso subvalvular,
+chorro turbulento,
+
+30
+00:01:27,607 --> 00:01:31,419
+dilatación postestenótica e
+hipertrofia concéntrica del VI.
+
+31
+00:01:31,419 --> 00:01:31,548
+B:
+
+32
+00:01:31,548 --> 00:01:34,778
+en sístole, la presión del VI
+supera a la aórtica;
+
+33
+00:01:34,778 --> 00:01:39,753
+el gradiente se estima con la ecuación de
+Bernoulli simplificada (ΔP = 4 v²).
+
+34
+00:01:39,753 --> 00:01:40,722
+Más estenosis →
+
+35
+00:01:40,722 --> 00:01:41,756
+mayor velocidad.
+
+36
+00:01:42,956 --> 00:01:43,787
+EP valvular.
+
+37
+00:01:43,787 --> 00:01:43,925
+A:
+
+38
+00:01:43,925 --> 00:01:46,072
+válvula fusionada o displásica,
+
+39
+00:01:46,072 --> 00:01:51,543
+dilatación postestenótica del tronco pulmonar
+e hipertrofia concéntrica del VD.
+
+40
+00:01:51,543 --> 00:01:51,682
+B:
+
+41
+00:01:51,682 --> 00:01:57,084
+coronaria anómala (tipo R2A) que rodea el
+tracto de salida del VD en Bulldog y
+
+42
+00:01:57,084 --> 00:01:57,499
+Bóxer;
+
+43
+00:01:57,499 --> 00:01:59,162
+el balón puede romperla.
+
+44
+00:01:59,162 --> 00:01:59,300
+C:
+
+45
+00:01:59,300 --> 00:02:04,840
+ECG con ondas S profundas en I, II, III y aVF =
+desviación del eje a la derecha.
+
+46
+00:02:06,040 --> 00:02:06,188
+A:
+
+47
+00:02:06,188 --> 00:02:09,875
+CIV perimembranosa, alta, bajo
+la válvula aórtica:
+
+48
+00:02:09,875 --> 00:02:15,184
+shunt sistólico VI→VD que pasa casi
+directamente a la arteria pulmonar →
+
+49
+00:02:15,184 --> 00:02:18,207
+sobrecarga de volumen de pulmón, AI y VI;
+
+50
+00:02:18,207 --> 00:02:21,820
+soplo holosistólico en el borde
+esternal derecho.
+
+51
+00:02:21,820 --> 00:02:21,968
+B:
+
+52
+00:02:21,968 --> 00:02:22,263
+CIA:
+
+53
+00:02:22,263 --> 00:02:23,221
+shunt AI→AD →
+
+54
+00:02:23,221 --> 00:02:25,654
+sobrecarga de volumen de AD y VD;
+
+55
+00:02:25,654 --> 00:02:31,480
+soplo suave de eyección pulmonar (estenosis
+pulmonar relativa) y desdoblamiento
+
+56
+00:02:31,480 --> 00:02:32,291
+fijo de S2.
+
+57
+00:02:33,491 --> 00:02:35,399
+Las tres más frecuentes en el perro:
+
+58
+00:02:35,399 --> 00:02:37,361
+conducto arterioso persistente (CAP),
+
+59
+00:02:37,361 --> 00:02:40,171
+estenosis pulmonar (EP) y
+estenosis subaórtica (ESA).
+
+60
+00:02:40,171 --> 00:02:42,609
+En el gato y en los grandes
+animales (ternero,
+
+61
+00:02:42,609 --> 00:02:45,472
+potro) destaca la comunicación
+interventricular (CIV).
+
+62
+00:02:46,672 --> 00:02:48,413
+Regla de la sobrecarga:
+
+63
+00:02:48,413 --> 00:02:51,063
+estenosis = sobrecarga de presión →
+
+64
+00:02:51,063 --> 00:02:56,286
+hipertrofia concéntrica del ventrículo
+que expulsa contra ella (ESA →
+
+65
+00:02:56,286 --> 00:02:56,513
+VI;
+
+66
+00:02:56,513 --> 00:02:56,816
+EP →
+
+67
+00:02:56,816 --> 00:02:57,119
+VD).
+
+68
+00:02:57,119 --> 00:03:01,207
+Derivación izquierda→derecha =
+sobrecarga de volumen →
+
+69
+00:03:01,207 --> 00:03:06,355
+hipertrofia excéntrica de las cavidades
+que reciben el exceso (CAP →
+
+70
+00:03:06,355 --> 00:03:07,036
+AI y VI).
+
+71
+00:03:08,236 --> 00:03:09,818
+CAP clásico (izq→dcha):
+
+72
+00:03:09,818 --> 00:03:14,357
+soplo continuo "en maquinaria" en la
+base izquierda, pulso saltón,
+
+73
+00:03:14,357 --> 00:03:16,970
+AI y VI dilatados, si se descompensa →
+
+74
+00:03:16,970 --> 00:03:17,933
+ICC izquierda.
+
+75
+00:03:17,933 --> 00:03:18,759
+Tratamiento:
+
+76
+00:03:18,759 --> 00:03:21,785
+cerrar el conducto (dispositivo o ligadura).
+
+77
+00:03:21,785 --> 00:03:22,610
+Hereditario:
+
+78
+00:03:22,610 --> 00:03:23,573
+no reproducir.
+
+79
+00:03:24,773 --> 00:03:26,531
+CAP invertido (dcha→izq):
+
+80
+00:03:26,531 --> 00:03:28,570
+hipertensión pulmonar grave →
+
+81
+00:03:28,570 --> 00:03:32,999
+sangre desoxigenada a la aorta después
+de las ramas craneales →
+
+82
+00:03:32,999 --> 00:03:36,655
+cianosis diferencial caudal,
+policitemia, sin soplo.
+
+83
+00:03:36,655 --> 00:03:38,554
+Cerrar está contraindicado.
+
+84
+00:03:39,754 --> 00:03:40,007
+ESA:
+
+85
+00:03:40,007 --> 00:03:42,858
+la estenosis aórtica más
+frecuente del perro;
+
+86
+00:03:42,858 --> 00:03:45,772
+soplo sistólico de eyección en
+base izquierda;
+
+87
+00:03:45,772 --> 00:03:47,292
+síncope y muerte súbita;
+
+88
+00:03:47,292 --> 00:03:51,283
+gravedad por velocidad Doppler (más
+estenosis = más velocidad);
+
+89
+00:03:51,283 --> 00:03:53,627
+el balón no es eficaz a largo plazo →
+
+90
+00:03:53,627 --> 00:03:54,197
+atenolol.
+
+91
+00:03:55,397 --> 00:03:55,591
+EP:
+
+92
+00:03:55,591 --> 00:03:58,575
+soplo sistólico de eyección en
+base izquierda;
+
+93
+00:03:58,575 --> 00:04:03,311
+ECG con desviación del eje a la derecha (S
+profundas en I, II, III, aVF);
+
+94
+00:04:03,311 --> 00:04:05,322
+hipertrofia concéntrica del VD;
+
+95
+00:04:05,322 --> 00:04:06,879
+tratamiento de elección:
+
+96
+00:04:06,879 --> 00:04:10,188
+valvuloplastia con balón (salvo
+coronaria anómala).
+
+97
+00:04:11,388 --> 00:04:12,936
+Tetralogía de Fallot:
+
+98
+00:04:12,936 --> 00:04:17,359
+EP + CIV + dextroposición de la aorta
++ hipertrofia del VD →
+
+99
+00:04:17,359 --> 00:04:21,709
+cianosis generalizada, policitemia,
+vasos pulmonares finos.
+
+100
+00:04:22,909 --> 00:04:23,973
+Test de burbujas:
+
+101
+00:04:23,973 --> 00:04:26,475
+el suero salino se agita entre jeringas;
+
+102
+00:04:26,475 --> 00:04:28,540
+las burbujas no se generan solas.
+
+103
+00:04:29,740 --> 00:04:33,943
+Ahora, la tabla para
+diferenciarlas en el examen.
+
+104
+00:04:33,943 --> 00:04:35,058
+Hemodinámica:
+
+105
+00:04:35,058 --> 00:04:36,087
+la pista es:
+
+106
+00:04:36,087 --> 00:04:42,691
+CAP clásico sobrecarga el corazón izquierdo,
+no el derecho (A0051 b, A0053 a,
+
+107
+00:04:42,691 --> 00:04:43,463
+B0429 a).
+
+108
+00:04:43,463 --> 00:04:43,977
+Soplo:
+
+109
+00:04:43,977 --> 00:04:45,007
+la pista es:
+
+110
+00:04:45,007 --> 00:04:48,352
+Shunt invertido = silencioso (A0053 c).
+
+111
+00:04:48,352 --> 00:04:48,952
+Signos:
+
+112
+00:04:48,952 --> 00:04:49,981
+la pista es:
+
+113
+00:04:49,981 --> 00:04:54,012
+Mucosa oral rosada +
+vulva/prepucio cianóticos.
+
+114
+00:04:54,012 --> 00:04:55,042
+Laboratorio:
+
+115
+00:04:55,042 --> 00:04:56,071
+la pista es:
+
+116
+00:04:56,071 --> 00:04:59,930
+Hto alto, nunca bajo por
+hemólisis (A0056 c).
+
+117
+00:04:59,930 --> 00:05:00,960
+Tratamiento:
+
+118
+00:05:00,960 --> 00:05:01,989
+la pista es:
+
+119
+00:05:01,989 --> 00:05:07,049
+Ligar un CAP invertido mata al
+paciente (A0051 d, A0054 d).
+
+120
+00:05:07,049 --> 00:05:07,993
+Pronóstico:
+
+121
+00:05:07,993 --> 00:05:09,022
+la pista es:
+
+122
+00:05:09,022 --> 00:05:10,051
+Hereditario:
+
+123
+00:05:10,051 --> 00:05:13,568
+castrar/no reproducir (A0052 d, A0053 d).
+
+124
+00:05:14,768 --> 00:05:19,344
+Para terminar, los post-its que tienes
+que llevar en la cabeza.
+
+125
+00:05:19,344 --> 00:05:20,215
+CAP CLÁSICO:
+
+126
+00:05:20,215 --> 00:05:23,629
+Maquinaria base izq · AI+VI ·
+ICC izq · cerrar.
+
+127
+00:05:23,629 --> 00:05:24,646
+CAP INVERTIDO:
+
+128
+00:05:24,646 --> 00:05:28,568
+Cianosis caudal · policitemia ·
+sin soplo · NO cerrar.
+
+129
+00:05:28,568 --> 00:05:28,859
+ESA:
+
+130
+00:05:28,859 --> 00:05:32,054
+Raza grande · síncope · atenolol · balón no.
+
+131
+00:05:32,054 --> 00:05:32,272
+EP:
+
+132
+00:05:32,272 --> 00:05:36,195
+Eje a la derecha · balón sí (salvo
+coronaria anómala).
+
+133
+00:05:36,195 --> 00:05:36,703
+FALLOT:
+
+134
+00:05:36,703 --> 00:05:39,245
+EP + CIV + aorta acabalgada + HVD →
+
+135
+00:05:39,245 --> 00:05:40,843
+cianosis generalizada.
+
+136
+00:05:40,843 --> 00:05:41,424
+DOPPLER:
+
+137
+00:05:41,424 --> 00:05:43,603
+Más estenosis = más velocidad.
+
+138
+00:05:43,603 --> 00:05:44,257
+ΔP = 4v².
+
+139
+00:05:45,457 --> 00:05:47,231
+Y esto es lo esencial del tema.
+
+140
+00:05:47,231 --> 00:05:51,124
+Repasa ahora las flashcards y haz el test
+del tema en la plataforma.
+
+141
+00:05:51,124 --> 00:05:54,960
+Cada pregunta que fallas hoy es una que
+aciertas el día del examen.
+
+142
+00:05:54,960 --> 00:05:55,360
+¡Ánimo!
+

@@ -1,0 +1,595 @@
+{
+  "n": 3,
+  "title": "Bloque tres: aparato respiratorio, de la nariz a la pleura",
+  "block": "P",
+  "turns": [
+    {
+      "s": "A",
+      "t": "¡Hola! Bienvenidos a un nuevo episodio. Soy Lucía, estudiante de quinto, y hoy toca el bloque tres: aparato respiratorio. Y como siempre, aquí está Dani."
+    },
+    {
+      "s": "B",
+      "t": "¡Hola, Lucía! Hoy recorremos el aparato respiratorio de arriba abajo: nariz, laringe, tráquea y bronquios, pulmón y pleura. Cuatro temas, y los cuatro caen muchísimo en el examen."
+    },
+    {
+      "s": "A",
+      "t": "Vale, pues empezamos por arriba. La nariz. Me llega un perro con secreción nasal. ¿Qué es lo primero que me pregunto?"
+    },
+    {
+      "s": "B",
+      "t": "Lo primero: ¿es de un lado o de los dos? Esa pregunta sola te ordena medio diagnóstico."
+    },
+    {
+      "s": "A",
+      "t": "¿Por qué importa tanto el lado?"
+    },
+    {
+      "s": "B",
+      "t": "Porque un proceso que afecta solo a un lado suele ser algo local, metido en esa fosa. Un cuerpo extraño, un tumor, una aspergilosis, un absceso en la raíz de un diente o un pólipo. En cambio, si sale por los dos lados, piensa en algo difuso o sistémico."
+    },
+    {
+      "s": "A",
+      "t": "¿Y si empieza por un lado y luego pasa a los dos?"
+    },
+    {
+      "s": "B",
+      "t": "¡Ah, esa es buena! Eso te dice que algo ha destruido el tabique nasal. Y lo que destruye hueso en un perro mayor suele ser un tumor."
+    },
+    {
+      "s": "A",
+      "t": "Vale, apuntado. ¿Y el cultivo de la secreción nasal? Parece lo lógico."
+    },
+    {
+      "s": "B",
+      "t": "Trampa típica: el cultivo nasal se ha preguntado como prueba de primera etapa muy útil, y es falso. La nariz tiene flora normal, así que el cultivo sale positivo incluso en perros sanos. Y además las bacterias casi siempre son secundarias, no la causa primaria."
+    },
+    {
+      "s": "A",
+      "t": "O sea, que si el antibiótico mejora un poco al perro, no significa que fuera una infección primaria."
+    },
+    {
+      "s": "B",
+      "t": "Exacto. Mejora la infección secundaria, pero el problema de fondo sigue ahí."
+    },
+    {
+      "s": "A",
+      "t": "Vamos con el sangrado nasal, la epistaxis. ¿Qué diferencial tengo que tener en la cabeza?"
+    },
+    {
+      "s": "B",
+      "t": "Ojo, que esto lo preguntan siempre. Leishmaniosis, ehrlichiosis, hipertensión arterial sistémica y coagulopatías. Esa lista ha salido como verdadera varias veces."
+    },
+    {
+      "s": "A",
+      "t": "¿Y la leptospirosis?"
+    },
+    {
+      "s": "B",
+      "t": "Esa es la que NO consideras a priori. Salió como la respuesta a «qué causa no incluirías». Así que si ves leptospirosis en una pregunta de epistaxis, sospecha."
+    },
+    {
+      "s": "A",
+      "t": "Y en la práctica, ¿qué hago con un perro que sangra por la nariz?"
+    },
+    {
+      "s": "B",
+      "t": "Primero las causas sistémicas: plaquetas, pruebas de coagulación, presión arterial y serologías. Si todo es normal, entonces imagen de la nariz."
+    },
+    {
+      "s": "A",
+      "t": "Ahí entra el tumor nasal, ¿no?"
+    },
+    {
+      "s": "B",
+      "t": "Sí. Perro de más de diez años, sangrado de un lado, quizá la cara un poco deformada y lagrimeo. Eso es un tumor hasta que se demuestre lo contrario. En el perro suelen ser carcinomas."
+    },
+    {
+      "s": "A",
+      "t": "¿Y el orden de las pruebas?"
+    },
+    {
+      "s": "B",
+      "t": "Regla de oro: imagen siempre antes de tocar. Primero la tomografía computarizada, que llamamos TC, y después la rinoscopia con biopsias. Si haces la rinoscopia primero, el sangrado y la inflamación te estropean la imagen."
+    },
+    {
+      "s": "A",
+      "t": "¿Por qué TC y no radiografía?"
+    },
+    {
+      "s": "B",
+      "t": "Porque la radiografía no distingue bien moco de tejido. La TC ve hueso, senos y la lámina cribosa. La resonancia magnética es mejor para tejido blando y encéfalo. Y en el examen han dado como verdadero que las dos valoran bien la lámina cribosa."
+    },
+    {
+      "s": "A",
+      "t": "Y otra trampa con las biopsias, creo recordar."
+    },
+    {
+      "s": "B",
+      "t": "Sí. Han preguntado si las biopsias sin control endoscópico están contraindicadas siempre. Falso. Se pueden hacer midiendo la distancia hasta el ojo para no pasarse, y muchas veces hacen falta varias biopsias porque la superficie está inflamada y necrótica."
+    },
+    {
+      "s": "A",
+      "t": "Vale. Hongos. ¿Aspergilosis y criptococosis son lo mismo?"
+    },
+    {
+      "s": "B",
+      "t": "¡Para nada! Y aquí la trampa es la especie. Aspergilosis, piensa en perro de hocico largo. Dolor nasal, la narina despigmentada y en la TC cavidades destruidas. Se trata desbridando y con antifúngico tópico, el clotrimazol, siempre que la lámina cribosa esté íntegra."
+    },
+    {
+      "s": "A",
+      "t": "¿Y la criptococosis?"
+    },
+    {
+      "s": "B",
+      "t": "Gato. Esa «nariz de payaso», un bulto sobre el puente nasal. Puede afectar también piel, ojo y sistema nervioso. Se diagnostica detectando el antígeno de la cápsula, y se trata con antifúngico oral durante meses."
+    },
+    {
+      "s": "A",
+      "t": "Me lo apunto así: aspergilosis, perro; criptococosis, gato."
+    },
+    {
+      "s": "B",
+      "t": "Perfecto."
+    },
+    {
+      "s": "A",
+      "t": "¿Y el gato que siempre tiene mocos?"
+    },
+    {
+      "s": "B",
+      "t": "Ahí separa agudo de crónico. Agudo: herpesvirus felino, calicivirus y clamidia. Crónico: la rinosinusitis crónica felina, que es un diagnóstico de exclusión. El herpesvirus suele ser el iniciador: daña los cornetes y luego vienen las bacterias una y otra vez."
+    },
+    {
+      "s": "A",
+      "t": "Entonces no se cura."
+    },
+    {
+      "s": "B",
+      "t": "Lo realista es controlar, no curar. Y hay que decírselo al propietario desde el principio."
+    },
+    {
+      "s": "A",
+      "t": "¿Y la rinitis linfoplasmocitaria?"
+    },
+    {
+      "s": "B",
+      "t": "Es del perro y también de exclusión, con biopsia. Se ha propuesto doxiciclina junto con piroxicam. Y ojo con los absolutos: corticoides de por vida siempre es falso."
+    },
+    {
+      "s": "A",
+      "t": "Pasamos a la laringe y el perro chato. El síndrome braquicefálico."
+    },
+    {
+      "s": "B",
+      "t": "Vale, esto es clave. El componente principal es el paladar blando, demasiado largo y grueso. A eso se suman las narinas estrechas, los cornetes aberrantes y la tráquea pequeña."
+    },
+    {
+      "s": "A",
+      "t": "¿Y la eversión de sáculos y el colapso laríngeo?"
+    },
+    {
+      "s": "B",
+      "t": "Trampa típica: son secundarios, no primarios. ¿Por qué? Porque el perro respira contra una resistencia enorme. Esa presión negativa tan fuerte, día tras día, tira de los sáculos hacia dentro y acaba venciendo el cartílago."
+    },
+    {
+      "s": "A",
+      "t": "Tiene todo el sentido. ¿Y lo digestivo? Porque estos perros vomitan mucho."
+    },
+    {
+      "s": "B",
+      "t": "Sí. Hernia de hiato, esófago redundante, esfínter gastroesofágico incompetente y estenosis pilórica. Lo que NO va con el síndrome es el megaesófago. Esa ha sido una opción trampa."
+    },
+    {
+      "s": "A",
+      "t": "¿Y si es un cachorro? ¿Espero a que crezca?"
+    },
+    {
+      "s": "B",
+      "t": "No, no y no. Se ha preguntado que «se corrige con la edad» y es falso. Empeora. Operar pronto las narinas y el paladar frena los cambios secundarios."
+    },
+    {
+      "s": "A",
+      "t": "Me queda la parálisis laríngea."
+    },
+    {
+      "s": "B",
+      "t": "Imagínate un Labrador viejo, estridor al inspirar que empeora con el ejercicio, el ladrido ronco y tos cuando bebe. Ese es el retrato que sale en el examen."
+    },
+    {
+      "s": "A",
+      "t": "¿Estertor y estridor no son lo mismo?"
+    },
+    {
+      "s": "B",
+      "t": "Espera, que esto aclara mucho. El estertor es un ronquido grave, viene de nariz o faringe. El estridor es agudo, de la laringe. Y si la obstrucción está fuera del tórax, la dificultad es al inspirar."
+    },
+    {
+      "s": "A",
+      "t": "¿Cómo se confirma?"
+    },
+    {
+      "s": "B",
+      "t": "Mirando la laringe con una sedación ligera. Si duermes muy profundo al perro, las cuerdas no se mueven y te inventas una parálisis. Se puede ayudar con doxapram para estimular la respiración."
+    },
+    {
+      "s": "A",
+      "t": "¿Y el tratamiento?"
+    },
+    {
+      "s": "B",
+      "t": "Quirúrgico, la lateralización del aritenoides de un solo lado. Nunca de los dos, porque aumentas el riesgo de aspiración. Y la complicación estrella es la neumonía por aspiración."
+    },
+    {
+      "s": "A",
+      "t": "¿Hay formas congénitas?"
+    },
+    {
+      "s": "B",
+      "t": "Sí: Bouvier de Flandes, Husky siberiano y Bull terrier. Y en el caballo, ojo, la hemiplejía laríngea es del lado izquierdo, porque el nervio laríngeo recurrente izquierdo es más largo."
+    },
+    {
+      "s": "A",
+      "t": "Mini repaso del tema uno."
+    },
+    {
+      "s": "B",
+      "t": "Un lado, problema local. Cultivo nasal, poco útil. Epistaxis: leishmania, ehrlichia, hipertensión y coagulopatía. Imagen antes de tocar. Aspergilosis perro, criptococosis gato. En el perro chato, el paladar manda y lo demás es secundario. Y parálisis laríngea: Labrador viejo, estridor, cirugía unilateral."
+    },
+    {
+      "s": "A",
+      "t": "Tema dos: tráquea y bronquios. El paciente con tos."
+    },
+    {
+      "s": "B",
+      "t": "Empecemos por la tos de las perreras, que ahora llamamos complejo respiratorio infeccioso canino."
+    },
+    {
+      "s": "A",
+      "t": "El perro de la guardería."
+    },
+    {
+      "s": "B",
+      "t": "Ese. Tos seca, arcada al final, empieza tras uno a tres días del contagio, y el perro está alegre y comiendo. Muchos dueños piensan que tiene algo atascado en la garganta."
+    },
+    {
+      "s": "A",
+      "t": "¿Y qué gérmenes son?"
+    },
+    {
+      "s": "B",
+      "t": "Parainfluenza, adenovirus canino tipo dos y Bordetella bronchiseptica. Para los tres hay vacuna. Y entre las bacterias, Bordetella y Mycoplasma."
+    },
+    {
+      "s": "A",
+      "t": "¿Antibiótico?"
+    },
+    {
+      "s": "B",
+      "t": "Ojo, que esto lo preguntan siempre. Si está alegre y sin fiebre, no. Es casi siempre vírico y se pasa solo. Solo si aparece fiebre, falta de apetito o sospecha de neumonía, entonces doxiciclina."
+    },
+    {
+      "s": "A",
+      "t": "Vale. Colapso traqueal."
+    },
+    {
+      "s": "B",
+      "t": "El retrato: Yorkshire obeso, tos de graznido de ganso, que empeora al tirar del collar o al excitarse. Y curiosamente, muchos tienen el hígado grande."
+    },
+    {
+      "s": "A",
+      "t": "¿Y en gatos?"
+    },
+    {
+      "s": "B",
+      "t": "Trampa típica: «afecta igual a perros y gatos». Falso. Es un problema del perro de raza pequeña."
+    },
+    {
+      "s": "A",
+      "t": "Lo de inspiración y espiración siempre me lía."
+    },
+    {
+      "s": "B",
+      "t": "Piénsalo con la física. La tráquea del cuello está fuera del tórax: al inspirar, la presión dentro de la tráquea baja y se colapsa. La tráquea del pecho está rodeada de presión pleural: al espirar o al toser esa presión aprieta y la aplasta."
+    },
+    {
+      "s": "A",
+      "t": "O sea: cuello, inspiración; pecho, espiración."
+    },
+    {
+      "s": "B",
+      "t": "Exacto. Y por eso la radiografía muchas veces no basta. Es un colapso dinámico: hace falta fluoroscopia o traqueoscopia."
+    },
+    {
+      "s": "A",
+      "t": "¿Y el stent?"
+    },
+    {
+      "s": "B",
+      "t": "Es lo último, no lo primero. Primero perder peso, arnés en vez de collar, antitusígeno y corticoide en tandas cortas. Y si además tiene la válvula mitral enferma, trátala, porque suma."
+    },
+    {
+      "s": "A",
+      "t": "Bronquitis crónica canina."
+    },
+    {
+      "s": "B",
+      "t": "Definición de examen: tos durante al menos dos meses en el último año. Es inflamatoria, crónica y progresiva. Perro pequeño o mediano, de mediana edad, tos con arcada y sibilancias."
+    },
+    {
+      "s": "A",
+      "t": "¿Fiebre?"
+    },
+    {
+      "s": "B",
+      "t": "No. Fiebre y anorexia te sacan de la bronquitis y te llevan a algo agudo, como una neumonía. Y el lavado traqueal muestra neutrófilos sin bacterias y mucho moco."
+    },
+    {
+      "s": "A",
+      "t": "¿Tratamiento?"
+    },
+    {
+      "s": "B",
+      "t": "Corticoides, que son la base, ajustados a la dosis mínima que funcione, a veces de por vida. Y si das antitusígeno, acompáñalo de corticoide. Suprimir la tos sin quitar la inflamación es mala estrategia."
+    },
+    {
+      "s": "A",
+      "t": "Y en gatos, el asma."
+    },
+    {
+      "s": "B",
+      "t": "Gato joven o de mediana edad, tos, sibilancias y menos actividad, sin fiebre. ¿El porqué? Hay eosinófilos en la vía aérea y eso provoca una broncoconstricción reversible. En la radiografía se ven los bronquios como donuts y raíles, y los pulmones hiperinsuflados."
+    },
+    {
+      "s": "A",
+      "t": "¿Y en crisis?"
+    },
+    {
+      "s": "B",
+      "t": "Oxígeno, terbutalina y corticoide de acción rápida. Y aquí una trampa que ha salido: «el oxígeno está contraindicado en la crisis». ¡Falso! El oxígeno nunca está contraindicado en un gato que se ahoga."
+    },
+    {
+      "s": "A",
+      "t": "¿Y para el día a día?"
+    },
+    {
+      "s": "B",
+      "t": "Prednisolona oral o corticoides inhalados, como fluticasona. El salbutamol y la terbutalina son broncodilatadores, agonistas beta dos. No los confundas con los corticoides. Y la teofilina transdérmica como primera línea es falso."
+    },
+    {
+      "s": "A",
+      "t": "Algo más sobre el gato que tose."
+    },
+    {
+      "s": "B",
+      "t": "Regla mnemotécnica: el gato que tose no es del corazón. Piensa en vías bajas o en parásitos, como Dirofilaria o Aelurostrongylus."
+    },
+    {
+      "s": "A",
+      "t": "Repaso del tema dos."
+    },
+    {
+      "s": "B",
+      "t": "Perrera: alegre, sin antibiótico. Colapso: perro pequeño, cuello en inspiración, pecho en espiración, stent al final. Bronquitis: dos meses, neutrófilos, corticoide. Asma: eosinófilos, oxígeno siempre. Gato que tose, no es el corazón."
+    },
+    {
+      "s": "A",
+      "t": "Tema tres: el pulmón. ¿Cómo localizo una dificultad respiratoria solo mirando y escuchando?"
+    },
+    {
+      "s": "B",
+      "t": "Vale, esto es clave. Si el esfuerzo es al inspirar, vías altas. Si es al espirar, vías bajas. Si respira rápido y superficial, piensa en pleura. Y si oyes crepitaciones, parénquima: edema o neumonía."
+    },
+    {
+      "s": "A",
+      "t": "Me encanta. Neumonía bacteriana."
+    },
+    {
+      "s": "B",
+      "t": "Primero una idea: casi siempre es secundaria. Algo la ha permitido: aspiración, inmunosupresión, un virus previo. Como trastorno primario es infrecuente."
+    },
+    {
+      "s": "A",
+      "t": "¿Dónde se ve en la radiografía?"
+    },
+    {
+      "s": "B",
+      "t": "Patrón alveolar craneoventral, con broncograma aéreo. Y en la aspiración, sobre todo el lóbulo medio derecho, que es el que queda más declive."
+    },
+    {
+      "s": "A",
+      "t": "¿Cómo la confirmo?"
+    },
+    {
+      "s": "B",
+      "t": "Neutrófilos degenerados con bacterias y un cultivo positivo del lavado. Y ojo: un hemograma normal no la descarta."
+    },
+    {
+      "s": "A",
+      "t": "¿Tratamiento?"
+    },
+    {
+      "s": "B",
+      "t": "Depende de cómo esté. Estable: antibiótico oral, en casa, y revisión a las cuarenta y ocho o setenta y dos horas. Séptico: hospital y antibiótico intravenoso combinado, una fluoroquinolona más ampicilina o clindamicina."
+    },
+    {
+      "s": "A",
+      "t": "¿Y cuánto tiempo? Me suena lo de seis semanas."
+    },
+    {
+      "s": "B",
+      "t": "Trampa típica. «Seis semanas mínimo en todos los casos» es falso. Se ajusta a la evolución, reevaluando a los diez o catorce días. Y la doxiciclina en una neumonía grave, también falso."
+    },
+    {
+      "s": "A",
+      "t": "¿Y el soporte?"
+    },
+    {
+      "s": "B",
+      "t": "Oxígeno, fluidos, nebulización y golpeteo del tórax para movilizar secreciones. Nada de antitusígenos ni diuréticos, porque necesitas que esas secreciones salgan."
+    },
+    {
+      "s": "A",
+      "t": "La neumonía por aspiración, ¿qué causas preguntan?"
+    },
+    {
+      "s": "B",
+      "t": "Enfermedad del esófago, como el megaesófago; vómitos; problemas neurológicos; laringe; faringe y la anestesia. Y lo más importante: si no corriges la causa, vuelve."
+    },
+    {
+      "s": "A",
+      "t": "Edema pulmonar."
+    },
+    {
+      "s": "B",
+      "t": "La mayoría es cardiogénico. Y el tratamiento agudo: oxígeno, furosemida intravenosa y pimobendan. Nunca fluidos."
+    },
+    {
+      "s": "A",
+      "t": "¿Y el otro tipo de edema?"
+    },
+    {
+      "s": "B",
+      "t": "El de permeabilidad: el síndrome de dificultad respiratoria aguda, la electrocución, las convulsiones, la obstrucción alta, la leptospirosis o la pancreatitis. Aquí se rompe la barrera, no sube la presión. Por eso los diuréticos sirven poco y se trata con soporte."
+    },
+    {
+      "s": "A",
+      "t": "¿Y dónde se ve?"
+    },
+    {
+      "s": "B",
+      "t": "Ojo, que esto lo preguntan siempre: el edema de permeabilidad es dorsocaudal. Y una trampa: decir que el edema cardiogénico se ve craneoventral. Falso, eso es la neumonía. En el perro el cardiogénico es perihiliar y caudodorsal; en el gato, parcheado."
+    },
+    {
+      "s": "A",
+      "t": "Y en ecografía, las líneas."
+    },
+    {
+      "s": "B",
+      "t": "Líneas B, verticales desde la pleura, significan pulmón húmedo. Las líneas A son lo normal."
+    },
+    {
+      "s": "A",
+      "t": "Y el tromboembolismo pulmonar."
+    },
+    {
+      "s": "B",
+      "t": "Dificultad respiratoria súbita con una radiografía casi normal. Esa discordancia es la pista. Piensa en enfermedades que coagulan de más, como la anemia hemolítica inmunomediada o el exceso de cortisol."
+    },
+    {
+      "s": "A",
+      "t": "Repaso del tema tres."
+    },
+    {
+      "s": "B",
+      "t": "Inspira, alto; espira, bajo; rápido y superficial, pleura; crepitaciones, pulmón. Neumonía craneoventral, secundaria, antibiótico según estabilidad, sin seis semanas fijas. Edema cardiogénico: furosemida, nunca fluidos. Permeabilidad: dorsocaudal y soporte."
+    },
+    {
+      "s": "A",
+      "t": "Último tema del bloque: la pleura. Me llega un gato que respira rápido y superficial."
+    },
+    {
+      "s": "B",
+      "t": "Regla: primero la aguja. Oxígeno sin estrés, una ecografía rápida del tórax y toracocentesis. La radiografía, después, cuando respire mejor."
+    },
+    {
+      "s": "A",
+      "t": "¿Y cómo distingo líquido de aire auscultando?"
+    },
+    {
+      "s": "B",
+      "t": "Abajo líquido, arriba aire. Silencio en la parte baja del tórax, derrame. Silencio en la parte alta, neumotórax."
+    },
+    {
+      "s": "A",
+      "t": "Clasificar el líquido."
+    },
+    {
+      "s": "B",
+      "t": "Trasudado puro: pocas proteínas y pocas células, típico de la albúmina baja. Trasudado modificado: intermedio, como en el fallo cardiaco. Exudado: muchas proteínas y muchas células."
+    },
+    {
+      "s": "A",
+      "t": "El piotórax."
+    },
+    {
+      "s": "B",
+      "t": "Pus en la pleura. En gatos, bacterias de la boca tras mordeduras; en perros, espigas que migran. Y el tratamiento: tubos de tórax, lavado y antibiótico intravenoso durante semanas. Cirugía si hay espiga o absceso."
+    },
+    {
+      "s": "A",
+      "t": "¿Y si el líquido es amarillo, espeso, sin bacterias, en un gato joven con fiebre?"
+    },
+    {
+      "s": "B",
+      "t": "Peritonitis infecciosa felina, la famosa PIF. Es un exudado, pero no séptico. Trampa: decir que la PIF da un derrame séptico."
+    },
+    {
+      "s": "A",
+      "t": "Quilotórax."
+    },
+    {
+      "s": "B",
+      "t": "Lo confirma que los triglicéridos del líquido son más altos que los de la sangre. Muchos son idiopáticos, y el Afgano y el Shiba están predispuestos."
+    },
+    {
+      "s": "A",
+      "t": "¿Tratamiento?"
+    },
+    {
+      "s": "B",
+      "t": "Ligadura del conducto torácico con extirpación parcial del pericardio. Y esta frase ha salido: la dieta baja en grasa reduce la grasa del quilo, pero no su volumen."
+    },
+    {
+      "s": "A",
+      "t": "Neumotórax."
+    },
+    {
+      "s": "B",
+      "t": "El más frecuente es el traumático, y suele tener buen pronóstico. En pequeños animales suele ser bilateral, porque el mediastino es fino y se comunica."
+    },
+    {
+      "s": "A",
+      "t": "¿Qué veo en la radiografía?"
+    },
+    {
+      "s": "B",
+      "t": "El corazón separado del esternón, como si flotara. Y el pulmón despegado de la pared, sin vasos en la periferia. En ecografía, el punto pulmón es muy específico."
+    },
+    {
+      "s": "A",
+      "t": "¿Y al drenar?"
+    },
+    {
+      "s": "B",
+      "t": "Despacio. Si sacas el aire muy rápido, provocas edema por reexpansión y rompes los sellos de fibrina que estaban cerrando la fuga. Y el oxígeno acelera la reabsorción del aire."
+    },
+    {
+      "s": "A",
+      "t": "¿Y el neumotórax espontáneo?"
+    },
+    {
+      "s": "B",
+      "t": "Ese es otra historia. En perros, por bullas, y recidiva mucho. Pronóstico reservado y, normalmente, cirugía tras una TC."
+    },
+    {
+      "s": "A",
+      "t": "Repaso final del tema cuatro."
+    },
+    {
+      "s": "B",
+      "t": "Primero la aguja. Abajo líquido, arriba aire. Pus igual a tubos. PIF no es séptica. Quilo: triglicéridos y la dieta no reduce el volumen. Neumotórax: trauma, bilateral, corazón flotando y drenar despacio."
+    },
+    {
+      "s": "A",
+      "t": "¡Qué bien, Dani! Me lo llevo todo ordenado."
+    },
+    {
+      "s": "B",
+      "t": "Si recuerdas el porqué de cada cosa, las trampas se caen solas. ¡Nos vemos en el bloque cuatro, el corazón!"
+    },
+    {
+      "s": "A",
+      "t": "¡Hasta la próxima!"
+    }
+  ]
+}

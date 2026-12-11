@@ -238,7 +238,7 @@ route(/^\/tema\/([A-Z]\d\d)(?:\?(.*))?$/, (id, qs) => {
   const t = T[id]; if (!t) { main.innerHTML = '<p>Tema no encontrado.</p>'; return; }
   const st = topicState(id); st.visits++; st.last = Date.now(); if (st.status === 'pend') st.status = 'est'; save(); recent('tema', id, `${id} · ${t.title}`);
   const params = new URLSearchParams(qs || ''); const tab = params.get('tab') || 'lectura';
-  const tabs = [['lectura', '📖 Lectura'], ['resumen', '⚡ Resumen'], ['esquemas', '🖼 Esquemas y dibujos'], ['tablas', '⚖ Tablas'], ['postits', '🟨 Post-its'], ['flash', '🃏 Flashcards'], ['preguntas', '❓ Preguntas'], ['multi', '✅ Multirrespuesta'], ['cortas', '✍ Razonamiento clínico'], ['casos', '🩺 Casos'], ['historico', '🗂 Histórico'], ['videos', '🎬 Vídeo']];
+  const tabs = [['lectura', '📖 Lectura'], ['resumen', '⚡ Resumen'], ['esquemas', '🖼 Esquemas y dibujos'], ['tablas', '⚖ Tablas'], ['postits', '🟨 Post-its'], ['flash', '🃏 Flashcards'], ['preguntas', '❓ Preguntas'], ['multi', '✅ Multirrespuesta'], ['cortas', '✍ Razonamiento clínico'], ['casos', '🩺 Casos'], ['historico', '🗂 Histórico'], ['videos', '🎬 Vídeo'], ['fotos', '📷 Imágenes reales']];
   const s = topicQStats(id);
   const hasVid = (D.videos || []).some(v => v.topic === id);
   main.innerHTML = `<section class="thero" style="--bc:${BLOCK_COLOR[t.block] || 'var(--brand)'}"><div class="ring" style="--p:${pct(s.ok, s.total)}"><div><b>${pct(s.ok, s.total)}%</b><small>aciertos</small></div></div>
@@ -283,6 +283,9 @@ route(/^\/tema\/([A-Z]\d\d)(?:\?(.*))?$/, (id, qs) => {
     body.innerHTML = (t.cases || []).map(c => `<a class="topic-item" href="#/caso/${c.id}"><span class="tt">🩺 ${esc(c.title)}</span><span class="pill">${esc(c.species)}</span><span class="pill">dificultad ${c.difficulty}</span>${S.caseDone[c.id] ? '<span class="status dom">hecho</span>' : ''}</a>`).join('') || '<p class="empty">Sin casos.</p>';
   } else if (tab === 'historico') {
     body.innerHTML = histList(H.filter(h => h.topic === id));
+  } else if (tab === 'fotos') {
+    const ims = ((IMG._topic || {})[id] || []);
+    body.innerHTML = ims.length ? `<p class="hint">Fotografías y radiografías reales con licencia libre (Wikimedia Commons) para poner cara a lo que estudias. Los esquemas originales del tema están en «Esquemas y dibujos».</p><div class="figgrid">${ims.map(m => `<figure class="card" style="padding:10px"><img src="${esc(m.src)}" alt="${esc(m.title)}" loading="lazy" style="width:100%;border-radius:12px;max-height:340px;object-fit:contain;background:#000"><figcaption><b>${esc(m.title)}</b>${m.desc ? `<br><span class="hint">${esc(m.desc.slice(0, 220))}</span>` : ''}<br><span class="credit"><a href="${esc(m.page)}" target="_blank" rel="noopener">${esc(m.credit)}</a></span></figcaption></figure>`).join('')}</div>` : '<p class="empty">Sin imágenes reales para este tema.</p>';
   } else if (tab === 'videos') {
     body.innerHTML = videoList((D.videos || []).filter(v => v.topic === id));
   }
@@ -550,6 +553,12 @@ function videoList(vs) {
   <p class="hint">Voz sintética y diapositivas generadas a partir de los apuntes del tema. Los subtítulos van incrustados.</p>`;
 }
 route(/^\/videos$/, () => { main.innerHTML = `<h1 class="page">🎬 Vídeos por tema</h1>${videoList(D.videos || [])}`; });
+route(/^\/podcast$/, () => {
+  const ps = D.podcast || [];
+  main.innerHTML = `<h1 class="page">🎧 Podcast · Médica sin dramas</h1><p class="hint">Lucía y Dani repasan lo más importante de cada bloque, con el porqué y las trampas de examen. Voces sintéticas. Escúchalo andando, en el bus o antes de dormir.</p>
+  ${ps.length ? ps.map(p => `<div class="card"><h3>Episodio ${p.n} · ${esc(p.title)}</h3><audio controls preload="none" style="width:100%" src="${esc(p.file)}"></audio><div class="row" style="margin-top:8px"><span class="pill">⏱ ${p.minutes} min</span><span class="pill">${esc(BLOCK_NAME[p.block] || '')}</span><label class="hint">Velocidad <select class="spd">${[1, 1.15, 1.25, 1.5, 1.75, 2].map(v => `<option ${v === 1 ? 'selected' : ''}>${v}</option>`).join('')}</select></label></div><details><summary class="btn small" style="margin-top:8px">📄 Transcripción</summary><div class="expl" style="white-space:pre-wrap">${esc(p.text.replace(/\*\*/g, ''))}</div></details></div>`).join('') : '<p class="empty">Episodios en preparación.</p>'}`;
+  $$('.spd').forEach(sel => sel.onchange = () => { sel.closest('.card').querySelector('audio').playbackRate = +sel.value; });
+});
 route(/^\/logros$/, () => {
   const L = levelInfo();
   main.innerHTML = `<h1 class="page">🏅 Logros y progreso</h1>

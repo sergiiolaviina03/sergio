@@ -1,0 +1,590 @@
+1
+00:00:00,500 --> 00:00:01,069
+Tema D 5.
+
+2
+00:00:01,069 --> 00:00:01,891
+Intestino II:
+
+3
+00:00:01,891 --> 00:00:06,505
+diarrea crónica, enteropatías crónicas,
+intestino grueso y estreñimiento.
+
+4
+00:00:06,505 --> 00:00:10,108
+En este vídeo vas a ver lo más
+importante para el examen:
+
+5
+00:00:10,108 --> 00:00:13,142
+la idea general, los mecanismos
+que lo explican,
+
+6
+00:00:13,142 --> 00:00:16,302
+las claves que siempre caen y
+las trampas típicas.
+
+7
+00:00:16,302 --> 00:00:16,998
+Vamos allá.
+
+8
+00:00:18,198 --> 00:00:22,849
+Clasificación funcional de las enteropatías
+crónicas del perro (también se
+
+9
+00:00:22,849 --> 00:00:23,855
+aplica al gato).
+
+10
+00:00:23,855 --> 00:00:26,495
+No son enfermedades con una lesión propia:
+
+11
+00:00:26,495 --> 00:00:29,700
+la histología de FRE, ARE e IRE
+puede ser idéntica;
+
+12
+00:00:29,700 --> 00:00:32,780
+lo que las separa es a qué
+tratamiento responden.
+
+13
+00:00:33,980 --> 00:00:35,865
+Algoritmo de la diarrea crónica.
+
+14
+00:00:35,865 --> 00:00:36,926
+Columna izquierda:
+
+15
+00:00:36,926 --> 00:00:38,634
+qué se descarta en cada paso;
+
+16
+00:00:38,634 --> 00:00:39,106
+derecha:
+
+17
+00:00:39,106 --> 00:00:41,698
+las pruebas y lo que significa la respuesta.
+
+18
+00:00:41,698 --> 00:00:46,294
+La prueba dietética y el ensayo antibiótico se
+hacen antes de la biopsia en el
+
+19
+00:00:46,294 --> 00:00:47,295
+paciente estable;
+
+20
+00:00:47,295 --> 00:00:49,888
+la hipoalbuminemia obliga a biopsiar pronto,
+
+21
+00:00:49,888 --> 00:00:52,893
+porque una PLE no puede esperar
+semanas de ensayos.
+
+22
+00:00:54,093 --> 00:00:57,646
+Vellosidad normal (izquierda) y
+linfangiectasia (derecha).
+
+23
+00:00:57,646 --> 00:01:02,119
+La obstrucción o inflamación del drenaje
+linfático eleva la presión en el
+
+24
+00:01:02,119 --> 00:01:05,121
+quilífero, que se dilata y se
+rompe hacia la luz:
+
+25
+00:01:05,121 --> 00:01:09,349
+se pierde linfa completa, por eso caen a
+la vez albúmina, globulinas,
+
+26
+00:01:09,349 --> 00:01:10,819
+linfocitos y colesterol.
+
+27
+00:01:10,819 --> 00:01:14,924
+En endoscopia se ven «puntos blancos»
+(quilíferos llenos de grasa),
+
+28
+00:01:14,924 --> 00:01:17,069
+más visibles tras una comida grasa.
+
+29
+00:01:18,269 --> 00:01:22,964
+La PLE es una pérdida de «plasma + linfa» y
+por eso afecta a varias familias de
+
+30
+00:01:22,964 --> 00:01:24,033
+analitos a la vez.
+
+31
+00:01:24,033 --> 00:01:28,491
+La combinación panhipoproteinemia +
+hipocolesterolemia + linfopenia es casi
+
+32
+00:01:28,491 --> 00:01:31,760
+patognomónica de PLE frente a
+nefropatía o hepatopatía.
+
+33
+00:01:32,960 --> 00:01:36,178
+La B12 necesita estómago,
+páncreas e íleon intactos.
+
+34
+00:01:36,178 --> 00:01:39,705
+En perro y gato el factor
+intrínseco es sobre todo (gato:
+
+35
+00:01:39,705 --> 00:01:43,914
+exclusivamente) pancreático, a diferencia
+del ser humano (gástrico).
+
+36
+00:01:43,914 --> 00:01:48,308
+Por eso la IPE, la enfermedad ileal y la
+disbiosis bajan la cobalamina.
+
+37
+00:01:49,508 --> 00:01:52,529
+Diarrea crónica = más de 3
+semanas (o recurrente).
+
+38
+00:01:52,529 --> 00:01:54,825
+La aguda dura como máximo 2–3 semanas.
+
+39
+00:01:56,025 --> 00:01:58,498
+Se estudia de forma secuencial:
+
+40
+00:01:58,498 --> 00:02:00,811
+1) causas extraintestinales →
+
+41
+00:02:00,811 --> 00:02:02,885
+2) parásitos/infecciosas →
+
+42
+00:02:02,885 --> 00:02:03,683
+3) dieta →
+
+43
+00:02:03,683 --> 00:02:05,836
+4) microbiota/antibiótico →
+
+44
+00:02:05,836 --> 00:02:06,794
+5) biopsia →
+
+45
+00:02:06,794 --> 00:02:08,389
+6) inmunosupresores.
+
+46
+00:02:08,389 --> 00:02:11,420
+Cada paso «limpia» un grupo de causas.
+
+47
+00:02:12,620 --> 00:02:14,940
+Extraintestinales en el perro:
+
+48
+00:02:14,940 --> 00:02:19,195
+IPE (TLI), pancreatitis (PLI),
+hepatopatía, nefropatía,
+
+49
+00:02:19,195 --> 00:02:22,675
+hipoadrenocorticismo atípico
+(cortisol basal;
+
+50
+00:02:22,675 --> 00:02:23,758
+si ≤ 2 µg/dL →
+
+51
+00:02:23,758 --> 00:02:25,537
+estimulación con ACTH).
+
+52
+00:02:25,537 --> 00:02:26,388
+En el gato:
+
+53
+00:02:26,388 --> 00:02:29,327
+T4 total, FeLV/FIV, TLI y PLI felinas.
+
+54
+00:02:30,527 --> 00:02:35,297
+Cobalamina (B12) se absorbe en el íleon unida
+al factor intrínseco pancreático;
+
+55
+00:02:35,297 --> 00:02:37,833
+baja en IPE, enfermedad ileal y disbiosis.
+
+56
+00:02:37,833 --> 00:02:41,336
+Se suplementa siempre que esté baja
+(o en el límite bajo).
+
+57
+00:02:42,536 --> 00:02:45,331
+Folato se absorbe en el yeyuno proximal:
+
+58
+00:02:45,331 --> 00:02:47,428
+↓ = enfermedad de ID proximal;
+
+59
+00:02:47,428 --> 00:02:50,364
+↑ = disbiosis (síntesis bacteriana) o IPE.
+
+60
+00:02:50,364 --> 00:02:52,950
+Ninguno de los dos da un diagnóstico.
+
+61
+00:02:54,150 --> 00:02:58,796
+Las enteropatías crónicas se clasifican por
+la respuesta al tratamiento:
+
+62
+00:02:58,796 --> 00:03:03,312
+respondedora a la dieta (FRE, la más
+frecuente), a antibióticos (ARE),
+
+63
+00:03:03,312 --> 00:03:07,571
+a inmunosupresores (IRE = la antigua
+IBD) y no respondedora (NRE).
+
+64
+00:03:08,771 --> 00:03:09,850
+Prueba dietética:
+
+65
+00:03:09,850 --> 00:03:13,596
+dieta hidrolizada o de proteína
+nueva, estricta, 2 semanas;
+
+66
+00:03:13,596 --> 00:03:16,898
+el perro mejora en 1–2 semanas,
+el gato en 2–3 días.
+
+67
+00:03:18,098 --> 00:03:18,374
+PLE:
+
+68
+00:03:18,374 --> 00:03:23,135
+hipoalbuminemia y hipoglobulinemia +
+hipocolesterolemia + linfopenia;
+
+69
+00:03:23,135 --> 00:03:25,067
+Yorkshire = linfangiectasia.
+
+70
+00:03:25,067 --> 00:03:30,381
+Dieta ultra baja en grasa, inmunosupresión si
+hay inflamación (prednisolona ±
+
+71
+00:03:30,381 --> 00:03:33,003
+clorambucilo) y tratar complicaciones:
+
+72
+00:03:33,003 --> 00:03:37,626
+trombosis, hipocalcemia
+ionizada/hipomagnesemia, hipocobalaminemia.
+
+73
+00:03:38,826 --> 00:03:44,233
+Bóxer (y Bulldog francés) con colitis
+granulomatosa (= colitis ulcerativa
+
+74
+00:03:44,233 --> 00:03:45,270
+histiocítica):
+
+75
+00:03:45,270 --> 00:03:45,418
+E.
+
+76
+00:03:45,418 --> 00:03:48,826
+coli adherente-invasiva dentro
+de macrófagos →
+
+77
+00:03:48,826 --> 00:03:53,640
+enrofloxacina (penetra en las células),
+no metronidazol/tilosina.
+
+78
+00:03:54,840 --> 00:03:56,023
+Megacolon felino:
+
+79
+00:03:56,023 --> 00:04:00,617
+idiopático (la mayoría), estenosis
+pélvica, lesión nerviosa, Manx.
+
+80
+00:04:00,617 --> 00:04:03,122
+Enemas (nunca de fosfato en gatos) →
+
+81
+00:04:03,122 --> 00:04:05,280
+lactulosa + cisaprida + dieta →
+
+82
+00:04:05,280 --> 00:04:07,925
+colectomía subtotal si es refractario.
+
+83
+00:04:09,125 --> 00:04:12,452
+Ahora, la tabla para
+diferenciarlas en el examen.
+
+84
+00:04:12,452 --> 00:04:12,724
+IPE:
+
+85
+00:04:12,724 --> 00:04:13,539
+la pista es:
+
+86
+00:04:13,539 --> 00:04:18,496
+Pastor alemán joven, polifagia, caquexia,
+heces voluminosas amarillentas,
+
+87
+00:04:18,496 --> 00:04:19,787
+NO hipoalbuminemia.
+
+88
+00:04:19,787 --> 00:04:21,756
+Hipoadrenocorticismo atípico:
+
+89
+00:04:21,756 --> 00:04:22,571
+la pista es:
+
+90
+00:04:22,571 --> 00:04:27,528
+Perro enfermo sin leucograma de estrés
+(linfocitos/eosinófilos normales o
+
+91
+00:04:27,528 --> 00:04:31,739
+altos), Na/K normales, ±
+hipoalbuminemia e hipocolesterolemia.
+
+92
+00:04:31,739 --> 00:04:32,010
+PLE:
+
+93
+00:04:32,010 --> 00:04:32,825
+la pista es:
+
+94
+00:04:32,825 --> 00:04:36,696
+Ascitis/edemas con UPC normal y
+ácidos biliares normales.
+
+95
+00:04:36,696 --> 00:04:37,986
+Disbiosis («SIBO»):
+
+96
+00:04:37,986 --> 00:04:38,801
+la pista es:
+
+97
+00:04:38,801 --> 00:04:40,431
+Sugiere, nunca confirma.
+
+98
+00:04:40,431 --> 00:04:41,925
+Colitis granulomatosa:
+
+99
+00:04:41,925 --> 00:04:42,740
+la pista es:
+
+100
+00:04:42,740 --> 00:04:46,475
+Bóxer/Bulldog francés < 4 años con
+hematoquecia y moco.
+
+101
+00:04:46,475 --> 00:04:49,463
+Linfoma intestinal felino de célula pequeña:
+
+102
+00:04:49,463 --> 00:04:50,278
+la pista es:
+
+103
+00:04:50,278 --> 00:04:53,810
+Gato > 10 años, pérdida de peso,
+muscular engrosada;
+
+104
+00:04:53,810 --> 00:04:55,983
+tto prednisolona + clorambucilo.
+
+105
+00:04:57,183 --> 00:05:02,817
+Para terminar, los post-its que tienes
+que llevar en la cabeza.
+
+106
+00:05:02,817 --> 00:05:03,622
+ID VS IG:
+
+107
+00:05:03,622 --> 00:05:03,890
+ID:
+
+108
+00:05:03,890 --> 00:05:05,321
+volumen, peso ↓;
+
+109
+00:05:05,321 --> 00:05:05,590
+IG:
+
+110
+00:05:05,590 --> 00:05:08,183
+tenesmo, moco, sangre fresca.
+
+111
+00:05:08,183 --> 00:05:08,720
+ORDEN:
+
+112
+00:05:08,720 --> 00:05:10,240
+Extraintestinal →
+
+113
+00:05:10,240 --> 00:05:11,314
+infecciosa →
+
+114
+00:05:11,314 --> 00:05:11,940
+dieta →
+
+115
+00:05:11,940 --> 00:05:13,013
+microbiota →
+
+116
+00:05:13,013 --> 00:05:13,818
+biopsia →
+
+117
+00:05:13,818 --> 00:05:15,249
+inmunosupresión.
+
+118
+00:05:15,249 --> 00:05:15,786
+DIETA:
+
+119
+00:05:15,786 --> 00:05:17,664
+≥ 2 semanas en perro;
+
+120
+00:05:17,664 --> 00:05:18,916
+gato 2–3 días;
+
+121
+00:05:18,916 --> 00:05:19,900
+IgE inútil.
+
+122
+00:05:19,900 --> 00:05:20,883
+FOLATO/B12:
+
+123
+00:05:20,883 --> 00:05:25,713
+Folato ↑ + B12 ↓ = disbiosis
+compatible, inespecífico.
+
+124
+00:05:25,713 --> 00:05:26,071
+PLE:
+
+125
+00:05:26,071 --> 00:05:28,486
+↓ albúmina + ↓ globulinas →
+
+126
+00:05:28,486 --> 00:05:32,779
+dieta ultrabaja en grasa,
+trombosis, Ca/Mg, B12.
+
+127
+00:05:32,779 --> 00:05:33,315
+BÓXER:
+
+128
+00:05:33,315 --> 00:05:35,372
+Colitis granulomatosa →
+
+129
+00:05:35,372 --> 00:05:35,551
+E.
+
+130
+00:05:35,551 --> 00:05:37,250
+coli intracelular →
+
+131
+00:05:37,250 --> 00:05:38,503
+enrofloxacina.
+
+132
+00:05:39,703 --> 00:05:41,467
+Y esto es lo esencial del tema.
+
+133
+00:05:41,467 --> 00:05:45,337
+Repasa ahora las flashcards y haz el test
+del tema en la plataforma.
+
+134
+00:05:45,337 --> 00:05:49,149
+Cada pregunta que fallas hoy es una que
+aciertas el día del examen.
+
+135
+00:05:49,149 --> 00:05:49,548
+¡Ánimo!
+
