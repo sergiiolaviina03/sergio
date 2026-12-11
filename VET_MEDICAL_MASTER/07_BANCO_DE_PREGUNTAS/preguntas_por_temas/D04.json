@@ -1,0 +1,511 @@
+[
+ {
+  "id": "D04-Q001",
+  "subtopic": "D04-mecanismos",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Diarrea que cesa con el ayuno:",
+  "options": [
+   "Osmótica",
+   "Secretora",
+   "Exudativa",
+   "Por hipermotilidad"
+  ],
+  "answer": 0,
+  "explanation": "Depende de solutos ingeridos.",
+  "why_wrong": [
+   "—",
+   "Persiste.",
+   "Persiste.",
+   "No necesariamente."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q002",
+  "subtopic": "D04-mecanismos",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "La diarrea secretora se debe a:",
+  "options": [
+   "Motilidad",
+   "Secreción de Cl⁻ por el CFTR en las criptas",
+   "Solutos no absorbidos",
+   "Pérdida de plasma"
+  ],
+  "answer": 1,
+  "explanation": "Toxinas activan AMPc/GMPc.",
+  "why_wrong": [
+   "Motora.",
+   "—",
+   "Osmótica.",
+   "Exudativa."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q003",
+  "subtopic": "D04-id-ig",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Rasgo de diarrea de intestino grueso:",
+  "options": [
+   "Melena y esteatorrea",
+   "Alimento sin digerir",
+   "Tenesmo, moco, sangre fresca, frecuencia alta",
+   "Gran volumen y pérdida de peso"
+  ],
+  "answer": 2,
+  "explanation": "Colon.",
+  "why_wrong": [
+   "ID.",
+   "ID.",
+   "—",
+   "ID."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0203",
+   "A0180"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q004",
+  "subtopic": "D04-id-ig",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Diarrea de 2 meses, muy voluminosa, sin moco ni sangre, con pérdida de peso:",
+  "options": [
+   "Intestino grueso",
+   "Mixta",
+   "Funcional",
+   "Intestino delgado"
+  ],
+  "answer": 3,
+  "explanation": "Volumen y peso.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0180",
+   "A0176"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q005",
+  "subtopic": "D04-aguda",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "En la diarrea aguda leve:",
+  "options": [
+   "La evaluación diagnóstica no debe ser extensa",
+   "Siempre endoscopia",
+   "Siempre coprocultivo",
+   "Siempre biopsia"
+  ],
+  "answer": 0,
+  "explanation": "Mayoría autolimitante.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "Poco valor.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0202"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q006",
+  "subtopic": "D04-aguda",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Diarrea aguda se define como:",
+  "options": [
+   "Con sangre",
+   "Episodio único, brusco, ≤ 2–3 semanas",
+   "Episodios recurrentes cortos",
+   "> 3 semanas"
+  ],
+  "answer": 1,
+  "explanation": "Definición.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Crónica recurrente.",
+   "Crónica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0202"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q007",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Cachorro con vómitos, diarrea y 6 % de deshidratación:",
+  "options": [
+   "Antidiarreicos",
+   "Antibióticos siempre",
+   "Fluidoterapia IV con cristaloide equilibrado",
+   "Fluidos orales y ayuno"
+  ],
+  "answer": 2,
+  "explanation": "Vómitos + deshidratación.",
+  "why_wrong": [
+   "No.",
+   "Solo con sepsis.",
+   "—",
+   "No tolera."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0173",
+   "B0483"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q008",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "trap",
+  "stem": "El mantenimiento en el cálculo de fluidos se expresa en:",
+  "options": [
+   "mL/kg/hora (80–90)",
+   "mL/kg/semana",
+   "L/h",
+   "mL/kg/día"
+  ],
+  "answer": 3,
+  "explanation": "80–90 mL/kg/h sería tasa de shock.",
+  "why_wrong": [
+   "Trampa (A0173).",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "AAHA/AAFP Fluid Therapy Guidelines 2024",
+  "historical": [
+   "A0173",
+   "B0483"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q009",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Criterio para antibióticos en diarrea aguda:",
+  "options": [
+   "Signos de sepsis: fiebre, neutropenia o leucocitosis grave, hipoglucemia",
+   "Diarrea hemorrágica por sí sola",
+   "Toda diarrea en cachorro",
+   "Moco en heces"
+  ],
+  "answer": 0,
+  "explanation": "Riesgo de translocación.",
+  "why_wrong": [
+   "—",
+   "No (A0179).",
+   "No.",
+   "No."
+  ],
+  "ref": "Jessen LR et al. ENOVAT guidelines, Vet J 2024",
+  "historical": [
+   "B0483",
+   "A0179"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q010",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Metronidazol en colitis aguda:",
+  "options": [
+   "Se da 6 meses",
+   "No acorta la duración de los signos",
+   "Es imprescindible",
+   "Cura en 24 h"
+  ],
+  "answer": 1,
+  "explanation": "Sin beneficio clínico relevante.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "B0487"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q011",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Antidiarreicos (loperamida):",
+  "options": [
+   "Siempre en cachorros",
+   "En diarrea infecciosa invasiva",
+   "Solo a corto plazo (< 5 días) en casos graves que no responden",
+   "Base del tratamiento"
+  ],
+  "answer": 2,
+  "explanation": "Riesgo de retener patógenos.",
+  "why_wrong": [
+   "No.",
+   "Contraindicados.",
+   "—",
+   "No (A0202)."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "B0487",
+   "A0202"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q012",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Dieta en colitis aguda:",
+  "options": [
+   "Rica en grasa",
+   "Sin fibra",
+   "Ayuno prolongado",
+   "Digestible con fibra fermentable"
+  ],
+  "answer": 3,
+  "explanation": "La fibra da AGCC al colonocito.",
+  "why_wrong": [
+   "Trampa (B0487 c).",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "B0487"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q013",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Posbióticos son:",
+  "options": [
+   "Productos o células microbianas inactivadas con efecto beneficioso",
+   "Microorganismos vivos",
+   "Fibra fermentable",
+   "Antibióticos"
+  ],
+  "answer": 0,
+  "explanation": "Definición ISAPP.",
+  "why_wrong": [
+   "—",
+   "Probióticos.",
+   "Prebióticos.",
+   "No."
+  ],
+  "ref": "Salminen S et al. ISAPP consensus on postbiotics, Nat Rev Gastroenterol Hepatol 2021",
+  "historical": [
+   "B0487"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q014",
+  "subtopic": "D04-sdha",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Alteración más frecuente del hemograma en SDHA:",
+  "options": [
+   "Trombocitosis",
+   "Hematocrito muy elevado con proteínas normales",
+   "Anemia",
+   "Leucopenia"
+  ],
+  "answer": 1,
+  "explanation": "Pérdida de plasma completo.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No característica.",
+   "Parvovirus."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "B0484"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q015",
+  "subtopic": "D04-sdha",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "case",
+  "stem": "Bichón con diarrea hemorrágica, taquicardia, TRC prolongado y pulso débil:",
+  "options": [
+   "Revisión en 48 h",
+   "Antidiarreicos",
+   "Hospitalizar y fluidoterapia de shock",
+   "Antibióticos de amplio espectro por la sangre"
+  ],
+  "answer": 2,
+  "explanation": "Hipoperfusión.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "Solo con sepsis."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0179",
+   "B0484"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q016",
+  "subtopic": "D04-parvo",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Hallazgo clave de la parvovirosis canina:",
+  "options": [
+   "Hematocrito muy alto con PT normal",
+   "Eosinofilia",
+   "Hipercalcemia",
+   "Leucopenia (neutropenia)"
+  ],
+  "answer": 3,
+  "explanation": "Destrucción de células en división.",
+  "why_wrong": [
+   "SDHA.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q017",
+  "subtopic": "D04-parvo",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Nutrición en parvovirosis:",
+  "options": [
+   "Enteral precoz",
+   "Ayuno hasta que cese el vómito",
+   "Parenteral siempre",
+   "Solo agua"
+  ],
+  "answer": 0,
+  "explanation": "Acelera la recuperación (Mohr 2003).",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "ref": "Mohr AJ et al. J Vet Intern Med 2003",
+  "historical": [],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

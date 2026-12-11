@@ -2879,6 +2879,2786 @@
   "origen": "original VMM (no procede de examen real)"
  },
  {
+  "id": "C04-Q001",
+  "subtopic": "C04-fisio",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "El taponamiento cardiaco se produce cuando:",
+  "options": [
+   "El líquido ocluye la aorta ascendente",
+   "Aparecen arritmias ventriculares",
+   "La presión intrapericárdica iguala o supera la presión diastólica de las cavidades derechas, que colapsan",
+   "La contractilidad del VI cae por isquemia"
+  ],
+  "answer": 2,
+  "explanation": "Las cavidades derechas, de menor presión, colapsan en diástole y no se llenan → ↓ gasto y ↑ presión venosa sistémica.",
+  "why_wrong": [
+   "No hay oclusión aórtica.",
+   "Las arritmias pueden acompañar pero no lo definen.",
+   "",
+   "No es el mecanismo."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0040"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q002",
+  "subtopic": "C04-fisio",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "En el taponamiento cardiaco crónico del perro es frecuente:",
+  "options": [
+   "Ascitis por fallo derecho",
+   "Edema pulmonar",
+   "Hipertensión sistémica",
+   "Bradicardia sinusal"
+  ],
+  "answer": 0,
+  "explanation": "Fallo derecho: ascitis, ingurgitación yugular, hepatomegalia.",
+  "why_wrong": [
+   "",
+   "Es fallo izquierdo; no típico.",
+   "Hay hipotensión o normotensión.",
+   "Hay taquicardia compensadora."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0040",
+   "A0044"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q003",
+  "subtopic": "C04-fisio",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "El taponamiento cardiaco agudo:",
+  "options": [
+   "Mantiene un gasto adecuado",
+   "Es la presentación más frecuente en perros",
+   "Produce sobre todo ICC izquierda",
+   "Provoca una caída súbita y grave del gasto cardiaco y de la presión arterial"
+  ],
+  "answer": 3,
+  "explanation": "Con poco volumen acumulado rápidamente sube mucho la presión: shock obstructivo.",
+  "why_wrong": [
+   "Falso.",
+   "El crónico es más frecuente.",
+   "Falso.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0043",
+   "B0415",
+   "A0044"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q004",
+  "subtopic": "C04-fisio",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "El pulso paradójico en el derrame pericárdico se debe a:",
+  "options": [
+   "Arritmias frecuentes",
+   "La interdependencia ventricular: en inspiración ↑ llenado derecho desplaza el septo y ↓ el llenado izquierdo",
+   "Bradicardia vagal",
+   "Insuficiencia aórtica"
+  ],
+  "answer": 1,
+  "explanation": "La presión sistólica cae > 10 mmHg en inspiración.",
+  "why_wrong": [
+   "Es un error clásico.",
+   "",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0040"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q005",
+  "subtopic": "C04-clinica",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Hallazgo esperado en un perro con derrame pericárdico grave:",
+  "options": [
+   "Choque de punta aumentado",
+   "Soplo continuo",
+   "Ruidos cardiacos apagados, pulso femoral débil y taquicardia",
+   "Bradicardia sinusal"
+  ],
+  "answer": 2,
+  "explanation": "El líquido amortigua los ruidos; el volumen sistólico bajo debilita el pulso; el simpático acelera la FC.",
+  "why_wrong": [
+   "Está disminuido.",
+   "No es propio.",
+   "",
+   "Hay taquicardia."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0043",
+   "A0045",
+   "B0415"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q006",
+  "subtopic": "C04-ecg",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Alteración del ECG compatible con derrame pericárdico:",
+  "options": [
+   "Complejos de bajo voltaje y alternancia eléctrica",
+   "Aumento de amplitud del QRS",
+   "Ondas P picudas solamente",
+   "Bloqueo AV de 3.er grado"
+  ],
+  "answer": 0,
+  "explanation": "El líquido aísla (bajo voltaje) y el corazón oscila (alternancia).",
+  "why_wrong": [
+   "",
+   "Es lo contrario.",
+   "No característico.",
+   "No característico."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0041",
+   "A0042",
+   "A0044",
+   "A0045",
+   "B0419"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q007",
+  "subtopic": "C04-ecg",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "La alternancia eléctrica es:",
+  "options": [
+   "Alternancia de QRS normales y CVP",
+   "Cambio de eje tras la pericardiocentesis",
+   "Alternancia de taquicardia y bradicardia",
+   "Variación latido a latido de la altura del QRS"
+  ],
+  "answer": 3,
+  "explanation": "Se debe al balanceo del corazón dentro del líquido.",
+  "why_wrong": [
+   "Eso es bigeminismo ventricular.",
+   "No.",
+   "No.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0041",
+   "B0419"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q008",
+  "subtopic": "C04-dx",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "La prueba más sensible para detectar derrame pericárdico es:",
+  "options": [
+   "Radiografía de tórax",
+   "Ecocardiografía",
+   "ECG",
+   "Auscultación"
+  ],
+  "answer": 1,
+  "explanation": "Visualiza el líquido, el colapso de AD y las masas.",
+  "why_wrong": [
+   "Silueta globosa, poco sensible en derrames pequeños.",
+   "",
+   "Inespecífico.",
+   "Poco sensible."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0042"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q009",
+  "subtopic": "C04-etio",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa más frecuente de derrame pericárdico en el perro:",
+  "options": [
+   "Linfoma cardiaco",
+   "ICC por cardiomiopatía",
+   "Neoplasias (hemangiosarcoma, quimiodectoma) y derrame hemorrágico idiopático",
+   "Peritonitis infecciosa"
+  ],
+  "answer": 2,
+  "explanation": "Los tumores y el idiopático explican la mayoría; el linfoma es raro.",
+  "why_wrong": [
+   "Raro.",
+   "Causa en el gato.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0045"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q010",
+  "subtopic": "C04-etio",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Bóxer de 10 años con derrame pericárdico y masa entre aorta y arteria pulmonar:",
+  "options": [
+   "Quimiodectoma (tumor de base del corazón)",
+   "Hemangiosarcoma de AD",
+   "Mesotelioma",
+   "Rotura de AI"
+  ],
+  "answer": 0,
+  "explanation": "Braquicéfalo + masa de base = quimiodectoma, tumor lento.",
+  "why_wrong": [
+   "",
+   "Se localiza en AD/orejuela.",
+   "Difuso, sin masa.",
+   "Perro pequeño con DVC."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0039",
+   "B0417"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q011",
+  "subtopic": "C04-etio",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Asociación especie–causa de derrame pericárdico CORRECTA:",
+  "options": [
+   "Gato: quimiodectoma",
+   "Caballo: reticulopericarditis",
+   "Perro: influenza",
+   "Vaca: reticulopericarditis traumática"
+  ],
+  "answer": 3,
+  "explanation": "Gato: ICC por CMH; caballo: idiopática/influenza; perro: quimiodectoma.",
+  "why_wrong": [
+   "Perro.",
+   "Vaca.",
+   "Caballo.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0039",
+   "B0417"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q012",
+  "subtopic": "C04-etio",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "La causa más frecuente de derrame pericárdico en el gato es:",
+  "options": [
+   "Tumores de base cardiaca",
+   "ICC por cardiomiopatía (CMH)",
+   "Hemangiosarcoma",
+   "Traumatismo"
+  ],
+  "answer": 1,
+  "explanation": "Derrame pequeño que rara vez tapona; también PIF.",
+  "why_wrong": [
+   "Son del perro.",
+   "",
+   "Raro en el gato.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0040"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q013",
+  "subtopic": "C04-etio",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "En el caballo, las causas más frecuentes de derrame pericárdico son:",
+  "options": [
+   "Peritonitis bacterianas",
+   "Quimiodectoma",
+   "Pericarditis idiopática y asociada a infecciones respiratorias (influenza, Streptococcus)",
+   "Rodenticidas"
+  ],
+  "answer": 2,
+  "explanation": "No son peritonitis.",
+  "why_wrong": [
+   "Falso.",
+   "Perro.",
+   "",
+   "No."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., enfermedades del pericardio (pericarditis traumática)",
+  "historical": [
+   "A0044",
+   "A0045"
+  ],
+  "priority": "B",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q014",
+  "subtopic": "C04-tto",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Perro con taponamiento y ascitis. ¿Qué haces primero?",
+  "options": [
+   "Pericardiocentesis",
+   "Furosemida para quitar la ascitis",
+   "Pimobendan",
+   "Fluidoterapia agresiva"
+  ],
+  "answer": 0,
+  "explanation": "El problema es de llenado; drenar el pericardio resuelve la ascitis.",
+  "why_wrong": [
+   "",
+   "Reduce la precarga y empeora el gasto.",
+   "No resuelve el taponamiento.",
+   "Puede usarse con prudencia, pero no sustituye al drenaje."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0044",
+   "B0418"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q015",
+  "subtopic": "C04-tto",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "La pericardiocentesis en el perro se realiza idealmente:",
+  "options": [
+   "Por el lado parasternal izquierdo",
+   "Tras corregir la ascitis con diuréticos",
+   "Con aguja de 25 G",
+   "Por el hemitórax derecho, 4.º–6.º EIC, a la altura de la unión costocondral, con catéter grueso"
+  ],
+  "answer": 3,
+  "explanation": "El lado derecho evita la coronaria principal izquierda y tiene escotadura cardiaca.",
+  "why_wrong": [
+   "No es lo ideal.",
+   "Nunca esperar.",
+   "Calibre demasiado fino.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "B0418"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q016",
+  "subtopic": "C04-tto",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Derrame hemorrágico idiopático que recidiva tras varias pericardiocentesis:",
+  "options": [
+   "Corticoides de por vida",
+   "Pericardiectomía subtotal",
+   "Diuréticos",
+   "Eutanasia"
+  ],
+  "answer": 1,
+  "explanation": "Curativa en la mayoría; se extirpa el pericardio ventral a los nervios frénicos.",
+  "why_wrong": [
+   "Sin eficacia demostrada.",
+   "",
+   "No.",
+   "Pronóstico bueno."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0042",
+   "B0416"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q017",
+  "subtopic": "C04-tto",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Hemorragia pericárdica por rodenticidas anticoagulantes sin taponamiento:",
+  "options": [
+   "Pericardiocentesis siempre",
+   "Pericardiectomía",
+   "Vitamina K1 y plasma; pericardiocentesis solo si hay taponamiento",
+   "Furosemida"
+  ],
+  "answer": 2,
+  "explanation": "El derrame suele ser pequeño; drenar puede reactivar el sangrado.",
+  "why_wrong": [
+   "Falso.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0042"
+  ],
+  "priority": "A",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q018",
+  "subtopic": "C04-tto",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Hemorragia activa al pericardio con taponamiento:",
+  "options": [
+   "Drenar solo lo necesario para aliviar el taponamiento",
+   "Vaciar completamente el saco",
+   "No drenar nunca",
+   "Administrar furosemida"
+  ],
+  "answer": 0,
+  "explanation": "La sangre intrapericárdica comprime y ayuda a frenar el sangrado.",
+  "why_wrong": [
+   "",
+   "Puede reactivar la hemorragia.",
+   "El taponamiento puede matar.",
+   "No."
+  ],
+  "ref": "Ettinger & Feldman 8ª ed., capítulo de enfermedades pericárdicas y tumores cardiacos",
+  "historical": [
+   "B0416"
+  ],
+  "priority": "A",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q019",
+  "subtopic": "C04-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Vaca con edema de papada, yugulares ingurgitadas, fiebre y ruidos de chapoteo. Diagnóstico más probable:",
+  "options": [
+   "Endocarditis tricuspídea",
+   "Mal de altura",
+   "Linfoma",
+   "Reticulopericarditis traumática"
+  ],
+  "answer": 3,
+  "explanation": "Chapoteo/roce + fiebre + dolor xifoideo.",
+  "why_wrong": [
+   "Da soplo, no chapoteo.",
+   "Sin fiebre ni chapoteo.",
+   "Sin chapoteo; masas.",
+   ""
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., enfermedades del pericardio (pericarditis traumática)",
+  "historical": [
+   "A0039"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q020",
+  "subtopic": "C04-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Sobre el manejo de la reticulopericarditis traumática con ICC derecha:",
+  "options": [
+   "Se debe administrar diurético para aliviar los signos",
+   "Generalmente no se trata por el mal pronóstico; en animales valiosos, drenaje/pericardiotomía y antibióticos",
+   "Basta con imán ruminal",
+   "Pimobendan"
+  ],
+  "answer": 1,
+  "explanation": "El diurético no corrige la causa.",
+  "why_wrong": [
+   "Falso.",
+   "",
+   "El imán previene, no cura.",
+   "No."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., enfermedades del pericardio (pericarditis traumática)",
+  "historical": [
+   "A0045"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q001",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Soplo característico del CAP izquierda→derecha:",
+  "options": [
+   "Sistólico de eyección en base derecha",
+   "Holosistólico apical",
+   "Continuo 'en maquinaria' en la base izquierda",
+   "Diastólico decreciente"
+  ],
+  "answer": 2,
+  "explanation": "La presión aórtica supera a la pulmonar en todo el ciclo.",
+  "why_wrong": [
+   "No.",
+   "Propio de insuficiencia mitral.",
+   "",
+   "Insuficiencia aórtica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0051"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q002",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "El CAP izquierda→derecha produce sobrecarga de volumen de:",
+  "options": [
+   "AI y VI",
+   "AD y VD",
+   "Solo la arteria pulmonar",
+   "Ninguna cavidad"
+  ],
+  "answer": 0,
+  "explanation": "El volumen derivado recorre los pulmones y vuelve a AI y VI.",
+  "why_wrong": [
+   "",
+   "Error clásico.",
+   "También, pero el corazón afectado es el izquierdo.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0051",
+   "A0053",
+   "A0054",
+   "B0429"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q003",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Si un CAP izquierda→derecha se descompensa, aparece:",
+  "options": [
+   "ICC derecha con ascitis",
+   "Policitemia",
+   "Cianosis diferencial",
+   "ICC izquierda con edema pulmonar"
+  ],
+  "answer": 3,
+  "explanation": "Por la sobrecarga de AI y VI.",
+  "why_wrong": [
+   "No.",
+   "Propio del invertido.",
+   "Propio del invertido.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0055",
+   "A0056",
+   "B0429"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q004",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "En el CAP invertido (derecha→izquierda) es característico:",
+  "options": [
+   "Soplo continuo intenso",
+   "Cianosis caudal (diferencial) y policitemia",
+   "Anemia por hemólisis",
+   "Pulso saltón"
+  ],
+  "answer": 1,
+  "explanation": "La sangre desaturada entra en la aorta tras las ramas craneales; la hipoxemia estimula la EPO.",
+  "why_wrong": [
+   "Sin soplo o mínimo.",
+   "",
+   "Hto alto.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0052",
+   "A0053",
+   "A0056"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q005",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento del CAP invertido:",
+  "options": [
+   "Ligadura quirúrgica urgente",
+   "Oclusor intravascular",
+   "Cerrar el ductus está contraindicado; manejo médico (flebotomía, sildenafilo)",
+   "Valvuloplastia"
+  ],
+  "answer": 2,
+  "explanation": "El ductus es la válvula de escape del VD.",
+  "why_wrong": [
+   "Mataría al paciente.",
+   "Igualmente contraindicado.",
+   "",
+   "No aplica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0051",
+   "A0054"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q006",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "tf",
+  "stem": "Un perro operado de CAP sin secuelas puede usarse como reproductor porque el defecto es congénito pero no hereditario.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Falso: el CAP es hereditario (p. ej. Caniche); no se debe reproducir.",
+  "why_wrong": [
+   "Ignora la heredabilidad.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0052",
+   "A0053"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q007",
+  "subtopic": "C05-cap",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Cuándo se cierra funcionalmente el conducto arterioso?",
+  "options": [
+   "En las primeras horas tras el nacimiento",
+   "2 semanas antes del parto",
+   "A los 6 meses",
+   "Nunca en el perro"
+  ],
+  "answer": 0,
+  "explanation": "↑ PaO₂ y ↓ PGE₂ contraen el músculo liso ductal; el cierre anatómico tarda días-semanas.",
+  "why_wrong": [
+   "",
+   "Falso.",
+   "Demasiado tarde.",
+   "Falso."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0051",
+   "B0429"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q008",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Origen del CAP en el perro:",
+  "options": [
+   "Infección intrauterina",
+   "Hipertensión pulmonar",
+   "Exceso de prostaglandinas maternas",
+   "Reducción congénita del músculo liso de la pared ductal (tejido elástico tipo aórtico)"
+  ],
+  "answer": 3,
+  "explanation": "La pared no puede contraerse tras el nacimiento.",
+  "why_wrong": [
+   "No.",
+   "Es una consecuencia posible.",
+   "No es la causa en el perro.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "B0429"
+  ],
+  "priority": "B",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q009",
+  "subtopic": "C05-esa",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "El tipo de estenosis aórtica congénita más frecuente en el perro es:",
+  "options": [
+   "Valvular",
+   "Subaórtica (anillo fibroso subvalvular)",
+   "Supravalvular",
+   "Dinámica por CMH"
+  ],
+  "answer": 1,
+  "explanation": "Razas grandes: Terranova, Golden, Rottweiler, Bóxer.",
+  "why_wrong": [
+   "Rara.",
+   "",
+   "Rara.",
+   "No es congénita fija."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0046",
+   "A0048",
+   "B0430"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q010",
+  "subtopic": "C05-esa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "La gravedad de una estenosis aórtica o pulmonar se estima con Doppler espectral porque:",
+  "options": [
+   "La velocidad disminuye a través de la estenosis",
+   "Mide el tamaño de la AI",
+   "La velocidad aumenta y el gradiente se calcula con ΔP = 4v²",
+   "Detecta vegetaciones"
+  ],
+  "answer": 2,
+  "explanation": "Más estenosis = más velocidad; > 80 mmHg (≈ 4,5 m/s) grave.",
+  "why_wrong": [
+   "Error repetido en exámenes.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0046",
+   "A0049",
+   "A0054",
+   "A0055",
+   "B0430"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q011",
+  "subtopic": "C05-esa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signo clínico frecuente en la ESA grave:",
+  "options": [
+   "Síncope y muerte súbita",
+   "Cianosis",
+   "Ascitis precoz",
+   "Soplo diastólico"
+  ],
+  "answer": 0,
+  "explanation": "Isquemia subendocárdica y arritmias ventriculares en el ejercicio.",
+  "why_wrong": [
+   "",
+   "No.",
+   "Rara.",
+   "Es sistólico de eyección."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0048"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q012",
+  "subtopic": "C05-esa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "En la ESA grave del perro:",
+  "options": [
+   "La dilatación con balón es muy eficaz a largo plazo",
+   "Se trata con diuréticos desde el diagnóstico",
+   "Está indicado pimobendan",
+   "La cirugía y el balón no han mejorado la supervivencia; se usa atenolol y restricción de ejercicio"
+  ],
+  "answer": 3,
+  "explanation": "El β-bloqueante reduce el consumo de O₂ y las arritmias.",
+  "why_wrong": [
+   "Falso.",
+   "Sin congestión no.",
+   "Inotropos empeoran la obstrucción.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0046",
+   "A0047",
+   "A0048",
+   "A0049",
+   "B0430"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q013",
+  "subtopic": "C05-esa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "La ESA produce:",
+  "options": [
+   "Hipertrofia concéntrica del VD",
+   "Hipertrofia concéntrica del VI",
+   "Hipertrofia excéntrica del VI",
+   "Dilatación de AD"
+  ],
+  "answer": 1,
+  "explanation": "Sobrecarga de presión del VI.",
+  "why_wrong": [
+   "Sería la EP.",
+   "",
+   "Es de volumen.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0048",
+   "A0049"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q014",
+  "subtopic": "C05-ep",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "ECG típico de la estenosis pulmonar grave:",
+  "options": [
+   "Eje desviado a la izquierda con R altas",
+   "Bajo voltaje",
+   "Desviación del eje a la derecha con S profundas en I, II, III y aVF",
+   "Fibrilación auricular"
+  ],
+  "answer": 2,
+  "explanation": "Hipertrofia del VD.",
+  "why_wrong": [
+   "Hipertrofia del VI.",
+   "Derrame pericárdico.",
+   "",
+   "No típico."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0047",
+   "A0056",
+   "B0427"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q015",
+  "subtopic": "C05-ep",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Hallazgo exploratorio principal de la estenosis pulmonar:",
+  "options": [
+   "Soplo sistólico de eyección en la base izquierda",
+   "Soplo diastólico izquierdo",
+   "Soplo continuo derecho",
+   "Soplo holosistólico apical"
+  ],
+  "answer": 0,
+  "explanation": "Turbulencia en la salida del VD.",
+  "why_wrong": [
+   "",
+   "No.",
+   "No.",
+   "Mitral."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0049",
+   "A0055",
+   "A0056",
+   "B0427"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q016",
+  "subtopic": "C05-ep",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Bulldog inglés con EP grave y coronaria anómala (R2A):",
+  "options": [
+   "Valvuloplastia con balón convencional inmediata",
+   "Pimobendan",
+   "Ligadura",
+   "No se recomienda el balón convencional (riesgo de rotura coronaria); atenolol y técnicas alternativas"
+  ],
+  "answer": 3,
+  "explanation": "La coronaria rodea el tracto de salida del VD.",
+  "why_wrong": [
+   "Riesgo de muerte.",
+   "No.",
+   "No aplica.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "B0427"
+  ],
+  "priority": "A",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q017",
+  "subtopic": "C05-fallot",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Hallazgo que NO corresponde a la tetralogía de Fallot:",
+  "options": [
+   "Vasculatura pulmonar reducida",
+   "Cianosis diferencial solo caudal",
+   "CIV amplia",
+   "Hematocrito elevado"
+  ],
+  "answer": 1,
+  "explanation": "En Fallot la cianosis es generalizada.",
+  "why_wrong": [
+   "Sí corresponde.",
+   "",
+   "Sí corresponde.",
+   "Sí corresponde."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0050",
+   "B0428"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q018",
+  "subtopic": "C05-fallot",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Componentes de la tetralogía de Fallot:",
+  "options": [
+   "EP, estenosis aórtica, CIA e HVD",
+   "CAP, CIV, CIA e HVI",
+   "EP, CIV, dextroposición de la aorta e hipertrofia del VD",
+   "EP, CAP, CIA e HVD"
+  ],
+  "answer": 2,
+  "explanation": "Estenosis pulmonar + CIV + aorta acabalgada + HVD.",
+  "why_wrong": [
+   "Error del distractor histórico.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0054"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q019",
+  "subtopic": "C05-civ",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Sobre la CIV:",
+  "options": [
+   "Suele ser alta (perimembranosa) y da soplo holosistólico en el borde esternal derecho",
+   "Suele localizarse cerca del vértice",
+   "Da cianosis siempre",
+   "El defecto pequeño da soplo débil"
+  ],
+  "answer": 0,
+  "explanation": "Defecto pequeño = soplo fuerte y poca repercusión.",
+  "why_wrong": [
+   "",
+   "Falso.",
+   "Solo si se invierte.",
+   "Al revés."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0055"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q020",
+  "subtopic": "C05-dx",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "tf",
+  "stem": "En el test de microburbujas, las burbujas se generan espontáneamente en el shunt.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Falso: se crean agitando suero salino entre dos jeringas; detectan shunt derecha→izquierda.",
+  "why_wrong": [
+   "",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "B0431"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q001",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "¿Cuál es el bloqueo AV más grave?",
+  "options": [
+   "1.er grado",
+   "2.º grado Mobitz I",
+   "3.er grado (completo)",
+   "Arritmia sinusal"
+  ],
+  "answer": 2,
+  "explanation": "Disociación AV completa con escape ventricular lento: síncope, muerte súbita.",
+  "why_wrong": [
+   "El más leve.",
+   "Puede ser vagal.",
+   "",
+   "Normal."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q002",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento eficaz del BAV de 3.er grado sintomático:",
+  "options": [
+   "Implante de marcapasos",
+   "Digoxina + diltiazem",
+   "Sotalol",
+   "Lidocaína"
+  ],
+  "answer": 0,
+  "explanation": "Los fármacos (teofilina, terbutalina) son paliativos.",
+  "why_wrong": [
+   "",
+   "Deprimen la conducción.",
+   "Deprime la conducción.",
+   "Antiarrítmico ventricular; suprimiría el escape."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057",
+   "B0434"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q003",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "case",
+  "stem": "Golden Retriever de 9 años con síncopes, FC 40 lpm; P regulares sin relación con QRS anchos. Interpretación:",
+  "options": [
+   "BAV de 1.er grado",
+   "Síndrome del seno enfermo",
+   "Bradicardia sinusal",
+   "BAV de 3.er grado"
+  ],
+  "answer": 3,
+  "explanation": "Disociación AV completa con escape ventricular.",
+  "why_wrong": [
+   "PR largo, todas conducen.",
+   "Pausas sinusales sin P.",
+   "Todas las P conducen.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0433"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q004",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "case",
+  "stem": "Pequinés de 10 años con tos; ritmo irregular que varía con la respiración, todas las P seguidas de QRS. Interpretación:",
+  "options": [
+   "Síndrome del seno enfermo",
+   "Arritmia sinusal respiratoria",
+   "BAV de 1.er grado",
+   "Extrasístoles supraventriculares"
+  ],
+  "answer": 1,
+  "explanation": "Variante normal vagal; sugiere que la tos no se debe a ICC.",
+  "why_wrong": [
+   "Habría pausas largas.",
+   "",
+   "PR largo.",
+   "Prematuros con P distinta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0432"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q005",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "El marcapasos errante en el perro:",
+  "options": [
+   "Requiere implante de marcapasos",
+   "Indica BAV",
+   "Es una variación de la morfología de la P por tono vagal, benigna",
+   "Es una taquiarritmia"
+  ],
+  "answer": 2,
+  "explanation": "Se asocia a arritmia sinusal; sin tratamiento.",
+  "why_wrong": [
+   "Falso.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0058"
+  ],
+  "priority": "B",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q006",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "En el BAV de 2.º grado:",
+  "options": [
+   "Algunas P no van seguidas de QRS",
+   "Ninguna P conduce",
+   "El PR es largo pero todas conducen",
+   "No hay ondas P"
+  ],
+  "answer": 0,
+  "explanation": "Mobitz I: PR que se alarga; Mobitz II: PR fijo.",
+  "why_wrong": [
+   "",
+   "3.er grado.",
+   "1.er grado.",
+   "FA."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q007",
+  "subtopic": "C06-fa",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "interpretación",
+  "type": "case",
+  "stem": "Gran Danés de 5 años con disnea y ascitis; ECG rápido, irregular, sin ondas P, QRS estrechos. Interpretación:",
+  "options": [
+   "Taquicardia sinusal",
+   "Taquicardia ventricular",
+   "Taquicardia supraventricular reentrante",
+   "Fibrilación auricular"
+  ],
+  "answer": 3,
+  "explanation": "Irregularmente irregular sin P = FA; típica de raza gigante con CMD.",
+  "why_wrong": [
+   "Regular con P.",
+   "QRS anchos.",
+   "Regular.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0436"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q008",
+  "subtopic": "C06-fa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "En el perro, la fibrilación auricular se debe sobre todo a:",
+  "options": [
+   "Alteraciones electrolíticas",
+   "Cardiopatía con dilatación auricular (CMD, DVC avanzada)",
+   "Hipotiroidismo",
+   "Fármacos"
+  ],
+  "answer": 1,
+  "explanation": "Cuanto mayor la aurícula, más circuitos de reentrada.",
+  "why_wrong": [
+   "No es la causa habitual.",
+   "",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q009",
+  "subtopic": "C06-fa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fármacos principales para controlar la FC en la FA canina:",
+  "options": [
+   "Mexiletina + atenolol",
+   "Lidocaína",
+   "Digoxina y diltiazem",
+   "Atropina"
+  ],
+  "answer": 2,
+  "explanation": "Frenan la conducción por el nodo AV; la combinación es más eficaz.",
+  "why_wrong": [
+   "La mexiletina es antiarrítmico ventricular.",
+   "Ventricular.",
+   "",
+   "Aumenta la FC."
+  ],
+  "ref": "Gelzer et al. 2009, digoxina + diltiazem en FA canina (J Vet Intern Med) y Nelson & Couto 6ª ed., cap. 4",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q010",
+  "subtopic": "C06-fa",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Según la evidencia actual, el control de la FC en la FA canina se logra mejor con:",
+  "options": [
+   "Combinación diltiazem + digoxina",
+   "Diltiazem solo",
+   "Digoxina sola",
+   "Sotalol"
+  ],
+  "answer": 0,
+  "explanation": "Gelzer 2009: la combinación controla mejor la FC que cada uno solo.",
+  "why_wrong": [
+   "",
+   "Menos eficaz solo.",
+   "Lo esperado en el examen como 'primera elección', pero menos eficaz sola.",
+   "No es de elección."
+  ],
+  "ref": "Gelzer et al. 2009, digoxina + diltiazem en FA canina (J Vet Intern Med) y Nelson & Couto 6ª ed., cap. 4",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "A",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q011",
+  "subtopic": "C06-fa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "case",
+  "stem": "Mastín Napolitano de 3 años con disnea súbita, crepitaciones, líneas B y FA. Actuación:",
+  "options": [
+   "Corticoide IV por edema neurogénico",
+   "Radiografía inmediata y antibióticos",
+   "Coloides y furosemida",
+   "Reposo, oxígeno, furosemida y pimobendan IV hasta estabilizar; después control de FC"
+  ],
+  "answer": 3,
+  "explanation": "Edema cardiogénico por CMD con FA.",
+  "why_wrong": [
+   "No hay causa neurogénica.",
+   "Sin datos de neumonía; estresar puede matarlo.",
+   "Los coloides empeoran el edema.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0425"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q012",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fármaco de primera elección en una taquicardia ventricular sostenida en el perro:",
+  "options": [
+   "Digoxina",
+   "Lidocaína IV",
+   "Diltiazem",
+   "Atropina"
+  ],
+  "answer": 1,
+  "explanation": "Bloqueante de canales de Na⁺ (clase Ib); crónico: sotalol.",
+  "why_wrong": [
+   "Proarrítmica ventricular.",
+   "",
+   "Supraventricular.",
+   "Empeoraría."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057",
+   "A0058"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q013",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Antiarrítmico oral de elección para arritmias ventriculares crónicas en Bóxer/Dóberman:",
+  "options": [
+   "Digoxina",
+   "Diltiazem",
+   "Sotalol",
+   "Teofilina"
+  ],
+  "answer": 2,
+  "explanation": "β-bloqueante con efecto de clase III.",
+  "why_wrong": [
+   "Contraindicada.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q014",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Los CVP originados en el VI, en derivación II, son:",
+  "options": [
+   "Predominantemente negativos",
+   "Predominantemente positivos",
+   "Estrechos con P",
+   "Idénticos a los sinusales"
+  ],
+  "answer": 0,
+  "explanation": "Morfología de bloqueo de rama derecha; los del VD son positivos.",
+  "why_wrong": [
+   "",
+   "Eso es origen VD.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0058"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q015",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "interpretación",
+  "type": "case",
+  "stem": "Pastor Alemán de 8 años; ECG con complejos prematuros anchos y raros, sin P, aislados. Interpretación:",
+  "options": [
+   "Extrasístoles supraventriculares",
+   "Taquicardia supraventricular",
+   "Taquicardia ventricular",
+   "Extrasístoles ventriculares"
+  ],
+  "answer": 3,
+  "explanation": "Aislados; TV sería ≥ 4 seguidos.",
+  "why_wrong": [
+   "QRS estrecho con P.",
+   "QRS estrecho.",
+   "Rachas.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0435"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q016",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa extracardiaca frecuente de arritmias ventriculares en el perro:",
+  "options": [
+   "Hipercalcemia leve",
+   "Dilatación-torsión gástrica",
+   "Otitis",
+   "Dermatitis"
+  ],
+  "answer": 1,
+  "explanation": "También esplenopatías, traumatismos, sepsis, hipoxia, hipopotasemia.",
+  "why_wrong": [
+   "No.",
+   "",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q017",
+  "subtopic": "C06-sv",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Los complejos prematuros de la unión AV se caracterizan por:",
+  "options": [
+   "QRS ancho sin P",
+   "P picudas",
+   "QRS estrecho con onda P negativa",
+   "Ausencia total de QRS"
+  ],
+  "answer": 2,
+  "explanation": "Activación auricular retrógrada.",
+  "why_wrong": [
+   "CVP.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0058"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q018",
+  "subtopic": "C06-sv",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué la digoxina sirve en la FA?",
+  "options": [
+   "Aumenta el tono vagal y frena la conducción por el nodo AV",
+   "Acorta el periodo refractario ventricular",
+   "Convierte siempre a ritmo sinusal",
+   "Es un potente inotropo"
+  ],
+  "answer": 0,
+  "explanation": "Reduce la respuesta ventricular; inotropo débil.",
+  "why_wrong": [
+   "",
+   "No.",
+   "Rara vez.",
+   "Débil."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q019",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "tf",
+  "stem": "Un perro con arritmia sinusal respiratoria marcada probablemente no está en ICC.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 0,
+  "explanation": "Verdadero: la ICC activa el simpático y retira el tono vagal (taquicardia sinusal regular).",
+  "why_wrong": [
+   "",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0432"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q020",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "La lidocaína es poco eficaz si existe:",
+  "options": [
+   "Hipercolesterolemia",
+   "Hipernatremia",
+   "Hiperglucemia",
+   "Hipopotasemia"
+  ],
+  "answer": 3,
+  "explanation": "Corregir K⁺ y Mg²⁺.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [],
+  "priority": "B",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q001",
+  "subtopic": "D01-aproximacion",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Disfagia es:",
+  "options": [
+   "Dificultad para prender, masticar, formar el bolo o tragar",
+   "Expulsión pasiva de contenido esofágico",
+   "Expulsión activa de contenido gástrico",
+   "Dolor abdominal"
+  ],
+  "answer": 0,
+  "explanation": "Se observa mientras el animal come.",
+  "why_wrong": [
+   "—",
+   "Regurgitación.",
+   "Vómito.",
+   "Cólico."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q002",
+  "subtopic": "D01-aproximacion",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Fases en que se localiza la disfagia:",
+  "options": [
+   "Solo oral",
+   "Oral, faríngea, cricofaríngea",
+   "Cefálica, gástrica, intestinal",
+   "Esofágica y gástrica"
+  ],
+  "answer": 1,
+  "explanation": "Clasificación funcional.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Fases de secreción.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q003",
+  "subtopic": "D01-cricofaringea",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Técnica de imagen de elección en disfagia cricofaríngea:",
+  "options": [
+   "Ecografía",
+   "TC",
+   "Videofluoroscopia",
+   "Radiografía simple"
+  ],
+  "answer": 2,
+  "explanation": "Valora dinámicamente la coordinación faringe-esfínter.",
+  "why_wrong": [
+   "No.",
+   "Estática.",
+   "—",
+   "Estática."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0185"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q004",
+  "subtopic": "D01-cricofaringea",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Disfagia cricofaríngea:",
+  "options": [
+   "Debilidad de la lengua",
+   "Megaesófago",
+   "Obstrucción pilórica",
+   "Falta de relajación del EES (acalasia) o incoordinación con la faringe (asincronía)"
+  ],
+  "answer": 3,
+  "explanation": "Enfermedad neuromuscular del esfínter esofágico superior.",
+  "why_wrong": [
+   "Oral.",
+   "Esófago.",
+   "Estómago.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0186"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q005",
+  "subtopic": "D01-cricofaringea",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamientos de la acalasia cricofaríngea:",
+  "options": [
+   "Miotomía/miectomía cricofaríngea o toxina botulínica",
+   "Toxina tetánica",
+   "Metoclopramida",
+   "Prednisolona"
+  ],
+  "answer": 0,
+  "explanation": "Ambos reducen el tono del EES.",
+  "why_wrong": [
+   "—",
+   "Produce espasmo, no relajación.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "B0449",
+   "A0185",
+   "A0186"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q006",
+  "subtopic": "D01-cricofaringea",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "trap",
+  "stem": "Riesgo de la miotomía en la asincronía cricofaríngea:",
+  "options": [
+   "Produce trismo",
+   "Puede empeorar la aspiración",
+   "Ninguno",
+   "Causa megaesófago siempre"
+  ],
+  "answer": 1,
+  "explanation": "Con la faringe descoordinada, abrir el esfínter facilita la aspiración.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Falso.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q007",
+  "subtopic": "D01-cricofaringea",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signo típico de la disfagia cricofaríngea:",
+  "options": [
+   "Vómito biliar",
+   "Melena",
+   "Múltiples intentos de deglución y salida de alimento por la nariz",
+   "Imposibilidad de abrir la boca"
+  ],
+  "answer": 2,
+  "explanation": "El bolo no pasa el EES.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "MMM."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "B0449"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q008",
+  "subtopic": "D01-mmm",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Presentación típica de la miositis de los músculos masticadores:",
+  "options": [
+   "Imposibilidad de cerrar la boca",
+   "Debilidad de extremidades",
+   "Megaesófago",
+   "Imposibilidad de abrir la boca (trismo) y dolor"
+  ],
+  "answer": 3,
+  "explanation": "Inflamación de músculos con fibras 2M.",
+  "why_wrong": [
+   "Neuropatía del trigémino.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0186"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q009",
+  "subtopic": "D01-mmm",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Prueba de elección en MMM:",
+  "options": [
+   "Anticuerpos frente a fibras tipo 2M",
+   "Anticuerpos frente a fibras 2C",
+   "AChR",
+   "CK sola"
+  ],
+  "answer": 0,
+  "explanation": "Falsos negativos tras corticoides.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "Miastenia.",
+   "Inespecífica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0186",
+   "B0449"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q010",
+  "subtopic": "D01-mmm",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de la MMM:",
+  "options": [
+   "Antibióticos",
+   "Prednisolona inmunosupresora con reducción lenta",
+   "Bedinvetmab",
+   "Forzar la apertura bajo anestesia"
+  ],
+  "answer": 1,
+  "explanation": "Proceso inmunomediado.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Anti-NGF para artrosis.",
+   "Daña."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "B0449"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q011",
+  "subtopic": "D01-oral",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Disfagia oral:",
+  "options": [
+   "Fallo del EES",
+   "Regurgitación",
+   "Dificultad para prender, masticar o llevar el bolo a la base de la lengua",
+   "Dificultad para pasar el bolo de la base de la lengua a la faringe"
+  ],
+  "answer": 2,
+  "explanation": "El paso a faringe es fase faríngea.",
+  "why_wrong": [
+   "Cricofaríngea.",
+   "Esófago.",
+   "—",
+   "Faríngea."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "B0449"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q012",
+  "subtopic": "D01-aspiracion",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Consistencia del alimento en disfagia faríngea/cricofaríngea:",
+  "options": [
+   "Líquidos",
+   "Pienso seco duro",
+   "Ayuno",
+   "Paté o bolos blandos, ajustando al paciente"
+  ],
+  "answer": 3,
+  "explanation": "Los líquidos se aspiran más fácilmente.",
+  "why_wrong": [
+   "Aumentan aspiración.",
+   "Difícil.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0185"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q013",
+  "subtopic": "D01-faringea",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Para el diagnóstico etiológico de la disfagia faríngea:",
+  "options": [
+   "Vídeo + exploración neurológica + videofluoroscopia y pruebas de la causa",
+   "Basta un vídeo",
+   "Solo radiografía",
+   "Solo CK"
+  ],
+  "answer": 0,
+  "explanation": "El vídeo localiza la fase, no la causa.",
+  "why_wrong": [
+   "—",
+   "Insuficiente.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "B0449"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q014",
+  "subtopic": "D01-aspiracion",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Complicación principal de la disfagia faríngea:",
+  "options": [
+   "Hepatitis",
+   "Neumonía por aspiración",
+   "Úlcera gástrica",
+   "Pancreatitis"
+  ],
+  "answer": 1,
+  "explanation": "Paso de alimento a vías aéreas.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D01-Q015",
+  "subtopic": "D01-cricofaringea",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Toxina botulínica vs tetánica:",
+  "options": [
+   "La tetánica relaja el EES",
+   "La botulínica causa trismo",
+   "Botulínica bloquea liberación de ACh (parálisis flácida); tetánica bloquea interneuronas inhibidoras (espasmo)",
+   "Ambas relajan"
+  ],
+  "answer": 2,
+  "explanation": "Por eso se usa la botulínica.",
+  "why_wrong": [
+   "Al revés.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0185",
+   "A0186"
+  ],
+  "priority": "B",
+  "topic": "D01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q001",
+  "subtopic": "D02-regurgitacion",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signo característico del megaesófago:",
+  "options": [
+   "Regurgitación",
+   "Vómitos profusos",
+   "Diarrea",
+   "Tenesmo"
+  ],
+  "answer": 0,
+  "explanation": "Expulsión pasiva de contenido esofágico.",
+  "why_wrong": [
+   "—",
+   "Trampa clásica.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0188"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q002",
+  "subtopic": "D02-regurgitacion",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Primera prueba ante regurgitación:",
+  "options": [
+   "Biopsia",
+   "Radiografía de tórax",
+   "Endoscopia gástrica",
+   "Ecografía abdominal"
+  ],
+  "answer": 1,
+  "explanation": "Dilatación, objetos, neumonía.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Después.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q003",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Pruebas en megaesófago adquirido:",
+  "options": [
+   "TLI",
+   "Ácidos biliares",
+   "Anticuerpos anti-AChR, cortisol basal/ACTH, T4/TSH, CK",
+   "Supresión con dexametasona"
+  ],
+  "answer": 2,
+  "explanation": "Causas secundarias tratables.",
+  "why_wrong": [
+   "Páncreas.",
+   "Hígado.",
+   "—",
+   "Es para Cushing."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0169",
+   "A0183",
+   "B0450"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q004",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "trap",
+  "stem": "Endocrinopatía asociada a megaesófago:",
+  "options": [
+   "Hiperadrenocorticismo",
+   "Hipertiroidismo",
+   "Diabetes insípida",
+   "Hipoadrenocorticismo"
+  ],
+  "answer": 3,
+  "explanation": "Debilidad muscular por déficit de cortisol/electrolitos.",
+  "why_wrong": [
+   "Trampa (A0183).",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0183",
+   "A0188"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q005",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa secundaria más frecuente de megaesófago adquirido:",
+  "options": [
+   "Miastenia gravis",
+   "Hipotiroidismo",
+   "Plomo",
+   "Botulismo"
+  ],
+  "answer": 0,
+  "explanation": "≈ 25 % de los adquiridos.",
+  "why_wrong": [
+   "—",
+   "Asociación discutida.",
+   "Rara.",
+   "Rara."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q006",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Manejo dietético del megaesófago:",
+  "options": [
+   "Solo pienso seco",
+   "Varias tomas, consistencia ajustada al paciente, en posición vertical",
+   "Una toma con comedero elevado",
+   "Ayuno"
+  ],
+  "answer": 1,
+  "explanation": "La gravedad sustituye al peristaltismo.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Falso (B0450).",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0169",
+   "B0450",
+   "A0183"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q007",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Metoclopramida en el megaesófago canino:",
+  "options": [
+   "Curativa",
+   "Indicada en dosis altas",
+   "No indicada: el esófago canino es estriado",
+   "Indicada para aumentar la contracción"
+  ],
+  "answer": 2,
+  "explanation": "Actúa sobre músculo liso.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "Falso."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0169",
+   "A0183",
+   "B0450",
+   "A0188"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q008",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fármaco que relaja el esfínter esofágico inferior y puede ayudar en megaesófago:",
+  "options": [
+   "Cisaprida",
+   "Metoclopramida",
+   "Betanecol",
+   "Sildenafilo"
+  ],
+  "answer": 3,
+  "explanation": "Inhibidor de PDE5 (Quintavalla 2017).",
+  "why_wrong": [
+   "Aumenta tono.",
+   "Aumenta tono.",
+   "No.",
+   "—"
+  ],
+  "ref": "Quintavalla F et al. J Vet Intern Med 2017",
+  "historical": [
+   "B0450"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q009",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Cirugía en megaesófago canino idiopático:",
+  "options": [
+   "No recomendada (cardioplastia no indicada)",
+   "Cardioplastia de elección",
+   "Miectomía cricofaríngea",
+   "Esofagectomía"
+  ],
+  "answer": 0,
+  "explanation": "No es una acalasia del EEI.",
+  "why_wrong": [
+   "—",
+   "Falso (B0450 c).",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "B0450"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q010",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de la miastenia gravis con megaesófago:",
+  "options": [
+   "Cirugía",
+   "Piridostigmina y alimentación vertical",
+   "Metoclopramida",
+   "Prednisolona a dosis altas siempre"
+  ],
+  "answer": 1,
+  "explanation": "Anticolinesterásico.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "Puede empeorar."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q011",
+  "subtopic": "D02-esofagitis",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Prueba más fiable para esofagitis:",
+  "options": [
+   "Ecografía",
+   "Radiografía simple",
+   "Endoscopia",
+   "Radiografía de contraste"
+  ],
+  "answer": 2,
+  "explanation": "Visualiza la mucosa.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "Poco sensible (A0187)."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0187"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q012",
+  "subtopic": "D02-esofagitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa frecuente de esofagitis en el perro:",
+  "options": [
+   "Pancreatitis",
+   "Hepatitis",
+   "Cistitis",
+   "Reflujo gastroesofágico durante la anestesia"
+  ],
+  "answer": 3,
+  "explanation": "Reducción del tono del EEI.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0187"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q013",
+  "subtopic": "D02-esofagitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Estenosis esofágica en el gato tras:",
+  "options": [
+   "Doxiciclina o clindamicina en pastilla sin agua",
+   "Amoxicilina en suspensión",
+   "Insulina",
+   "Meloxicam oral líquido"
+  ],
+  "answer": 0,
+  "explanation": "Retención de la pastilla.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q014",
+  "subtopic": "D02-esofagitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de la esofagitis:",
+  "options": [
+   "AINE",
+   "IBP + sucralfato ± procinético (reflujo)",
+   "Maropitant como procinético",
+   "Metronidazol"
+  ],
+  "answer": 1,
+  "explanation": "El maropitant no es procinético.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Trampa (A0187).",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0187"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q015",
+  "subtopic": "D02-cuerpo",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signos de cuerpo extraño esofágico:",
+  "options": [
+   "Diarrea",
+   "Ictericia",
+   "Regurgitación, ptialismo, deglución repetida",
+   "Vómito biliar"
+  ],
+  "answer": 2,
+  "explanation": "Obstrucción esofágica.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "Trampa (A0189)."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0189"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q016",
+  "subtopic": "D02-cuerpo",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Complicación grave de cuerpo extraño esofágico en carnívoros:",
+  "options": [
+   "Pancreatitis",
+   "Megacolon",
+   "Úlcera duodenal",
+   "Fístula broncoesofágica"
+  ],
+  "answer": 3,
+  "explanation": "Perforación hacia bronquio.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0189"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q017",
+  "subtopic": "D02-anillo",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Cachorro que regurgita al pasar a sólidos; Rx: dilatación craneal al corazón:",
+  "options": [
+   "Arco aórtico derecho persistente",
+   "Megaesófago idiopático",
+   "Cuerpo extraño gástrico",
+   "Hernia de hiato"
+  ],
+  "answer": 0,
+  "explanation": "Anillo vascular.",
+  "why_wrong": [
+   "—",
+   "Generalizada.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
   "id": "D03-Q001",
   "subtopic": "D03-vomito",
   "species": "perro",
@@ -4179,6 +6959,515 @@
   ],
   "priority": "C",
   "topic": "D03",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q001",
+  "subtopic": "D04-mecanismos",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Diarrea que cesa con el ayuno:",
+  "options": [
+   "Osmótica",
+   "Secretora",
+   "Exudativa",
+   "Por hipermotilidad"
+  ],
+  "answer": 0,
+  "explanation": "Depende de solutos ingeridos.",
+  "why_wrong": [
+   "—",
+   "Persiste.",
+   "Persiste.",
+   "No necesariamente."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q002",
+  "subtopic": "D04-mecanismos",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "La diarrea secretora se debe a:",
+  "options": [
+   "Motilidad",
+   "Secreción de Cl⁻ por el CFTR en las criptas",
+   "Solutos no absorbidos",
+   "Pérdida de plasma"
+  ],
+  "answer": 1,
+  "explanation": "Toxinas activan AMPc/GMPc.",
+  "why_wrong": [
+   "Motora.",
+   "—",
+   "Osmótica.",
+   "Exudativa."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q003",
+  "subtopic": "D04-id-ig",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Rasgo de diarrea de intestino grueso:",
+  "options": [
+   "Melena y esteatorrea",
+   "Alimento sin digerir",
+   "Tenesmo, moco, sangre fresca, frecuencia alta",
+   "Gran volumen y pérdida de peso"
+  ],
+  "answer": 2,
+  "explanation": "Colon.",
+  "why_wrong": [
+   "ID.",
+   "ID.",
+   "—",
+   "ID."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0203",
+   "A0180"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q004",
+  "subtopic": "D04-id-ig",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Diarrea de 2 meses, muy voluminosa, sin moco ni sangre, con pérdida de peso:",
+  "options": [
+   "Intestino grueso",
+   "Mixta",
+   "Funcional",
+   "Intestino delgado"
+  ],
+  "answer": 3,
+  "explanation": "Volumen y peso.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0180",
+   "A0176"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q005",
+  "subtopic": "D04-aguda",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "En la diarrea aguda leve:",
+  "options": [
+   "La evaluación diagnóstica no debe ser extensa",
+   "Siempre endoscopia",
+   "Siempre coprocultivo",
+   "Siempre biopsia"
+  ],
+  "answer": 0,
+  "explanation": "Mayoría autolimitante.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "Poco valor.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0202"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q006",
+  "subtopic": "D04-aguda",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Diarrea aguda se define como:",
+  "options": [
+   "Con sangre",
+   "Episodio único, brusco, ≤ 2–3 semanas",
+   "Episodios recurrentes cortos",
+   "> 3 semanas"
+  ],
+  "answer": 1,
+  "explanation": "Definición.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Crónica recurrente.",
+   "Crónica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0202"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q007",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Cachorro con vómitos, diarrea y 6 % de deshidratación:",
+  "options": [
+   "Antidiarreicos",
+   "Antibióticos siempre",
+   "Fluidoterapia IV con cristaloide equilibrado",
+   "Fluidos orales y ayuno"
+  ],
+  "answer": 2,
+  "explanation": "Vómitos + deshidratación.",
+  "why_wrong": [
+   "No.",
+   "Solo con sepsis.",
+   "—",
+   "No tolera."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0173",
+   "B0483"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q008",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "trap",
+  "stem": "El mantenimiento en el cálculo de fluidos se expresa en:",
+  "options": [
+   "mL/kg/hora (80–90)",
+   "mL/kg/semana",
+   "L/h",
+   "mL/kg/día"
+  ],
+  "answer": 3,
+  "explanation": "80–90 mL/kg/h sería tasa de shock.",
+  "why_wrong": [
+   "Trampa (A0173).",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "AAHA/AAFP Fluid Therapy Guidelines 2024",
+  "historical": [
+   "A0173",
+   "B0483"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q009",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Criterio para antibióticos en diarrea aguda:",
+  "options": [
+   "Signos de sepsis: fiebre, neutropenia o leucocitosis grave, hipoglucemia",
+   "Diarrea hemorrágica por sí sola",
+   "Toda diarrea en cachorro",
+   "Moco en heces"
+  ],
+  "answer": 0,
+  "explanation": "Riesgo de translocación.",
+  "why_wrong": [
+   "—",
+   "No (A0179).",
+   "No.",
+   "No."
+  ],
+  "ref": "Jessen LR et al. ENOVAT guidelines, Vet J 2024",
+  "historical": [
+   "B0483",
+   "A0179"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q010",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Metronidazol en colitis aguda:",
+  "options": [
+   "Se da 6 meses",
+   "No acorta la duración de los signos",
+   "Es imprescindible",
+   "Cura en 24 h"
+  ],
+  "answer": 1,
+  "explanation": "Sin beneficio clínico relevante.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "B0487"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q011",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Antidiarreicos (loperamida):",
+  "options": [
+   "Siempre en cachorros",
+   "En diarrea infecciosa invasiva",
+   "Solo a corto plazo (< 5 días) en casos graves que no responden",
+   "Base del tratamiento"
+  ],
+  "answer": 2,
+  "explanation": "Riesgo de retener patógenos.",
+  "why_wrong": [
+   "No.",
+   "Contraindicados.",
+   "—",
+   "No (A0202)."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "B0487",
+   "A0202"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q012",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Dieta en colitis aguda:",
+  "options": [
+   "Rica en grasa",
+   "Sin fibra",
+   "Ayuno prolongado",
+   "Digestible con fibra fermentable"
+  ],
+  "answer": 3,
+  "explanation": "La fibra da AGCC al colonocito.",
+  "why_wrong": [
+   "Trampa (B0487 c).",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "B0487"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q013",
+  "subtopic": "D04-tratamiento",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Posbióticos son:",
+  "options": [
+   "Productos o células microbianas inactivadas con efecto beneficioso",
+   "Microorganismos vivos",
+   "Fibra fermentable",
+   "Antibióticos"
+  ],
+  "answer": 0,
+  "explanation": "Definición ISAPP.",
+  "why_wrong": [
+   "—",
+   "Probióticos.",
+   "Prebióticos.",
+   "No."
+  ],
+  "ref": "Salminen S et al. ISAPP consensus on postbiotics, Nat Rev Gastroenterol Hepatol 2021",
+  "historical": [
+   "B0487"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q014",
+  "subtopic": "D04-sdha",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Alteración más frecuente del hemograma en SDHA:",
+  "options": [
+   "Trombocitosis",
+   "Hematocrito muy elevado con proteínas normales",
+   "Anemia",
+   "Leucopenia"
+  ],
+  "answer": 1,
+  "explanation": "Pérdida de plasma completo.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No característica.",
+   "Parvovirus."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "B0484"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q015",
+  "subtopic": "D04-sdha",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "case",
+  "stem": "Bichón con diarrea hemorrágica, taquicardia, TRC prolongado y pulso débil:",
+  "options": [
+   "Revisión en 48 h",
+   "Antidiarreicos",
+   "Hospitalizar y fluidoterapia de shock",
+   "Antibióticos de amplio espectro por la sangre"
+  ],
+  "answer": 2,
+  "explanation": "Hipoperfusión.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "Solo con sepsis."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [
+   "A0179",
+   "B0484"
+  ],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q016",
+  "subtopic": "D04-parvo",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Hallazgo clave de la parvovirosis canina:",
+  "options": [
+   "Hematocrito muy alto con PT normal",
+   "Eosinofilia",
+   "Hipercalcemia",
+   "Leucopenia (neutropenia)"
+  ],
+  "answer": 3,
+  "explanation": "Destrucción de células en división.",
+  "why_wrong": [
+   "SDHA.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 28 y 33 (diarrea; trastornos intestinales)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D04-Q017",
+  "subtopic": "D04-parvo",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Nutrición en parvovirosis:",
+  "options": [
+   "Enteral precoz",
+   "Ayuno hasta que cese el vómito",
+   "Parenteral siempre",
+   "Solo agua"
+  ],
+  "answer": 0,
+  "explanation": "Acelera la recuperación (Mohr 2003).",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "ref": "Mohr AJ et al. J Vet Intern Med 2003",
+  "historical": [],
+  "priority": "A",
+  "topic": "D04",
   "origen": "original VMM (no procede de examen real)"
  },
  {
@@ -6568,6 +9857,1213 @@
   ],
   "priority": "A",
   "topic": "D07",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q001",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Prueba sérica más sensible y específica para pancreatitis canina:",
+  "options": [
+   "cPLI (lipasa pancreática específica)",
+   "TLI",
+   "Amilasa",
+   "Lipasa catalítica"
+  ],
+  "answer": 0,
+  "explanation": "Inmunoensayo de lipasa de origen pancreático.",
+  "why_wrong": [
+   "—",
+   "Es para IPE.",
+   "Poco específica.",
+   "Poco específica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0224",
+   "B0457"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q002",
+  "subtopic": "D08-pancreatitis",
+  "species": "gato",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Prueba útil en pancreatitis felina:",
+  "options": [
+   "No existe ninguna",
+   "fPLI",
+   "Amilasa",
+   "TLI"
+  ],
+  "answer": 1,
+  "explanation": "fPLI suficientemente sensible y específica.",
+  "why_wrong": [
+   "Falso.",
+   "—",
+   "Inútil en gato.",
+   "IPE."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0220",
+   "B0456"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q003",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Factor predisponente importante de pancreatitis en el perro:",
+  "options": [
+   "Leucemia felina",
+   "Anorexia",
+   "Obesidad y comida grasa",
+   "Delgadez"
+  ],
+  "answer": 2,
+  "explanation": "Además hipertrigliceridemia (Schnauzer).",
+  "why_wrong": [
+   "Gato, no relevante.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0225"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q004",
+  "subtopic": "D08-pancreatitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "En el gato la pancreatitis se asocia sobre todo a:",
+  "options": [
+   "Obesidad extrema",
+   "Comida grasa",
+   "Hipertrigliceridemia",
+   "Colangitis y enteropatía inflamatoria (triaditis)"
+  ],
+  "answer": 3,
+  "explanation": "Desembocadura común de conductos.",
+  "why_wrong": [
+   "Poco relevante.",
+   "Perro.",
+   "Perro.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0222",
+   "A0225"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q005",
+  "subtopic": "D08-pancreatitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signos más frecuentes en el gato con pancreatitis:",
+  "options": [
+   "Letargia y anorexia",
+   "Vómito y dolor intenso",
+   "Ictericia y diarrea",
+   "Fiebre alta constante"
+  ],
+  "answer": 0,
+  "explanation": "Signos inespecíficos.",
+  "why_wrong": [
+   "—",
+   "Minoría.",
+   "Solo si concomitante.",
+   "Variable."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0222",
+   "A0225"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q006",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Complicaciones sistémicas de la pancreatitis grave:",
+  "options": [
+   "Hipertiroidismo",
+   "Edema pulmonar, hipotensión y CID",
+   "Hipertensión y poliglobulia",
+   "Hipercalcemia"
+  ],
+  "answer": 1,
+  "explanation": "SIRS por enzimas y citocinas.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "Hipocalcemia."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0224",
+   "A0225",
+   "B0457"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q007",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Analgesia en pancreatitis:",
+  "options": [
+   "Ibuprofeno",
+   "Dexametasona",
+   "Opioides (metadona, fentanilo; buprenorfina en leve)",
+   "Meloxicam"
+  ],
+  "answer": 2,
+  "explanation": "Los AINE comprometen riñón y mucosa.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0181",
+   "A0225"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q008",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Antiemético de elección en pancreatitis:",
+  "options": [
+   "Clorpromacina",
+   "Metoclopramida",
+   "Cisaprida",
+   "Maropitant"
+  ],
+  "answer": 3,
+  "explanation": "NK1, además efecto sobre dolor visceral.",
+  "why_wrong": [
+   "Hipotensión.",
+   "Menos eficaz.",
+   "Procinético.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0221",
+   "A0181"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q009",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Antibióticos en pancreatitis canina:",
+  "options": [
+   "Solo si hay evidencia de infección",
+   "Siempre profilácticos",
+   "Penicilina siempre",
+   "Nunca bajo ningún concepto"
+  ],
+  "answer": 0,
+  "explanation": "Suele ser estéril.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "Si hay infección, sí."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0181"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q010",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Nutrición en pancreatitis:",
+  "options": [
+   "Dieta rica en grasa",
+   "Alimentación enteral precoz; gato nunca en ayunas",
+   "Ayuno de 5 días",
+   "Parenteral desde el inicio"
+  ],
+  "answer": 1,
+  "explanation": "Preserva la barrera intestinal.",
+  "why_wrong": [
+   "Perjudicial.",
+   "—",
+   "Desaconsejado.",
+   "Solo si no tolera enteral."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0226"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q011",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Hallazgo ecográfico típico de pancreatitis aguda:",
+  "options": [
+   "Gas libre",
+   "Asas en escalera",
+   "Páncreas hipoecogénico con grasa peripancreática hiperecogénica",
+   "Páncreas hiperecogénico con grasa hipoecogénica"
+  ],
+  "answer": 2,
+  "explanation": "Edema/necrosis y saponificación.",
+  "why_wrong": [
+   "Perforación.",
+   "Obstrucción.",
+   "—",
+   "Inverso."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0222"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q012",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Mecanismo inicial de la pancreatitis:",
+  "options": [
+   "Infección ascendente",
+   "Hipersecreción de bicarbonato",
+   "Exceso de PSTI",
+   "Activación intraacinar de tripsinógeno por catepsina B al colocalizarse con lisosomas"
+  ],
+  "answer": 3,
+  "explanation": "PSTI se satura.",
+  "why_wrong": [
+   "Rara.",
+   "No.",
+   "Lo contrario.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q013",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Cuadro típico de IPE:",
+  "options": [
+   "Pérdida de peso con polifagia y heces voluminosas grasientas",
+   "Obesidad y heces con sangre",
+   "Urgencia fecal y tenesmo",
+   "Vómito agudo y dolor"
+  ],
+  "answer": 0,
+  "explanation": "Maldigestión.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "IG.",
+   "Pancreatitis."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0227",
+   "A0228"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q014",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Diagnóstico de IPE:",
+  "options": [
+   "Folato alto",
+   "TLI sérica baja",
+   "Amilasa y lipasa bajas",
+   "cPLI alta"
+  ],
+  "answer": 1,
+  "explanation": "< 2,5 µg/L en perro.",
+  "why_wrong": [
+   "Disbiosis.",
+   "—",
+   "Inespecíficas.",
+   "Pancreatitis."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0229",
+   "B0460"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q015",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "B12 208 ng/L (251–908), folato 11,3 µg/L (7,7–24,4), cTLI 1,8 µg/L (5,7–45,2). Interpretación:",
+  "options": [
+   "ARE",
+   "No concluyente",
+   "Diagnóstico de IPE",
+   "ID proximal"
+  ],
+  "answer": 2,
+  "explanation": "TLI muy baja.",
+  "why_wrong": [
+   "TLI baja descarta.",
+   "Es concluyente.",
+   "—",
+   "Folato normal."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "B0458",
+   "A0205"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q016",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "B12 147 ng/L (200–500), folato 29 (3,5–18,8), TLI 15,6 (5–35). Interpretación:",
+  "options": [
+   "IPE",
+   "ID proximal",
+   "Normal",
+   "Compatible con disbiosis/ARE"
+  ],
+  "answer": 3,
+  "explanation": "Folato alto y B12 baja con TLI normal.",
+  "why_wrong": [
+   "TLI normal.",
+   "Folato bajo en proximal.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0205"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q017",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento principal de la IPE:",
+  "options": [
+   "Enzimas pancreáticas con cada comida + B12 + dieta digestible",
+   "Solo B12",
+   "Antibióticos",
+   "Prednisolona"
+  ],
+  "answer": 0,
+  "explanation": "De por vida.",
+  "why_wrong": [
+   "—",
+   "Insuficiente.",
+   "Solo disbiosis refractaria.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0227",
+   "A0228",
+   "A0229",
+   "B0460"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q018",
+  "subtopic": "D08-ipe",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa más frecuente de IPE en el gato:",
+  "options": [
+   "Hipoplasia",
+   "Pancreatitis crónica",
+   "Atrofia acinar juvenil",
+   "Neoplasia"
+  ],
+  "answer": 1,
+  "explanation": "Gatos adultos-mayores.",
+  "why_wrong": [
+   "Rara.",
+   "—",
+   "Perro (Pastor alemán).",
+   "Rara."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0223",
+   "B0459"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q019",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Raza predispuesta a atrofia acinar pancreática:",
+  "options": [
+   "Yorkshire",
+   "Bóxer",
+   "Pastor alemán",
+   "Schnauzer miniatura"
+  ],
+  "answer": 2,
+  "explanation": "Hereditaria, autoinmune.",
+  "why_wrong": [
+   "PLE/shunt.",
+   "Colitis.",
+   "—",
+   "Pancreatitis."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q020",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Pronóstico de la IPE tratada:",
+  "options": [
+   "Muerte en 4 meses",
+   "Curación en 2 semanas",
+   "Reservado siempre",
+   "Bueno; tratamiento de por vida"
+  ],
+  "answer": 3,
+  "explanation": "Recuperan peso en semanas.",
+  "why_wrong": [
+   "Falso.",
+   "Atrofia irreversible.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0227",
+   "A0228"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q001",
+  "subtopic": "E01-definicion",
+  "species": "caballo",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Falso cólico es:",
+  "options": [
+   "Dolor abdominal de origen no gastrointestinal",
+   "Cólico sin dolor",
+   "Cólico que cura solo",
+   "Cólico con hiperperistaltismo"
+  ],
+  "answer": 0,
+  "explanation": "Útero, riñón, músculo, hígado, etc.",
+  "why_wrong": [
+   "—",
+   "Siempre hay dolor.",
+   "No define.",
+   "No define."
+  ],
+  "ref": "Constable, Veterinary Medicine 11ª ed., cap. 7 (enfermedades del tracto alimentario equino)",
+  "historical": [
+   "A0358"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q002",
+  "subtopic": "E01-definicion",
+  "species": "caballo",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Cólico verdadero:",
+  "options": [
+   "Solo en equinos jóvenes",
+   "Dolor cuyo origen está en el tubo digestivo",
+   "Dolor que precisa fármacos",
+   "Cualquier dolor abdominal"
+  ],
+  "answer": 1,
+  "explanation": "Definición clásica.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "Es cólico en general."
+  ],
+  "ref": "Constable, Veterinary Medicine 11ª ed., cap. 7 (enfermedades del tracto alimentario equino)",
+  "historical": [
+   "A0360"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q003",
+  "subtopic": "E01-definicion",
+  "species": "caballo",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "tf",
+  "stem": "El cólico verdadero siempre cursa con incremento del peristaltismo.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Suele haber hipomotilidad salvo el espasmódico.",
+  "why_wrong": [
+   "Falso.",
+   "—"
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0357",
+   "A0361"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q004",
+  "subtopic": "E01-anatomia",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Factor predisponente anatómico-fisiológico del cólico equino:",
+  "options": [
+   "Acceso continuo a agua",
+   "Comida a libre disposición",
+   "Diafragma oblicuo",
+   "Incapacidad para vomitar"
+  ],
+  "answer": 3,
+  "explanation": "Junto con longitud, cambios de diámetro y poca fijación.",
+  "why_wrong": [
+   "Protege.",
+   "Protege.",
+   "No.",
+   "—"
+  ],
+  "ref": "Constable, Veterinary Medicine 11ª ed., cap. 7 (enfermedades del tracto alimentario equino)",
+  "historical": [
+   "A0356"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q005",
+  "subtopic": "E01-clasificacion",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Diferencia de la obstrucción estrangulante:",
+  "options": [
+   "Se ocluyen la luz y los vasos",
+   "Solo se ocluye la luz",
+   "No hay dolor",
+   "Es funcional"
+  ],
+  "answer": 0,
+  "explanation": "Isquemia → endotoxemia.",
+  "why_wrong": [
+   "—",
+   "Simple.",
+   "Falso.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q006",
+  "subtopic": "E01-clasificacion",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Causa habitual de muerte en el cólico grave:",
+  "options": [
+   "Hipoglucemia",
+   "Colapso cardiovascular por endotoxemia/hipovolemia",
+   "Dolor",
+   "Rotura del ciego siempre"
+  ],
+  "answer": 1,
+  "explanation": "SIRS.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No directamente.",
+   "Posible pero no habitual."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0361"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q007",
+  "subtopic": "E01-clasificacion",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Arteritis verminosa con infarto no estrangulante la causa:",
+  "options": [
+   "Anoplocephala",
+   "Oxyuris",
+   "Strongylus vulgaris",
+   "Parascaris equorum"
+  ],
+  "answer": 2,
+  "explanation": "Larvas en la arteria mesentérica craneal.",
+  "why_wrong": [
+   "Íleon/ciego.",
+   "Prurito perianal.",
+   "—",
+   "Obstrucción de ID."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0354"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q008",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa más frecuente de obstrucción del ciego:",
+  "options": [
+   "Parascaris",
+   "Lipoma",
+   "Enterolito",
+   "Impactación alimentaria"
+  ],
+  "answer": 3,
+  "explanation": "Acúmulo y deshidratación de ingesta.",
+  "why_wrong": [
+   "ID.",
+   "ID.",
+   "Colon menor.",
+   "—"
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0354",
+   "A0359"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q009",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "El timpanismo de ciego con frecuencia es:",
+  "options": [
+   "Secundario a obstrucción de colon",
+   "Primario por Parascaris",
+   "Por úlceras gástricas",
+   "Por lipoma"
+  ],
+  "answer": 0,
+  "explanation": "El gas no progresa.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0359"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q010",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Lipomas pediculados estrangulantes son típicos de:",
+  "options": [
+   "Neonatos",
+   "Caballos viejos",
+   "Potros < 1 año",
+   "Caballos de 2–3 años"
+  ],
+  "answer": 1,
+  "explanation": "> 15 años, ponis.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0354",
+   "A0359",
+   "B0473"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q011",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Las úlceras gástricas equinas son frecuentes en:",
+  "options": [
+   "Neonatos sanos",
+   "Asnos",
+   "Caballos de ejercicio intenso",
+   "Viejos sedentarios"
+  ],
+  "answer": 2,
+  "explanation": "Estrés, ayunos, acidez en mucosa escamosa.",
+  "why_wrong": [
+   "Potros enfermos sí.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0354",
+   "A0359"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q012",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Enterolitos son más frecuentes en:",
+  "options": [
+   "Purasangres de carreras",
+   "Potros",
+   "Asnos",
+   "Caballos miniatura"
+  ],
+  "answer": 3,
+  "explanation": "También árabes y dieta de alfalfa.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "B0473"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q013",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "case",
+  "stem": "Potro de 18 meses: dolor tolerable, ruidos gaseosos aumentados, rectal y sonda normales. Diagnóstico:",
+  "options": [
+   "Cólico espasmódico",
+   "Obstrucción aguda de ID",
+   "Falso cólico",
+   "Dilatación gástrica"
+  ],
+  "answer": 0,
+  "explanation": "Hipermotilidad sin obstrucción.",
+  "why_wrong": [
+   "—",
+   "Dolor intenso y reflujo.",
+   "Habría ruidos normales y otro foco.",
+   "Sonda alterada."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0363"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q014",
+  "subtopic": "E01-exploracion",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Reflujo abundante anaranjado-marrón y fétido indica:",
+  "options": [
+   "Úlcera gástrica",
+   "Proceso de intestino delgado",
+   "Impactación de colon",
+   "Normalidad"
+  ],
+  "answer": 1,
+  "explanation": "Contenido de ID retrógrado.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No da reflujo.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "B0472"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q015",
+  "subtopic": "E01-exploracion",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "trap",
+  "stem": "NO es criterio quirúrgico:",
+  "options": [
+   "FC > 80 con extremidades frías",
+   "Líquido peritoneal sanguinolento rico en proteínas",
+   "Reflujo escaso y ácido",
+   "Dolor intratable"
+  ],
+  "answer": 2,
+  "explanation": "Es el contenido gástrico normal.",
+  "why_wrong": [
+   "Sí lo es.",
+   "Sí lo es.",
+   "—",
+   "Sí lo es."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0362"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q016",
+  "subtopic": "E01-decision",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Sugiere tratamiento quirúrgico:",
+  "options": [
+   "Respuesta aceptable a fluidos",
+   "Dolor controlado con analgésicos",
+   "Sudoración aislada",
+   "TRC muy retardado pese a fluidoterapia"
+  ],
+  "answer": 3,
+  "explanation": "Mala perfusión persistente.",
+  "why_wrong": [
+   "Médico.",
+   "Médico.",
+   "No decide sola.",
+   "—"
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0355"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q017",
+  "subtopic": "E01-decision",
+  "species": "caballo",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Lactato peritoneal mayor que el sanguíneo sugiere:",
+  "options": [
+   "Isquemia/estrangulación intestinal",
+   "Cólico espasmódico",
+   "Impactación de flexura pélvica",
+   "Normalidad"
+  ],
+  "answer": 0,
+  "explanation": "El asa isquémica produce lactato local.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q018",
+  "subtopic": "E01-tratamiento",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fluidos orales en impactación:",
+  "options": [
+   "Nunca",
+   "Isotónicos (± parafina o MgSO4)",
+   "Hipertónicos para arrastrar agua",
+   "Glucosado 50 %"
+  ],
+  "answer": 1,
+  "explanation": "Hidratan el contenido sin deshidratar al caballo.",
+  "why_wrong": [
+   "Sí se usan.",
+   "—",
+   "Deshidratan.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0361"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q019",
+  "subtopic": "E01-tratamiento",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Caballo con cólico, fiebre y diarrea:",
+  "options": [
+   "Parafina",
+   "Trocarización del ciego",
+   "Fluidos, analgesia y antibióticos si procede",
+   "Cirugía urgente"
+  ],
+  "answer": 2,
+  "explanation": "Colitis: médico.",
+  "why_wrong": [
+   "No en diarrea.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "B0471"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q020",
+  "subtopic": "E01-tratamiento",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Espasmolítico de elección en el cólico espasmódico:",
+  "options": [
+   "Flunixina",
+   "Xilacina",
+   "Sulfato de magnesio",
+   "Butilescopolamina"
+  ],
+  "answer": 3,
+  "explanation": "Anticolinérgico.",
+  "why_wrong": [
+   "AINE.",
+   "α2.",
+   "Laxante.",
+   "—"
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [],
+  "priority": "A",
+  "topic": "E01",
   "origen": "original VMM (no procede de examen real)"
  },
  {

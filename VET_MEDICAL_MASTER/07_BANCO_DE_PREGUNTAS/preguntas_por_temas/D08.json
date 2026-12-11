@@ -1,0 +1,614 @@
+[
+ {
+  "id": "D08-Q001",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Prueba sérica más sensible y específica para pancreatitis canina:",
+  "options": [
+   "cPLI (lipasa pancreática específica)",
+   "TLI",
+   "Amilasa",
+   "Lipasa catalítica"
+  ],
+  "answer": 0,
+  "explanation": "Inmunoensayo de lipasa de origen pancreático.",
+  "why_wrong": [
+   "—",
+   "Es para IPE.",
+   "Poco específica.",
+   "Poco específica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0224",
+   "B0457"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q002",
+  "subtopic": "D08-pancreatitis",
+  "species": "gato",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Prueba útil en pancreatitis felina:",
+  "options": [
+   "No existe ninguna",
+   "fPLI",
+   "Amilasa",
+   "TLI"
+  ],
+  "answer": 1,
+  "explanation": "fPLI suficientemente sensible y específica.",
+  "why_wrong": [
+   "Falso.",
+   "—",
+   "Inútil en gato.",
+   "IPE."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0220",
+   "B0456"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q003",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Factor predisponente importante de pancreatitis en el perro:",
+  "options": [
+   "Leucemia felina",
+   "Anorexia",
+   "Obesidad y comida grasa",
+   "Delgadez"
+  ],
+  "answer": 2,
+  "explanation": "Además hipertrigliceridemia (Schnauzer).",
+  "why_wrong": [
+   "Gato, no relevante.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0225"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q004",
+  "subtopic": "D08-pancreatitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "En el gato la pancreatitis se asocia sobre todo a:",
+  "options": [
+   "Obesidad extrema",
+   "Comida grasa",
+   "Hipertrigliceridemia",
+   "Colangitis y enteropatía inflamatoria (triaditis)"
+  ],
+  "answer": 3,
+  "explanation": "Desembocadura común de conductos.",
+  "why_wrong": [
+   "Poco relevante.",
+   "Perro.",
+   "Perro.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0222",
+   "A0225"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q005",
+  "subtopic": "D08-pancreatitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signos más frecuentes en el gato con pancreatitis:",
+  "options": [
+   "Letargia y anorexia",
+   "Vómito y dolor intenso",
+   "Ictericia y diarrea",
+   "Fiebre alta constante"
+  ],
+  "answer": 0,
+  "explanation": "Signos inespecíficos.",
+  "why_wrong": [
+   "—",
+   "Minoría.",
+   "Solo si concomitante.",
+   "Variable."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0222",
+   "A0225"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q006",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Complicaciones sistémicas de la pancreatitis grave:",
+  "options": [
+   "Hipertiroidismo",
+   "Edema pulmonar, hipotensión y CID",
+   "Hipertensión y poliglobulia",
+   "Hipercalcemia"
+  ],
+  "answer": 1,
+  "explanation": "SIRS por enzimas y citocinas.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "Hipocalcemia."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0224",
+   "A0225",
+   "B0457"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q007",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Analgesia en pancreatitis:",
+  "options": [
+   "Ibuprofeno",
+   "Dexametasona",
+   "Opioides (metadona, fentanilo; buprenorfina en leve)",
+   "Meloxicam"
+  ],
+  "answer": 2,
+  "explanation": "Los AINE comprometen riñón y mucosa.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0181",
+   "A0225"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q008",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Antiemético de elección en pancreatitis:",
+  "options": [
+   "Clorpromacina",
+   "Metoclopramida",
+   "Cisaprida",
+   "Maropitant"
+  ],
+  "answer": 3,
+  "explanation": "NK1, además efecto sobre dolor visceral.",
+  "why_wrong": [
+   "Hipotensión.",
+   "Menos eficaz.",
+   "Procinético.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0221",
+   "A0181"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q009",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Antibióticos en pancreatitis canina:",
+  "options": [
+   "Solo si hay evidencia de infección",
+   "Siempre profilácticos",
+   "Penicilina siempre",
+   "Nunca bajo ningún concepto"
+  ],
+  "answer": 0,
+  "explanation": "Suele ser estéril.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "Si hay infección, sí."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0181"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q010",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Nutrición en pancreatitis:",
+  "options": [
+   "Dieta rica en grasa",
+   "Alimentación enteral precoz; gato nunca en ayunas",
+   "Ayuno de 5 días",
+   "Parenteral desde el inicio"
+  ],
+  "answer": 1,
+  "explanation": "Preserva la barrera intestinal.",
+  "why_wrong": [
+   "Perjudicial.",
+   "—",
+   "Desaconsejado.",
+   "Solo si no tolera enteral."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0226"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q011",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Hallazgo ecográfico típico de pancreatitis aguda:",
+  "options": [
+   "Gas libre",
+   "Asas en escalera",
+   "Páncreas hipoecogénico con grasa peripancreática hiperecogénica",
+   "Páncreas hiperecogénico con grasa hipoecogénica"
+  ],
+  "answer": 2,
+  "explanation": "Edema/necrosis y saponificación.",
+  "why_wrong": [
+   "Perforación.",
+   "Obstrucción.",
+   "—",
+   "Inverso."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0222"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q012",
+  "subtopic": "D08-pancreatitis",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Mecanismo inicial de la pancreatitis:",
+  "options": [
+   "Infección ascendente",
+   "Hipersecreción de bicarbonato",
+   "Exceso de PSTI",
+   "Activación intraacinar de tripsinógeno por catepsina B al colocalizarse con lisosomas"
+  ],
+  "answer": 3,
+  "explanation": "PSTI se satura.",
+  "why_wrong": [
+   "Rara.",
+   "No.",
+   "Lo contrario.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q013",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Cuadro típico de IPE:",
+  "options": [
+   "Pérdida de peso con polifagia y heces voluminosas grasientas",
+   "Obesidad y heces con sangre",
+   "Urgencia fecal y tenesmo",
+   "Vómito agudo y dolor"
+  ],
+  "answer": 0,
+  "explanation": "Maldigestión.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "IG.",
+   "Pancreatitis."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0227",
+   "A0228"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q014",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Diagnóstico de IPE:",
+  "options": [
+   "Folato alto",
+   "TLI sérica baja",
+   "Amilasa y lipasa bajas",
+   "cPLI alta"
+  ],
+  "answer": 1,
+  "explanation": "< 2,5 µg/L en perro.",
+  "why_wrong": [
+   "Disbiosis.",
+   "—",
+   "Inespecíficas.",
+   "Pancreatitis."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0229",
+   "B0460"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q015",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "B12 208 ng/L (251–908), folato 11,3 µg/L (7,7–24,4), cTLI 1,8 µg/L (5,7–45,2). Interpretación:",
+  "options": [
+   "ARE",
+   "No concluyente",
+   "Diagnóstico de IPE",
+   "ID proximal"
+  ],
+  "answer": 2,
+  "explanation": "TLI muy baja.",
+  "why_wrong": [
+   "TLI baja descarta.",
+   "Es concluyente.",
+   "—",
+   "Folato normal."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "B0458",
+   "A0205"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q016",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "lab",
+  "stem": "B12 147 ng/L (200–500), folato 29 (3,5–18,8), TLI 15,6 (5–35). Interpretación:",
+  "options": [
+   "IPE",
+   "ID proximal",
+   "Normal",
+   "Compatible con disbiosis/ARE"
+  ],
+  "answer": 3,
+  "explanation": "Folato alto y B12 baja con TLI normal.",
+  "why_wrong": [
+   "TLI normal.",
+   "Folato bajo en proximal.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0205"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q017",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento principal de la IPE:",
+  "options": [
+   "Enzimas pancreáticas con cada comida + B12 + dieta digestible",
+   "Solo B12",
+   "Antibióticos",
+   "Prednisolona"
+  ],
+  "answer": 0,
+  "explanation": "De por vida.",
+  "why_wrong": [
+   "—",
+   "Insuficiente.",
+   "Solo disbiosis refractaria.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0227",
+   "A0228",
+   "A0229",
+   "B0460"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q018",
+  "subtopic": "D08-ipe",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa más frecuente de IPE en el gato:",
+  "options": [
+   "Hipoplasia",
+   "Pancreatitis crónica",
+   "Atrofia acinar juvenil",
+   "Neoplasia"
+  ],
+  "answer": 1,
+  "explanation": "Gatos adultos-mayores.",
+  "why_wrong": [
+   "Rara.",
+   "—",
+   "Perro (Pastor alemán).",
+   "Rara."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0223",
+   "B0459"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q019",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Raza predispuesta a atrofia acinar pancreática:",
+  "options": [
+   "Yorkshire",
+   "Bóxer",
+   "Pastor alemán",
+   "Schnauzer miniatura"
+  ],
+  "answer": 2,
+  "explanation": "Hereditaria, autoinmune.",
+  "why_wrong": [
+   "PLE/shunt.",
+   "Colitis.",
+   "—",
+   "Pancreatitis."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D08-Q020",
+  "subtopic": "D08-ipe",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Pronóstico de la IPE tratada:",
+  "options": [
+   "Muerte en 4 meses",
+   "Curación en 2 semanas",
+   "Reservado siempre",
+   "Bueno; tratamiento de por vida"
+  ],
+  "answer": 3,
+  "explanation": "Recuperan peso en semanas.",
+  "why_wrong": [
+   "Falso.",
+   "Atrofia irreversible.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. páncreas exocrino",
+  "historical": [
+   "A0227",
+   "A0228"
+  ],
+  "priority": "A",
+  "topic": "D08",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

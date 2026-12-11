@@ -1,0 +1,594 @@
+[
+ {
+  "id": "C06-Q001",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "¿Cuál es el bloqueo AV más grave?",
+  "options": [
+   "1.er grado",
+   "2.º grado Mobitz I",
+   "3.er grado (completo)",
+   "Arritmia sinusal"
+  ],
+  "answer": 2,
+  "explanation": "Disociación AV completa con escape ventricular lento: síncope, muerte súbita.",
+  "why_wrong": [
+   "El más leve.",
+   "Puede ser vagal.",
+   "",
+   "Normal."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q002",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento eficaz del BAV de 3.er grado sintomático:",
+  "options": [
+   "Implante de marcapasos",
+   "Digoxina + diltiazem",
+   "Sotalol",
+   "Lidocaína"
+  ],
+  "answer": 0,
+  "explanation": "Los fármacos (teofilina, terbutalina) son paliativos.",
+  "why_wrong": [
+   "",
+   "Deprimen la conducción.",
+   "Deprime la conducción.",
+   "Antiarrítmico ventricular; suprimiría el escape."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057",
+   "B0434"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q003",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "case",
+  "stem": "Golden Retriever de 9 años con síncopes, FC 40 lpm; P regulares sin relación con QRS anchos. Interpretación:",
+  "options": [
+   "BAV de 1.er grado",
+   "Síndrome del seno enfermo",
+   "Bradicardia sinusal",
+   "BAV de 3.er grado"
+  ],
+  "answer": 3,
+  "explanation": "Disociación AV completa con escape ventricular.",
+  "why_wrong": [
+   "PR largo, todas conducen.",
+   "Pausas sinusales sin P.",
+   "Todas las P conducen.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0433"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q004",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "case",
+  "stem": "Pequinés de 10 años con tos; ritmo irregular que varía con la respiración, todas las P seguidas de QRS. Interpretación:",
+  "options": [
+   "Síndrome del seno enfermo",
+   "Arritmia sinusal respiratoria",
+   "BAV de 1.er grado",
+   "Extrasístoles supraventriculares"
+  ],
+  "answer": 1,
+  "explanation": "Variante normal vagal; sugiere que la tos no se debe a ICC.",
+  "why_wrong": [
+   "Habría pausas largas.",
+   "",
+   "PR largo.",
+   "Prematuros con P distinta."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0432"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q005",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "El marcapasos errante en el perro:",
+  "options": [
+   "Requiere implante de marcapasos",
+   "Indica BAV",
+   "Es una variación de la morfología de la P por tono vagal, benigna",
+   "Es una taquiarritmia"
+  ],
+  "answer": 2,
+  "explanation": "Se asocia a arritmia sinusal; sin tratamiento.",
+  "why_wrong": [
+   "Falso.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0058"
+  ],
+  "priority": "B",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q006",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "En el BAV de 2.º grado:",
+  "options": [
+   "Algunas P no van seguidas de QRS",
+   "Ninguna P conduce",
+   "El PR es largo pero todas conducen",
+   "No hay ondas P"
+  ],
+  "answer": 0,
+  "explanation": "Mobitz I: PR que se alarga; Mobitz II: PR fijo.",
+  "why_wrong": [
+   "",
+   "3.er grado.",
+   "1.er grado.",
+   "FA."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q007",
+  "subtopic": "C06-fa",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "interpretación",
+  "type": "case",
+  "stem": "Gran Danés de 5 años con disnea y ascitis; ECG rápido, irregular, sin ondas P, QRS estrechos. Interpretación:",
+  "options": [
+   "Taquicardia sinusal",
+   "Taquicardia ventricular",
+   "Taquicardia supraventricular reentrante",
+   "Fibrilación auricular"
+  ],
+  "answer": 3,
+  "explanation": "Irregularmente irregular sin P = FA; típica de raza gigante con CMD.",
+  "why_wrong": [
+   "Regular con P.",
+   "QRS anchos.",
+   "Regular.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0436"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q008",
+  "subtopic": "C06-fa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "En el perro, la fibrilación auricular se debe sobre todo a:",
+  "options": [
+   "Alteraciones electrolíticas",
+   "Cardiopatía con dilatación auricular (CMD, DVC avanzada)",
+   "Hipotiroidismo",
+   "Fármacos"
+  ],
+  "answer": 1,
+  "explanation": "Cuanto mayor la aurícula, más circuitos de reentrada.",
+  "why_wrong": [
+   "No es la causa habitual.",
+   "",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q009",
+  "subtopic": "C06-fa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fármacos principales para controlar la FC en la FA canina:",
+  "options": [
+   "Mexiletina + atenolol",
+   "Lidocaína",
+   "Digoxina y diltiazem",
+   "Atropina"
+  ],
+  "answer": 2,
+  "explanation": "Frenan la conducción por el nodo AV; la combinación es más eficaz.",
+  "why_wrong": [
+   "La mexiletina es antiarrítmico ventricular.",
+   "Ventricular.",
+   "",
+   "Aumenta la FC."
+  ],
+  "ref": "Gelzer et al. 2009, digoxina + diltiazem en FA canina (J Vet Intern Med) y Nelson & Couto 6ª ed., cap. 4",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q010",
+  "subtopic": "C06-fa",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Según la evidencia actual, el control de la FC en la FA canina se logra mejor con:",
+  "options": [
+   "Combinación diltiazem + digoxina",
+   "Diltiazem solo",
+   "Digoxina sola",
+   "Sotalol"
+  ],
+  "answer": 0,
+  "explanation": "Gelzer 2009: la combinación controla mejor la FC que cada uno solo.",
+  "why_wrong": [
+   "",
+   "Menos eficaz solo.",
+   "Lo esperado en el examen como 'primera elección', pero menos eficaz sola.",
+   "No es de elección."
+  ],
+  "ref": "Gelzer et al. 2009, digoxina + diltiazem en FA canina (J Vet Intern Med) y Nelson & Couto 6ª ed., cap. 4",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "A",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q011",
+  "subtopic": "C06-fa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "case",
+  "stem": "Mastín Napolitano de 3 años con disnea súbita, crepitaciones, líneas B y FA. Actuación:",
+  "options": [
+   "Corticoide IV por edema neurogénico",
+   "Radiografía inmediata y antibióticos",
+   "Coloides y furosemida",
+   "Reposo, oxígeno, furosemida y pimobendan IV hasta estabilizar; después control de FC"
+  ],
+  "answer": 3,
+  "explanation": "Edema cardiogénico por CMD con FA.",
+  "why_wrong": [
+   "No hay causa neurogénica.",
+   "Sin datos de neumonía; estresar puede matarlo.",
+   "Los coloides empeoran el edema.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0425"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q012",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fármaco de primera elección en una taquicardia ventricular sostenida en el perro:",
+  "options": [
+   "Digoxina",
+   "Lidocaína IV",
+   "Diltiazem",
+   "Atropina"
+  ],
+  "answer": 1,
+  "explanation": "Bloqueante de canales de Na⁺ (clase Ib); crónico: sotalol.",
+  "why_wrong": [
+   "Proarrítmica ventricular.",
+   "",
+   "Supraventricular.",
+   "Empeoraría."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057",
+   "A0058"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q013",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Antiarrítmico oral de elección para arritmias ventriculares crónicas en Bóxer/Dóberman:",
+  "options": [
+   "Digoxina",
+   "Diltiazem",
+   "Sotalol",
+   "Teofilina"
+  ],
+  "answer": 2,
+  "explanation": "β-bloqueante con efecto de clase III.",
+  "why_wrong": [
+   "Contraindicada.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q014",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Los CVP originados en el VI, en derivación II, son:",
+  "options": [
+   "Predominantemente negativos",
+   "Predominantemente positivos",
+   "Estrechos con P",
+   "Idénticos a los sinusales"
+  ],
+  "answer": 0,
+  "explanation": "Morfología de bloqueo de rama derecha; los del VD son positivos.",
+  "why_wrong": [
+   "",
+   "Eso es origen VD.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0058"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q015",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "interpretación",
+  "type": "case",
+  "stem": "Pastor Alemán de 8 años; ECG con complejos prematuros anchos y raros, sin P, aislados. Interpretación:",
+  "options": [
+   "Extrasístoles supraventriculares",
+   "Taquicardia supraventricular",
+   "Taquicardia ventricular",
+   "Extrasístoles ventriculares"
+  ],
+  "answer": 3,
+  "explanation": "Aislados; TV sería ≥ 4 seguidos.",
+  "why_wrong": [
+   "QRS estrecho con P.",
+   "QRS estrecho.",
+   "Rachas.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0435"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q016",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa extracardiaca frecuente de arritmias ventriculares en el perro:",
+  "options": [
+   "Hipercalcemia leve",
+   "Dilatación-torsión gástrica",
+   "Otitis",
+   "Dermatitis"
+  ],
+  "answer": 1,
+  "explanation": "También esplenopatías, traumatismos, sepsis, hipoxia, hipopotasemia.",
+  "why_wrong": [
+   "No.",
+   "",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q017",
+  "subtopic": "C06-sv",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Los complejos prematuros de la unión AV se caracterizan por:",
+  "options": [
+   "QRS ancho sin P",
+   "P picudas",
+   "QRS estrecho con onda P negativa",
+   "Ausencia total de QRS"
+  ],
+  "answer": 2,
+  "explanation": "Activación auricular retrógrada.",
+  "why_wrong": [
+   "CVP.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0058"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q018",
+  "subtopic": "C06-sv",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Por qué la digoxina sirve en la FA?",
+  "options": [
+   "Aumenta el tono vagal y frena la conducción por el nodo AV",
+   "Acorta el periodo refractario ventricular",
+   "Convierte siempre a ritmo sinusal",
+   "Es un potente inotropo"
+  ],
+  "answer": 0,
+  "explanation": "Reduce la respuesta ventricular; inotropo débil.",
+  "why_wrong": [
+   "",
+   "No.",
+   "Rara vez.",
+   "Débil."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "A0057"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q019",
+  "subtopic": "C06-bradi",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "tf",
+  "stem": "Un perro con arritmia sinusal respiratoria marcada probablemente no está en ICC.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 0,
+  "explanation": "Verdadero: la ICC activa el simpático y retira el tono vagal (taquicardia sinusal regular).",
+  "why_wrong": [
+   "",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [
+   "B0432"
+  ],
+  "priority": "S",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C06-Q020",
+  "subtopic": "C06-v",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "La lidocaína es poco eficaz si existe:",
+  "options": [
+   "Hipercolesterolemia",
+   "Hipernatremia",
+   "Hiperglucemia",
+   "Hipopotasemia"
+  ],
+  "answer": 3,
+  "explanation": "Corregir K⁺ y Mg²⁺.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., caps. 2 y 4 (Electrocardiografía y arritmias cardiacas)",
+  "historical": [],
+  "priority": "B",
+  "topic": "C06",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

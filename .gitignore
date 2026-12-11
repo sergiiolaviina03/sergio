@@ -4,3 +4,5 @@ __pycache__/
 venv/
 tools/.build/
 13_PLATAFORMA_WEB/.netlify_build/
+VET_MEDICAL_MASTER/13_PLATAFORMA_WEB/netlify_deploy.zip
+VET_MEDICAL_MASTER/13_PLATAFORMA_WEB/datos/videos/

@@ -1,0 +1,597 @@
+[
+ {
+  "id": "E01-Q001",
+  "subtopic": "E01-definicion",
+  "species": "caballo",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Falso cólico es:",
+  "options": [
+   "Dolor abdominal de origen no gastrointestinal",
+   "Cólico sin dolor",
+   "Cólico que cura solo",
+   "Cólico con hiperperistaltismo"
+  ],
+  "answer": 0,
+  "explanation": "Útero, riñón, músculo, hígado, etc.",
+  "why_wrong": [
+   "—",
+   "Siempre hay dolor.",
+   "No define.",
+   "No define."
+  ],
+  "ref": "Constable, Veterinary Medicine 11ª ed., cap. 7 (enfermedades del tracto alimentario equino)",
+  "historical": [
+   "A0358"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q002",
+  "subtopic": "E01-definicion",
+  "species": "caballo",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Cólico verdadero:",
+  "options": [
+   "Solo en equinos jóvenes",
+   "Dolor cuyo origen está en el tubo digestivo",
+   "Dolor que precisa fármacos",
+   "Cualquier dolor abdominal"
+  ],
+  "answer": 1,
+  "explanation": "Definición clásica.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "Es cólico en general."
+  ],
+  "ref": "Constable, Veterinary Medicine 11ª ed., cap. 7 (enfermedades del tracto alimentario equino)",
+  "historical": [
+   "A0360"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q003",
+  "subtopic": "E01-definicion",
+  "species": "caballo",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "tf",
+  "stem": "El cólico verdadero siempre cursa con incremento del peristaltismo.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Suele haber hipomotilidad salvo el espasmódico.",
+  "why_wrong": [
+   "Falso.",
+   "—"
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0357",
+   "A0361"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q004",
+  "subtopic": "E01-anatomia",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Factor predisponente anatómico-fisiológico del cólico equino:",
+  "options": [
+   "Acceso continuo a agua",
+   "Comida a libre disposición",
+   "Diafragma oblicuo",
+   "Incapacidad para vomitar"
+  ],
+  "answer": 3,
+  "explanation": "Junto con longitud, cambios de diámetro y poca fijación.",
+  "why_wrong": [
+   "Protege.",
+   "Protege.",
+   "No.",
+   "—"
+  ],
+  "ref": "Constable, Veterinary Medicine 11ª ed., cap. 7 (enfermedades del tracto alimentario equino)",
+  "historical": [
+   "A0356"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q005",
+  "subtopic": "E01-clasificacion",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Diferencia de la obstrucción estrangulante:",
+  "options": [
+   "Se ocluyen la luz y los vasos",
+   "Solo se ocluye la luz",
+   "No hay dolor",
+   "Es funcional"
+  ],
+  "answer": 0,
+  "explanation": "Isquemia → endotoxemia.",
+  "why_wrong": [
+   "—",
+   "Simple.",
+   "Falso.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q006",
+  "subtopic": "E01-clasificacion",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Causa habitual de muerte en el cólico grave:",
+  "options": [
+   "Hipoglucemia",
+   "Colapso cardiovascular por endotoxemia/hipovolemia",
+   "Dolor",
+   "Rotura del ciego siempre"
+  ],
+  "answer": 1,
+  "explanation": "SIRS.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No directamente.",
+   "Posible pero no habitual."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0361"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q007",
+  "subtopic": "E01-clasificacion",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Arteritis verminosa con infarto no estrangulante la causa:",
+  "options": [
+   "Anoplocephala",
+   "Oxyuris",
+   "Strongylus vulgaris",
+   "Parascaris equorum"
+  ],
+  "answer": 2,
+  "explanation": "Larvas en la arteria mesentérica craneal.",
+  "why_wrong": [
+   "Íleon/ciego.",
+   "Prurito perianal.",
+   "—",
+   "Obstrucción de ID."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0354"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q008",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa más frecuente de obstrucción del ciego:",
+  "options": [
+   "Parascaris",
+   "Lipoma",
+   "Enterolito",
+   "Impactación alimentaria"
+  ],
+  "answer": 3,
+  "explanation": "Acúmulo y deshidratación de ingesta.",
+  "why_wrong": [
+   "ID.",
+   "ID.",
+   "Colon menor.",
+   "—"
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0354",
+   "A0359"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q009",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "El timpanismo de ciego con frecuencia es:",
+  "options": [
+   "Secundario a obstrucción de colon",
+   "Primario por Parascaris",
+   "Por úlceras gástricas",
+   "Por lipoma"
+  ],
+  "answer": 0,
+  "explanation": "El gas no progresa.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0359"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q010",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Lipomas pediculados estrangulantes son típicos de:",
+  "options": [
+   "Neonatos",
+   "Caballos viejos",
+   "Potros < 1 año",
+   "Caballos de 2–3 años"
+  ],
+  "answer": 1,
+  "explanation": "> 15 años, ponis.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0354",
+   "A0359",
+   "B0473"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q011",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Las úlceras gástricas equinas son frecuentes en:",
+  "options": [
+   "Neonatos sanos",
+   "Asnos",
+   "Caballos de ejercicio intenso",
+   "Viejos sedentarios"
+  ],
+  "answer": 2,
+  "explanation": "Estrés, ayunos, acidez en mucosa escamosa.",
+  "why_wrong": [
+   "Potros enfermos sí.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0354",
+   "A0359"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q012",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Enterolitos son más frecuentes en:",
+  "options": [
+   "Purasangres de carreras",
+   "Potros",
+   "Asnos",
+   "Caballos miniatura"
+  ],
+  "answer": 3,
+  "explanation": "También árabes y dieta de alfalfa.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "B0473"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q013",
+  "subtopic": "E01-cuadros",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "case",
+  "stem": "Potro de 18 meses: dolor tolerable, ruidos gaseosos aumentados, rectal y sonda normales. Diagnóstico:",
+  "options": [
+   "Cólico espasmódico",
+   "Obstrucción aguda de ID",
+   "Falso cólico",
+   "Dilatación gástrica"
+  ],
+  "answer": 0,
+  "explanation": "Hipermotilidad sin obstrucción.",
+  "why_wrong": [
+   "—",
+   "Dolor intenso y reflujo.",
+   "Habría ruidos normales y otro foco.",
+   "Sonda alterada."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0363"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q014",
+  "subtopic": "E01-exploracion",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Reflujo abundante anaranjado-marrón y fétido indica:",
+  "options": [
+   "Úlcera gástrica",
+   "Proceso de intestino delgado",
+   "Impactación de colon",
+   "Normalidad"
+  ],
+  "answer": 1,
+  "explanation": "Contenido de ID retrógrado.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No da reflujo.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "B0472"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q015",
+  "subtopic": "E01-exploracion",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "trap",
+  "stem": "NO es criterio quirúrgico:",
+  "options": [
+   "FC > 80 con extremidades frías",
+   "Líquido peritoneal sanguinolento rico en proteínas",
+   "Reflujo escaso y ácido",
+   "Dolor intratable"
+  ],
+  "answer": 2,
+  "explanation": "Es el contenido gástrico normal.",
+  "why_wrong": [
+   "Sí lo es.",
+   "Sí lo es.",
+   "—",
+   "Sí lo es."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0362"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q016",
+  "subtopic": "E01-decision",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Sugiere tratamiento quirúrgico:",
+  "options": [
+   "Respuesta aceptable a fluidos",
+   "Dolor controlado con analgésicos",
+   "Sudoración aislada",
+   "TRC muy retardado pese a fluidoterapia"
+  ],
+  "answer": 3,
+  "explanation": "Mala perfusión persistente.",
+  "why_wrong": [
+   "Médico.",
+   "Médico.",
+   "No decide sola.",
+   "—"
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0355"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q017",
+  "subtopic": "E01-decision",
+  "species": "caballo",
+  "difficulty": 3,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Lactato peritoneal mayor que el sanguíneo sugiere:",
+  "options": [
+   "Isquemia/estrangulación intestinal",
+   "Cólico espasmódico",
+   "Impactación de flexura pélvica",
+   "Normalidad"
+  ],
+  "answer": 0,
+  "explanation": "El asa isquémica produce lactato local.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q018",
+  "subtopic": "E01-tratamiento",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fluidos orales en impactación:",
+  "options": [
+   "Nunca",
+   "Isotónicos (± parafina o MgSO4)",
+   "Hipertónicos para arrastrar agua",
+   "Glucosado 50 %"
+  ],
+  "answer": 1,
+  "explanation": "Hidratan el contenido sin deshidratar al caballo.",
+  "why_wrong": [
+   "Sí se usan.",
+   "—",
+   "Deshidratan.",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "A0361"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q019",
+  "subtopic": "E01-tratamiento",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Caballo con cólico, fiebre y diarrea:",
+  "options": [
+   "Parafina",
+   "Trocarización del ciego",
+   "Fluidos, analgesia y antibióticos si procede",
+   "Cirugía urgente"
+  ],
+  "answer": 2,
+  "explanation": "Colitis: médico.",
+  "why_wrong": [
+   "No en diarrea.",
+   "No.",
+   "—",
+   "No."
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [
+   "B0471"
+  ],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "E01-Q020",
+  "subtopic": "E01-tratamiento",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Espasmolítico de elección en el cólico espasmódico:",
+  "options": [
+   "Flunixina",
+   "Xilacina",
+   "Sulfato de magnesio",
+   "Butilescopolamina"
+  ],
+  "answer": 3,
+  "explanation": "Anticolinérgico.",
+  "why_wrong": [
+   "AINE.",
+   "α2.",
+   "Laxante.",
+   "—"
+  ],
+  "ref": "Smith, Large Animal Internal Medicine 6ª ed., cap. cólico equino",
+  "historical": [],
+  "priority": "A",
+  "topic": "E01",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

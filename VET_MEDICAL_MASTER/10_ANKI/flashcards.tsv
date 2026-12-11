@@ -77,6 +77,77 @@ C03-F022	Tromboprofilaxis felina	Clopidogrel (FAT CAT) > aspirina.	C03 S C03 blo
 C03-F023	CMR felina	Fibrosis endomiocárdica → llenado restringido; no relacionada con taurina.	C03 S C03 bloque_C tipo_basic
 C03-F024	CMD felina	Rara hoy; déficit de taurina; taurina + furosemida + pimobendan.	C03 S C03 bloque_C tipo_basic
 C03-F025	¿Por qué no inotropos en CMH obstructiva?	Más contractilidad = más obstrucción dinámica del tracto de salida (SAM).	C03 S C03 bloque_C tipo_reasoning
+C04-F001	Definición de taponamiento	Presión intrapericárdica ≥ diastólica derecha → colapso de AD → ↓ gasto.	C04 A C04 bloque_C tipo_basic
+C04-F002	Taponamiento agudo vs crónico	Agudo: shock obstructivo. Crónico: fallo derecho (ascitis).	C04 A C04 bloque_C tipo_dd
+C04-F003	El ECG del derrame muestra {{c1::bajo voltaje}} y {{c2::alternancia eléctrica}}.	El ECG del derrame muestra bajo voltaje y alternancia eléctrica.	C04 A C04 bloque_C tipo_cloze
+C04-F004	Pulso paradójico	Caída de la PAS > 10 mmHg en inspiración por interdependencia ventricular.	C04 A C04 bloque_C tipo_basic
+C04-F005	Signos físicos del derrame	Ruidos apagados, pulso débil, taquicardia, yugulares ingurgitadas, ascitis.	C04 A C04 bloque_C tipo_basic
+C04-F006	Prueba más sensible	Ecocardiografía.	C04 A C04 bloque_C tipo_basic
+C04-F007	Hemangiosarcoma cardiaco	AD/orejuela; Pastor Alemán, Golden; pronóstico malo (~2–3 meses).	C04 A C04 bloque_C tipo_basic
+C04-F008	Quimiodectoma	Base del corazón; braquicéfalos; lento; pericardiectomía → meses-años.	C04 A C04 bloque_C tipo_basic
+C04-F009	Derrame idiopático	Razas grandes; exclusión; 1–2 drenajes; si recidiva pericardiectomía subtotal.	C04 A C04 bloque_C tipo_basic
+C04-F010	Pericardiocentesis	Hemitórax derecho, 4.º–6.º EIC, unión costocondral, catéter grueso, ECG.	C04 A C04 bloque_C tipo_basic
+C04-F011	¿Por qué no furosemida antes de drenar?	El gasto depende de una precarga alta; el diurético lo reduce aún más.	C04 A C04 bloque_C tipo_reasoning
+C04-F012	Pericardiectomía subtotal	Extirpación del pericardio ventral a los nervios frénicos.	C04 A C04 bloque_C tipo_basic
+C04-F013	Causas por especie	Perro: tumores/idiopático · gato: CMH · vaca: RPT · caballo: idiopática/influenza.	C04 A C04 bloque_C tipo_basic
+C04-F014	Signos de la RPT	ICC derecha + fiebre + chapoteo/roce + dolor xifoideo.	C04 A C04 bloque_C tipo_basic
+C04-F015	Rodenticidas y pericardio	Vitamina K1 + plasma; drenar solo si hay taponamiento.	C04 A C04 bloque_C tipo_basic
+C05-F001	Cardiopatías congénitas más frecuentes en el perro	CAP, estenosis pulmonar, estenosis subaórtica.	C05 A C05 bloque_C tipo_basic
+C05-F002	El CAP clásico produce un soplo {{c1::continuo en maquinaria}} en la base {{c2::izquierda}}.	El CAP clásico produce un soplo continuo en maquinaria en la base izquierda.	C05 A C05 bloque_C tipo_cloze
+C05-F003	Sobrecarga en el CAP clásico	Volumen de AI y VI → ICC izquierda.	C05 A C05 bloque_C tipo_basic
+C05-F004	CAP invertido	Cianosis caudal, policitemia, sin soplo; no cerrar.	C05 A C05 bloque_C tipo_basic
+C05-F005	Cierre normal del ductus	Funcional en horas tras el nacimiento; anatómico en días-semanas.	C05 A C05 bloque_C tipo_basic
+C05-F006	Tratamiento CAP clásico	Oclusor intravascular o ligadura, precoz.	C05 A C05 bloque_C tipo_basic
+C05-F007	Bernoulli simplificada: ΔP = {{c1::4 × v²}}.	Bernoulli simplificada: ΔP = 4 × v².	C05 A C05 bloque_C tipo_cloze
+C05-F008	ESA: tratamiento	Atenolol, restricción de ejercicio; balón sin beneficio a largo plazo.	C05 A C05 bloque_C tipo_basic
+C05-F009	EP: ECG	Eje a la derecha; S profundas en I, II, III, aVF.	C05 A C05 bloque_C tipo_basic
+C05-F010	EP: tratamiento	Valvuloplastia con balón si > 80 mmHg; no con coronaria anómala.	C05 A C05 bloque_C tipo_basic
+C05-F011	Tetralogía de Fallot	EP + CIV + aorta dextropuesta + HVD.	C05 A C05 bloque_C tipo_basic
+C05-F012	Cianosis diferencial vs generalizada	Diferencial: CAP invertido. Generalizada: Fallot.	C05 A C05 bloque_C tipo_dd
+C05-F013	CIV	Alta, perimembranosa; holosistólico borde esternal derecho; pequeño = soplo fuerte.	C05 A C05 bloque_C tipo_basic
+C05-F014	Test de burbujas	Suero agitado; burbujas en lado izquierdo/aorta = shunt dcha→izq.	C05 A C05 bloque_C tipo_basic
+C05-F015	Herencia	CAP, ESA, EP: hereditarias → no reproducir.	C05 A C05 bloque_C tipo_basic
+C06-F001	Lectura sistemática del ECG	FC → ritmo → P → relación P-QRS → anchura del QRS.	C06 A C06 bloque_C tipo_sequence
+C06-F002	Arritmia sinusal respiratoria	Normal en el perro (vagal); FC ↑ en inspiración.	C06 A C06 bloque_C tipo_basic
+C06-F003	BAV 1.º vs 2.º vs 3.º	1.º: PR largo · 2.º: algunas P sin QRS · 3.º: disociación completa.	C06 A C06 bloque_C tipo_dd
+C06-F004	Tratamiento del BAV 3.º	Marcapasos; teofilina/terbutalina paliativas.	C06 A C06 bloque_C tipo_basic
+C06-F005	ECG de la FA	Sin P, ondas f, irregularmente irregular, QRS estrecho.	C06 A C06 bloque_C tipo_basic
+C06-F006	Causa de la FA canina	Cardiopatía con AI dilatada (razas gigantes con CMD).	C06 A C06 bloque_C tipo_basic
+C06-F007	FA: control de FC con {{c1::diltiazem}} + {{c2::digoxina}}.	FA: control de FC con diltiazem + digoxina.	C06 A C06 bloque_C tipo_cloze
+C06-F008	CVP	Prematuros, anchos y raros, sin P, T opuesta.	C06 A C06 bloque_C tipo_basic
+C06-F009	CVP de origen VI: {{c1::negativos}} en II; de origen VD: {{c2::positivos}}.	CVP de origen VI: negativos en II; de origen VD: positivos.	C06 A C06 bloque_C tipo_cloze
+C06-F010	TV sostenida	Lidocaína IV; crónico sotalol/amiodarona.	C06 A C06 bloque_C tipo_basic
+C06-F011	Digoxina en TV	Contraindicada (proarrítmica).	C06 A C06 bloque_C tipo_basic
+C06-F012	Complejo de la unión	QRS estrecho + P negativa.	C06 A C06 bloque_C tipo_basic
+C06-F013	Síndrome del seno enfermo	Pausas sinusales ± taquicardias; Schnauzer miniatura; marcapasos si síncope.	C06 A C06 bloque_C tipo_basic
+C06-F014	Causas extracardiacas de CVP	Dilatación-torsión gástrica, esplenopatías, traumatismo, sepsis, hipopotasemia.	C06 A C06 bloque_C tipo_basic
+C06-F015	¿Por qué el QRS ventricular es ancho?	Conducción miocito a miocito, sin His-Purkinje.	C06 A C06 bloque_C tipo_reasoning
+D01-F001	Disfagia	Dificultad para prender, masticar o tragar.	D01 B D01 bloque_D tipo_basic
+D01-F002	Fases	Oral, faríngea, cricofaríngea.	D01 B D01 bloque_D tipo_basic
+D01-F003	Imagen cricofaríngea	Videofluoroscopia.	D01 B D01 bloque_D tipo_basic
+D01-F004	Acalasia vs asincronía	No relaja vs relaja a destiempo.	D01 B D01 bloque_D tipo_basic
+D01-F005	Tratamiento acalasia	Miectomía o toxina botulínica.	D01 B D01 bloque_D tipo_basic
+D01-F006	Miotomía en asincronía	Riesgo de aspiración.	D01 B D01 bloque_D tipo_basic
+D01-F007	MMM signo	Trismo (no abre la boca).	D01 B D01 bloque_D tipo_basic
+D01-F008	MMM prueba	Anticuerpos anti-2M.	D01 B D01 bloque_D tipo_basic
+D01-F009	Falso negativo 2M	Tras corticoides.	D01 B D01 bloque_D tipo_basic
+D01-F010	MMM tratamiento	Prednisolona inmunosupresora.	D01 B D01 bloque_D tipo_basic
+D01-F011	Consistencia	Paté/bolos blandos, no líquidos.	D01 B D01 bloque_D tipo_basic
+D01-F012	Complicación	Neumonía por aspiración.	D01 B D01 bloque_D tipo_basic
+D02-F001	Regurgitación	Pasiva, sin náusea ni bilis.	D02 A D02 bloque_D tipo_basic
+D02-F002	Prueba inicial	Rx de tórax.	D02 A D02 bloque_D tipo_basic
+D02-F003	Pruebas ME	AChR, cortisol, T4/TSH, CK.	D02 A D02 bloque_D tipo_basic
+D02-F004	Endocrinopatía ME	Hipoadrenocorticismo.	D02 A D02 bloque_D tipo_basic
+D02-F005	Dieta ME	Varias tomas, consistencia individual, vertical.	D02 A D02 bloque_D tipo_basic
+D02-F006	Procinéticos en ME canino	No útiles.	D02 A D02 bloque_D tipo_basic
+D02-F007	Sildenafilo	Relaja EEI.	D02 A D02 bloque_D tipo_basic
+D02-F008	Miastenia	Piridostigmina.	D02 A D02 bloque_D tipo_basic
+D02-F009	Esofagitis diagnóstico	Endoscopia.	D02 A D02 bloque_D tipo_basic
+D02-F010	Esofagitis tratamiento	IBP + sucralfato ± cisaprida.	D02 A D02 bloque_D tipo_basic
+D02-F011	Gato y doxiciclina	Estenosis esofágica.	D02 A D02 bloque_D tipo_basic
+D02-F012	Cuerpo extraño: puntos	Entrada torácica, base del corazón, hiato.	D02 A D02 bloque_D tipo_basic
+D02-F013	Fístula broncoesofágica	Complicación de cuerpo extraño.	D02 A D02 bloque_D tipo_basic
+D02-F014	Anillo vascular	Cachorro al destete, dilatación craneal.	D02 A D02 bloque_D tipo_basic
 D03-F001	¿Receptor que bloquea el maropitant?	NK1 (sustancia P); no es procinético.	D03 S D03 bloque_D tipo_basic
 D03-F002	¿Receptor principal de la metoclopramida como antiemético?	D2 en la ZQG (+ 5-HT4 periférico: procinético).	D03 S D03 bloque_D tipo_basic
 D03-F003	¿Indicación estrella del ondansetrón?	Vómito por quimioterapia (antagonista 5-HT3).	D03 S D03 bloque_D tipo_basic
@@ -112,6 +183,20 @@ D03-F032	Procinéticos	Metoclopramida, cisaprida, eritromicina, ranitidina/nizat
 D03-F033	Lactulosa	Laxante osmótico; también ↓ amoníaco (encefalopatía hepática).	D03 S D03 bloque_D tipo_basic
 D03-F034	Gluten: Setter Irlandés vs Border Terrier	Enteropatía sensible al gluten vs discinesia paroxística.	D03 S D03 bloque_D tipo_dd
 D03-F035	Antiácidos en gastritis aguda no erosiva	No de rutina (ACVIM 2018).	D03 S D03 bloque_D tipo_basic
+D04-F001	Diarrea osmótica	Cesa con ayuno.	D04 A D04 bloque_D tipo_basic
+D04-F002	Diarrea secretora	CFTR; persiste en ayuno.	D04 A D04 bloque_D tipo_basic
+D04-F003	ID	Volumen, peso ↓, melena.	D04 A D04 bloque_D tipo_basic
+D04-F004	IG	Frecuencia, tenesmo, moco, sangre fresca.	D04 A D04 bloque_D tipo_basic
+D04-F005	Aguda	≤ 2–3 semanas, episodio único.	D04 A D04 bloque_D tipo_basic
+D04-F006	Pruebas en aguda leve	Pocas.	D04 A D04 bloque_D tipo_basic
+D04-F007	Fluidos IV	Deshidratación ≥ 5–6 %, vómitos, hipoperfusión.	D04 A D04 bloque_D tipo_basic
+D04-F008	Mantenimiento	Por día, no por hora.	D04 A D04 bloque_D tipo_basic
+D04-F009	Antibióticos	Solo sepsis o parvovirus.	D04 A D04 bloque_D tipo_basic
+D04-F010	Antidiarreicos	< 5 días en graves.	D04 A D04 bloque_D tipo_basic
+D04-F011	Colitis aguda dieta	Fibra.	D04 A D04 bloque_D tipo_basic
+D04-F012	SDHA	Hto muy alto, PT normal.	D04 A D04 bloque_D tipo_basic
+D04-F013	Parvovirus	Leucopenia; antígeno fecal.	D04 A D04 bloque_D tipo_basic
+D04-F014	Posbióticos	Productos inactivados beneficiosos.	D04 A D04 bloque_D tipo_basic
 D05-F001	Diarrea de ID vs IG	ID: volumen ↑, pérdida de peso; IG: tenesmo, moco, hematoquecia, frecuencia ↑.	D05 S D05 bloque_D tipo_basic
 D05-F002	Orden en diarrea crónica	Extraintestinales → infecciosas → dieta → microbiota → biopsia → inmunosupresores.	D05 S D05 bloque_D tipo_sequence
 D05-F003	Prueba de la IPE	TLI sérica.	D05 S D05 bloque_D tipo_basic
@@ -177,6 +262,36 @@ D07-F022	Colangitis linfocítica: tratamiento	Prednisolona ± ursodiol.	D07 A D0
 D07-F023	Diagnóstico de colangitis	Biopsia + cultivo/citología de bilis.	D07 A D07 bloque_D tipo_basic
 D07-F024	Triaditis	Colangitis + pancreatitis + enteropatía.	D07 A D07 bloque_D tipo_basic
 D07-F025	Proteína en hepatópatas	Moderada, de alta calidad; restringir solo si EH.	D07 A D07 bloque_D tipo_basic
+D08-F001	PLI	Pancreatitis.	D08 A D08 bloque_D tipo_basic
+D08-F002	TLI	IPE (baja).	D08 A D08 bloque_D tipo_basic
+D08-F003	Riesgo perro	Obesidad, grasa, hipertrigliceridemia (Schnauzer).	D08 A D08 bloque_D tipo_basic
+D08-F004	Riesgo gato	Triaditis; obesidad poco relevante.	D08 A D08 bloque_D tipo_basic
+D08-F005	Signos gato	Letargia, anorexia.	D08 A D08 bloque_D tipo_basic
+D08-F006	Complicaciones	Edema pulmonar, hipotensión, CID, LRA.	D08 A D08 bloque_D tipo_basic
+D08-F007	Analgesia	Opioides; nunca AINE.	D08 A D08 bloque_D tipo_basic
+D08-F008	Antiemético	Maropitant (dolor visceral).	D08 A D08 bloque_D tipo_basic
+D08-F009	Antibióticos	Solo si infección.	D08 A D08 bloque_D tipo_basic
+D08-F010	Nutrición	Enteral precoz; gato nunca en ayunas.	D08 A D08 bloque_D tipo_basic
+D08-F011	Ecografía	Páncreas hipoecogénico, grasa hiperecogénica.	D08 A D08 bloque_D tipo_basic
+D08-F012	IPE clínica	Polifagia, adelgazamiento, heces voluminosas grasientas.	D08 A D08 bloque_D tipo_basic
+D08-F013	IPE corte TLI perro	< 2,5 µg/L.	D08 A D08 bloque_D tipo_basic
+D08-F014	IPE tratamiento	Enzimas + B12 + dieta digestible.	D08 A D08 bloque_D tipo_basic
+D08-F015	IPE gato	Secundaria a pancreatitis crónica.	D08 A D08 bloque_D tipo_basic
+E01-F001	Falso cólico	Dolor abdominal de origen no digestivo.	E01 A E01 bloque_R tipo_basic
+E01-F002	Predisponentes	No vomita, tubo largo, cambios de diámetro, poca fijación.	E01 A E01 bloque_R tipo_basic
+E01-F003	Causa de muerte	Colapso cardiovascular (endotoxemia/hipovolemia).	E01 A E01 bloque_R tipo_basic
+E01-F004	Motilidad en cólico	Suele estar disminuida.	E01 A E01 bloque_R tipo_basic
+E01-F005	FC quirúrgica	> 80 lpm con mala perfusión.	E01 A E01 bloque_R tipo_basic
+E01-F006	Reflujo significativo	> 2 L.	E01 A E01 bloque_R tipo_basic
+E01-F007	Reflujo de ID	Abundante, anaranjado-marrón, fétido.	E01 A E01 bloque_R tipo_basic
+E01-F008	Paracentesis quirúrgica	Serosanguinolenta, proteínas, leucocitos y lactato altos.	E01 A E01 bloque_R tipo_basic
+E01-F009	Fluidos orales	Isotónicos.	E01 A E01 bloque_R tipo_basic
+E01-F010	Espasmódico	Ruidos aumentados, rectal y sonda normales.	E01 A E01 bloque_R tipo_basic
+E01-F011	Lipoma	Caballos viejos.	E01 A E01 bloque_R tipo_basic
+E01-F012	Enterolitos	Minis, árabes.	E01 A E01 bloque_R tipo_basic
+E01-F013	EGUS	Caballos de ejercicio intenso; omeprazol.	E01 A E01 bloque_R tipo_basic
+E01-F014	Strongylus vulgaris	Arteritis mesentérica craneal.	E01 A E01 bloque_R tipo_basic
+E01-F015	Cólico + fiebre + diarrea	Colitis: médico.	E01 A E01 bloque_R tipo_basic
 P01-F001	Secreción nasal unilateral: ¿qué tipo de causa sugiere?	Causa local: cuerpo extraño, neoplasia, aspergilosis, fístula oronasal/absceso dental, pólipo (gato).	P01 S P01 bloque_P tipo_basic
 P01-F002	Secreción nasal bilateral: ¿qué tipo de causa sugiere?	Difusa o sistémica: víricas/CIRDC, rinitis linfoplasmocitaria, rinosinusitis felina, alergia, discinesia ciliar; tumor o aspergilosis avanzados.	P01 S P01 bloque_P tipo_basic
 P01-F003	El DD de epistaxis incluye {{c1::leishmaniosis}}, {{c2::ehrlichiosis}}, {{c3::hipertensión sistémica}} y {{c4::coagulopatías}}.	El DD de epistaxis incluye leishmaniosis, ehrlichiosis, hipertensión sistémica y coagulopatías.	P01 S P01 bloque_P tipo_cloze

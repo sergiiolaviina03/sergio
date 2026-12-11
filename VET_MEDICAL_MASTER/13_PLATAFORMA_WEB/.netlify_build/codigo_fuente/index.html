@@ -2,7 +2,9 @@
 <html lang="es" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5B4BFF">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <title>VET MEDICAL MASTER — Clínica Médica Veterinaria II (USC)</title>
 <link rel="stylesheet" href="vmm.css">
 <link rel="stylesheet" href="app.css">
@@ -11,11 +13,12 @@
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="topbar">
   <button class="icon-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
-  <a class="brand" href="#/"><span class="logo" aria-hidden="true">✚</span><span>VET MEDICAL <b>MASTER</b></span></a>
+  <a class="brand" href="#/"><span class="logo" aria-hidden="true">🩺</span><span>VET MEDICAL <b>MASTER</b></span></a>
   <div class="search">
     <input id="globalSearch" type="search" placeholder="Buscar en temas, preguntas, glosario…  ( / )" aria-label="Buscador global" autocomplete="off">
     <div id="searchResults" class="search-results" role="listbox" hidden></div>
   </div>
+  <a class="xp-chip" id="xpChip" href="#/logros" title="Racha y experiencia"></a>
   <button class="icon-btn" id="themeBtn" aria-label="Cambiar modo claro/oscuro" title="Modo claro/oscuro">◐</button>
 </header>
 <nav class="sidebar" id="sidebar" aria-label="Navegación principal">
@@ -23,6 +26,7 @@
   <a href="#/biblioteca" data-nav="biblioteca">📚 Biblioteca</a>
   <a href="#/estudio" data-nav="estudio">🎯 Modo estudio</a>
   <a href="#/examen" data-nav="examen">⏱ Modo examen</a>
+  <a href="#/multi" data-nav="multi">✅ Multirrespuesta</a>
   <a href="#/simulacros" data-nav="simulacros">📝 Simulacros</a>
   <a href="#/errores" data-nav="errores">❗ Modo errores</a>
   <a href="#/flashcards" data-nav="flashcards">🃏 Flashcards</a>
@@ -32,9 +36,17 @@
   <a href="#/inteligencia" data-nav="inteligencia">📊 Inteligencia de examen</a>
   <a href="#/glosario" data-nav="glosario">🔤 Glosario</a>
   <a href="#/videos" data-nav="videos">🎬 Vídeos</a>
+  <a href="#/logros" data-nav="logros">🏅 Logros</a>
   <a href="#/ajustes" data-nav="ajustes">⚙ Datos y ajustes</a>
 </nav>
 <main id="main" tabindex="-1"></main>
+<nav class="bottomnav" aria-label="Navegación rápida">
+  <a href="#/" data-nav="dash"><span class="i">🏠</span>Inicio</a>
+  <a href="#/estudio" data-nav="estudio"><span class="i">📖</span>Estudiar</a>
+  <a href="#/multi" data-nav="multi"><span class="i">✅</span>Multi</a>
+  <a href="#/flashcards" data-nav="flashcards"><span class="i">🃏</span>Flashcards</a>
+  <a href="#/videos" data-nav="videos"><span class="i">🎬</span>Vídeos</a>
+</nav>
 <script src="../datos/data.js"></script>
 <script src="app.js"></script>
 </body>

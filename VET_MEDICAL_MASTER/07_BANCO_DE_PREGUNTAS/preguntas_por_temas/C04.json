@@ -1,0 +1,617 @@
+[
+ {
+  "id": "C04-Q001",
+  "subtopic": "C04-fisio",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "El taponamiento cardiaco se produce cuando:",
+  "options": [
+   "El líquido ocluye la aorta ascendente",
+   "Aparecen arritmias ventriculares",
+   "La presión intrapericárdica iguala o supera la presión diastólica de las cavidades derechas, que colapsan",
+   "La contractilidad del VI cae por isquemia"
+  ],
+  "answer": 2,
+  "explanation": "Las cavidades derechas, de menor presión, colapsan en diástole y no se llenan → ↓ gasto y ↑ presión venosa sistémica.",
+  "why_wrong": [
+   "No hay oclusión aórtica.",
+   "Las arritmias pueden acompañar pero no lo definen.",
+   "",
+   "No es el mecanismo."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0040"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q002",
+  "subtopic": "C04-fisio",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "En el taponamiento cardiaco crónico del perro es frecuente:",
+  "options": [
+   "Ascitis por fallo derecho",
+   "Edema pulmonar",
+   "Hipertensión sistémica",
+   "Bradicardia sinusal"
+  ],
+  "answer": 0,
+  "explanation": "Fallo derecho: ascitis, ingurgitación yugular, hepatomegalia.",
+  "why_wrong": [
+   "",
+   "Es fallo izquierdo; no típico.",
+   "Hay hipotensión o normotensión.",
+   "Hay taquicardia compensadora."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0040",
+   "A0044"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q003",
+  "subtopic": "C04-fisio",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "El taponamiento cardiaco agudo:",
+  "options": [
+   "Mantiene un gasto adecuado",
+   "Es la presentación más frecuente en perros",
+   "Produce sobre todo ICC izquierda",
+   "Provoca una caída súbita y grave del gasto cardiaco y de la presión arterial"
+  ],
+  "answer": 3,
+  "explanation": "Con poco volumen acumulado rápidamente sube mucho la presión: shock obstructivo.",
+  "why_wrong": [
+   "Falso.",
+   "El crónico es más frecuente.",
+   "Falso.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0043",
+   "B0415",
+   "A0044"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q004",
+  "subtopic": "C04-fisio",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "El pulso paradójico en el derrame pericárdico se debe a:",
+  "options": [
+   "Arritmias frecuentes",
+   "La interdependencia ventricular: en inspiración ↑ llenado derecho desplaza el septo y ↓ el llenado izquierdo",
+   "Bradicardia vagal",
+   "Insuficiencia aórtica"
+  ],
+  "answer": 1,
+  "explanation": "La presión sistólica cae > 10 mmHg en inspiración.",
+  "why_wrong": [
+   "Es un error clásico.",
+   "",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0040"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q005",
+  "subtopic": "C04-clinica",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Hallazgo esperado en un perro con derrame pericárdico grave:",
+  "options": [
+   "Choque de punta aumentado",
+   "Soplo continuo",
+   "Ruidos cardiacos apagados, pulso femoral débil y taquicardia",
+   "Bradicardia sinusal"
+  ],
+  "answer": 2,
+  "explanation": "El líquido amortigua los ruidos; el volumen sistólico bajo debilita el pulso; el simpático acelera la FC.",
+  "why_wrong": [
+   "Está disminuido.",
+   "No es propio.",
+   "",
+   "Hay taquicardia."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0043",
+   "A0045",
+   "B0415"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q006",
+  "subtopic": "C04-ecg",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "Alteración del ECG compatible con derrame pericárdico:",
+  "options": [
+   "Complejos de bajo voltaje y alternancia eléctrica",
+   "Aumento de amplitud del QRS",
+   "Ondas P picudas solamente",
+   "Bloqueo AV de 3.er grado"
+  ],
+  "answer": 0,
+  "explanation": "El líquido aísla (bajo voltaje) y el corazón oscila (alternancia).",
+  "why_wrong": [
+   "",
+   "Es lo contrario.",
+   "No característico.",
+   "No característico."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0041",
+   "A0042",
+   "A0044",
+   "A0045",
+   "B0419"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q007",
+  "subtopic": "C04-ecg",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "La alternancia eléctrica es:",
+  "options": [
+   "Alternancia de QRS normales y CVP",
+   "Cambio de eje tras la pericardiocentesis",
+   "Alternancia de taquicardia y bradicardia",
+   "Variación latido a latido de la altura del QRS"
+  ],
+  "answer": 3,
+  "explanation": "Se debe al balanceo del corazón dentro del líquido.",
+  "why_wrong": [
+   "Eso es bigeminismo ventricular.",
+   "No.",
+   "No.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0041",
+   "B0419"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q008",
+  "subtopic": "C04-dx",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "La prueba más sensible para detectar derrame pericárdico es:",
+  "options": [
+   "Radiografía de tórax",
+   "Ecocardiografía",
+   "ECG",
+   "Auscultación"
+  ],
+  "answer": 1,
+  "explanation": "Visualiza el líquido, el colapso de AD y las masas.",
+  "why_wrong": [
+   "Silueta globosa, poco sensible en derrames pequeños.",
+   "",
+   "Inespecífico.",
+   "Poco sensible."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0042"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q009",
+  "subtopic": "C04-etio",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa más frecuente de derrame pericárdico en el perro:",
+  "options": [
+   "Linfoma cardiaco",
+   "ICC por cardiomiopatía",
+   "Neoplasias (hemangiosarcoma, quimiodectoma) y derrame hemorrágico idiopático",
+   "Peritonitis infecciosa"
+  ],
+  "answer": 2,
+  "explanation": "Los tumores y el idiopático explican la mayoría; el linfoma es raro.",
+  "why_wrong": [
+   "Raro.",
+   "Causa en el gato.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0045"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q010",
+  "subtopic": "C04-etio",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Bóxer de 10 años con derrame pericárdico y masa entre aorta y arteria pulmonar:",
+  "options": [
+   "Quimiodectoma (tumor de base del corazón)",
+   "Hemangiosarcoma de AD",
+   "Mesotelioma",
+   "Rotura de AI"
+  ],
+  "answer": 0,
+  "explanation": "Braquicéfalo + masa de base = quimiodectoma, tumor lento.",
+  "why_wrong": [
+   "",
+   "Se localiza en AD/orejuela.",
+   "Difuso, sin masa.",
+   "Perro pequeño con DVC."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0039",
+   "B0417"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q011",
+  "subtopic": "C04-etio",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Asociación especie–causa de derrame pericárdico CORRECTA:",
+  "options": [
+   "Gato: quimiodectoma",
+   "Caballo: reticulopericarditis",
+   "Perro: influenza",
+   "Vaca: reticulopericarditis traumática"
+  ],
+  "answer": 3,
+  "explanation": "Gato: ICC por CMH; caballo: idiopática/influenza; perro: quimiodectoma.",
+  "why_wrong": [
+   "Perro.",
+   "Vaca.",
+   "Caballo.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0039",
+   "B0417"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q012",
+  "subtopic": "C04-etio",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "La causa más frecuente de derrame pericárdico en el gato es:",
+  "options": [
+   "Tumores de base cardiaca",
+   "ICC por cardiomiopatía (CMH)",
+   "Hemangiosarcoma",
+   "Traumatismo"
+  ],
+  "answer": 1,
+  "explanation": "Derrame pequeño que rara vez tapona; también PIF.",
+  "why_wrong": [
+   "Son del perro.",
+   "",
+   "Raro en el gato.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0040"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q013",
+  "subtopic": "C04-etio",
+  "species": "caballo",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "En el caballo, las causas más frecuentes de derrame pericárdico son:",
+  "options": [
+   "Peritonitis bacterianas",
+   "Quimiodectoma",
+   "Pericarditis idiopática y asociada a infecciones respiratorias (influenza, Streptococcus)",
+   "Rodenticidas"
+  ],
+  "answer": 2,
+  "explanation": "No son peritonitis.",
+  "why_wrong": [
+   "Falso.",
+   "Perro.",
+   "",
+   "No."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., enfermedades del pericardio (pericarditis traumática)",
+  "historical": [
+   "A0044",
+   "A0045"
+  ],
+  "priority": "B",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q014",
+  "subtopic": "C04-tto",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Perro con taponamiento y ascitis. ¿Qué haces primero?",
+  "options": [
+   "Pericardiocentesis",
+   "Furosemida para quitar la ascitis",
+   "Pimobendan",
+   "Fluidoterapia agresiva"
+  ],
+  "answer": 0,
+  "explanation": "El problema es de llenado; drenar el pericardio resuelve la ascitis.",
+  "why_wrong": [
+   "",
+   "Reduce la precarga y empeora el gasto.",
+   "No resuelve el taponamiento.",
+   "Puede usarse con prudencia, pero no sustituye al drenaje."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0044",
+   "B0418"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q015",
+  "subtopic": "C04-tto",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "La pericardiocentesis en el perro se realiza idealmente:",
+  "options": [
+   "Por el lado parasternal izquierdo",
+   "Tras corregir la ascitis con diuréticos",
+   "Con aguja de 25 G",
+   "Por el hemitórax derecho, 4.º–6.º EIC, a la altura de la unión costocondral, con catéter grueso"
+  ],
+  "answer": 3,
+  "explanation": "El lado derecho evita la coronaria principal izquierda y tiene escotadura cardiaca.",
+  "why_wrong": [
+   "No es lo ideal.",
+   "Nunca esperar.",
+   "Calibre demasiado fino.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "B0418"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q016",
+  "subtopic": "C04-tto",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Derrame hemorrágico idiopático que recidiva tras varias pericardiocentesis:",
+  "options": [
+   "Corticoides de por vida",
+   "Pericardiectomía subtotal",
+   "Diuréticos",
+   "Eutanasia"
+  ],
+  "answer": 1,
+  "explanation": "Curativa en la mayoría; se extirpa el pericardio ventral a los nervios frénicos.",
+  "why_wrong": [
+   "Sin eficacia demostrada.",
+   "",
+   "No.",
+   "Pronóstico bueno."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0042",
+   "B0416"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q017",
+  "subtopic": "C04-tto",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Hemorragia pericárdica por rodenticidas anticoagulantes sin taponamiento:",
+  "options": [
+   "Pericardiocentesis siempre",
+   "Pericardiectomía",
+   "Vitamina K1 y plasma; pericardiocentesis solo si hay taponamiento",
+   "Furosemida"
+  ],
+  "answer": 2,
+  "explanation": "El derrame suele ser pequeño; drenar puede reactivar el sangrado.",
+  "why_wrong": [
+   "Falso.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 9 (Enfermedades pericárdicas y tumores cardiacos)",
+  "historical": [
+   "A0042"
+  ],
+  "priority": "A",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q018",
+  "subtopic": "C04-tto",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Hemorragia activa al pericardio con taponamiento:",
+  "options": [
+   "Drenar solo lo necesario para aliviar el taponamiento",
+   "Vaciar completamente el saco",
+   "No drenar nunca",
+   "Administrar furosemida"
+  ],
+  "answer": 0,
+  "explanation": "La sangre intrapericárdica comprime y ayuda a frenar el sangrado.",
+  "why_wrong": [
+   "",
+   "Puede reactivar la hemorragia.",
+   "El taponamiento puede matar.",
+   "No."
+  ],
+  "ref": "Ettinger & Feldman 8ª ed., capítulo de enfermedades pericárdicas y tumores cardiacos",
+  "historical": [
+   "B0416"
+  ],
+  "priority": "A",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q019",
+  "subtopic": "C04-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Vaca con edema de papada, yugulares ingurgitadas, fiebre y ruidos de chapoteo. Diagnóstico más probable:",
+  "options": [
+   "Endocarditis tricuspídea",
+   "Mal de altura",
+   "Linfoma",
+   "Reticulopericarditis traumática"
+  ],
+  "answer": 3,
+  "explanation": "Chapoteo/roce + fiebre + dolor xifoideo.",
+  "why_wrong": [
+   "Da soplo, no chapoteo.",
+   "Sin fiebre ni chapoteo.",
+   "Sin chapoteo; masas.",
+   ""
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., enfermedades del pericardio (pericarditis traumática)",
+  "historical": [
+   "A0039"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C04-Q020",
+  "subtopic": "C04-rpt",
+  "species": "vaca",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Sobre el manejo de la reticulopericarditis traumática con ICC derecha:",
+  "options": [
+   "Se debe administrar diurético para aliviar los signos",
+   "Generalmente no se trata por el mal pronóstico; en animales valiosos, drenaje/pericardiotomía y antibióticos",
+   "Basta con imán ruminal",
+   "Pimobendan"
+  ],
+  "answer": 1,
+  "explanation": "El diurético no corrige la causa.",
+  "why_wrong": [
+   "Falso.",
+   "",
+   "El imán previene, no cura.",
+   "No."
+  ],
+  "ref": "Constable et al., Veterinary Medicine 11ª ed., enfermedades del pericardio (pericarditis traumática)",
+  "historical": [
+   "A0045"
+  ],
+  "priority": "S",
+  "topic": "C04",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

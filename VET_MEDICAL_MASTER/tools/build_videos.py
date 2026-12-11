@@ -267,13 +267,13 @@ for(const el of document.querySelectorAll('[data-fit]')){let fs=parseFloat(getCo
 # ---------------------------------------------------------------- pipeline
 
 
-def render_pngs(htmls):
+def render_pngs(htmls, wd):
     js = WORK / 'shot.js'
     js.write_text("""const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();
 const p=await b.newPage({viewport:{width:1920,height:1080}});const list=JSON.parse(require('fs').readFileSync(process.argv[2]));
 for(const [h,o] of list){await p.goto('file://'+h);await p.waitForTimeout(80);await p.screenshot({path:o});}
 await b.close();})();""")
-    lst = WORK / 'list.json'
+    lst = wd / 'list.json'
     lst.write_text(json.dumps(htmls))
     subprocess.run(['node', str(js), str(lst)], check=True)
 
@@ -300,7 +300,7 @@ def build(tid, voice):
         hp = wd / f's{i:02}.html'
         hp.write_text(slide_html(tid, title, s, i, n, tier), encoding='utf-8')
         htmls.append([str(hp), str(wd / f's{i:02}.png')])
-    render_pngs(htmls)
+    render_pngs(htmls, wd)
     PAD0, PAD1 = 0.5, 0.7
     t0 = 0.0
     srt_all, clips, guion = [], [], [f'# Guion del vídeo {tid} · {title}\n',
@@ -328,7 +328,7 @@ def build(tid, voice):
               f"BackColour=&H99000000,BorderStyle=4,Outline=0,Shadow=0,MarginV=28,Alignment=2'")
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-framerate', '25', '-i', str(wd / f's{i:02}.png'),
                         '-i', str(wav), '-af', f'adelay={int(PAD0 * 1000)}|{int(PAD0 * 1000)},apad',
-                        '-t', f'{dur:.2f}', '-vf', vf, '-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'stillimage',
+                        '-t', f'{dur:.2f}', '-vf', vf, '-c:v', 'libx264', '-preset', 'ultrafast', '-tune', 'stillimage',
                         '-crf', '24', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '96k', '-ar', '44100', '-ac', '1', str(mp4)],
                        check=True)
         clips.append(mp4)
@@ -355,13 +355,18 @@ def main():
     ids = sys.argv[1:] or sorted(p.stem for p in CH.glob('*.html'))
     WORK.mkdir(parents=True, exist_ok=True)
     idx_path = OUT / 'videos_index.json'
-    idx = json.loads(idx_path.read_text()) if idx_path.exists() else {}
     for tid in ids:
         try:
-            idx[tid] = build(tid, voice)
+            r = build(tid, voice)
         except Exception as e:  # noqa
             print(f'{tid}: ERROR {e}', flush=True)
-        idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=1))
+            continue
+        import fcntl
+        with open(OUT / '.idx.lock', 'w') as lk:
+            fcntl.flock(lk, fcntl.LOCK_EX)
+            idx = json.loads(idx_path.read_text()) if idx_path.exists() else {}
+            idx[tid] = r
+            idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=1))
 
 
 if __name__ == '__main__':

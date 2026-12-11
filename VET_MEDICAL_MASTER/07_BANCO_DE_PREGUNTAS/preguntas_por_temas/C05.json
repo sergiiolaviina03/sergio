@@ -1,0 +1,621 @@
+[
+ {
+  "id": "C05-Q001",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Soplo característico del CAP izquierda→derecha:",
+  "options": [
+   "Sistólico de eyección en base derecha",
+   "Holosistólico apical",
+   "Continuo 'en maquinaria' en la base izquierda",
+   "Diastólico decreciente"
+  ],
+  "answer": 2,
+  "explanation": "La presión aórtica supera a la pulmonar en todo el ciclo.",
+  "why_wrong": [
+   "No.",
+   "Propio de insuficiencia mitral.",
+   "",
+   "Insuficiencia aórtica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0051"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q002",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "El CAP izquierda→derecha produce sobrecarga de volumen de:",
+  "options": [
+   "AI y VI",
+   "AD y VD",
+   "Solo la arteria pulmonar",
+   "Ninguna cavidad"
+  ],
+  "answer": 0,
+  "explanation": "El volumen derivado recorre los pulmones y vuelve a AI y VI.",
+  "why_wrong": [
+   "",
+   "Error clásico.",
+   "También, pero el corazón afectado es el izquierdo.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0051",
+   "A0053",
+   "A0054",
+   "B0429"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q003",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Si un CAP izquierda→derecha se descompensa, aparece:",
+  "options": [
+   "ICC derecha con ascitis",
+   "Policitemia",
+   "Cianosis diferencial",
+   "ICC izquierda con edema pulmonar"
+  ],
+  "answer": 3,
+  "explanation": "Por la sobrecarga de AI y VI.",
+  "why_wrong": [
+   "No.",
+   "Propio del invertido.",
+   "Propio del invertido.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0055",
+   "A0056",
+   "B0429"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q004",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "En el CAP invertido (derecha→izquierda) es característico:",
+  "options": [
+   "Soplo continuo intenso",
+   "Cianosis caudal (diferencial) y policitemia",
+   "Anemia por hemólisis",
+   "Pulso saltón"
+  ],
+  "answer": 1,
+  "explanation": "La sangre desaturada entra en la aorta tras las ramas craneales; la hipoxemia estimula la EPO.",
+  "why_wrong": [
+   "Sin soplo o mínimo.",
+   "",
+   "Hto alto.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0052",
+   "A0053",
+   "A0056"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q005",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento del CAP invertido:",
+  "options": [
+   "Ligadura quirúrgica urgente",
+   "Oclusor intravascular",
+   "Cerrar el ductus está contraindicado; manejo médico (flebotomía, sildenafilo)",
+   "Valvuloplastia"
+  ],
+  "answer": 2,
+  "explanation": "El ductus es la válvula de escape del VD.",
+  "why_wrong": [
+   "Mataría al paciente.",
+   "Igualmente contraindicado.",
+   "",
+   "No aplica."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0051",
+   "A0054"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q006",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "tf",
+  "stem": "Un perro operado de CAP sin secuelas puede usarse como reproductor porque el defecto es congénito pero no hereditario.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Falso: el CAP es hereditario (p. ej. Caniche); no se debe reproducir.",
+  "why_wrong": [
+   "Ignora la heredabilidad.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0052",
+   "A0053"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q007",
+  "subtopic": "C05-cap",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "¿Cuándo se cierra funcionalmente el conducto arterioso?",
+  "options": [
+   "En las primeras horas tras el nacimiento",
+   "2 semanas antes del parto",
+   "A los 6 meses",
+   "Nunca en el perro"
+  ],
+  "answer": 0,
+  "explanation": "↑ PaO₂ y ↓ PGE₂ contraen el músculo liso ductal; el cierre anatómico tarda días-semanas.",
+  "why_wrong": [
+   "",
+   "Falso.",
+   "Demasiado tarde.",
+   "Falso."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0051",
+   "B0429"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q008",
+  "subtopic": "C05-cap",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Origen del CAP en el perro:",
+  "options": [
+   "Infección intrauterina",
+   "Hipertensión pulmonar",
+   "Exceso de prostaglandinas maternas",
+   "Reducción congénita del músculo liso de la pared ductal (tejido elástico tipo aórtico)"
+  ],
+  "answer": 3,
+  "explanation": "La pared no puede contraerse tras el nacimiento.",
+  "why_wrong": [
+   "No.",
+   "Es una consecuencia posible.",
+   "No es la causa en el perro.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "B0429"
+  ],
+  "priority": "B",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q009",
+  "subtopic": "C05-esa",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "El tipo de estenosis aórtica congénita más frecuente en el perro es:",
+  "options": [
+   "Valvular",
+   "Subaórtica (anillo fibroso subvalvular)",
+   "Supravalvular",
+   "Dinámica por CMH"
+  ],
+  "answer": 1,
+  "explanation": "Razas grandes: Terranova, Golden, Rottweiler, Bóxer.",
+  "why_wrong": [
+   "Rara.",
+   "",
+   "Rara.",
+   "No es congénita fija."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0046",
+   "A0048",
+   "B0430"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q010",
+  "subtopic": "C05-esa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "La gravedad de una estenosis aórtica o pulmonar se estima con Doppler espectral porque:",
+  "options": [
+   "La velocidad disminuye a través de la estenosis",
+   "Mide el tamaño de la AI",
+   "La velocidad aumenta y el gradiente se calcula con ΔP = 4v²",
+   "Detecta vegetaciones"
+  ],
+  "answer": 2,
+  "explanation": "Más estenosis = más velocidad; > 80 mmHg (≈ 4,5 m/s) grave.",
+  "why_wrong": [
+   "Error repetido en exámenes.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0046",
+   "A0049",
+   "A0054",
+   "A0055",
+   "B0430"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q011",
+  "subtopic": "C05-esa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signo clínico frecuente en la ESA grave:",
+  "options": [
+   "Síncope y muerte súbita",
+   "Cianosis",
+   "Ascitis precoz",
+   "Soplo diastólico"
+  ],
+  "answer": 0,
+  "explanation": "Isquemia subendocárdica y arritmias ventriculares en el ejercicio.",
+  "why_wrong": [
+   "",
+   "No.",
+   "Rara.",
+   "Es sistólico de eyección."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0048"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q012",
+  "subtopic": "C05-esa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "En la ESA grave del perro:",
+  "options": [
+   "La dilatación con balón es muy eficaz a largo plazo",
+   "Se trata con diuréticos desde el diagnóstico",
+   "Está indicado pimobendan",
+   "La cirugía y el balón no han mejorado la supervivencia; se usa atenolol y restricción de ejercicio"
+  ],
+  "answer": 3,
+  "explanation": "El β-bloqueante reduce el consumo de O₂ y las arritmias.",
+  "why_wrong": [
+   "Falso.",
+   "Sin congestión no.",
+   "Inotropos empeoran la obstrucción.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0046",
+   "A0047",
+   "A0048",
+   "A0049",
+   "B0430"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q013",
+  "subtopic": "C05-esa",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "La ESA produce:",
+  "options": [
+   "Hipertrofia concéntrica del VD",
+   "Hipertrofia concéntrica del VI",
+   "Hipertrofia excéntrica del VI",
+   "Dilatación de AD"
+  ],
+  "answer": 1,
+  "explanation": "Sobrecarga de presión del VI.",
+  "why_wrong": [
+   "Sería la EP.",
+   "",
+   "Es de volumen.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0048",
+   "A0049"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q014",
+  "subtopic": "C05-ep",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "interpretación",
+  "type": "mcq",
+  "stem": "ECG típico de la estenosis pulmonar grave:",
+  "options": [
+   "Eje desviado a la izquierda con R altas",
+   "Bajo voltaje",
+   "Desviación del eje a la derecha con S profundas en I, II, III y aVF",
+   "Fibrilación auricular"
+  ],
+  "answer": 2,
+  "explanation": "Hipertrofia del VD.",
+  "why_wrong": [
+   "Hipertrofia del VI.",
+   "Derrame pericárdico.",
+   "",
+   "No típico."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0047",
+   "A0056",
+   "B0427"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q015",
+  "subtopic": "C05-ep",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Hallazgo exploratorio principal de la estenosis pulmonar:",
+  "options": [
+   "Soplo sistólico de eyección en la base izquierda",
+   "Soplo diastólico izquierdo",
+   "Soplo continuo derecho",
+   "Soplo holosistólico apical"
+  ],
+  "answer": 0,
+  "explanation": "Turbulencia en la salida del VD.",
+  "why_wrong": [
+   "",
+   "No.",
+   "No.",
+   "Mitral."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0049",
+   "A0055",
+   "A0056",
+   "B0427"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q016",
+  "subtopic": "C05-ep",
+  "species": "perro",
+  "difficulty": 3,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Bulldog inglés con EP grave y coronaria anómala (R2A):",
+  "options": [
+   "Valvuloplastia con balón convencional inmediata",
+   "Pimobendan",
+   "Ligadura",
+   "No se recomienda el balón convencional (riesgo de rotura coronaria); atenolol y técnicas alternativas"
+  ],
+  "answer": 3,
+  "explanation": "La coronaria rodea el tracto de salida del VD.",
+  "why_wrong": [
+   "Riesgo de muerte.",
+   "No.",
+   "No aplica.",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "B0427"
+  ],
+  "priority": "A",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q017",
+  "subtopic": "C05-fallot",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Hallazgo que NO corresponde a la tetralogía de Fallot:",
+  "options": [
+   "Vasculatura pulmonar reducida",
+   "Cianosis diferencial solo caudal",
+   "CIV amplia",
+   "Hematocrito elevado"
+  ],
+  "answer": 1,
+  "explanation": "En Fallot la cianosis es generalizada.",
+  "why_wrong": [
+   "Sí corresponde.",
+   "",
+   "Sí corresponde.",
+   "Sí corresponde."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0050",
+   "B0428"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q018",
+  "subtopic": "C05-fallot",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "fisiopatología",
+  "type": "mcq",
+  "stem": "Componentes de la tetralogía de Fallot:",
+  "options": [
+   "EP, estenosis aórtica, CIA e HVD",
+   "CAP, CIV, CIA e HVI",
+   "EP, CIV, dextroposición de la aorta e hipertrofia del VD",
+   "EP, CAP, CIA e HVD"
+  ],
+  "answer": 2,
+  "explanation": "Estenosis pulmonar + CIV + aorta acabalgada + HVD.",
+  "why_wrong": [
+   "Error del distractor histórico.",
+   "No.",
+   "",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0054"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q019",
+  "subtopic": "C05-civ",
+  "species": "varias",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Sobre la CIV:",
+  "options": [
+   "Suele ser alta (perimembranosa) y da soplo holosistólico en el borde esternal derecho",
+   "Suele localizarse cerca del vértice",
+   "Da cianosis siempre",
+   "El defecto pequeño da soplo débil"
+  ],
+  "answer": 0,
+  "explanation": "Defecto pequeño = soplo fuerte y poca repercusión.",
+  "why_wrong": [
+   "",
+   "Falso.",
+   "Solo si se invierte.",
+   "Al revés."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "A0055"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "C05-Q020",
+  "subtopic": "C05-dx",
+  "species": "varias",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "tf",
+  "stem": "En el test de microburbujas, las burbujas se generan espontáneamente en el shunt.",
+  "options": [
+   "Verdadero",
+   "Falso"
+  ],
+  "answer": 1,
+  "explanation": "Falso: se crean agitando suero salino entre dos jeringas; detectan shunt derecha→izquierda.",
+  "why_wrong": [
+   "",
+   ""
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 5 (Cardiopatías congénitas)",
+  "historical": [
+   "B0431"
+  ],
+  "priority": "S",
+  "topic": "C05",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]

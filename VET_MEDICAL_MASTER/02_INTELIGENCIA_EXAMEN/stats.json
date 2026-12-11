@@ -2,7 +2,7 @@
  "total_items": 488,
  "items_A": 364,
  "items_B": 124,
- "conceptos_unicos": 400,
+ "conceptos_unicos": 399,
  "clusters_repetidos": 79,
  "por_tema": {
   "D01": {
@@ -30,19 +30,19 @@
    "titulo": "Estómago: vómito, gastritis, úlcera, dilatación-torsión gástrica, motilidad"
   },
   "D04": {
-   "items": 11,
-   "unicos": 9,
-   "A": 7,
-   "B": 4,
+   "items": 9,
+   "unicos": 8,
+   "A": 6,
+   "B": 3,
    "tier_evidencia": "C",
    "titulo": "Intestino I: aproximación a la diarrea y diarrea aguda"
   },
   "D05": {
-   "items": 21,
-   "unicos": 20,
-   "A": 16,
-   "B": 5,
-   "tier_evidencia": "A",
+   "items": 25,
+   "unicos": 22,
+   "A": 19,
+   "B": 6,
+   "tier_evidencia": "S",
    "titulo": "Intestino II: diarrea crónica, enteropatías crónicas, intestino grueso y estreñimiento"
   },
   "D06": {
@@ -62,9 +62,9 @@
    "titulo": "Hígado II: hepatopatías caninas y felinas (hepatitis crónica, cobre, shunt, lipidosis, colangitis)"
   },
   "D08": {
-   "items": 20,
-   "unicos": 14,
-   "A": 15,
+   "items": 18,
+   "unicos": 12,
+   "A": 13,
    "B": 5,
    "tier_evidencia": "B",
    "titulo": "Páncreas exocrino: pancreatitis e insuficiencia pancreática exocrina"
@@ -193,7 +193,7 @@
  "por_bloque": {
   "I Digestivo monogástricos": {
    "items": 110,
-   "unicos": 89
+   "unicos": 88
   },
   "II Digestivo grandes animales": {
    "items": 127,
@@ -336,7 +336,7 @@
   },
   "Diarrea crónica / enteropatías crónicas": {
    "items": 27,
-   "conceptos_unicos": 24
+   "conceptos_unicos": 23
   },
   "Colitis / megacolon / estreñimiento": {
    "items": 12,
@@ -437,7 +437,7 @@
  },
  "repetidas_mas_veces": [
   {
-   "cluster": "K200",
+   "cluster": "K199",
    "tema": "D08",
    "n": 4,
    "ids": [
@@ -493,7 +493,18 @@
    "enunciado": "En relación con la neumonía bacteriana (NB) podemos afirmar que:"
   },
   {
-   "cluster": "K287",
+   "cluster": "K188",
+   "tema": "D05",
+   "n": 3,
+   "ids": [
+    "A0208",
+    "A0209",
+    "B0481"
+   ],
+   "enunciado": "Señala cuál de las siguientes afirmaciones es VERDADERA:"
+  },
+  {
+   "cluster": "K286",
    "tema": "R03",
    "n": 3,
    "ids": [
@@ -504,7 +515,7 @@
    "enunciado": "En relación a las úlceras de abomaso podemos afirmar que:"
   },
   {
-   "cluster": "K290",
+   "cluster": "K289",
    "tema": "R03",
    "n": 3,
    "ids": [
@@ -515,7 +526,7 @@
    "enunciado": "Señala la respuesta correcta acerca de la úlcera de abomaso:"
   },
   {
-   "cluster": "K309",
+   "cluster": "K308",
    "tema": "R04",
    "n": 3,
    "ids": [
@@ -987,7 +998,7 @@
   },
   {
    "cluster": "K159",
-   "tema": "D04",
+   "tema": "D05",
    "n": 2,
    "ids": [
     "A0174",
@@ -1036,17 +1047,7 @@
    "enunciado": "En relación a las úlceras gástricas, señala cuál de las siguientes afirmaciones es VERDADERA:"
   },
   {
-   "cluster": "K188",
-   "tema": "D05",
-   "n": 2,
-   "ids": [
-    "A0208",
-    "B0481"
-   ],
-   "enunciado": "Señala cuál de las siguientes afirmaciones es VERDADERA:"
-  },
-  {
-   "cluster": "K203",
+   "cluster": "K202",
    "tema": "D08",
    "n": 2,
    "ids": [
@@ -1056,7 +1057,7 @@
    "enunciado": "En relación a las alteraciones pancreáticas podemos afirmar que:"
   },
   {
-   "cluster": "K204",
+   "cluster": "K203",
    "tema": "D08",
    "n": 2,
    "ids": [
@@ -1066,7 +1067,7 @@
    "enunciado": "Respecto a la pancreatitis en el perro podemos afirmar"
   },
   {
-   "cluster": "K205",
+   "cluster": "K204",
    "tema": "D08",
    "n": 2,
    "ids": [
@@ -1076,7 +1077,7 @@
    "enunciado": "Respecto a la insuficiencia pancreática exocrina (IPE) podemos afirmar que:"
   },
   {
-   "cluster": "K210",
+   "cluster": "K209",
    "tema": "D06",
    "n": 2,
    "ids": [
@@ -1086,7 +1087,7 @@
    "enunciado": "En relación al diagnóstico de la enfermedad hepática, señala la respuesta FALSA:"
   },
   {
-   "cluster": "K213",
+   "cluster": "K212",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1096,7 +1097,7 @@
    "enunciado": "Cuál es el signo más característico de encefalopatía hepática en gatos. Seleccione una:"
   },
   {
-   "cluster": "K217",
+   "cluster": "K216",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1106,7 +1107,7 @@
    "enunciado": "Señala la respuesta correcta en relación a la colangitis o enfermedad hepatobiliar inflamatoria:"
   },
   {
-   "cluster": "K222",
+   "cluster": "K221",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1116,7 +1117,7 @@
    "enunciado": "Los shunt intrahepáticos son más comunes en perros de raza grande"
   },
   {
-   "cluster": "K223",
+   "cluster": "K222",
    "tema": "D07",
    "n": 2,
    "ids": [
@@ -1126,7 +1127,7 @@
    "enunciado": "Señala la respuesta FALSA acerca del shunt portosistémico:"
   },
   {
-   "cluster": "K231",
+   "cluster": "K230",
    "tema": "R01",
    "n": 2,
    "ids": [
@@ -1136,7 +1137,7 @@
    "enunciado": "Señala la respuesta correcta en relación al timpanismo:"
   },
   {
-   "cluster": "K234",
+   "cluster": "K233",
    "tema": "R01",
    "n": 2,
    "ids": [
@@ -1146,7 +1147,7 @@
    "enunciado": "Respecto a la rumia, marque las respuestas correctas."
   },
   {
-   "cluster": "K236",
+   "cluster": "K235",
    "tema": "R02",
    "n": 2,
    "ids": [
@@ -1156,7 +1157,7 @@
    "enunciado": "La indigestión ruminal con acidosis, desde el punto de vista fisiopatológico, se considera y clasifica como:"
   },
   {
-   "cluster": "K256",
+   "cluster": "K255",
    "tema": "R02",
    "n": 2,
    "ids": [
@@ -1166,7 +1167,7 @@
    "enunciado": "Con respecto a la indigestión ruminal con alcalosis:"
   },
   {
-   "cluster": "K277",
+   "cluster": "K276",
    "tema": "R01",
    "n": 2,
    "ids": [
@@ -1176,7 +1177,7 @@
    "enunciado": "Señala la respuesta correcta acerca de la retículo-peritonitis traumática (RPT):"
   },
   {
-   "cluster": "K288",
+   "cluster": "K287",
    "tema": "R03",
    "n": 2,
    "ids": [
@@ -1186,7 +1187,7 @@
    "enunciado": "En relación al desplazamiento de abomaso marca la cierta:"
   },
   {
-   "cluster": "K311",
+   "cluster": "K310",
    "tema": "R04",
    "n": 2,
    "ids": [
@@ -1196,7 +1197,7 @@
    "enunciado": "Señala la respuesta correcta acerca de la diarrea neonatal (infecciosa) en terneros:"
   },
   {
-   "cluster": "K314",
+   "cluster": "K313",
    "tema": "R04",
    "n": 2,
    "ids": [
@@ -1206,7 +1207,7 @@
    "enunciado": "Terneros que no maman de sus madres pueden desarrollar abomasitis por:"
   },
   {
-   "cluster": "K316",
+   "cluster": "K315",
    "tema": "R04",
    "n": 2,
    "ids": [
@@ -1216,7 +1217,7 @@
    "enunciado": "En relación a la evaluación con el examen físico del grado de acidosis podemos afirmar:"
   },
   {
-   "cluster": "K351",
+   "cluster": "K350",
    "tema": "C03",
    "n": 2,
    "ids": [
@@ -1226,7 +1227,7 @@
    "enunciado": "Señala la respuesta o respuestas verdaderas en relación con la cardiomiopatía dilatada canina."
   },
   {
-   "cluster": "K374",
+   "cluster": "K373",
    "tema": "D03",
    "n": 2,
    "ids": [

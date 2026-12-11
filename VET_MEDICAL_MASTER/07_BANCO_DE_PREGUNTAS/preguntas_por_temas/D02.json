@@ -1,0 +1,510 @@
+[
+ {
+  "id": "D02-Q001",
+  "subtopic": "D02-regurgitacion",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signo característico del megaesófago:",
+  "options": [
+   "Regurgitación",
+   "Vómitos profusos",
+   "Diarrea",
+   "Tenesmo"
+  ],
+  "answer": 0,
+  "explanation": "Expulsión pasiva de contenido esofágico.",
+  "why_wrong": [
+   "—",
+   "Trampa clásica.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0188"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q002",
+  "subtopic": "D02-regurgitacion",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Primera prueba ante regurgitación:",
+  "options": [
+   "Biopsia",
+   "Radiografía de tórax",
+   "Endoscopia gástrica",
+   "Ecografía abdominal"
+  ],
+  "answer": 1,
+  "explanation": "Dilatación, objetos, neumonía.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Después.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q003",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Pruebas en megaesófago adquirido:",
+  "options": [
+   "TLI",
+   "Ácidos biliares",
+   "Anticuerpos anti-AChR, cortisol basal/ACTH, T4/TSH, CK",
+   "Supresión con dexametasona"
+  ],
+  "answer": 2,
+  "explanation": "Causas secundarias tratables.",
+  "why_wrong": [
+   "Páncreas.",
+   "Hígado.",
+   "—",
+   "Es para Cushing."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0169",
+   "A0183",
+   "B0450"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q004",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "trap",
+  "stem": "Endocrinopatía asociada a megaesófago:",
+  "options": [
+   "Hiperadrenocorticismo",
+   "Hipertiroidismo",
+   "Diabetes insípida",
+   "Hipoadrenocorticismo"
+  ],
+  "answer": 3,
+  "explanation": "Debilidad muscular por déficit de cortisol/electrolitos.",
+  "why_wrong": [
+   "Trampa (A0183).",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0183",
+   "A0188"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q005",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa secundaria más frecuente de megaesófago adquirido:",
+  "options": [
+   "Miastenia gravis",
+   "Hipotiroidismo",
+   "Plomo",
+   "Botulismo"
+  ],
+  "answer": 0,
+  "explanation": "≈ 25 % de los adquiridos.",
+  "why_wrong": [
+   "—",
+   "Asociación discutida.",
+   "Rara.",
+   "Rara."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q006",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Manejo dietético del megaesófago:",
+  "options": [
+   "Solo pienso seco",
+   "Varias tomas, consistencia ajustada al paciente, en posición vertical",
+   "Una toma con comedero elevado",
+   "Ayuno"
+  ],
+  "answer": 1,
+  "explanation": "La gravedad sustituye al peristaltismo.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Falso (B0450).",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0169",
+   "B0450",
+   "A0183"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q007",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Metoclopramida en el megaesófago canino:",
+  "options": [
+   "Curativa",
+   "Indicada en dosis altas",
+   "No indicada: el esófago canino es estriado",
+   "Indicada para aumentar la contracción"
+  ],
+  "answer": 2,
+  "explanation": "Actúa sobre músculo liso.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "Falso."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0169",
+   "A0183",
+   "B0450",
+   "A0188"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q008",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Fármaco que relaja el esfínter esofágico inferior y puede ayudar en megaesófago:",
+  "options": [
+   "Cisaprida",
+   "Metoclopramida",
+   "Betanecol",
+   "Sildenafilo"
+  ],
+  "answer": 3,
+  "explanation": "Inhibidor de PDE5 (Quintavalla 2017).",
+  "why_wrong": [
+   "Aumenta tono.",
+   "Aumenta tono.",
+   "No.",
+   "—"
+  ],
+  "ref": "Quintavalla F et al. J Vet Intern Med 2017",
+  "historical": [
+   "B0450"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q009",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Cirugía en megaesófago canino idiopático:",
+  "options": [
+   "No recomendada (cardioplastia no indicada)",
+   "Cardioplastia de elección",
+   "Miectomía cricofaríngea",
+   "Esofagectomía"
+  ],
+  "answer": 0,
+  "explanation": "No es una acalasia del EEI.",
+  "why_wrong": [
+   "—",
+   "Falso (B0450 c).",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "B0450"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q010",
+  "subtopic": "D02-megaesofago",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de la miastenia gravis con megaesófago:",
+  "options": [
+   "Cirugía",
+   "Piridostigmina y alimentación vertical",
+   "Metoclopramida",
+   "Prednisolona a dosis altas siempre"
+  ],
+  "answer": 1,
+  "explanation": "Anticolinesterásico.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "No.",
+   "Puede empeorar."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q011",
+  "subtopic": "D02-esofagitis",
+  "species": "perro",
+  "difficulty": 1,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Prueba más fiable para esofagitis:",
+  "options": [
+   "Ecografía",
+   "Radiografía simple",
+   "Endoscopia",
+   "Radiografía de contraste"
+  ],
+  "answer": 2,
+  "explanation": "Visualiza la mucosa.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "Poco sensible (A0187)."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0187"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q012",
+  "subtopic": "D02-esofagitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Causa frecuente de esofagitis en el perro:",
+  "options": [
+   "Pancreatitis",
+   "Hepatitis",
+   "Cistitis",
+   "Reflujo gastroesofágico durante la anestesia"
+  ],
+  "answer": 3,
+  "explanation": "Reducción del tono del EEI.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0187"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q013",
+  "subtopic": "D02-esofagitis",
+  "species": "gato",
+  "difficulty": 2,
+  "competence": "etiología",
+  "type": "mcq",
+  "stem": "Estenosis esofágica en el gato tras:",
+  "options": [
+   "Doxiciclina o clindamicina en pastilla sin agua",
+   "Amoxicilina en suspensión",
+   "Insulina",
+   "Meloxicam oral líquido"
+  ],
+  "answer": 0,
+  "explanation": "Retención de la pastilla.",
+  "why_wrong": [
+   "—",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q014",
+  "subtopic": "D02-esofagitis",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "tratamiento",
+  "type": "mcq",
+  "stem": "Tratamiento de la esofagitis:",
+  "options": [
+   "AINE",
+   "IBP + sucralfato ± procinético (reflujo)",
+   "Maropitant como procinético",
+   "Metronidazol"
+  ],
+  "answer": 1,
+  "explanation": "El maropitant no es procinético.",
+  "why_wrong": [
+   "No.",
+   "—",
+   "Trampa (A0187).",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0187"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q015",
+  "subtopic": "D02-cuerpo",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "clínica",
+  "type": "mcq",
+  "stem": "Signos de cuerpo extraño esofágico:",
+  "options": [
+   "Diarrea",
+   "Ictericia",
+   "Regurgitación, ptialismo, deglución repetida",
+   "Vómito biliar"
+  ],
+  "answer": 2,
+  "explanation": "Obstrucción esofágica.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "—",
+   "Trampa (A0189)."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0189"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q016",
+  "subtopic": "D02-cuerpo",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "pronóstico",
+  "type": "mcq",
+  "stem": "Complicación grave de cuerpo extraño esofágico en carnívoros:",
+  "options": [
+   "Pancreatitis",
+   "Megacolon",
+   "Úlcera duodenal",
+   "Fístula broncoesofágica"
+  ],
+  "answer": 3,
+  "explanation": "Perforación hacia bronquio.",
+  "why_wrong": [
+   "No.",
+   "No.",
+   "No.",
+   "—"
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [
+   "A0189"
+  ],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ },
+ {
+  "id": "D02-Q017",
+  "subtopic": "D02-anillo",
+  "species": "perro",
+  "difficulty": 2,
+  "competence": "diagnóstico",
+  "type": "mcq",
+  "stem": "Cachorro que regurgita al pasar a sólidos; Rx: dilatación craneal al corazón:",
+  "options": [
+   "Arco aórtico derecho persistente",
+   "Megaesófago idiopático",
+   "Cuerpo extraño gástrico",
+   "Hernia de hiato"
+  ],
+  "answer": 0,
+  "explanation": "Anillo vascular.",
+  "why_wrong": [
+   "—",
+   "Generalizada.",
+   "No.",
+   "No."
+  ],
+  "ref": "Nelson & Couto, Small Animal Internal Medicine 6ª ed., cap. 30 (trastornos de la cavidad oral, faringe y esófago)",
+  "historical": [],
+  "priority": "A",
+  "topic": "D02",
+  "origen": "original VMM (no procede de examen real)"
+ }
+]
