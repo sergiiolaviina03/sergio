@@ -1,0 +1,19 @@
+<svg viewBox="0 0 800 640" width="1200" xmlns="http://www.w3.org/2000/svg" font-family="Inter,sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="30" markerHeight="30" refX="6" refY="5" orient="auto"><path d="M1,1 L9,5 L1,9z" fill="#2B6CB0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="30" markerHeight="30" refX="6" refY="5" orient="auto"><path d="M1,1 L9,5 L1,9z" fill="#E8741E"/></marker></defs>
+<path d="M395,255 C255,235 150,335 210,480 C250,565 335,605 398,565 Z" fill="#BFD7EA" stroke="#2c4a63" stroke-width="5"/>
+<path d="M405,255 C565,235 665,335 605,478 C565,565 475,608 402,565 Z" fill="#F4C7C3" stroke="#7a2e2e" stroke-width="5"/>
+<ellipse cx="255" cy="175" rx="100" ry="68" fill="#BFD7EA" stroke="#2c4a63" stroke-width="5"/>
+<ellipse cx="545" cy="175" rx="102" ry="68" fill="#F4C7C3" stroke="#7a2e2e" stroke-width="5"/>
+<path d="M450,248 L430,215 M640,255 L450,248" stroke="none"/>
+<g stroke="#4a2020" stroke-width="6" fill="none" stroke-linecap="round"><path d="M452,250 L590,252"/></g>
+<g stroke="#8a6d3b" stroke-width="2.5" fill="none"><path d="M470,252 L478,395 M520,252 L520,400 M570,252 L560,395"/></g>
+<ellipse cx="478" cy="410" rx="16" ry="26" fill="#9c4a4a"/><ellipse cx="560" cy="408" rx="16" ry="26" fill="#9c4a4a"/>
+<g stroke="#2c4a63" stroke-width="6" fill="none" stroke-linecap="round"><path d="M200,252 L342,252"/></g>
+<g  fill="none" stroke="#E8741E" stroke-width="6" stroke-dasharray="14 9"><ellipse cx="560" cy="150" rx="150" ry="105"/></g>
+<g  fill="none" stroke="#E8741E" stroke-width="6" stroke-dasharray="14 9"><path d="M415,235 C610,205 745,330 665,495 C610,600 480,640 402,590"/></g>
+<g  fill="none" stroke="#2B6CB0" stroke-width="9" marker-end="url(#ar)"><path  d="M515,150 C515,210 495,310 478,430"/></g>
+<g  fill="none" stroke="#E8741E" stroke-width="11" marker-end="url(#ao)"><path  d="M575,420 C600,350 600,280 575,190"/></g>
+<g  font-size="30" font-weight="700" text-anchor="middle" fill="#1F2A37"><text x="560" y="172">AI</text><text x="255" y="172">AD</text><text x="520" y="520">VI</text><text x="270" y="520">VD</text><text x="690" y="262" font-size="24" fill="#4a2020">mitral</text><text x="110" y="262" font-size="24" fill="#2c4a63">tricúspide</text></g>
+<g  fill="none" stroke="#E8741E" stroke-width="10" marker-end="url(#ao)"><path  d="M280,400 C270,340 262,280 258,200"/></g>
+</svg>

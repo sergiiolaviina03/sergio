@@ -1,0 +1,4124 @@
+1
+00:00:00,800 --> 00:00:04,321
+Bienvenido al primer tema de Clínica Médica Veterinaria II:
+
+2
+00:00:04,321 --> 00:00:08,976
+la degeneración valvular crónica, que también se llama endocardiosis valvular.
+
+3
+00:00:09,376 --> 00:00:13,509
+Es, con diferencia, la enfermedad cardíaca que más vas a encontrarte en perros,
+
+4
+00:00:13,509 --> 00:00:16,544
+así que merece que le dediquemos todo el tiempo necesario.
+
+5
+00:00:16,944 --> 00:00:18,387
+Seguiremos este orden.
+
+6
+00:00:18,387 --> 00:00:21,731
+Primero, qué es y a quién afecta, y por qué ocurre.
+
+7
+00:00:21,731 --> 00:00:24,289
+Después, cómo se altera la circulación.
+
+8
+00:00:24,289 --> 00:00:27,699
+Luego la evolución, las complicaciones y los signos.
+
+9
+00:00:27,699 --> 00:00:33,339
+Más tarde los estadios clínicos, el diagnóstico y el tratamiento, con todas las dosis.
+
+10
+00:00:33,339 --> 00:00:37,864
+Y terminaremos con el manejo de la tos, la cirugía y un repaso final.
+
+11
+00:00:42,264 --> 00:00:47,104
+Para que puedas estudiar con tu libreta, usaré siempre el mismo código de colores.
+
+12
+00:00:47,104 --> 00:00:48,698
+Esta enfermedad es naranja.
+
+13
+00:00:48,698 --> 00:00:51,354
+Lo que aparece en rojo es una alerta clínica.
+
+14
+00:00:51,354 --> 00:00:53,833
+En amarillo irán las reglas mnemotécnicas.
+
+15
+00:00:53,833 --> 00:00:56,490
+Y en lila, las explicaciones complementarias,
+
+16
+00:00:56,490 --> 00:00:59,736
+que sirven para entender pero no son materia evaluable.
+
+17
+00:01:00,136 --> 00:01:04,981
+Cuando veas el aviso «Tiempo para apuntar», es una pausa pensada para que copies el esquema.
+
+18
+00:01:04,981 --> 00:01:07,088
+Y puedes pausar el vídeo cuando quieras.
+
+19
+00:01:11,288 --> 00:01:12,741
+Empecemos por lo básico:
+
+20
+00:01:12,741 --> 00:01:14,920
+¿qué es exactamente esta enfermedad?
+
+21
+00:01:15,320 --> 00:01:17,798
+Es una enfermedad degenerativa e idiopática.
+
+22
+00:01:17,798 --> 00:01:22,641
+Degenerativa significa que el propio tejido se va deteriorando con el paso del tiempo.
+
+23
+00:01:22,641 --> 00:01:25,288
+E idiopática, que no conocemos la causa exacta.
+
+24
+00:01:25,688 --> 00:01:27,982
+Afecta a las válvulas atrioventriculares,
+
+25
+00:01:27,982 --> 00:01:32,067
+que son las que separan el atrio del ventrículo en cada lado del corazón:
+
+26
+00:01:32,067 --> 00:01:35,256
+la mitral, a la izquierda, y la tricúspide, a la derecha.
+
+27
+00:01:35,656 --> 00:01:40,062
+Lo característico es un engrosamiento nodular de los bordes de las valvas.
+
+28
+00:01:40,062 --> 00:01:43,157
+Nodular quiere decir que se forman pequeños nódulos,
+
+29
+00:01:43,157 --> 00:01:45,837
+engrosamientos irregulares en el borde libre.
+
+30
+00:01:45,837 --> 00:01:49,111
+Y ese engrosamiento hace que la válvula no cierre bien.
+
+31
+00:01:49,111 --> 00:01:51,552
+A eso lo llamamos insuficiencia valvular.
+
+32
+00:01:54,952 --> 00:01:56,162
+Una imagen que ayuda:
+
+33
+00:01:56,162 --> 00:01:58,984
+una puerta de dos hojas con los cantos hinchados.
+
+34
+00:01:58,984 --> 00:02:02,614
+Aunque la cierres, queda un hueco por el que se escapa el aire.
+
+35
+00:02:02,614 --> 00:02:06,185
+Con la válvula pasa lo mismo, pero lo que se escapa es sangre.
+
+36
+00:02:06,185 --> 00:02:08,432
+Esto es una explicación complementaria.
+
+37
+00:02:08,832 --> 00:02:12,407
+Y es la enfermedad cardíaca adquirida más frecuente en los perros.
+
+38
+00:02:12,407 --> 00:02:15,170
+Adquirida significa que el animal no nace con ella,
+
+39
+00:02:15,170 --> 00:02:17,608
+sino que la desarrolla a lo largo de la vida.
+
+40
+00:02:22,008 --> 00:02:26,536
+Ahora te lo cuento como una cadena de causa y efecto, que es como conviene estudiarla.
+
+41
+00:02:26,536 --> 00:02:29,168
+Primero, la degeneración del tejido de la válvula.
+
+42
+00:02:29,568 --> 00:02:32,976
+Esto produce un engrosamiento nodular del borde libre de las valvas.
+
+43
+00:02:33,376 --> 00:02:37,243
+Con los bordes deformados, las valvas ya no se juntan bien al cerrarse.
+
+44
+00:02:37,243 --> 00:02:39,640
+Esa unión de los bordes se llama coaptación.
+
+45
+00:02:40,040 --> 00:02:43,479
+Y si no coaptan, la sangre retrocede cuando debería avanzar.
+
+46
+00:02:43,479 --> 00:02:48,064
+Eso es la regurgitación, y de ella se derivan todos los signos de la enfermedad.
+
+47
+00:02:54,264 --> 00:02:56,160
+Veamos cómo es una valva afectada.
+
+48
+00:02:56,160 --> 00:02:58,224
+Esta es una fotografía del documento.
+
+49
+00:02:58,224 --> 00:03:02,072
+Fíjate en el aspecto engrosado y deformado de los bordes de la valva.
+
+50
+00:03:05,472 --> 00:03:10,270
+Y esto es un corte al microscopio de una valva mitral con degeneración mixomatosa de
+
+51
+00:03:10,270 --> 00:03:12,555
+grado 4, teñido con hematoxilina-eosina.
+
+52
+00:03:12,555 --> 00:03:14,440
+La barra equivale a un milímetro.
+
+53
+00:03:14,840 --> 00:03:16,134
+Busca la zona mixomatosa.
+
+54
+00:03:16,134 --> 00:03:20,480
+Se aprecia una hinchazón y una distorsión marcadas desde la zona media hasta la zona
+
+55
+00:03:20,480 --> 00:03:23,585
+distal y el borde libre, que está a la derecha de la imagen.
+
+56
+00:03:23,585 --> 00:03:26,120
+En el extremo izquierdo está la base de la valva.
+
+57
+00:03:26,520 --> 00:03:31,220
+Lo que debes reconocer es que se trata, sobre todo, de tejido conectivo laxo,
+
+58
+00:03:31,220 --> 00:03:33,783
+con poca evidencia de fibrosis organizada.
+
+59
+00:03:33,783 --> 00:03:38,971
+Esta degeneración mixomatosa es característica de la enfermedad valvular degenerativa
+
+60
+00:03:38,971 --> 00:03:40,192
+crónica en el perro.
+
+61
+00:03:46,392 --> 00:03:48,418
+Hablemos ahora de a quién afecta.
+
+62
+00:03:48,418 --> 00:03:54,006
+La incidencia y la progresión de la enfermedad están fuertemente asociadas a tres factores:
+
+63
+00:03:54,006 --> 00:03:55,664
+la raza, la edad y el sexo.
+
+64
+00:03:56,064 --> 00:03:56,378
+Raza.
+
+65
+00:03:56,378 --> 00:03:59,205
+Es especialmente frecuente en razas pequeñas:
+
+66
+00:03:59,205 --> 00:04:04,106
+el Cocker spaniel, el Caniche miniatura, el Papillón, el Chihuahua, el Teckel,
+
+67
+00:04:04,106 --> 00:04:08,441
+el Schnauzer miniatura, el Shih tzu, el Lhasa Apso y razas similares.
+
+68
+00:04:08,441 --> 00:04:12,525
+En el primer apartado del documento también aparece el Yorkshire.
+
+69
+00:04:12,525 --> 00:04:17,928
+Y se observa con frecuencia en perros mestizos de poco peso, de menos de quince kilos.
+
+70
+00:04:18,328 --> 00:04:22,360
+Las razas grandes también pueden padecerla, aunque con menor incidencia.
+
+71
+00:04:22,360 --> 00:04:25,776
+Más adelante veremos que, cuando la padecen, la toleran peor.
+
+72
+00:04:26,176 --> 00:04:26,443
+Edad.
+
+73
+00:04:26,443 --> 00:04:31,194
+Algunos estudios posmortem han detectado degeneración valvular avanzada en el cincuenta y
+
+74
+00:04:31,194 --> 00:04:35,251
+ocho por ciento de los perros de estas razas pequeñas con más de nueve años.
+
+75
+00:04:35,251 --> 00:04:37,867
+Y si se incluyen los cambios degenerativos leves,
+
+76
+00:04:37,867 --> 00:04:42,405
+la prevalencia llega hasta el ochenta y cinco por ciento de los individuos con más de
+
+77
+00:04:42,405 --> 00:04:42,992
+trece años.
+
+78
+00:04:47,392 --> 00:04:50,186
+El Cavalier King Charles Spaniel es la excepción:
+
+79
+00:04:50,186 --> 00:04:52,809
+desarrolla la enfermedad a una edad más joven,
+
+80
+00:04:52,809 --> 00:04:55,490
+entre los tres y los cuatro años en los machos,
+
+81
+00:04:55,490 --> 00:04:58,512
+y a partir de los cuatro o cinco años en las hembras.
+
+82
+00:05:02,912 --> 00:05:03,205
+Sexo.
+
+83
+00:05:03,205 --> 00:05:08,120
+La enfermedad es aproximadamente una vez y media más común en machos que en hembras.
+
+84
+00:05:14,320 --> 00:05:15,783
+¿Y qué válvula se afecta?
+
+85
+00:05:15,783 --> 00:05:19,237
+La válvula atrioventricular izquierda, es decir, la mitral,
+
+86
+00:05:19,237 --> 00:05:21,520
+es la que se afecta con más frecuencia.
+
+87
+00:05:21,520 --> 00:05:26,320
+A veces también se ve afectada la válvula atrioventricular derecha, la tricúspide.
+
+88
+00:05:26,720 --> 00:05:31,434
+Se ha documentado la afectación exclusiva de la válvula mitral en el sesenta y dos por
+
+89
+00:05:31,434 --> 00:05:34,448
+ciento de los perros con degeneración valvular crónica.
+
+90
+00:05:34,848 --> 00:05:38,325
+Y en el treinta y dos coma cinco por ciento de las ocasiones,
+
+91
+00:05:38,325 --> 00:05:41,232
+están afectadas la mitral y la tricúspide a la vez.
+
+92
+00:05:45,632 --> 00:05:48,604
+Una regla para recordar el perfil del paciente:
+
+93
+00:05:48,604 --> 00:05:49,742
+el perro de bolso.
+
+94
+00:05:49,742 --> 00:05:54,104
+Si el perro cabe en un transportín de cabina, es un candidato típico.
+
+95
+00:05:54,504 --> 00:05:56,558
+Y cuanto más mayor, más lesión.
+
+96
+00:05:56,558 --> 00:05:59,673
+Más de nueve años, cincuenta y ocho por ciento.
+
+97
+00:05:59,673 --> 00:06:01,992
+Más de trece años, ochenta y cinco.
+
+98
+00:06:02,392 --> 00:06:03,724
+El Cavalier se adelanta:
+
+99
+00:06:03,724 --> 00:06:06,721
+tres o cuatro años el macho, cuatro o cinco la hembra.
+
+100
+00:06:06,721 --> 00:06:08,885
+El macho siempre va un año por delante,
+
+101
+00:06:08,885 --> 00:06:12,048
+igual que en el conjunto de la enfermedad hay más machos.
+
+102
+00:06:18,248 --> 00:06:19,731
+Pasemos a la etiología.
+
+103
+00:06:19,731 --> 00:06:21,536
+Y aquí hay que ser honestos:
+
+104
+00:06:21,536 --> 00:06:26,048
+la etiología de la degeneración valvular crónica sigue sin resolverse.
+
+105
+00:06:26,448 --> 00:06:30,576
+La etiología exacta de la endocardiosis valvular permanece desconocida.
+
+106
+00:06:30,976 --> 00:06:34,877
+Sin embargo, se ha publicado una posible base hereditaria en dos razas:
+
+107
+00:06:34,877 --> 00:06:37,350
+el Teckel y el Cavalier King Charles Spaniel.
+
+108
+00:06:37,350 --> 00:06:40,207
+Se sugiere un modo de herencia poligénico, es decir,
+
+109
+00:06:40,207 --> 00:06:43,064
+que intervienen varios genes a la vez y no uno solo.
+
+110
+00:06:47,464 --> 00:06:50,298
+Lo que sí conocemos es qué cambia en la válvula.
+
+111
+00:06:50,298 --> 00:06:55,316
+Hay cambios degenerativos en los componentes celulares y en la matriz extracelular de
+
+112
+00:06:55,316 --> 00:06:58,032
+todo el aparato valvular, mitral y tricúspide.
+
+113
+00:06:58,432 --> 00:07:02,236
+Y afectan tanto a las hojas valvulares como a las cuerdas tendinosas,
+
+114
+00:07:02,236 --> 00:07:06,096
+que son los cordones que sujetan la válvula al músculo del ventrículo.
+
+115
+00:07:06,496 --> 00:07:07,020
+Primero:
+
+116
+00:07:07,020 --> 00:07:10,689
+disminución y desorganización de las fibras de colágeno.
+
+117
+00:07:10,689 --> 00:07:14,488
+El colágeno es el armazón que da resistencia a la válvula.
+
+118
+00:07:14,888 --> 00:07:15,403
+Segundo:
+
+119
+00:07:15,403 --> 00:07:20,229
+aumento desorganizado de los mucopolisacáridos y de las fibras de elastina.
+
+120
+00:07:20,229 --> 00:07:25,056
+Es esta acumulación la que le da ese aspecto mixomatoso, blando e hinchado.
+
+121
+00:07:25,456 --> 00:07:26,028
+Y tercero:
+
+122
+00:07:26,028 --> 00:07:30,944
+alteraciones en las células de cobertura endotelial y en otros componentes valvulares.
+
+123
+00:07:35,344 --> 00:07:36,891
+Resumiendo el mecanismo:
+
+124
+00:07:36,891 --> 00:07:42,304
+se pierde el colágeno ordenado y se acumulan mucopolisacáridos y elastina sin orden.
+
+125
+00:07:42,704 --> 00:07:47,168
+Como consecuencia, se producen zonas de engrosamiento y deformación de las válvulas.
+
+126
+00:07:47,568 --> 00:07:50,409
+Y estas zonas son más marcadas en los bordes libres,
+
+127
+00:07:50,409 --> 00:07:52,976
+que son justo las partes que tienen que cerrar.
+
+128
+00:07:58,176 --> 00:08:01,560
+Veamos la complicación estructural más frecuente:
+
+129
+00:08:01,560 --> 00:08:03,840
+el prolapso de la válvula mitral.
+
+130
+00:08:03,840 --> 00:08:06,810
+Primero, una valva normal, que coapta bien:
+
+131
+00:08:06,810 --> 00:08:10,056
+sus bordes se unen justo en el plano de cierre.
+
+132
+00:08:10,456 --> 00:08:12,288
+Ahora, la valva degenerada:
+
+133
+00:08:12,288 --> 00:08:13,848
+más gruesa y deformada.
+
+134
+00:08:14,248 --> 00:08:15,610
+Pero ahí no queda todo.
+
+135
+00:08:15,610 --> 00:08:20,938
+Los cordones que la sujetan, las cuerdas tendinosas, se alargan y pueden incluso romperse.
+
+136
+00:08:20,938 --> 00:08:26,267
+Entonces el borde de la valva se desplaza hacia atrás del plano de cierre, hacia el atrio.
+
+137
+00:08:26,267 --> 00:08:27,392
+Eso es el prolapso.
+
+138
+00:08:30,792 --> 00:08:34,088
+Si la cuerda se rompe, la valva queda sin sujeción en esa zona.
+
+139
+00:08:34,488 --> 00:08:38,616
+Y por la apertura que queda, la sangre retrocede hacia el atrio izquierdo.
+
+140
+00:08:42,016 --> 00:08:43,486
+Quédate con la definición:
+
+141
+00:08:43,486 --> 00:08:47,557
+prolapso es el desplazamiento del borde hacia atrás del plano de cierre,
+
+142
+00:08:47,557 --> 00:08:51,402
+debido a la elongación, e incluso rotura, de las cuerdas tendinosas.
+
+143
+00:08:51,402 --> 00:08:55,304
+Es una complicación frecuente de la degeneración mixomatosa valvular.
+
+144
+00:09:01,704 --> 00:09:06,568
+Por cierto, este dibujo es un esquema educativo, no una imagen clínica real.
+
+145
+00:09:07,768 --> 00:09:10,098
+Vamos a empezar el mapa conceptual.
+
+146
+00:09:10,098 --> 00:09:12,694
+Coge tu libreta y escribe en el centro:
+
+147
+00:09:12,694 --> 00:09:15,024
+DVC, degeneración valvular crónica.
+
+148
+00:09:19,424 --> 00:09:20,376
+Nueva rama:
+
+149
+00:09:20,376 --> 00:09:21,328
+Definición.
+
+150
+00:09:21,728 --> 00:09:22,557
+Definición:
+
+151
+00:09:22,557 --> 00:09:25,344
+enfermedad degenerativa e idiopática.
+
+152
+00:09:25,744 --> 00:09:27,872
+De las válvulas mitral y tricúspide.
+
+153
+00:09:28,272 --> 00:09:31,728
+Con engrosamiento nodular de los bordes, que causa insuficiencia.
+
+154
+00:09:32,128 --> 00:09:34,912
+Y es la cardiopatía adquirida más frecuente del perro.
+
+155
+00:09:41,112 --> 00:09:42,616
+Seguimos con la etiología.
+
+156
+00:09:43,016 --> 00:09:43,896
+Nueva rama:
+
+157
+00:09:43,896 --> 00:09:44,696
+Etiología.
+
+158
+00:09:45,096 --> 00:09:46,248
+Causa desconocida.
+
+159
+00:09:46,648 --> 00:09:49,976
+Con base hereditaria en Teckel y Cavalier, poligénica.
+
+160
+00:09:50,376 --> 00:09:54,968
+Menos colágeno y más mucopolisacáridos y elastina, desorganizados.
+
+161
+00:09:55,368 --> 00:09:58,136
+Y el prolapso mitral como complicación frecuente.
+
+162
+00:10:04,336 --> 00:10:05,616
+Ahora la epidemiología.
+
+163
+00:10:06,016 --> 00:10:07,093
+Nueva rama:
+
+164
+00:10:07,093 --> 00:10:08,464
+Epidemiología.
+
+165
+00:10:08,864 --> 00:10:12,048
+Razas pequeñas y mestizos de menos de quince kilos.
+
+166
+00:10:12,448 --> 00:10:12,738
+Edad:
+
+167
+00:10:12,738 --> 00:10:15,815
+cincuenta y ocho por ciento por encima de nueve años,
+
+168
+00:10:15,815 --> 00:10:18,544
+ochenta y cinco por ciento por encima de trece.
+
+169
+00:10:18,944 --> 00:10:20,419
+El Cavalier debuta antes:
+
+170
+00:10:20,419 --> 00:10:23,840
+tres a cuatro años los machos, cuatro a cinco las hembras.
+
+171
+00:10:24,240 --> 00:10:27,248
+Y los machos se afectan una vez y media más que las hembras.
+
+172
+00:10:34,448 --> 00:10:40,029
+Vamos con la fisiopatología, que es la parte que te va a permitir entender todo lo demás.
+
+173
+00:10:40,029 --> 00:10:41,848
+Tenemos un corazón izquierdo:
+
+174
+00:10:41,848 --> 00:10:46,864
+el atrio izquierdo, arriba, la válvula mitral, y el ventrículo izquierdo, abajo.
+
+175
+00:10:46,864 --> 00:10:48,432
+Esquema educativo propio.
+
+176
+00:10:48,832 --> 00:10:52,629
+En diástole, el ventrículo se llena con la sangre que viene del atrio,
+
+177
+00:10:52,629 --> 00:10:54,256
+a través de la mitral abierta.
+
+178
+00:10:54,656 --> 00:10:58,833
+En sístole, el ventrículo se contrae y la mitral debe cerrarse del todo,
+
+179
+00:10:58,833 --> 00:11:01,328
+para que toda la sangre salga por la aorta.
+
+180
+00:11:01,728 --> 00:11:06,779
+Pero en la degeneración valvular la deformación progresiva impide la coaptación al cerrarse.
+
+181
+00:11:06,779 --> 00:11:11,994
+Y entonces parte de la sangre retrocede desde el ventrículo izquierdo hacia el atrio izquierdo.
+
+182
+00:11:11,994 --> 00:11:13,696
+Eso es la regurgitación mitral.
+
+183
+00:11:17,096 --> 00:11:18,585
+Primera consecuencia:
+
+184
+00:11:18,585 --> 00:11:24,542
+como una parte de la sangre vuelve atrás, llega menos sangre al resto del organismo.
+
+185
+00:11:24,542 --> 00:11:26,528
+Disminuye el gasto cardíaco.
+
+186
+00:11:26,928 --> 00:11:28,416
+Segunda consecuencia:
+
+187
+00:11:28,416 --> 00:11:34,580
+el atrio recibe sangre de los pulmones y, además, la que regurgita desde el ventrículo.
+
+188
+00:11:34,580 --> 00:11:40,177
+Su presión aumenta, y eso dificulta el retorno de la sangre desde los pulmones.
+
+189
+00:11:40,177 --> 00:11:42,798
+Lo marco con el contorno discontinuo:
+
+190
+00:11:42,798 --> 00:11:44,144
+el atrio se dilata.
+
+191
+00:11:48,544 --> 00:11:53,416
+Y el ventrículo izquierdo, que tiene que bombear la sangre normal y la que se pierde,
+
+192
+00:11:53,416 --> 00:11:54,448
+también se dilata.
+
+193
+00:11:57,848 --> 00:12:00,191
+Y cuando la enfermedad empieza a progresar,
+
+194
+00:12:00,191 --> 00:12:03,351
+el organismo responde activando mecanismos compensatorios,
+
+195
+00:12:03,351 --> 00:12:08,472
+que intentan mantener la función cardiovascular en niveles adecuados a pesar de la enfermedad.
+
+196
+00:12:12,872 --> 00:12:13,639
+Una analogía:
+
+197
+00:12:13,639 --> 00:12:16,413
+es como una bomba de agua con una fuga interna.
+
+198
+00:12:16,413 --> 00:12:21,547
+Para entregar la misma cantidad hacia delante, tiene que mover mucha más agua en total.
+
+199
+00:12:21,547 --> 00:12:22,904
+Esto es complementario.
+
+200
+00:12:24,104 --> 00:12:28,817
+En la figura del documento puedes ver el chorro regurgitante, la flecha grande amarilla,
+
+201
+00:12:28,817 --> 00:12:31,012
+que va del ventrículo al atrio izquierdo.
+
+202
+00:12:31,012 --> 00:12:33,904
+La flecha de abajo marca el flujo normal de la sangre.
+
+203
+00:12:40,104 --> 00:12:43,385
+Los mecanismos compensatorios son fundamentalmente tres.
+
+204
+00:12:43,385 --> 00:12:45,728
+El primero, la activación neurohormonal.
+
+205
+00:12:46,128 --> 00:12:48,368
+El segundo, el mecanismo de Frank-Starling.
+
+206
+00:12:48,768 --> 00:12:51,888
+Y el tercero, la hipertrofia cardíaca excéntrica.
+
+207
+00:12:52,288 --> 00:12:56,194
+Para recordar el orden, piensa en las tres letras N, F, E.
+
+208
+00:12:56,194 --> 00:12:57,474
+N de neurohormonal:
+
+209
+00:12:57,474 --> 00:13:01,784
+es la respuesta inmediata del organismo ante la caída del gasto.
+
+210
+00:13:02,184 --> 00:13:03,618
+F de Frank-Starling:
+
+211
+00:13:03,618 --> 00:13:07,848
+más llenado, más fuerza de contracción, de forma inmediata.
+
+212
+00:13:08,248 --> 00:13:09,584
+Y E de excéntrica:
+
+213
+00:13:09,584 --> 00:13:13,815
+la dilatación del corazón, que se instaura a largo plazo.
+
+214
+00:13:13,815 --> 00:13:16,339
+Es decir, de lo rápido a lo lento:
+
+215
+00:13:16,339 --> 00:13:19,456
+neurohormonal, Frank-Starling, excéntrica.
+
+216
+00:13:25,656 --> 00:13:29,815
+La activación neurohormonal implica fundamentalmente a tres sistemas.
+
+217
+00:13:29,815 --> 00:13:35,120
+El primero, la activación del sistema nervioso adrenérgico, que es el sistema simpático.
+
+218
+00:13:35,520 --> 00:13:39,312
+El segundo, la activación del sistema renina-angiotensina-aldosterona.
+
+219
+00:13:39,712 --> 00:13:44,576
+Y el tercero, el incremento de la producción de ADH, la hormona antidiurética.
+
+220
+00:13:44,976 --> 00:13:49,091
+Todos estos sistemas actúan en respuesta a una caída del gasto cardíaco.
+
+221
+00:13:49,091 --> 00:13:52,920
+Es decir, el cuerpo interpreta que le llega poco flujo y reacciona.
+
+222
+00:13:56,320 --> 00:13:59,326
+En la figura del documento ves la vía adrenérgica.
+
+223
+00:13:59,326 --> 00:14:04,617
+Los barorreceptores del seno carotídeo y del arco aórtico detectan una disminución de la
+
+224
+00:14:04,617 --> 00:14:08,344
+presión arterial media y disminuyen su frecuencia de descarga.
+
+225
+00:14:08,744 --> 00:14:13,611
+El centro cardiovascular bulbar responde disminuyendo el tono vagal y aumentando la
+
+226
+00:14:13,611 --> 00:14:16,661
+estimulación simpática hacia el corazón y los vasos.
+
+227
+00:14:16,661 --> 00:14:19,769
+En el corazón sube la frecuencia y la contractilidad.
+
+228
+00:14:19,769 --> 00:14:22,173
+En los vasos, las arteriolas se contraen,
+
+229
+00:14:22,173 --> 00:14:27,100
+con lo que aumenta la resistencia periférica total, y las venas también se contraen.
+
+230
+00:14:27,100 --> 00:14:29,328
+Y la médula adrenal libera adrenalina.
+
+231
+00:14:35,528 --> 00:14:37,315
+¿Qué consiguen estos sistemas?
+
+232
+00:14:37,315 --> 00:14:38,150
+Primer efecto:
+
+233
+00:14:38,150 --> 00:14:42,201
+aumentar la frecuencia, la contractilidad y la relajación cardíacas,
+
+234
+00:14:42,201 --> 00:14:44,048
+para mejorar el gasto cardíaco.
+
+235
+00:14:44,448 --> 00:14:45,307
+Segundo efecto:
+
+236
+00:14:45,307 --> 00:14:50,000
+incrementar la resistencia vascular, para atenuar la caída de la presión arterial.
+
+237
+00:14:50,400 --> 00:14:51,335
+Y tercer efecto:
+
+238
+00:14:51,335 --> 00:14:56,768
+aumentar la retención de sodio y de agua, para incrementar el volumen de llenado del corazón.
+
+239
+00:14:57,168 --> 00:15:01,206
+Este aumento del llenado permite, primero, un aumento agudo del gasto,
+
+240
+00:15:01,206 --> 00:15:03,456
+gracias al mecanismo de Frank-Starling.
+
+241
+00:15:06,856 --> 00:15:11,154
+Y, a largo plazo, de forma crónica, se produce una hipertrofia excéntrica.
+
+242
+00:15:11,154 --> 00:15:13,304
+Los tres mecanismos están conectados:
+
+243
+00:15:13,304 --> 00:15:16,208
+la retención de líquidos alimenta a los otros dos.
+
+244
+00:15:21,608 --> 00:15:23,282
+Una idea clave para después:
+
+245
+00:15:23,282 --> 00:15:27,944
+lo que ayuda al principio, la retención de agua y sodio y la vasoconstricción,
+
+246
+00:15:27,944 --> 00:15:29,796
+acaba empeorando la sobrecarga.
+
+247
+00:15:29,796 --> 00:15:35,056
+Por eso, en el tratamiento, los diuréticos y otros fármacos actúan sobre estos sistemas.
+
+248
+00:15:41,256 --> 00:15:45,875
+El miocardio es capaz de aumentar su fuerza de contracción de forma inmediata como
+
+249
+00:15:45,875 --> 00:15:49,706
+respuesta a una mayor distensión, o estiramiento, de los sarcómeros.
+
+250
+00:15:49,706 --> 00:15:53,424
+Los sarcómeros son las unidades contráctiles de la fibra muscular.
+
+251
+00:15:53,824 --> 00:15:57,888
+Ese estiramiento se produce cuando aumenta el volumen de llenado del ventrículo.
+
+252
+00:15:58,288 --> 00:15:58,908
+En esencia:
+
+253
+00:15:58,908 --> 00:16:03,984
+cuanto mayor es el llenado diastólico del ventrículo, mejor será la contracción siguiente.
+
+254
+00:16:08,384 --> 00:16:12,247
+Esto permite responder rápidamente para incrementar el gasto cardíaco,
+
+255
+00:16:12,247 --> 00:16:14,731
+simplemente aumentando el volumen de llenado,
+
+256
+00:16:14,731 --> 00:16:19,312
+gracias a la activación neurohormonal que provoca un aumento del volumen sanguíneo.
+
+257
+00:16:23,712 --> 00:16:25,605
+Esta es la figura del documento.
+
+258
+00:16:25,605 --> 00:16:30,517
+En el eje vertical, la tensión que desarrolla el músculo, en porcentaje del máximo.
+
+259
+00:16:30,517 --> 00:16:33,120
+En el horizontal, la longitud del sarcómero.
+
+260
+00:16:33,520 --> 00:16:38,551
+Con la longitud óptima de reposo, entre dos coma uno y dos coma dos micras,
+
+261
+00:16:38,551 --> 00:16:39,959
+la tensión es máxima.
+
+262
+00:16:39,959 --> 00:16:44,252
+Si el sarcómero está demasiado acortado, desarrolla poca fuerza,
+
+263
+00:16:44,252 --> 00:16:48,008
+y si está demasiado estirado, hasta 3,6 micras, también.
+
+264
+00:16:53,408 --> 00:16:58,817
+En nuestra enfermedad, el mayor llenado diastólico acerca a los sarcómeros a esa zona de
+
+265
+00:16:58,817 --> 00:16:59,678
+máxima fuerza.
+
+266
+00:16:59,678 --> 00:17:01,460
+Es la compensación inmediata.
+
+267
+00:17:01,460 --> 00:17:04,288
+Esto último es una explicación complementaria.
+
+268
+00:17:05,488 --> 00:17:08,414
+En la página también aparecen dos esquemas del corazón.
+
+269
+00:17:08,414 --> 00:17:09,796
+El primero es la precarga.
+
+270
+00:17:09,796 --> 00:17:12,722
+Las flechas muestran la sangre que llena el ventrículo,
+
+271
+00:17:12,722 --> 00:17:17,456
+y las flechas negras de la pared representan la distensión durante el llenado diastólico.
+
+272
+00:17:17,856 --> 00:17:22,760
+El segundo es la poscarga, la resistencia a la que se enfrenta el ventrículo para
+
+273
+00:17:22,760 --> 00:17:23,910
+expulsar la sangre.
+
+274
+00:17:23,910 --> 00:17:28,088
+Las flechas negras ahora indican la fuerza de la pared al contraerse.
+
+275
+00:17:32,488 --> 00:17:33,257
+Para fijarlo:
+
+276
+00:17:33,257 --> 00:17:38,227
+la precarga es cuánto se llena el ventrículo, y la poscarga, cuánto cuesta vaciarlo.
+
+277
+00:17:38,227 --> 00:17:39,824
+Es una definición de apoyo.
+
+278
+00:17:41,024 --> 00:17:42,833
+Pasamos al tercer mecanismo:
+
+279
+00:17:42,833 --> 00:17:47,808
+la hipertrofia cardíaca excéntrica, que también llamamos dilatación cardíaca.
+
+280
+00:17:48,208 --> 00:17:52,694
+La regurgitación mitral y la retención de líquidos hacen que el ventrículo izquierdo
+
+281
+00:17:52,694 --> 00:17:55,472
+reciba un volumen de llenado mayor en cada diástole.
+
+282
+00:17:55,472 --> 00:17:57,448
+Es una sobrecarga crónica de volumen.
+
+283
+00:17:57,848 --> 00:18:02,664
+Como respuesta, aumenta el tamaño de las células del músculo cardíaco, los miocitos.
+
+284
+00:18:03,064 --> 00:18:04,312
+Y el corazón se dilata.
+
+285
+00:18:04,712 --> 00:18:09,910
+La dilatación permite adaptar la función cardíaca a un incremento sostenido del volumen
+
+286
+00:18:09,910 --> 00:18:11,464
+de llenado en la diástole.
+
+287
+00:18:11,864 --> 00:18:17,109
+Y lo hace, al principio, sin que se incrementen las presiones en las cámaras cardíacas.
+
+288
+00:18:17,109 --> 00:18:18,496
+Esa es la gran ventaja.
+
+289
+00:18:22,896 --> 00:18:24,914
+Y esto conecta con el diagnóstico:
+
+290
+00:18:24,914 --> 00:18:30,256
+esta dilatación es la cardiomegalia que veremos en la radiografía y en la ecocardiografía.
+
+291
+00:18:36,456 --> 00:18:39,789
+¿Qué pasa cuando los mecanismos compensatorios ya no bastan?
+
+292
+00:18:39,789 --> 00:18:42,288
+Aparece la insuficiencia cardíaca congestiva.
+
+293
+00:18:42,688 --> 00:18:48,218
+Empezamos por la insuficiencia mitral, que produce insuficiencia cardíaca congestiva izquierda.
+
+294
+00:18:48,218 --> 00:18:52,584
+A medida que avanza la enfermedad y la regurgitación mitral va progresando,
+
+295
+00:18:52,584 --> 00:18:55,320
+los mecanismos compensatorios se ven superados.
+
+296
+00:18:55,720 --> 00:18:58,712
+Se exacerba el aumento de presión en el atrio izquierdo,
+
+297
+00:18:58,712 --> 00:19:01,864
+por la propia regurgitación y por la retención de líquidos.
+
+298
+00:19:02,264 --> 00:19:06,336
+Ese aumento de presión se transmite hacia atrás, de forma retrógrada,
+
+299
+00:19:06,336 --> 00:19:08,874
+hacia las venas y los capilares pulmonares.
+
+300
+00:19:08,874 --> 00:19:10,704
+Esto es la congestión pulmonar.
+
+301
+00:19:11,104 --> 00:19:13,026
+Cuando se alcanza un nivel crítico,
+
+302
+00:19:13,026 --> 00:19:16,375
+se desarrolla la insuficiencia cardíaca congestiva izquierda,
+
+303
+00:19:16,375 --> 00:19:19,120
+que se manifiesta con congestión y edema pulmonar.
+
+304
+00:19:23,520 --> 00:19:24,743
+Ahora el lado derecho.
+
+305
+00:19:24,743 --> 00:19:28,077
+La degeneración de la válvula tricúspide es menos frecuente,
+
+306
+00:19:28,077 --> 00:19:30,856
+pero a veces coexiste con la insuficiencia mitral.
+
+307
+00:19:31,256 --> 00:19:37,529
+La insuficiencia tricúspide puede producir signos de insuficiencia cardíaca congestiva derecha:
+
+308
+00:19:37,529 --> 00:19:39,576
+congestión abdominal y ascitis.
+
+309
+00:19:39,976 --> 00:19:44,168
+Sobre todo en los casos que se complican con el desarrollo de hipertensión pulmonar.
+
+310
+00:19:50,368 --> 00:19:55,395
+La hipertensión pulmonar es una complicación relativamente frecuente de la degeneración
+
+311
+00:19:55,395 --> 00:19:58,746
+mitral avanzada, a partir de los estadios B2 y superiores.
+
+312
+00:19:58,746 --> 00:20:03,080
+Consiste en un aumento progresivo de la presión de las arterias pulmonares.
+
+313
+00:20:03,480 --> 00:20:08,296
+Primero, por la transmisión retrógrada de la presión elevada en los capilares pulmonares.
+
+314
+00:20:08,696 --> 00:20:13,213
+Y, además, por el progresivo desarrollo de vasoconstricción y remodelación de las
+
+315
+00:20:13,213 --> 00:20:14,440
+arteriolas pulmonares.
+
+316
+00:20:14,840 --> 00:20:18,840
+La hipertensión pulmonar dificulta el vaciado del ventrículo derecho.
+
+317
+00:20:19,240 --> 00:20:23,724
+Y contribuye así al desarrollo de insuficiencia cardíaca congestiva derecha.
+
+318
+00:20:23,724 --> 00:20:27,440
+Es decir, un problema que empieza en la mitral, a la izquierda,
+
+319
+00:20:27,440 --> 00:20:29,328
+acaba afectando al lado derecho.
+
+320
+00:20:34,728 --> 00:20:35,366
+Recuerda:
+
+321
+00:20:35,366 --> 00:20:37,919
+aparece en estadios B2 y superiores.
+
+322
+00:20:37,919 --> 00:20:42,528
+Y más adelante veremos que se trata con sildenafilo o tadalafilo.
+
+323
+00:20:47,728 --> 00:20:49,178
+Hablemos de la evolución.
+
+324
+00:20:49,178 --> 00:20:54,108
+A pesar de su gran incidencia, la degeneración valvular crónica se caracteriza por un
+
+325
+00:20:54,108 --> 00:20:56,312
+largo período de evolución preclínica.
+
+326
+00:20:56,712 --> 00:21:00,532
+Muchos casos pueden permanecer compensados y asintomáticos durante años,
+
+327
+00:21:00,532 --> 00:21:02,920
+a pesar de estar desarrollando la enfermedad.
+
+328
+00:21:03,320 --> 00:21:07,799
+Dada la lenta progresión, incluso muchos perros con la enfermedad nunca llegarán a
+
+329
+00:21:07,799 --> 00:21:11,240
+progresar hasta el fallo cardíaco, y morirán por otros motivos.
+
+330
+00:21:15,640 --> 00:21:17,236
+Pero hay un dato importante.
+
+331
+00:21:17,236 --> 00:21:22,139
+Una vez que los perros se descompensan y empiezan a manifestar signos de insuficiencia
+
+332
+00:21:22,139 --> 00:21:24,021
+cardíaca, es decir, el estadio C,
+
+333
+00:21:24,021 --> 00:21:29,152
+la mediana del tiempo de supervivencia es menor a un año, aun con el tratamiento adecuado.
+
+334
+00:21:33,552 --> 00:21:34,303
+Y otro dato:
+
+335
+00:21:34,303 --> 00:21:38,307
+la enfermedad es mucho menos frecuente en perros de raza grande.
+
+336
+00:21:38,307 --> 00:21:42,936
+Sin embargo, éstos la toleran peor, y su progresión parece ser más rápida.
+
+337
+00:21:48,336 --> 00:21:49,878
+Quédate con este dato:
+
+338
+00:21:49,878 --> 00:21:55,904
+estadio C, mediana de supervivencia menor de un año, incluso con tratamiento adecuado.
+
+339
+00:22:01,104 --> 00:22:02,346
+Primera complicación:
+
+340
+00:22:02,346 --> 00:22:03,647
+la tos por compresión.
+
+341
+00:22:03,647 --> 00:22:07,432
+En algunos casos el corazón, y en particular el atrio izquierdo,
+
+342
+00:22:07,432 --> 00:22:12,872
+puede aumentar tanto de tamaño que llega a comprimir la tráquea y los bronquios principales.
+
+343
+00:22:13,272 --> 00:22:15,459
+Eso provoca una tos seca y persistente,
+
+344
+00:22:15,459 --> 00:22:19,720
+que puede aparecer incluso antes de desarrollarse la insuficiencia cardíaca.
+
+345
+00:22:23,120 --> 00:22:23,882
+Pero cuidado:
+
+346
+00:22:23,882 --> 00:22:29,160
+la tos no debe considerarse un signo causado exclusivamente por el agrandamiento cardíaco.
+
+347
+00:22:29,160 --> 00:22:34,380
+Se ha demostrado que, para que se produzca tos asociada a la degeneración mitral crónica,
+
+348
+00:22:34,380 --> 00:22:39,599
+además del agrandamiento cardíaco debe estar presente alguna alteración traqueobronquial,
+
+349
+00:22:39,599 --> 00:22:43,528
+como colapso traqueal, bronquitis crónica, broncomalacia, etcétera.
+
+350
+00:22:49,928 --> 00:22:51,877
+Otras complicaciones posibles.
+
+351
+00:22:51,877 --> 00:22:54,345
+Arritmias, por la dilatación cardíaca:
+
+352
+00:22:54,345 --> 00:22:59,152
+generalmente extrasístoles supraventriculares, fibrilación atrial y otras.
+
+353
+00:22:59,552 --> 00:23:00,849
+Hipertensión pulmonar.
+
+354
+00:23:00,849 --> 00:23:02,264
+Sus mecanismos son tres:
+
+355
+00:23:02,264 --> 00:23:05,801
+la transmisión retrógrada de la presión del atrio izquierdo,
+
+356
+00:23:05,801 --> 00:23:10,931
+la vasoconstricción arterial reactiva a la hipoxia, y las modificaciones estructurales,
+
+357
+00:23:10,931 --> 00:23:13,112
+o remodelación, de la red arteriolar.
+
+358
+00:23:16,512 --> 00:23:18,273
+Y la rotura del atrio izquierdo,
+
+359
+00:23:18,273 --> 00:23:23,392
+asociada a la dilatación atrial y al choque continuo del chorro regurgitante contra la pared.
+
+360
+00:23:23,792 --> 00:23:28,612
+Suele ser una pequeña laceración que provoca un sangrado hacia la cavidad pericárdica,
+
+361
+00:23:28,612 --> 00:23:31,302
+y da lugar a un derrame pericárdico hemorrágico.
+
+362
+00:23:31,302 --> 00:23:34,104
+Lo retomaremos en el tema del derrame pericárdico.
+
+363
+00:23:41,304 --> 00:23:43,007
+Pasamos a los signos clínicos.
+
+364
+00:23:43,007 --> 00:23:46,582
+En los estadios iniciales puede no haber ningún signo evidente.
+
+365
+00:23:46,582 --> 00:23:49,704
+Irán apareciendo a medida que la enfermedad evoluciona.
+
+366
+00:23:50,104 --> 00:23:52,483
+Los síntomas clínicos más comunes son:
+
+367
+00:23:52,483 --> 00:23:56,239
+tos, fatiga e intolerancia al ejercicio, disnea y taquipnea.
+
+368
+00:23:56,239 --> 00:24:00,496
+Disnea es dificultad para respirar, y taquipnea, respiración rápida.
+
+369
+00:24:04,896 --> 00:24:05,510
+Y recuerda:
+
+370
+00:24:05,510 --> 00:24:08,080
+puede haber una fase inicial sin ningún signo.
+
+371
+00:24:12,280 --> 00:24:12,669
+La tos.
+
+372
+00:24:12,669 --> 00:24:15,835
+Cuando la enfermedad empieza a manifestarse clínicamente,
+
+373
+00:24:15,835 --> 00:24:19,168
+la tos suele ser el primer signo que observa el propietario.
+
+374
+00:24:19,568 --> 00:24:22,851
+La cardiomegalia, con agrandamiento del atrio izquierdo,
+
+375
+00:24:22,851 --> 00:24:26,192
+desplaza la tráquea y comprime los bronquios principales.
+
+376
+00:24:26,592 --> 00:24:28,800
+Y eso provoca una tos seca y áspera.
+
+377
+00:24:29,200 --> 00:24:31,920
+Suele ser más frecuente por la mañana o por la noche.
+
+378
+00:24:35,320 --> 00:24:39,861
+La causa de la tos en la degeneración valvular es posiblemente multifactorial,
+
+379
+00:24:39,861 --> 00:24:41,258
+cardíaca y respiratoria.
+
+380
+00:24:41,258 --> 00:24:46,207
+Estos pacientes suelen padecer además enfermedades primarias del tracto respiratorio,
+
+381
+00:24:46,207 --> 00:24:49,584
+como colapso traqueal, bronquitis crónica o broncomalacia.
+
+382
+00:24:49,984 --> 00:24:54,478
+Por eso, en un paciente determinado puede ser difícil discernir cuál de las dos
+
+383
+00:24:54,478 --> 00:24:59,199
+enfermedades, la cardíaca o la respiratoria, es la principal responsable de la tos.
+
+384
+00:24:59,199 --> 00:25:01,816
+Lo más probable es que ambas estén implicadas.
+
+385
+00:25:09,016 --> 00:25:11,877
+Veamos por qué aparece la dificultad respiratoria.
+
+386
+00:25:11,877 --> 00:25:16,453
+La regurgitación mitral severa causa elevación de las presiones en el atrio y el
+
+387
+00:25:16,453 --> 00:25:17,712
+ventrículo izquierdos.
+
+388
+00:25:18,112 --> 00:25:23,344
+Esas presiones se transmiten retrógradamente y aumentan la congestión venosa pulmonar.
+
+389
+00:25:23,744 --> 00:25:26,437
+Se inicia así el desarrollo del edema pulmonar.
+
+390
+00:25:26,437 --> 00:25:29,246
+El acúmulo de líquido en el intersticio pulmonar,
+
+391
+00:25:29,246 --> 00:25:32,569
+que es el tejido que rodea a los alvéolos y los capilares,
+
+392
+00:25:32,569 --> 00:25:36,008
+dificulta el intercambio gaseoso entre alvéolos y capilares.
+
+393
+00:25:36,408 --> 00:25:40,920
+Y aparecen los signos de dificultad respiratoria y de intolerancia al ejercicio.
+
+394
+00:25:45,320 --> 00:25:47,539
+Fíjate en la fotografía del documento:
+
+395
+00:25:47,539 --> 00:25:52,504
+el perro adopta una postura ortopneica, con el cuello extendido, para respirar mejor.
+
+396
+00:25:52,504 --> 00:25:57,468
+La ortopnea es la dificultad respiratoria que obliga al animal a adoptar posturas que
+
+397
+00:25:57,468 --> 00:25:58,928
+facilitan la respiración.
+
+398
+00:26:05,128 --> 00:26:07,480
+Pérdida de peso, en etapas avanzadas.
+
+399
+00:26:07,480 --> 00:26:13,392
+La pérdida de masa corporal en los pacientes con fallo cardíaco es un proceso multifactorial.
+
+400
+00:26:13,792 --> 00:26:18,022
+Está causada por la anorexia, por el incremento de las necesidades energéticas,
+
+401
+00:26:18,022 --> 00:26:21,234
+por el aumento de la producción de citoquinas inflamatorias,
+
+402
+00:26:21,234 --> 00:26:24,446
+como el factor de necrosis tumoral y las interleuquinas uno,
+
+403
+00:26:24,446 --> 00:26:26,320
+y por malabsorción y maladigestión.
+
+404
+00:26:29,720 --> 00:26:30,221
+Ascitis.
+
+405
+00:26:30,221 --> 00:26:36,176
+En estadios avanzados puede desarrollarse además una insuficiencia cardíaca congestiva derecha.
+
+406
+00:26:36,576 --> 00:26:41,404
+Se produce con frecuencia cuando los pacientes tienen severamente afectada la válvula
+
+407
+00:26:41,404 --> 00:26:46,288
+tricúspide, o desarrollan hipertensión pulmonar secundaria a la degeneración valvular.
+
+408
+00:26:49,688 --> 00:26:51,840
+A la derecha, la caquexia cardíaca:
+
+409
+00:26:51,840 --> 00:26:55,714
+es la pérdida de masa corporal del paciente con fallo cardíaco.
+
+410
+00:26:55,714 --> 00:26:58,112
+Se aprecia la musculatura muy reducida.
+
+411
+00:27:01,512 --> 00:27:06,344
+Y debajo, un perro con ascitis, con el abdomen distendido por acumulación de líquido.
+
+412
+00:27:12,544 --> 00:27:15,456
+Seguimos completando el mapa con la fisiopatología.
+
+413
+00:27:15,856 --> 00:27:16,777
+Nueva rama:
+
+414
+00:27:16,777 --> 00:27:18,032
+Fisiopatología.
+
+415
+00:27:18,432 --> 00:27:22,192
+Regurgitación de sangre del ventrículo izquierdo al atrio izquierdo.
+
+416
+00:27:22,592 --> 00:27:25,112
+Tres mecanismos compensatorios:
+
+417
+00:27:25,112 --> 00:27:28,608
+neurohormonal, Frank-Starling y excéntrica.
+
+418
+00:27:29,008 --> 00:27:33,856
+Aumenta la presión del atrio izquierdo, que se transmite hacia el pulmón, y aparece el edema.
+
+419
+00:27:34,256 --> 00:27:38,768
+Y la tricúspide, con hipertensión pulmonar, da lugar a ascitis.
+
+420
+00:27:45,968 --> 00:27:47,520
+Y ahora, la evolución.
+
+421
+00:27:47,920 --> 00:27:48,909
+Nueva rama:
+
+422
+00:27:48,909 --> 00:27:49,808
+Evolución.
+
+423
+00:27:50,208 --> 00:27:51,554
+Fase preclínica larga:
+
+424
+00:27:51,554 --> 00:27:54,000
+muchos casos asintomáticos durante años.
+
+425
+00:27:54,400 --> 00:27:58,224
+Una vez en estadio C, la mediana de supervivencia es menor de un año.
+
+426
+00:27:58,624 --> 00:28:01,664
+Las razas grandes la padecen menos, pero la toleran peor.
+
+427
+00:28:08,864 --> 00:28:11,019
+Pasamos a la mitad derecha del mapa.
+
+428
+00:28:11,019 --> 00:28:12,696
+Primero, las complicaciones.
+
+429
+00:28:13,096 --> 00:28:13,942
+Nueva rama:
+
+430
+00:28:13,942 --> 00:28:15,096
+Complicaciones.
+
+431
+00:28:15,496 --> 00:28:15,718
+Tos:
+
+432
+00:28:15,718 --> 00:28:19,944
+el atrio comprime la vía aérea, pero debe haber alteración traqueobronquial.
+
+433
+00:28:20,344 --> 00:28:20,949
+Arritmias:
+
+434
+00:28:20,949 --> 00:28:24,216
+extrasístoles supraventriculares y fibrilación atrial.
+
+435
+00:28:24,616 --> 00:28:26,040
+Hipertensión pulmonar.
+
+436
+00:28:26,440 --> 00:28:30,360
+Y rotura del atrio izquierdo, con derrame pericárdico hemorrágico.
+
+437
+00:28:37,560 --> 00:28:38,808
+Y los signos clínicos.
+
+438
+00:28:39,208 --> 00:28:40,336
+Nueva rama:
+
+439
+00:28:40,336 --> 00:28:41,976
+Signos clínicos.
+
+440
+00:28:42,376 --> 00:28:47,432
+Tos seca y áspera, el primer signo, más frecuente por la mañana o por la noche.
+
+441
+00:28:47,832 --> 00:28:50,344
+Disnea y taquipnea, por el edema pulmonar.
+
+442
+00:28:50,744 --> 00:28:52,680
+Intolerancia al ejercicio y fatiga.
+
+443
+00:28:53,080 --> 00:28:57,768
+Y en fases avanzadas, pérdida de peso o caquexia, y ascitis.
+
+444
+00:29:04,968 --> 00:29:09,695
+Llegamos a la clasificación en estadios clínicos, que es el eje de todo el tratamiento.
+
+445
+00:29:09,695 --> 00:29:13,607
+Se definieron en dos mil nueve y, posteriormente, en dos mil diecinueve,
+
+446
+00:29:13,607 --> 00:29:18,171
+y permiten relacionar la severidad de las alteraciones cardíacas con la aparición de
+
+447
+00:29:18,171 --> 00:29:19,040
+signos clínicos.
+
+448
+00:29:19,440 --> 00:29:24,014
+Así se clasifica la situación del paciente y se establece la pauta terapéutica más
+
+449
+00:29:24,014 --> 00:29:25,520
+adecuada para cada estadio.
+
+450
+00:29:29,720 --> 00:29:30,340
+Estadio A.
+
+451
+00:29:30,340 --> 00:29:34,807
+Identifica a los pacientes con alto riesgo de desarrollar la enfermedad,
+
+452
+00:29:34,807 --> 00:29:39,833
+pero que todavía no tienen ninguna alteración de las válvulas atrioventriculares.
+
+453
+00:29:39,833 --> 00:29:42,935
+Son animales totalmente sanos, con predisposición:
+
+454
+00:29:42,935 --> 00:29:44,424
+las razas predispuestas.
+
+455
+00:29:47,824 --> 00:29:48,398
+Estadio B.
+
+456
+00:29:48,398 --> 00:29:51,383
+Son pacientes con degeneración valvular estructural:
+
+457
+00:29:51,383 --> 00:29:56,433
+ya hay afectación de la válvula y se detecta el soplo típico de la regurgitación mitral,
+
+458
+00:29:56,433 --> 00:30:01,025
+pero nunca han desarrollado signos clínicos causados por insuficiencia cardíaca.
+
+459
+00:30:01,025 --> 00:30:05,444
+Por sus implicaciones clínicas importantes en el pronóstico y el tratamiento,
+
+460
+00:30:05,444 --> 00:30:07,568
+el estadio B se subdivide en B1 y B2.
+
+461
+00:30:10,968 --> 00:30:11,323
+B uno:
+
+462
+00:30:11,323 --> 00:30:16,063
+pacientes con degeneración valvular y regurgitación mitral, es decir, con soplo,
+
+463
+00:30:16,063 --> 00:30:21,572
+pero asintomáticos y sin evidencia radiográfica ni ecocardiográfica de remodelación cardíaca.
+
+464
+00:30:21,572 --> 00:30:22,816
+No hay agrandamiento.
+
+465
+00:30:26,216 --> 00:30:26,590
+B dos:
+
+466
+00:30:26,590 --> 00:30:30,460
+perros con degeneración valvular y soplo, sin signos clínicos,
+
+467
+00:30:30,460 --> 00:30:34,392
+pero con agrandamiento del corazón izquierdo, la cardiomegalia,
+
+468
+00:30:34,392 --> 00:30:37,512
+evidenciada por radiografía o por ecocardiografía.
+
+469
+00:30:41,912 --> 00:30:43,245
+Un matiz sobre el B dos:
+
+470
+00:30:43,245 --> 00:30:47,912
+durante un largo período se producen pocos cambios en el tamaño cardíaco mientras la
+
+471
+00:30:47,912 --> 00:30:50,968
+regurgitación progresa de muy leve a moderada y severa.
+
+472
+00:30:50,968 --> 00:30:54,579
+Pero conforme se acerca el momento del fallo cardíaco congestivo,
+
+473
+00:30:54,579 --> 00:30:57,968
+la velocidad de agrandamiento de la silueta cardíaca aumenta.
+
+474
+00:31:02,368 --> 00:31:02,960
+Estadio C.
+
+475
+00:31:02,960 --> 00:31:08,402
+Pacientes con signos clínicos de insuficiencia cardíaca asociada a la degeneración valvular:
+
+476
+00:31:08,402 --> 00:31:13,016
+signos de insuficiencia cardíaca congestiva izquierda, o signos de bajo gasto,
+
+477
+00:31:13,016 --> 00:31:16,091
+como intolerancia al ejercicio, debilidad o síncope.
+
+478
+00:31:16,091 --> 00:31:20,646
+Pero predominan los signos congestivos, congestión pulmonar y edema pulmonar,
+
+479
+00:31:20,646 --> 00:31:22,480
+que se manifiestan como disnea.
+
+480
+00:31:25,880 --> 00:31:28,492
+Como el tratamiento es muy distinto, se subdivide.
+
+481
+00:31:28,492 --> 00:31:31,627
+Ca es la insuficiencia cardíaca aguda, edema pulmonar agudo,
+
+482
+00:31:31,627 --> 00:31:33,455
+que requiere atención hospitalaria.
+
+483
+00:31:33,455 --> 00:31:37,739
+Cc es la insuficiencia cardíaca crónica, que puede tratarse de manera ambulatoria.
+
+484
+00:31:37,739 --> 00:31:42,128
+Y también incluye a perros ya estabilizados en el hospital cuando se les da el alta.
+
+485
+00:31:46,528 --> 00:31:47,119
+Estadio D.
+
+486
+00:31:47,119 --> 00:31:49,603
+Pacientes con enfermedad en fase terminal,
+
+487
+00:31:49,603 --> 00:31:53,389
+con signos de insuficiencia cardíaca congestiva o de bajo gasto,
+
+488
+00:31:53,389 --> 00:31:57,883
+que habiendo sido tratados han recaído o no responden a la terapia estándar.
+
+489
+00:31:57,883 --> 00:31:59,776
+Son refractarios al tratamiento.
+
+490
+00:32:03,176 --> 00:32:05,672
+Los signos congestivos siguen predominando,
+
+491
+00:32:05,672 --> 00:32:09,213
+pero los de bajo gasto son más evidentes que en el estadio C.
+
+492
+00:32:09,213 --> 00:32:12,348
+Y estos perros son más propensos a las complicaciones:
+
+493
+00:32:12,348 --> 00:32:16,991
+hipertensión pulmonar, rotura de cuerdas tendinosas, rotura del atrio izquierdo,
+
+494
+00:32:16,991 --> 00:32:22,448
+disfunción miocárdica o arritmia, como fibrilación atrial o ectopia y taquicardia ventricular.
+
+495
+00:32:26,848 --> 00:32:31,522
+Igual que en el C, se distingue entre Da, que requiere terapia aguda hospitalaria, y Dc,
+
+496
+00:32:31,522 --> 00:32:34,496
+que puede manejarse como paciente ambulatorio o crónico.
+
+497
+00:32:41,696 --> 00:32:46,759
+Este es el cuadro del documento, que procede del consenso ACVIM de dos mil diecinueve,
+
+498
+00:32:46,759 --> 00:32:51,586
+publicado en el Journal of Veterinary Internal Medicine por Keene y colaboradores.
+
+499
+00:32:51,586 --> 00:32:53,352
+Resume lo que acabamos de ver.
+
+500
+00:32:55,752 --> 00:32:56,411
+Estadio A:
+
+501
+00:32:56,411 --> 00:32:57,927
+ausencia de enfermedad;
+
+502
+00:32:57,927 --> 00:33:02,804
+animales predispuestos, de riesgo, perros de razas pequeñas y geriátricos.
+
+503
+00:33:02,804 --> 00:33:03,463
+Estadio B:
+
+504
+00:33:03,463 --> 00:33:09,066
+enfermedad cardíaca documentada, con B uno, asintomáticos sin cardiomegalia, y B dos,
+
+505
+00:33:09,066 --> 00:33:13,152
+asintomáticos con cardiomegalia y regurgitación significativa.
+
+506
+00:33:16,552 --> 00:33:17,196
+Estadio C:
+
+507
+00:33:17,196 --> 00:33:22,927
+signos clínicos de insuficiencia cardíaca pasados o actuales, objetivamente documentados.
+
+508
+00:33:22,927 --> 00:33:24,344
+En el cuadro aparecen:
+
+509
+00:33:24,344 --> 00:33:28,787
+Cc, sin signos de insuficiencia cardíaca, insuficiencia estabilizada;
+
+510
+00:33:28,787 --> 00:33:31,556
+Cc, insuficiencia cardíaca leve a moderada;
+
+511
+00:33:31,556 --> 00:33:36,064
+y Ca, insuficiencia cardíaca severa, que requiere terapia de urgencia.
+
+512
+00:33:39,464 --> 00:33:40,092
+Estadio D:
+
+513
+00:33:40,092 --> 00:33:45,490
+insuficiencia cardíaca refractaria, sin respuesta a la terapia médica máxima u óptima,
+
+514
+00:33:45,490 --> 00:33:47,624
+con métodos auxiliares necesarios.
+
+515
+00:33:52,024 --> 00:33:52,548
+Una nota:
+
+516
+00:33:52,548 --> 00:33:56,739
+en el cuadro original, la etiqueta Cc aparece dos veces en la columna C,
+
+517
+00:33:56,739 --> 00:34:00,464
+una para insuficiencia estabilizada y otra para leve a moderada.
+
+518
+00:34:00,464 --> 00:34:03,083
+Lo recogemos tal como figura en el documento.
+
+519
+00:34:03,083 --> 00:34:06,808
+Lo importante es que Ca es el caso severo que requiere urgencia.
+
+520
+00:34:14,008 --> 00:34:17,081
+Y esta figura lo muestra en forma de flecha.
+
+521
+00:34:17,081 --> 00:34:18,687
+De izquierda a derecha:
+
+522
+00:34:18,687 --> 00:34:19,595
+A, en riesgo.
+
+523
+00:34:19,595 --> 00:34:21,760
+B uno, soplo sin agrandamiento.
+
+524
+00:34:21,760 --> 00:34:23,925
+B dos, soplo con agrandamiento.
+
+525
+00:34:23,925 --> 00:34:27,696
+Ca, fallo cardíaco o historia de fallo, hospitalizado.
+
+526
+00:34:27,696 --> 00:34:28,534
+Cc, en casa.
+
+527
+00:34:28,534 --> 00:34:30,698
+Da, refractario, hospitalizado.
+
+528
+00:34:30,698 --> 00:34:32,584
+Y Dc, refractario, en casa.
+
+529
+00:34:38,984 --> 00:34:42,309
+Para fijar los estadios, una regla sencilla.
+
+530
+00:34:42,309 --> 00:34:43,442
+A, de aún sano:
+
+531
+00:34:43,442 --> 00:34:45,936
+riesgo, pero sin lesión valvular.
+
+532
+00:34:46,336 --> 00:34:47,124
+B, de bufa:
+
+533
+00:34:47,124 --> 00:34:51,494
+el perro bufa, es decir, tiene soplo, pero no tiene síntomas.
+
+534
+00:34:51,494 --> 00:34:55,435
+Y para distinguir B uno de B dos, cuenta los hallazgos:
+
+535
+00:34:55,435 --> 00:34:57,512
+B uno, un hallazgo, el soplo.
+
+536
+00:34:57,512 --> 00:35:00,736
+B dos, dos hallazgos, soplo y corazón grande.
+
+537
+00:35:01,136 --> 00:35:03,031
+C, de clínica y congestión:
+
+538
+00:35:03,031 --> 00:35:04,014
+ya hay signos.
+
+539
+00:35:04,014 --> 00:35:05,768
+Y para sus subdivisiones:
+
+540
+00:35:05,768 --> 00:35:08,646
+Cc, c de casa, crónico, se trata en casa.
+
+541
+00:35:08,646 --> 00:35:11,032
+Ca, a de agudo, requiere hospital.
+
+542
+00:35:11,432 --> 00:35:12,433
+D, de difícil:
+
+543
+00:35:12,433 --> 00:35:14,865
+no responde a la terapia estándar.
+
+544
+00:35:14,865 --> 00:35:17,010
+Y se mantiene la misma lógica:
+
+545
+00:35:17,010 --> 00:35:18,512
+Dc en casa, Da agudo.
+
+546
+00:35:25,712 --> 00:35:27,064
+Pasamos a la exploración.
+
+547
+00:35:27,064 --> 00:35:30,364
+Cuando ya está presente la degeneración de la válvula mitral,
+
+548
+00:35:30,364 --> 00:35:35,016
+lo que destaca en la auscultación es un soplo sistólico en el ápex cardíaco izquierdo,
+
+549
+00:35:35,016 --> 00:35:37,828
+producido por la regurgitación de la válvula mitral.
+
+550
+00:35:37,828 --> 00:35:41,020
+Sistólico significa que suena durante la sístole, es decir,
+
+551
+00:35:41,020 --> 00:35:44,752
+cuando el ventrículo se contrae y la sangre se escapa hacia el atrio.
+
+552
+00:35:45,152 --> 00:35:50,062
+En los estadios iniciales puede estar presente el soplo sin ningún otro signo clínico:
+
+553
+00:35:50,062 --> 00:35:50,976
+es el estadio B.
+
+554
+00:35:51,376 --> 00:35:55,171
+El soplo puede variar de intensidad, pero en los estadios clínicos, C o D,
+
+555
+00:35:55,171 --> 00:35:57,632
+suele estar por encima de grado tres sobre seis.
+
+556
+00:36:01,032 --> 00:36:03,171
+Si hay congestión y edema pulmonar,
+
+557
+00:36:03,171 --> 00:36:08,488
+se pueden auscultar un aumento de los sonidos pulmonares y ruidos de crepitación suave,
+
+558
+00:36:08,488 --> 00:36:09,832
+en los estadios C o D.
+
+559
+00:36:10,232 --> 00:36:14,501
+Y en casos avanzados pueden detectarse alteraciones del ritmo, las arritmias,
+
+560
+00:36:14,501 --> 00:36:18,216
+que deben ser confirmadas y valoradas mediante electrocardiografía.
+
+561
+00:36:22,616 --> 00:36:24,527
+Razonemos como en un caso clínico.
+
+562
+00:36:24,527 --> 00:36:29,024
+Un perro pequeño, de edad avanzada, con un soplo sistólico en el ápex izquierdo.
+
+563
+00:36:29,424 --> 00:36:34,016
+Sospechamos una degeneración valvular mitral, en estadio B o superior.
+
+564
+00:36:34,416 --> 00:36:37,138
+Ahora hay que definir en qué estadio está.
+
+565
+00:36:37,138 --> 00:36:40,119
+Para eso, la radiografía o la ecocardiografía:
+
+566
+00:36:40,119 --> 00:36:41,351
+¿hay cardiomegalia?
+
+567
+00:36:41,351 --> 00:36:44,203
+¿El índice vertebral supera once coma cinco?
+
+568
+00:36:44,203 --> 00:36:47,832
+¿La relación atrio izquierdo-aorta supera uno coma seis?
+
+569
+00:36:51,232 --> 00:36:55,457
+Y si hay signos de insuficiencia cardíaca, entonces estamos en estadio C,
+
+570
+00:36:55,457 --> 00:36:59,104
+y el tratamiento dependerá de que sea Ca, agudo, o Cc, crónico.
+
+571
+00:37:05,304 --> 00:37:06,552
+Pruebas diagnósticas.
+
+572
+00:37:06,552 --> 00:37:08,693
+Empezamos por el electrocardiograma.
+
+573
+00:37:08,693 --> 00:37:13,627
+Pueden aparecer cambios relacionados con el agrandamiento del ventrículo izquierdo:
+
+574
+00:37:13,627 --> 00:37:17,016
+aumento de la amplitud y de la duración del complejo QRS.
+
+575
+00:37:17,416 --> 00:37:22,167
+También pueden verse modificaciones relacionadas con el agrandamiento atrial izquierdo:
+
+576
+00:37:22,167 --> 00:37:23,095
+la onda P mitral.
+
+577
+00:37:23,095 --> 00:37:28,064
+Es un aumento de la duración de la onda P, a veces con una escotadura en la parte superior.
+
+578
+00:37:31,464 --> 00:37:33,361
+Mira el trazado del documento:
+
+579
+00:37:33,361 --> 00:37:38,798
+en la derivación se aprecia una onda P más larga, con una muesca en su parte superior,
+
+580
+00:37:38,798 --> 00:37:39,683
+la escotadura.
+
+581
+00:37:39,683 --> 00:37:41,200
+Esa es la onda P mitral.
+
+582
+00:37:45,600 --> 00:37:46,442
+Pero cuidado:
+
+583
+00:37:46,442 --> 00:37:52,014
+el electrocardiograma no tiene gran utilidad para valorar el agrandamiento de cámaras.
+
+584
+00:37:52,014 --> 00:37:56,419
+Para eso es preferible la radiografía torácica o la ecocardiografía.
+
+585
+00:37:56,419 --> 00:38:01,666
+El ECG es sobre todo importante para identificar las arritmias que previamente se
+
+586
+00:38:01,666 --> 00:38:04,128
+hubieran detectado en la auscultación.
+
+587
+00:38:11,328 --> 00:38:14,316
+En casos avanzados se pueden registrar arritmias,
+
+588
+00:38:14,316 --> 00:38:20,108
+sobre todo extrasístoles supraventriculares, taquicardia supraventricular o fibrilación atrial.
+
+589
+00:38:20,108 --> 00:38:23,096
+Las arritmias ventriculares son menos frecuentes.
+
+590
+00:38:27,496 --> 00:38:31,300
+A la derecha, el registro con extrasístoles supraventriculares.
+
+591
+00:38:31,300 --> 00:38:35,527
+Son latidos prematuros que nacen por encima del nodo atrioventricular,
+
+592
+00:38:35,527 --> 00:38:38,848
+por eso conservan un complejo QRS de morfología normal.
+
+593
+00:38:43,248 --> 00:38:45,187
+Esto último es complementario:
+
+594
+00:38:45,187 --> 00:38:48,224
+lo veremos con detalle en el tema de arritmias.
+
+595
+00:38:48,624 --> 00:38:51,317
+Y debajo, extrasístoles ventriculares.
+
+596
+00:38:51,317 --> 00:38:57,128
+Aquí el complejo prematuro es ancho y con una morfología distinta de la del resto.
+
+597
+00:39:04,328 --> 00:39:06,230
+Pasamos a la radiología torácica.
+
+598
+00:39:06,230 --> 00:39:11,360
+El cambio más prematuro y más consistente con la enfermedad es el agrandamiento del atrio
+
+599
+00:39:11,360 --> 00:39:11,936
+izquierdo.
+
+600
+00:39:12,336 --> 00:39:15,760
+Puede observarse, además, cardiomegalia generalizada.
+
+601
+00:39:19,160 --> 00:39:24,267
+En esta proyección lateral, fíjate en la zona dorsal y caudal de la silueta cardíaca,
+
+602
+00:39:24,267 --> 00:39:26,910
+que es donde se proyecta el atrio izquierdo:
+
+603
+00:39:26,910 --> 00:39:28,472
+se ve aumentado de tamaño.
+
+604
+00:39:32,872 --> 00:39:34,998
+¿Cómo decidimos que hay cardiomegalia?
+
+605
+00:39:34,998 --> 00:39:39,699
+Se comienza a considerar evidencia de cardiomegalia con un índice vertebral, el VHS,
+
+606
+00:39:39,699 --> 00:39:43,616
+mayor de once coma cinco, teniendo en cuenta las variaciones raciales.
+
+607
+00:39:47,016 --> 00:39:48,306
+Y esto es fundamental:
+
+608
+00:39:48,306 --> 00:39:52,293
+a efectos de valoración clínica de la degeneración valvular crónica,
+
+609
+00:39:52,293 --> 00:39:57,453
+un VHS superior a once coma cinco es el indicador radiográfico de remodelación cardíaca.
+
+610
+00:39:57,453 --> 00:40:03,024
+Nos indica que un paciente con degeneración mitral ya ha alcanzado, al menos, el estadio B dos.
+
+611
+00:40:08,424 --> 00:40:12,495
+Y esta otra radiografía muestra una cardiomegalia generalizada:
+
+612
+00:40:12,495 --> 00:40:15,080
+toda la silueta cardíaca está aumentada.
+
+613
+00:40:21,280 --> 00:40:25,305
+A nivel pulmonar, la insuficiencia cardíaca congestiva izquierda, estadio C,
+
+614
+00:40:25,305 --> 00:40:27,794
+se caracteriza por edema pulmonar cardiogénico,
+
+615
+00:40:27,794 --> 00:40:31,024
+por la extravasación de fluido hacia el intersticio pulmonar.
+
+616
+00:40:31,424 --> 00:40:34,521
+Inicialmente se aprecia un infiltrado en la región perihiliar,
+
+617
+00:40:34,521 --> 00:40:38,816
+alrededor del hilio pulmonar, que tiende a distribuirse hacia las zonas caudodorsales.
+
+618
+00:40:39,216 --> 00:40:42,848
+Y hay distensión, o congestión, de las venas pulmonares.
+
+619
+00:40:43,248 --> 00:40:46,704
+A medida que avanza, puede extenderse hacia todo el campo pulmonar.
+
+620
+00:40:50,104 --> 00:40:51,935
+En la radiografía de la derecha,
+
+621
+00:40:51,935 --> 00:40:56,456
+observa el aumento de opacidad alrededor del hilio y hacia la zona caudodorsal.
+
+622
+00:41:00,856 --> 00:41:05,139
+En casos más graves, cuando el fluido ya pasa del intersticio a la luz alveolar,
+
+623
+00:41:05,139 --> 00:41:06,584
+hablamos de edema alveolar.
+
+624
+00:41:06,984 --> 00:41:10,579
+Entonces, las estructuras que contienen aire, como los bronquios,
+
+625
+00:41:10,579 --> 00:41:14,728
+se contrastan sobre el fondo de opacidad, y dan lugar al broncograma aéreo.
+
+626
+00:41:15,128 --> 00:41:19,954
+En esta imagen, fíjate en las líneas oscuras ramificadas sobre un fondo opaco:
+
+627
+00:41:19,954 --> 00:41:21,996
+son los bronquios llenos de aire.
+
+628
+00:41:21,996 --> 00:41:23,728
+Eso es el broncograma aéreo.
+
+629
+00:41:30,128 --> 00:41:32,711
+Una forma de distinguirlos, complementaria:
+
+630
+00:41:32,711 --> 00:41:35,775
+en el edema intersticial la opacidad es más difusa.
+
+631
+00:41:35,775 --> 00:41:40,040
+En el alveolar, el árbol bronquial aparece oscuro sobre un fondo opaco.
+
+632
+00:41:45,240 --> 00:41:47,757
+Pasamos a la ecocardiografía bidimensional.
+
+633
+00:41:47,757 --> 00:41:53,260
+Permite ver las alteraciones valvulares y la dilatación del atrio y del ventrículo izquierdos.
+
+634
+00:41:53,260 --> 00:41:57,884
+Primero, el engrosamiento y el aumento de la ecogenicidad de la válvula mitral,
+
+635
+00:41:57,884 --> 00:42:00,460
+especialmente de la valva anterior o septal.
+
+636
+00:42:00,460 --> 00:42:03,328
+Ecogenicidad es lo brillante que se ve el tejido.
+
+637
+00:42:03,728 --> 00:42:07,406
+En casos avanzados se puede observar el prolapso de la válvula mitral:
+
+638
+00:42:07,406 --> 00:42:11,031
+el borde se desplaza hacia atrás del plano de cierre, hacia el atrio,
+
+639
+00:42:11,031 --> 00:42:14,288
+por la elongación e incluso rotura de alguna cuerda tendinosa.
+
+640
+00:42:17,688 --> 00:42:23,048
+Segundo, la dilatación del atrio izquierdo y, con frecuencia, también del ventrículo izquierdo.
+
+641
+00:42:23,448 --> 00:42:28,271
+El indicador ecocardiográfico de agrandamiento del atrio izquierdo es una relación atrio
+
+642
+00:42:28,271 --> 00:42:30,408
+izquierdo-aorta mayor de uno coma seis.
+
+643
+00:42:33,808 --> 00:42:38,545
+Y el indicador de agrandamiento del ventrículo izquierdo es el diámetro interno del
+
+644
+00:42:38,545 --> 00:42:43,168
+ventrículo izquierdo en diástole normalizado, el LVIDDN, mayor de uno coma siete.
+
+645
+00:42:47,568 --> 00:42:50,622
+A la derecha, la imagen bidimensional del documento:
+
+646
+00:42:50,622 --> 00:42:55,673
+se aprecian el engrosamiento de la válvula mitral y la dilatación del ventrículo y del
+
+647
+00:42:55,673 --> 00:42:56,672
+atrio izquierdos.
+
+648
+00:43:00,072 --> 00:43:03,996
+Y debajo, el corte donde se mide la relación atrio izquierdo-aorta,
+
+649
+00:43:03,996 --> 00:43:06,808
+con las mediciones anotadas en la propia imagen.
+
+650
+00:43:10,208 --> 00:43:11,835
+Igual que con la radiografía:
+
+651
+00:43:11,835 --> 00:43:13,631
+a efectos de valoración clínica,
+
+652
+00:43:13,631 --> 00:43:18,568
+estos indicadores ecocardiográficos de remodelación cardíaca nos indican que el paciente
+
+653
+00:43:18,568 --> 00:43:22,384
+con degeneración mitral ya ha alcanzado, al menos, el estadio B dos.
+
+654
+00:43:29,584 --> 00:43:32,564
+Con la ecocardiografía Doppler, color y espectral,
+
+655
+00:43:32,564 --> 00:43:36,736
+se puede visualizar y cuantificar el flujo de la regurgitación mitral.
+
+656
+00:43:37,136 --> 00:43:42,211
+En el Doppler color, el chorro regurgitante aparece como un mosaico de colores,
+
+657
+00:43:42,211 --> 00:43:44,717
+turbulento, dentro del atrio izquierdo.
+
+658
+00:43:44,717 --> 00:43:47,672
+Es la sangre que retrocede durante la sístole.
+
+659
+00:43:51,072 --> 00:43:54,792
+Y en el Doppler espectral se registra la velocidad de esa regurgitación,
+
+660
+00:43:54,792 --> 00:43:57,168
+como un trazado que se repite con cada latido.
+
+661
+00:44:03,368 --> 00:44:07,922
+Con la ecocardiografía también se puede evaluar si está afectada la válvula tricúspide,
+
+662
+00:44:07,922 --> 00:44:10,120
+valorando si hay insuficiencia tricúspide.
+
+663
+00:44:10,520 --> 00:44:15,105
+Y obtener medidas que permiten hacer una valoración más precisa de la gravedad de la
+
+664
+00:44:15,105 --> 00:44:17,944
+enfermedad y del grado de disfunción cardiovascular.
+
+665
+00:44:18,344 --> 00:44:22,657
+Por ejemplo, la valoración de la insuficiencia tricúspide, si está presente,
+
+666
+00:44:22,657 --> 00:44:26,856
+permite determinar con más precisión si existe o no hipertensión pulmonar.
+
+667
+00:44:30,256 --> 00:44:33,760
+En el Doppler color, el chorro de regurgitación tricuspídea.
+
+668
+00:44:34,160 --> 00:44:36,434
+Y en el espectral, su registro de velocidad,
+
+669
+00:44:36,434 --> 00:44:39,536
+que es el que se aprovecha para estimar la presión pulmonar.
+
+670
+00:44:44,936 --> 00:44:48,564
+Esa estimación de presión es una explicación complementaria:
+
+671
+00:44:48,564 --> 00:44:50,680
+el documento no detalla la fórmula.
+
+672
+00:44:51,880 --> 00:44:53,416
+Seguimos con los estadios.
+
+673
+00:44:53,816 --> 00:44:54,703
+Nueva rama:
+
+674
+00:44:54,703 --> 00:44:55,912
+Estadios ACVIM.
+
+675
+00:44:56,312 --> 00:44:58,039
+Estadio A, B uno y B dos:
+
+676
+00:44:58,039 --> 00:44:59,628
+A es riesgo sin lesión;
+
+677
+00:44:59,628 --> 00:45:01,770
+B uno, soplo sin cardiomegalia;
+
+678
+00:45:01,770 --> 00:45:03,912
+B dos, soplo con cardiomegalia.
+
+679
+00:45:04,312 --> 00:45:08,915
+Estadio C, con signos de insuficiencia cardíaca, y D, refractaria.
+
+680
+00:45:08,915 --> 00:45:10,241
+Ca y Da son agudos;
+
+681
+00:45:10,241 --> 00:45:11,496
+Cc y Dc, crónicos.
+
+682
+00:45:11,896 --> 00:45:15,208
+B dos se define por un VHS mayor de once coma cinco.
+
+683
+00:45:15,608 --> 00:45:21,784
+O por una relación AI/Ao mayor de uno coma seis, y un LVIDDN mayor de uno coma siete.
+
+684
+00:45:28,984 --> 00:45:30,056
+Y el diagnóstico.
+
+685
+00:45:30,456 --> 00:45:31,367
+Nueva rama:
+
+686
+00:45:31,367 --> 00:45:32,360
+Diagnóstico.
+
+687
+00:45:32,760 --> 00:45:34,712
+Soplo sistólico en el ápex izquierdo.
+
+688
+00:45:35,112 --> 00:45:36,164
+Radiografía:
+
+689
+00:45:36,164 --> 00:45:38,968
+atrio izquierdo agrandado y VHS.
+
+690
+00:45:39,368 --> 00:45:43,080
+Ecocardiografía con Doppler, que cuantifica la regurgitación.
+
+691
+00:45:43,480 --> 00:45:47,064
+Y el electrocardiograma, útil sobre todo para las arritmias.
+
+692
+00:45:54,264 --> 00:45:55,574
+Llegamos al tratamiento.
+
+693
+00:45:55,574 --> 00:46:00,325
+Lo primero que debes saber es que la instauración del tratamiento ha de ser progresiva,
+
+694
+00:46:00,325 --> 00:46:03,328
+y siguiendo los criterios de las guías internacionales.
+
+695
+00:46:03,728 --> 00:46:07,088
+El tratamiento se basa en la administración de pimobendan.
+
+696
+00:46:07,488 --> 00:46:11,718
+Y cuando hay signos de congestión y edema pulmonar, se añaden diuréticos.
+
+697
+00:46:11,718 --> 00:46:17,048
+El diurético de primera elección cuando hay edema pulmonar es la furosemida o la torasemida.
+
+698
+00:46:20,448 --> 00:46:25,700
+Tradicionalmente se han añadido a la terapia los inhibidores del enzima convertidor de
+
+699
+00:46:25,700 --> 00:46:26,494
+angiotensina:
+
+700
+00:46:26,494 --> 00:46:28,510
+benazepril, enalapril y ramipril.
+
+701
+00:46:28,510 --> 00:46:33,640
+Pero recientemente su uso, al menos en las fases B dos y C, está siendo cuestionado.
+
+702
+00:46:37,040 --> 00:46:41,904
+La espironolactona forma también parte del tratamiento en los pacientes con síntomas
+
+703
+00:46:41,904 --> 00:46:43,120
+clínicos, estadio Cc.
+
+704
+00:46:43,520 --> 00:46:47,751
+A medida que la enfermedad evoluciona, si persisten los signos congestivos,
+
+705
+00:46:47,751 --> 00:46:52,151
+se puede añadir un tercer diurético de acción diferente, la hidroclorotiazida,
+
+706
+00:46:52,151 --> 00:46:55,988
+y un vasodilatador más potente, como el amlodipino o la hidralazina,
+
+707
+00:46:55,988 --> 00:46:58,752
+sobre todo si se constata hipertensión sistémica.
+
+708
+00:47:02,152 --> 00:47:07,560
+Y si surge una complicación como la hipertensión pulmonar, se añade sildenafilo o tadalafilo.
+
+709
+00:47:12,960 --> 00:47:16,234
+Para conectar tratamiento y patogenia, mira esta tabla.
+
+710
+00:47:16,234 --> 00:47:19,628
+Los diuréticos actúan sobre la retención de sodio y agua,
+
+711
+00:47:19,628 --> 00:47:22,664
+que es la responsable de la congestión y del edema.
+
+712
+00:47:23,064 --> 00:47:27,694
+La espironolactona y los IECA actúan sobre el sistema renina-angiotensina-aldosterona,
+
+713
+00:47:27,694 --> 00:47:30,440
+uno de los tres sistemas neurohormonales que vimos.
+
+714
+00:47:30,840 --> 00:47:36,296
+Los vasodilatadores reducen la resistencia vascular y, con ello, el volumen que regurgita.
+
+715
+00:47:36,696 --> 00:47:40,392
+Y el sildenafilo o el tadalafilo, la hipertensión pulmonar.
+
+716
+00:47:40,792 --> 00:47:41,798
+Una aclaración:
+
+717
+00:47:41,798 --> 00:47:47,230
+el documento no detalla los mecanismos de acción, así que esta tabla es un apoyo.
+
+718
+00:47:47,230 --> 00:47:50,382
+El pimobendan, por ejemplo, es un inodilatador:
+
+719
+00:47:50,382 --> 00:47:53,400
+aumenta la contractilidad y dilata los vasos.
+
+720
+00:47:53,400 --> 00:47:55,144
+Es un dato complementario.
+
+721
+00:48:02,344 --> 00:48:04,842
+¿Cómo monitorizamos al paciente en casa?
+
+722
+00:48:04,842 --> 00:48:08,152
+Con la frecuencia respiratoria durmiendo o en reposo,
+
+723
+00:48:08,152 --> 00:48:12,336
+que en inglés se llama Sleeping Respiratory Rate, y se abrevia SRR.
+
+724
+00:48:12,736 --> 00:48:16,208
+Esa frecuencia debe estar por debajo de treinta respiraciones por minuto.
+
+725
+00:48:16,608 --> 00:48:19,280
+Si de forma constante se eleva de esa frecuencia,
+
+726
+00:48:19,280 --> 00:48:22,880
+el propietario debe acudir al veterinario para revisar la terapia.
+
+727
+00:48:27,280 --> 00:48:27,956
+Recuérdalo:
+
+728
+00:48:27,956 --> 00:48:29,001
+menos de treinta.
+
+729
+00:48:29,001 --> 00:48:34,164
+Y en el estadio Cc, esta medida sirve también como herramienta para ajustar la dosis
+
+730
+00:48:34,164 --> 00:48:36,008
+mínima necesaria de diurético.
+
+731
+00:48:42,208 --> 00:48:46,289
+Veamos ahora el tratamiento recomendado en función del estadio clínico.
+
+732
+00:48:46,289 --> 00:48:46,864
+Estadio A:
+
+733
+00:48:46,864 --> 00:48:47,784
+sin tratamiento.
+
+734
+00:48:48,184 --> 00:48:49,446
+Estadio B uno:
+
+735
+00:48:49,446 --> 00:48:50,888
+sin tratamiento.
+
+736
+00:48:51,288 --> 00:48:52,160
+Estadio B dos:
+
+737
+00:48:52,160 --> 00:48:54,154
+pimobendan, a la dosis estándar.
+
+738
+00:48:54,154 --> 00:48:59,824
+En el documento figura de cero coma veinticinco a tres miligramos por kilo cada doce horas.
+
+739
+00:49:03,224 --> 00:49:04,642
+¿Por qué se usa en B dos?
+
+740
+00:49:04,642 --> 00:49:07,703
+Porque ayuda a retrasar la evolución de la enfermedad,
+
+741
+00:49:07,703 --> 00:49:11,956
+de modo que el perro permanecerá más tiempo asintomático, en estadio B dos,
+
+742
+00:49:11,956 --> 00:49:14,848
+antes de pasar al estadio C, con síntomas clínicos.
+
+743
+00:49:19,248 --> 00:49:20,153
+Una advertencia:
+
+744
+00:49:20,153 --> 00:49:25,020
+en el documento, la dosis del estadio B dos aparece como cero coma veinticinco a tres,
+
+745
+00:49:25,020 --> 00:49:30,000
+mientras que en otros apartados el pimobendan oral figura a cero coma veinticinco a cero
+
+746
+00:49:30,000 --> 00:49:30,566
+coma tres.
+
+747
+00:49:30,566 --> 00:49:32,150
+Parece un error tipográfico.
+
+748
+00:49:32,150 --> 00:49:34,640
+Confírmalo con tu profesor antes del examen.
+
+749
+00:49:41,840 --> 00:49:42,505
+Estadio Ca:
+
+750
+00:49:42,505 --> 00:49:47,580
+son perros con signos clínicos de insuficiencia cardíaca congestiva izquierda aguda,
+
+751
+00:49:47,580 --> 00:49:51,689
+edema pulmonar agudo, secundaria a una degeneración valvular severa,
+
+752
+00:49:51,689 --> 00:49:53,381
+y requieren hospitalización.
+
+753
+00:49:53,381 --> 00:49:55,677
+Empezamos por los cuidados de soporte.
+
+754
+00:49:55,677 --> 00:49:57,792
+Primero, suplementación de oxígeno.
+
+755
+00:49:58,192 --> 00:50:01,744
+Segundo, sedación, solo si el paciente está muy estresado.
+
+756
+00:50:02,144 --> 00:50:02,848
+Opción uno:
+
+757
+00:50:02,848 --> 00:50:08,672
+butorfanol, cero coma veinticinco miligramos por kilo, por vía intramuscular o intravenosa.
+
+758
+00:50:09,072 --> 00:50:09,708
+Opción dos:
+
+759
+00:50:09,708 --> 00:50:14,858
+buprenorfina, de cero coma cero cero siete cinco a cero coma cero cero uno miligramos por
+
+760
+00:50:14,858 --> 00:50:16,768
+kilo, combinada con acepromacina,
+
+761
+00:50:16,768 --> 00:50:21,801
+de cero coma cero uno a cero coma cero tres miligramos por kilo, por vía intramuscular,
+
+762
+00:50:21,801 --> 00:50:23,248
+intravenosa o subcutánea.
+
+763
+00:50:26,648 --> 00:50:26,888
+Ojo:
+
+764
+00:50:26,888 --> 00:50:31,511
+las cifras de buprenorfina están recogidas tal como aparecen en el documento.
+
+765
+00:50:31,511 --> 00:50:36,195
+El primer número es mayor que el segundo, lo que sugiere un error tipográfico.
+
+766
+00:50:36,195 --> 00:50:37,816
+Confírmalo con tu profesor.
+
+767
+00:50:45,016 --> 00:50:45,681
+Furosemida.
+
+768
+00:50:45,681 --> 00:50:50,091
+Primero, un bolo de dos a cuatro miligramos por kilo por vía intravenosa.
+
+769
+00:50:50,091 --> 00:50:55,528
+Si no se logra acceso intravenoso, puede administrarse por vía intramuscular o subcutánea.
+
+770
+00:50:58,928 --> 00:51:03,739
+Después del primer bolo, puede iniciarse una infusión continua a dosis de cero coma
+
+771
+00:51:03,739 --> 00:51:07,680
+sesenta y seis a uno miligramos por kilo y hora, durante seis horas.
+
+772
+00:51:07,680 --> 00:51:10,288
+O bien repetir bolos de furosemida cada hora,
+
+773
+00:51:10,288 --> 00:51:14,056
+hasta un máximo de seis a ocho miligramos por kilo en tres horas.
+
+774
+00:51:18,456 --> 00:51:20,257
+Y cómo valoramos la respuesta:
+
+775
+00:51:20,257 --> 00:51:24,759
+por la reducción de la frecuencia respiratoria y del esfuerzo respiratorio.
+
+776
+00:51:24,759 --> 00:51:28,240
+El objetivo es menos de cuarenta respiraciones por minuto.
+
+777
+00:51:32,640 --> 00:51:34,179
+Pimobendan en el estadio Ca:
+
+778
+00:51:34,179 --> 00:51:37,312
+cero coma quince miligramos por kilo por vía intravenosa.
+
+779
+00:51:37,712 --> 00:51:39,929
+Y si no se dispone de acceso intravenoso,
+
+780
+00:51:39,929 --> 00:51:43,984
+de cero coma veinticinco a cero coma tres miligramos por kilo por vía oral.
+
+781
+00:51:48,384 --> 00:51:50,737
+Resumiendo el algoritmo del estadio Ca:
+
+782
+00:51:50,737 --> 00:51:52,848
+oxígeno y, si hace falta, sedación.
+
+783
+00:51:53,248 --> 00:51:55,872
+Furosemida en bolo y pimobendan intravenoso.
+
+784
+00:51:56,272 --> 00:51:59,648
+Después, la infusión de furosemida o los bolos repetidos.
+
+785
+00:52:00,048 --> 00:52:02,890
+Y se valora la frecuencia respiratoria:
+
+786
+00:52:02,890 --> 00:52:05,440
+menos de cuarenta indica respuesta.
+
+787
+00:52:12,640 --> 00:52:13,272
+Estadio Cc.
+
+788
+00:52:13,272 --> 00:52:18,044
+Representa a perros con signos clínicos suficientemente estables como para permitir
+
+789
+00:52:18,044 --> 00:52:22,759
+terapia casera, o perros previamente estabilizados durante una hospitalización por
+
+790
+00:52:22,759 --> 00:52:27,416
+insuficiencia cardíaca congestiva aguda, cuando se les da el alta para ir a casa.
+
+791
+00:52:27,816 --> 00:52:30,633
+Furosemida oral, con un rango de dosificación amplio:
+
+792
+00:52:30,633 --> 00:52:34,088
+desde uno a dos miligramos por kilo por vía oral cada doce horas,
+
+793
+00:52:34,088 --> 00:52:37,064
+hasta cuatro a seis miligramos por kilo cada ocho horas.
+
+794
+00:52:40,464 --> 00:52:45,584
+Pimobendan oral, cero coma veinticinco a cero coma tres miligramos por kilo cada doce horas.
+
+795
+00:52:45,984 --> 00:52:48,943
+Inhibidores del enzima convertidor de angiotensina,
+
+796
+00:52:48,943 --> 00:52:53,817
+con la advertencia de que su administración en este estadio está siendo cuestionada.
+
+797
+00:52:53,817 --> 00:52:58,981
+Benazepril, de cero coma veinticinco a cero coma cinco miligramos por kilo, por vía oral,
+
+798
+00:52:58,981 --> 00:53:00,780
+cada doce a veinticuatro horas.
+
+799
+00:53:00,780 --> 00:53:06,176
+Enalapril, cero coma cinco miligramos por kilo, por vía oral, cada doce a veinticuatro horas.
+
+800
+00:53:10,576 --> 00:53:15,952
+Y espironolactona, dos miligramos por kilo, por vía oral, cada veinticuatro horas.
+
+801
+00:53:20,352 --> 00:53:22,788
+¿Y cómo se ajusta la dosis de furosemida?
+
+802
+00:53:22,788 --> 00:53:24,392
+Según la respuesta clínica.
+
+803
+00:53:24,792 --> 00:53:28,472
+Se intenta alcanzar la dosis mínima que mantenga al paciente confortable.
+
+804
+00:53:28,872 --> 00:53:33,601
+Para eso, el propietario controla la frecuencia respiratoria durmiendo o en reposo.
+
+805
+00:53:33,601 --> 00:53:38,557
+Sirve para monitorizar la evolución y como ayuda para ajustar la dosis mínima necesaria
+
+806
+00:53:38,557 --> 00:53:39,298
+de diurético.
+
+807
+00:53:39,298 --> 00:53:42,488
+El objetivo general es mantenerla por debajo de treinta.
+
+808
+00:53:45,888 --> 00:53:50,976
+Y la torasemida, que es un diurético de asa, puede utilizarse en lugar de la furosemida.
+
+809
+00:53:58,176 --> 00:53:58,804
+Torasemida.
+
+810
+00:53:58,804 --> 00:54:01,829
+Es un diurético de asa más potente que la furosemida,
+
+811
+00:54:01,829 --> 00:54:06,680
+que puede utilizarse en lugar de ella, aproximadamente a la décima parte de la dosis,
+
+812
+00:54:06,680 --> 00:54:08,963
+con similar eficacia en este estadio Cc.
+
+813
+00:54:08,963 --> 00:54:12,217
+Y tiene la ventaja de administrarse con menos frecuencia.
+
+814
+00:54:12,217 --> 00:54:16,783
+La dosis es de cero coma uno a cero coma tres miligramos por kilo, por vía oral,
+
+815
+00:54:16,783 --> 00:54:18,552
+cada veinticuatro a doce horas.
+
+816
+00:54:22,952 --> 00:54:24,406
+Sildenafilo o tadalafilo.
+
+817
+00:54:24,406 --> 00:54:29,119
+Se utilizan para el tratamiento de la hipertensión pulmonar en las degeneraciones
+
+818
+00:54:29,119 --> 00:54:30,341
+valvulares avanzadas.
+
+819
+00:54:30,341 --> 00:54:34,355
+Sildenafilo, de uno a dos miligramos por kilo cada doce a ocho horas.
+
+820
+00:54:34,355 --> 00:54:38,544
+Tadalafilo, de uno a cuatro miligramos por kilo cada veinticuatro horas.
+
+821
+00:54:42,944 --> 00:54:43,630
+Amlodipino.
+
+822
+00:54:43,630 --> 00:54:49,118
+Es un vasodilatador hipotensor que ayuda a reducir el volumen regurgitante y a controlar
+
+823
+00:54:49,118 --> 00:54:49,991
+la congestión.
+
+824
+00:54:49,991 --> 00:54:55,043
+La dosis es de cero coma uno a cero coma cinco miligramos por kilo, por vía oral,
+
+825
+00:54:55,043 --> 00:54:56,976
+cada doce a veinticuatro horas.
+
+826
+00:55:04,176 --> 00:55:04,827
+Estadio D.
+
+827
+00:55:04,827 --> 00:55:08,799
+Empezamos por el Da, que requiere terapia aguda hospitalaria:
+
+828
+00:55:08,799 --> 00:55:12,184
+el manejo es idéntico al comentado en el estadio Ca.
+
+829
+00:55:12,584 --> 00:55:17,039
+Para el Dc, se trata de optimizar la terapia administrada en el estadio Cc.
+
+830
+00:55:17,039 --> 00:55:21,375
+Primero, incrementando la dosis y la frecuencia de los diuréticos de asa,
+
+831
+00:55:21,375 --> 00:55:22,800
+furosemida o torasemida.
+
+832
+00:55:23,200 --> 00:55:28,143
+Segundo, añadiendo un segundo y un tercer diurético, según la necesidad:
+
+833
+00:55:28,143 --> 00:55:31,232
+espironolactona, con o sin hidroclorotiazida.
+
+834
+00:55:31,632 --> 00:55:35,216
+Tercero, incrementando la dosis y la frecuencia del pimobendan.
+
+835
+00:55:35,616 --> 00:55:40,013
+Y cuarto, administrar un inhibidor del enzima convertidor de angiotensina,
+
+836
+00:55:40,013 --> 00:55:45,241
+por ejemplo enalapril o benazepril, a cero coma cinco miligramos por kilo, por vía oral,
+
+837
+00:55:45,241 --> 00:55:46,192
+cada doce horas.
+
+838
+00:55:51,592 --> 00:55:54,115
+Otras recomendaciones en el estadio Dc.
+
+839
+00:55:54,115 --> 00:55:57,608
+Si hay hipertensión sistémica, añadir vasodilatadores:
+
+840
+00:55:57,608 --> 00:55:58,320
+amlodipino.
+
+841
+00:55:58,720 --> 00:56:03,872
+Si no se controla la tos, añadir antitusígenos, como la codeína, o broncodilatadores.
+
+842
+00:56:04,272 --> 00:56:09,437
+Si persiste la dificultad respiratoria, añadir broncodilatadores:
+
+843
+00:56:09,437 --> 00:56:11,344
+teofilina o terbutalina.
+
+844
+00:56:11,744 --> 00:56:16,640
+Y si se detecta una hipertensión pulmonar severa, añadir sildenafilo o tadalafilo.
+
+845
+00:56:23,840 --> 00:56:25,540
+Hablemos del manejo de la tos.
+
+846
+00:56:25,540 --> 00:56:30,018
+Como hemos comentado, la causa de la tos asociada a la degeneración valvular es
+
+847
+00:56:30,018 --> 00:56:33,023
+posiblemente multifactorial, cardíaca y respiratoria.
+
+848
+00:56:33,023 --> 00:56:37,727
+Cuando el tratamiento de la insuficiencia cardíaca congestiva no es suficiente para
+
+849
+00:56:37,727 --> 00:56:40,448
+controlarla, se puede recurrir a otros fármacos.
+
+850
+00:56:40,848 --> 00:56:42,251
+Corticoterapia inhalada:
+
+851
+00:56:42,251 --> 00:56:46,809
+fluticasona, administrada con cámara de inhalación, la cámara AeroDawg canina,
+
+852
+00:56:46,809 --> 00:56:50,608
+a ciento veinticinco microgramos, una inhalación cada doce horas.
+
+853
+00:56:54,008 --> 00:56:54,945
+Antitusígenos.
+
+854
+00:56:54,945 --> 00:57:00,300
+Codeína, de uno a dos miligramos por kilo, por vía oral, cada ocho a doce horas.
+
+855
+00:57:00,300 --> 00:57:06,658
+Butorfanol, de cero coma cinco a uno miligramos por kilo, por vía oral, cada ocho a doce horas.
+
+856
+00:57:06,658 --> 00:57:12,080
+Y dextrometorfano, dos miligramos por kilo, por vía oral, cada ocho a doce horas.
+
+857
+00:57:16,480 --> 00:57:17,657
+Broncodilatadores.
+
+858
+00:57:17,657 --> 00:57:23,675
+Teofilina de liberación sostenida, a diez miligramos por kilo, una vez al día, por vía oral.
+
+859
+00:57:23,675 --> 00:57:29,104
+O terbutalina, a cero coma dos miligramos por kilo, dos veces al día, por vía oral.
+
+860
+00:57:32,504 --> 00:57:37,162
+Con los broncodilatadores, aunque no existen datos sobre este grupo de fármacos en la
+
+861
+00:57:37,162 --> 00:57:40,998
+insuficiencia cardíaca, son útiles para el manejo de la tos insidiosa,
+
+862
+00:57:40,998 --> 00:57:44,341
+particularmente con enfermedades respiratorias concomitantes.
+
+863
+00:57:44,341 --> 00:57:49,328
+Pero debe tenerse precaución, porque pueden producir taquicardia y predisponer a arritmias.
+
+864
+00:57:56,528 --> 00:58:01,192
+Para terminar el tratamiento, las técnicas de reparación quirúrgica actuales.
+
+865
+00:58:01,192 --> 00:58:05,493
+La reparación valvular quirúrgica se realiza con bypass cardiopulmonar,
+
+866
+00:58:05,493 --> 00:58:08,280
+con canulación entre la yugular y la carótida.
+
+867
+00:58:08,680 --> 00:58:11,832
+Se puede realizar un reemplazo de las cuerdas tendinosas.
+
+868
+00:58:12,232 --> 00:58:13,560
+Y una anuloplastia.
+
+869
+00:58:16,960 --> 00:58:18,728
+Otra técnica es la V-Clamp:
+
+870
+00:58:18,728 --> 00:58:22,918
+una reparación mitral borde a borde, TEER, mínimamente invasiva.
+
+871
+00:58:22,918 --> 00:58:25,275
+El procedimiento tiene cuatro pasos.
+
+872
+00:58:25,275 --> 00:58:28,352
+Primero, se hace con seguimiento fluoroscópico.
+
+873
+00:58:28,752 --> 00:58:31,136
+Segundo, una apertura intercostal.
+
+874
+00:58:31,536 --> 00:58:35,940
+Tercero, se introduce un pequeño clip a través de un catéter que perfora el corazón desde
+
+875
+00:58:35,940 --> 00:58:36,336
+el ápex.
+
+876
+00:58:36,736 --> 00:58:40,692
+Y cuarto, el clip sujeta, o grapa, las valvas de la válvula mitral,
+
+877
+00:58:40,692 --> 00:58:42,877
+para cerrar el orificio regurgitante.
+
+878
+00:58:42,877 --> 00:58:47,896
+Es decir, une los bordes, como si cosieras las dos hojas de la puerta que no cerraba.
+
+879
+00:58:55,096 --> 00:58:57,304
+Y completamos el mapa con el tratamiento.
+
+880
+00:58:57,704 --> 00:58:58,622
+Nueva rama:
+
+881
+00:58:58,622 --> 00:58:59,624
+Tratamiento.
+
+882
+00:59:00,024 --> 00:59:01,588
+Estadios A y B uno:
+
+883
+00:59:01,588 --> 00:59:02,905
+sin tratamiento.
+
+884
+00:59:02,905 --> 00:59:03,399
+B dos:
+
+885
+00:59:03,399 --> 00:59:04,304
+pimobendan.
+
+886
+00:59:04,704 --> 00:59:05,769
+Estadios C y D:
+
+887
+00:59:05,769 --> 00:59:08,608
+furosemida o torasemida, con pimobendan.
+
+888
+00:59:09,008 --> 00:59:11,280
+Espironolactona en el estadio Cc.
+
+889
+00:59:11,680 --> 00:59:14,501
+Y el control de la frecuencia respiratoria durmiendo,
+
+890
+00:59:14,501 --> 00:59:16,736
+menor de treinta respiraciones por minuto.
+
+891
+00:59:25,936 --> 00:59:30,108
+Este es el mapa conceptual completo de la degeneración valvular crónica.
+
+892
+00:59:30,108 --> 00:59:33,526
+Tómate el tiempo que necesites para copiarlo en tu libreta.
+
+893
+00:59:33,526 --> 00:59:37,698
+La parte izquierda recoge la definición, la etiología, la epidemiología,
+
+894
+00:59:37,698 --> 00:59:39,610
+la fisiopatología y la evolución.
+
+895
+00:59:39,610 --> 00:59:43,434
+La derecha, las complicaciones, los signos clínicos, los estadios,
+
+896
+00:59:43,434 --> 00:59:45,288
+el diagnóstico y el tratamiento.
+
+897
+01:00:26,488 --> 01:00:29,489
+Hagamos un repaso del tratamiento por estadios.
+
+898
+01:00:29,489 --> 01:00:31,788
+En el A y el B uno, sin tratamiento.
+
+899
+01:00:31,788 --> 01:00:33,320
+En el B dos, pimobendan.
+
+900
+01:00:38,720 --> 01:00:41,547
+En los estadios Ca y Da, hospitalización:
+
+901
+01:00:41,547 --> 01:00:46,304
+oxígeno, sedación si hace falta, furosemida intravenosa y pimobendan.
+
+902
+01:00:51,704 --> 01:00:54,014
+En el Cc, tratamiento domiciliario:
+
+903
+01:00:54,014 --> 01:00:58,963
+furosemida oral, pimobendan oral, espironolactona y, con reservas, un IECA.
+
+904
+01:00:58,963 --> 01:01:01,999
+La torasemida puede sustituir a la furosemida.
+
+905
+01:01:01,999 --> 01:01:05,496
+Y se monitoriza la frecuencia respiratoria durmiendo.
+
+906
+01:01:11,896 --> 01:01:13,854
+Y en el Dc, se optimiza todo:
+
+907
+01:01:13,854 --> 01:01:19,592
+más dosis y más frecuencia de diuréticos, segundo y tercer diurético, más pimobendan,
+
+908
+01:01:19,592 --> 01:01:22,360
+IECA, y fármacos para las complicaciones.
+
+909
+01:01:35,560 --> 01:01:39,112
+Vamos a repasar los conceptos que más se confunden.
+
+910
+01:01:39,112 --> 01:01:41,201
+Primero, B uno frente a B dos.
+
+911
+01:01:41,201 --> 01:01:44,057
+B uno tiene soplo, pero no cardiomegalia.
+
+912
+01:01:44,057 --> 01:01:46,077
+B dos sí tiene cardiomegalia:
+
+913
+01:01:46,077 --> 01:01:50,813
+VHS mayor de once coma cinco, relación AI-Ao mayor de uno coma seis,
+
+914
+01:01:50,813 --> 01:01:52,972
+LVIDDN mayor de uno coma siete.
+
+915
+01:01:52,972 --> 01:01:56,106
+Y B dos es el primer estadio con tratamiento:
+
+916
+01:01:56,106 --> 01:01:56,872
+pimobendan.
+
+917
+01:02:01,272 --> 01:02:02,807
+Segundo, Ca frente a Cc.
+
+918
+01:02:02,807 --> 01:02:07,027
+Ca es agudo, con edema pulmonar agudo, y requiere hospitalización.
+
+919
+01:02:07,027 --> 01:02:09,265
+Cc es crónico, y se maneja en casa.
+
+920
+01:02:09,265 --> 01:02:10,992
+Lo mismo vale para Da y Dc.
+
+921
+01:02:15,392 --> 01:02:17,765
+Tercero, furosemida frente a torasemida.
+
+922
+01:02:17,765 --> 01:02:19,425
+Ambas son diuréticos de asa.
+
+923
+01:02:19,425 --> 01:02:23,933
+La torasemida es más potente, a aproximadamente la décima parte de la dosis,
+
+924
+01:02:23,933 --> 01:02:26,128
+y se administra con menos frecuencia.
+
+925
+01:02:30,528 --> 01:02:33,326
+Cuarto, tos cardíaca frente a tos respiratoria.
+
+926
+01:02:33,326 --> 01:02:34,815
+No es una cosa o la otra:
+
+927
+01:02:34,815 --> 01:02:40,173
+para que haya tos hacen falta el agrandamiento cardíaco y una alteración traqueobronquial.
+
+928
+01:02:40,173 --> 01:02:42,912
+Lo más probable es que ambas estén implicadas.
+
+929
+01:02:47,312 --> 01:02:50,607
+Y quinto, sildenafilo o tadalafilo frente a amlodipino.
+
+930
+01:02:50,607 --> 01:02:53,243
+Los primeros, para la hipertensión pulmonar.
+
+931
+01:02:53,243 --> 01:02:58,336
+El amlodipino, para la hipertensión sistémica y para reducir el volumen regurgitante.
+
+932
+01:03:07,536 --> 01:03:09,570
+Recopilemos las reglas del tema.
+
+933
+01:03:09,570 --> 01:03:11,287
+Primero, el perro de bolso:
+
+934
+01:03:11,287 --> 01:03:14,593
+razas pequeñas, de menos de quince kilos, y mayores.
+
+935
+01:03:14,593 --> 01:03:16,119
+El Cavalier se adelanta:
+
+936
+01:03:16,119 --> 01:03:19,552
+tres a cuatro años el macho, cuatro a cinco la hembra.
+
+937
+01:03:19,952 --> 01:03:23,974
+Segundo, los compensatorios en orden de rapidez:
+
+938
+01:03:23,974 --> 01:03:24,645
+N, F, E.
+
+939
+01:03:24,645 --> 01:03:28,248
+Neurohormonal, Frank-Starling y excéntrica.
+
+940
+01:03:28,648 --> 01:03:30,928
+Y tercero, los estadios.
+
+941
+01:03:30,928 --> 01:03:32,069
+A, aún sano.
+
+942
+01:03:32,069 --> 01:03:32,829
+B, bufa:
+
+943
+01:03:32,829 --> 01:03:34,634
+soplo sin síntomas.
+
+944
+01:03:34,634 --> 01:03:36,439
+B uno, un hallazgo;
+
+945
+01:03:36,439 --> 01:03:38,435
+B dos, dos hallazgos.
+
+946
+01:03:38,435 --> 01:03:40,715
+C, clínica y congestión;
+
+947
+01:03:40,715 --> 01:03:41,570
+Cc, casa;
+
+948
+01:03:41,570 --> 01:03:42,521
+Ca, agudo.
+
+949
+01:03:42,521 --> 01:03:43,756
+Y D, difícil:
+
+950
+01:03:43,756 --> 01:03:44,896
+refractario.
+
+951
+01:04:00,096 --> 01:04:04,513
+¿Cuál es la enfermedad cardíaca adquirida más frecuente del perro y qué válvula se afecta
+
+952
+01:04:04,513 --> 01:04:05,456
+con más frecuencia?
+
+953
+01:04:13,856 --> 01:04:14,612
+Respuesta.
+
+954
+01:04:14,612 --> 01:04:18,314
+La degeneración valvular crónica (endocardiosis).
+
+955
+01:04:18,314 --> 01:04:19,674
+La válvula mitral:
+
+956
+01:04:19,674 --> 01:04:22,847
+afectación exclusiva en el 62  por ciento;
+
+957
+01:04:22,847 --> 01:04:26,096
+mitral y tricúspide en el 32,5  por ciento.
+
+958
+01:04:31,496 --> 01:04:36,528
+Explica en una cadena por qué un perro con insuficiencia mitral severa desarrolla edema
+
+959
+01:04:36,528 --> 01:04:37,048
+pulmonar.
+
+960
+01:04:45,448 --> 01:04:46,059
+Respuesta.
+
+961
+01:04:46,059 --> 01:04:49,299
+Regurgitación , aumenta presión del atrio izquierdo ,
+
+962
+01:04:49,299 --> 01:04:53,455
+transmisión retrógrada a venas y capilares pulmonares (congestión) ,
+
+963
+01:04:53,455 --> 01:04:57,184
+al llegar a un nivel crítico, edema pulmonar (ICC izquierda).
+
+964
+01:05:02,584 --> 01:05:05,391
+¿Qué tres mecanismos compensatorios se activan,
+
+965
+01:05:05,391 --> 01:05:08,856
+y cuál es la consecuencia de la retención de sodio y agua?
+
+966
+01:05:17,256 --> 01:05:17,904
+Respuesta.
+
+967
+01:05:17,904 --> 01:05:21,469
+Neurohormonal, Frank-Starling e hipertrofia excéntrica.
+
+968
+01:05:21,469 --> 01:05:24,257
+La retención aumenta el volumen de llenado:
+
+969
+01:05:24,257 --> 01:05:28,600
+de forma aguda (Frank-Starling) y crónica (hipertrofia excéntrica).
+
+970
+01:05:34,000 --> 01:05:38,696
+Un perro con soplo, asintomático, VHS de 12 y AI/Ao de 1,8.
+
+971
+01:05:38,696 --> 01:05:41,960
+¿Qué estadio es y qué tratamiento recibe?
+
+972
+01:05:50,360 --> 01:05:51,280
+Respuesta.
+
+973
+01:05:51,280 --> 01:05:58,085
+Estadio B2 (VHS mayor de 11,5 y AI/Ao mayor de 1,6 indican cardiomegalia).
+
+974
+01:05:58,085 --> 01:05:59,188
+Tratamiento:
+
+975
+01:05:59,188 --> 01:06:00,200
+pimobendan.
+
+976
+01:06:05,600 --> 01:06:07,396
+Perro en edema pulmonar agudo.
+
+977
+01:06:07,396 --> 01:06:08,952
+Describe la pauta inicial.
+
+978
+01:06:17,352 --> 01:06:18,408
+Respuesta.
+
+979
+01:06:18,408 --> 01:06:20,097
+Hospitalización:
+
+980
+01:06:20,097 --> 01:06:26,116
+oxígeno con o sin sedación (butorfanol 0,25 mg/kg IM-IV).
+
+981
+01:06:26,116 --> 01:06:35,092
+Furosemida bolo 2-4 mg/kg IV, luego infusión 0,66-1 mg/kg/h por 6 h o bolos cada hora
+
+982
+01:06:35,092 --> 01:06:37,520
+hasta 6-8 mg/kg en 3 h;
+
+983
+01:06:37,520 --> 01:06:40,160
+objetivo menor de 40 rpm.
+
+984
+01:06:40,160 --> 01:06:42,800
+Pimobendan 0,15 mg/kg IV.
+
+985
+01:06:48,200 --> 01:06:51,480
+¿Qué mide el propietario en casa y cuál es el valor objetivo?
+
+986
+01:06:59,880 --> 01:07:00,566
+Respuesta.
+
+987
+01:07:00,566 --> 01:07:04,339
+La frecuencia respiratoria durmiendo o en reposo (SRR):
+
+988
+01:07:04,339 --> 01:07:05,437
+menor de 30 rpm.
+
+989
+01:07:05,437 --> 01:07:08,936
+Si se eleva de forma constante, revisar la terapia.
+
+990
+01:07:15,136 --> 01:07:15,766
+Caso uno.
+
+991
+01:07:15,766 --> 01:07:20,314
+Un Cavalier King Charles, macho de cuatro años, sin ningún signo,
+
+992
+01:07:20,314 --> 01:07:22,903
+con soplo sistólico apical izquierdo.
+
+993
+01:07:22,903 --> 01:07:25,842
+En la radiografía, VHS de diez coma cinco;
+
+994
+01:07:25,842 --> 01:07:29,831
+en la ecocardiografía, relación AI-Ao de uno coma cuatro.
+
+995
+01:07:29,831 --> 01:07:32,280
+¿Qué estadio es, y qué tratamiento?
+
+996
+01:07:42,680 --> 01:07:43,345
+Respuesta.
+
+997
+01:07:43,345 --> 01:07:44,275
+Estadio B uno:
+
+998
+01:07:44,275 --> 01:07:46,403
+hay soplo pero no cardiomegalia.
+
+999
+01:07:46,403 --> 01:07:47,466
+Sin tratamiento.
+
+1000
+01:07:47,466 --> 01:07:52,784
+El Cavalier desarrolla la enfermedad a edad temprana, así que conviene seguirlo.
+
+1001
+01:07:59,184 --> 01:07:59,804
+Caso dos.
+
+1002
+01:07:59,804 --> 01:08:04,072
+Un Caniche miniatura de doce años con tos nocturna, taquipnea,
+
+1003
+01:08:04,072 --> 01:08:07,514
+crepitación suave y un soplo de cuatro sobre seis.
+
+1004
+01:08:07,514 --> 01:08:10,819
+En la radiografía, edema perihiliar caudodorsal.
+
+1005
+01:08:10,819 --> 01:08:12,747
+Está estresado y con disnea.
+
+1006
+01:08:12,747 --> 01:08:13,504
+¿Qué haces?
+
+1007
+01:08:23,904 --> 01:08:24,521
+Respuesta.
+
+1008
+01:08:24,521 --> 01:08:25,200
+Estadio Ca.
+
+1009
+01:08:25,200 --> 01:08:26,187
+Hospitalización:
+
+1010
+01:08:26,187 --> 01:08:28,654
+oxígeno, sedación si está muy estresado,
+
+1011
+01:08:28,654 --> 01:08:33,960
+furosemida intravenosa de dos a cuatro miligramos por kilo y pimobendan intravenoso de
+
+1012
+01:08:33,960 --> 01:08:35,009
+cero coma quince.
+
+1013
+01:08:35,009 --> 01:08:38,587
+El objetivo es menos de cuarenta respiraciones por minuto.
+
+1014
+01:08:38,587 --> 01:08:43,831
+Cuando se estabilice, pasa a Cc, con control de la frecuencia respiratoria durmiendo,
+
+1015
+01:08:43,831 --> 01:08:44,880
+menor de treinta.
+
+1016
+01:08:52,080 --> 01:08:54,727
+Y para cerrar, los puntos clave del tema.
+
+1017
+01:08:54,727 --> 01:09:00,215
+La degeneración valvular crónica es la cardiopatía adquirida más frecuente del perro,
+
+1018
+01:09:00,215 --> 01:09:02,991
+en razas pequeñas, mayores y más en machos.
+
+1019
+01:09:02,991 --> 01:09:04,798
+Su etiología es desconocida.
+
+1020
+01:09:04,798 --> 01:09:09,640
+La regurgitación activa los mecanismos compensatorios, y cuando se superan,
+
+1021
+01:09:09,640 --> 01:09:14,030
+aparecen insuficiencia izquierda, con edema, y derecha, con ascitis.
+
+1022
+01:09:14,030 --> 01:09:18,162
+En el estadio C, la mediana de supervivencia es menor de un año.
+
+1023
+01:09:18,162 --> 01:09:22,100
+La tos exige cardiomegalia y una alteración traqueobronquial.
+
+1024
+01:09:22,100 --> 01:09:25,974
+El estadio B dos se define por VHS mayor de once coma cinco,
+
+1025
+01:09:25,974 --> 01:09:31,720
+AI-Ao mayor de uno coma seis y LVIDDN mayor de uno coma siete, y se trata con pimobendan.
+
+1026
+01:09:31,720 --> 01:09:35,464
+El Ca, con furosemida y pimobendan intravenosos y oxígeno.
+
+1027
+01:09:35,464 --> 01:09:39,273
+Y el Cc, con furosemida oral, pimobendan y espironolactona,
+
+1028
+01:09:39,273 --> 01:09:43,728
+vigilando la frecuencia respiratoria durmiendo por debajo de treinta.
+
+1029
+01:10:04,128 --> 01:10:05,911
+Con esto terminamos el tema uno.
+
+1030
+01:10:05,911 --> 01:10:10,592
+En el siguiente veremos la endocarditis infecciosa, otra enfermedad de las válvulas,
+
+1031
+01:10:10,592 --> 01:10:12,152
+pero de origen muy distinto.
+

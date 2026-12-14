@@ -1,0 +1,12 @@
+node_modules/
+engine/.tts_cache/
+engine/voz/
+_prueba/
+**/salida/frames/
+**/salida/frames.txt
+**/salida/audio_raw.wav
+**/salida/plan.json
+**/salida/scenes.json
+__pycache__/
+**/salida/*.mp4
+**/salida/audio.wav

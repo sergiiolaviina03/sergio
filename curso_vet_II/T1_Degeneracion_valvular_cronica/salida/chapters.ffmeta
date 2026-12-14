@@ -1,0 +1,311 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=70488
+title=Presentación del tema
+[CHAPTER]
+TIMEBASE=1/1000
+START=70488
+END=173463
+title=Definición de la degeneración valvular crónica
+[CHAPTER]
+TIMEBASE=1/1000
+START=173463
+END=225591
+title=La valva afectada: macroscopía e histología
+[CHAPTER]
+TIMEBASE=1/1000
+START=225591
+END=313520
+title=Epidemiología: raza, edad y sexo
+[CHAPTER]
+TIMEBASE=1/1000
+START=313520
+END=377447
+title=Qué válvula se afecta
+[CHAPTER]
+TIMEBASE=1/1000
+START=377447
+END=477375
+title=Etiología y lesiones valvulares
+[CHAPTER]
+TIMEBASE=1/1000
+START=477375
+END=546967
+title=Prolapso de la válvula mitral
+[CHAPTER]
+TIMEBASE=1/1000
+START=546967
+END=580311
+title=Mapa conceptual: Definición
+[CHAPTER]
+TIMEBASE=1/1000
+START=580311
+END=603535
+title=Mapa conceptual: Etiología
+[CHAPTER]
+TIMEBASE=1/1000
+START=603535
+END=633647
+title=Mapa conceptual: Epidemiología
+[CHAPTER]
+TIMEBASE=1/1000
+START=633647
+END=743303
+title=Fisiopatología: la regurgitación mitral
+[CHAPTER]
+TIMEBASE=1/1000
+START=743303
+END=759303
+title=Figura de la regurgitación (documento)
+[CHAPTER]
+TIMEBASE=1/1000
+START=759303
+END=804855
+title=Mecanismos compensatorios: visión general
+[CHAPTER]
+TIMEBASE=1/1000
+START=804855
+END=874727
+title=Activación neurohormonal
+[CHAPTER]
+TIMEBASE=1/1000
+START=874727
+END=940455
+title=Efectos de la activación neurohormonal
+[CHAPTER]
+TIMEBASE=1/1000
+START=940455
+END=1024687
+title=Mecanismo de Frank-Starling
+[CHAPTER]
+TIMEBASE=1/1000
+START=1024687
+END=1060223
+title=Figura: precarga y poscarga
+[CHAPTER]
+TIMEBASE=1/1000
+START=1060223
+END=1115655
+title=Hipertrofia cardíaca excéntrica
+[CHAPTER]
+TIMEBASE=1/1000
+START=1115655
+END=1189567
+title=Superación de los compensatorios: insuficiencia cardíaca congestiva
+[CHAPTER]
+TIMEBASE=1/1000
+START=1189567
+END=1246927
+title=Hipertensión pulmonar
+[CHAPTER]
+TIMEBASE=1/1000
+START=1246927
+END=1320303
+title=Evolución y pronóstico
+[CHAPTER]
+TIMEBASE=1/1000
+START=1320303
+END=1420503
+title=Complicaciones de la degeneración valvular crónica
+[CHAPTER]
+TIMEBASE=1/1000
+START=1420503
+END=1451479
+title=Signos clínicos
+[CHAPTER]
+TIMEBASE=1/1000
+START=1451479
+END=1508215
+title=La tos
+[CHAPTER]
+TIMEBASE=1/1000
+START=1508215
+END=1564327
+title=Fatiga, taquipnea, disnea y ortopnea
+[CHAPTER]
+TIMEBASE=1/1000
+START=1564327
+END=1631743
+title=Pérdida de peso (caquexia cardíaca) y ascitis
+[CHAPTER]
+TIMEBASE=1/1000
+START=1631743
+END=1665167
+title=Mapa conceptual: Fisiopatología
+[CHAPTER]
+TIMEBASE=1/1000
+START=1665167
+END=1688063
+title=Mapa conceptual: Evolución
+[CHAPTER]
+TIMEBASE=1/1000
+START=1688063
+END=1716759
+title=Mapa conceptual: Complicaciones
+[CHAPTER]
+TIMEBASE=1/1000
+START=1716759
+END=1744167
+title=Mapa conceptual: Signos clínicos
+[CHAPTER]
+TIMEBASE=1/1000
+START=1744167
+END=1768919
+title=Estadios clínicos de la DVC (ACVIM)
+[CHAPTER]
+TIMEBASE=1/1000
+START=1768919
+END=1960895
+title=Estadios A, B1, B2, C y D
+[CHAPTER]
+TIMEBASE=1/1000
+START=1960895
+END=2053207
+title=Cuadro ACVIM del documento
+[CHAPTER]
+TIMEBASE=1/1000
+START=2053207
+END=2124911
+title=Esquema ACVIM: dónde se trata cada estadio
+[CHAPTER]
+TIMEBASE=1/1000
+START=2124911
+END=2224503
+title=Examen físico
+[CHAPTER]
+TIMEBASE=1/1000
+START=2224503
+END=2290527
+title=Electrocardiograma
+[CHAPTER]
+TIMEBASE=1/1000
+START=2290527
+END=2343527
+title=Arritmias en casos avanzados
+[CHAPTER]
+TIMEBASE=1/1000
+START=2343527
+END=2420479
+title=Radiología torácica
+[CHAPTER]
+TIMEBASE=1/1000
+START=2420479
+END=2504439
+title=Edema pulmonar cardiogénico y alveolar
+[CHAPTER]
+TIMEBASE=1/1000
+START=2504439
+END=2608783
+title=Ecocardiografía bidimensional
+[CHAPTER]
+TIMEBASE=1/1000
+START=2608783
+END=2642567
+title=Ecocardiografía Doppler
+[CHAPTER]
+TIMEBASE=1/1000
+START=2642567
+END=2691079
+title=Evaluación de la válvula tricúspide
+[CHAPTER]
+TIMEBASE=1/1000
+START=2691079
+END=2728183
+title=Mapa conceptual: Estadios ACVIM
+[CHAPTER]
+TIMEBASE=1/1000
+START=2728183
+END=2753463
+title=Mapa conceptual: Diagnóstico
+[CHAPTER]
+TIMEBASE=1/1000
+START=2753463
+END=2881544
+title=Tratamiento: visión general
+[CHAPTER]
+TIMEBASE=1/1000
+START=2881544
+END=2921408
+title=Monitorización por el propietario: SRR
+[CHAPTER]
+TIMEBASE=1/1000
+START=2921408
+END=2981040
+title=Tratamiento en estadios A, B1 y B2
+[CHAPTER]
+TIMEBASE=1/1000
+START=2981040
+END=3044216
+title=Estadio Ca: edema pulmonar agudo, soporte y sedación
+[CHAPTER]
+TIMEBASE=1/1000
+START=3044216
+END=3131840
+title=Estadio Ca: furosemida y pimobendan
+[CHAPTER]
+TIMEBASE=1/1000
+START=3131840
+END=3237376
+title=Estadio Cc: tratamiento ambulatorio
+[CHAPTER]
+TIMEBASE=1/1000
+START=3237376
+END=3303376
+title=Fármacos adicionales en el estadio Cc
+[CHAPTER]
+TIMEBASE=1/1000
+START=3303376
+END=3383040
+title=Estadio D: Da y Dc
+[CHAPTER]
+TIMEBASE=1/1000
+START=3383040
+END=3475728
+title=Manejo de la tos en pacientes con DVC
+[CHAPTER]
+TIMEBASE=1/1000
+START=3475728
+END=3534296
+title=Técnicas de reparación quirúrgica actuales
+[CHAPTER]
+TIMEBASE=1/1000
+START=3534296
+END=3565136
+title=Mapa conceptual: Tratamiento
+[CHAPTER]
+TIMEBASE=1/1000
+START=3565136
+END=3625688
+title=Mapa conceptual completo de la DVC
+[CHAPTER]
+TIMEBASE=1/1000
+START=3625688
+END=3694760
+title=Repaso: resumen del tratamiento por estadios
+[CHAPTER]
+TIMEBASE=1/1000
+START=3694760
+END=3786736
+title=Conceptos que suelen confundirse
+[CHAPTER]
+TIMEBASE=1/1000
+START=3786736
+END=3839296
+title=Recopilación de reglas mnemotécnicas
+[CHAPTER]
+TIMEBASE=1/1000
+START=3839296
+END=4034336
+title=Preguntas de recuperación activa
+[CHAPTER]
+TIMEBASE=1/1000
+START=4034336
+END=4131280
+title=Casos clínicos breves
+[CHAPTER]
+TIMEBASE=1/1000
+START=4131280
+END=4212552
+title=Repaso visual de los puntos más importantes
