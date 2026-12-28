@@ -8,7 +8,7 @@ def run(*a, cwd=R):
     subprocess.run([sys.executable if a[0] == 'py' else a[0], *map(str, a[1:])], cwd=cwd, check=True)
 
 PRUEBAS = [(R/'06_LABORATORIO', ['py','-m','unittest']),
-           (R/'12_OPERACIONES/sistema', ['py','-m','unittest']),
+           (R/'12_OPERACIONES/sistema', ['py','-m','unittest','discover','-s','tests']),
            (R/'05_CATALOGO_AUTOMATIZACIONES', ['py','validar.py']),
            (R/'11_PLANTILLAS_CLIENTES', ['py','comprobar.py']),
            (R/'09_PRESENTACIONES', ['py','comprobar.py'])]
