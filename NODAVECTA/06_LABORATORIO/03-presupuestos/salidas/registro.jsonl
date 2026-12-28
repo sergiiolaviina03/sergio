@@ -1,7 +1,7 @@
-{"ts": "2026-12-28T19:41:55.101+00:00", "run": "188a3227", "demo": "03-presupuestos", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
-{"ts": "2026-12-28T19:41:55.116+00:00", "run": "188a3227", "demo": "03-presupuestos", "nivel": "INFO", "paso": "presupuesto", "mensaje": "P-2026-0001 generado", "datos": {"base": 1614.0, "margen": 0.383}}
-{"ts": "2026-12-28T19:41:55.118+00:00", "run": "188a3227", "demo": "03-presupuestos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "sol_002.txt: requiere aprobación de dirección", "datos": {"id": "sol_002.txt"}}
-{"ts": "2026-12-28T19:41:55.119+00:00", "run": "188a3227", "demo": "03-presupuestos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "sol_003.txt: requiere aprobación de dirección", "datos": {"id": "sol_003.txt"}}
-{"ts": "2026-12-28T19:41:55.120+00:00", "run": "188a3227", "demo": "03-presupuestos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "sol_004.txt: concepto no encontrado en la tarifa o cantidad anómala", "datos": {"id": "sol_004.txt"}}
-{"ts": "2026-12-28T19:41:55.120+00:00", "run": "188a3227", "demo": "03-presupuestos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "sol_005.txt: solicitud incompleta", "datos": {"id": "sol_005.txt"}}
-{"ts": "2026-12-28T19:41:55.121+00:00", "run": "188a3227", "demo": "03-presupuestos", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 20 ms · 4 pendientes de revisión", "datos": {"ok": true}}
+{"ts": "2026-12-28T23:45:10.352+00:00", "run": "4d1a1f2e", "demo": "03-presupuestos", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
+{"ts": "2026-12-28T23:45:10.360+00:00", "run": "4d1a1f2e", "demo": "03-presupuestos", "nivel": "INFO", "paso": "presupuesto", "mensaje": "P-2026-0001 generado", "datos": {"base": 1614.0, "margen": 0.383}}
+{"ts": "2026-12-28T23:45:10.361+00:00", "run": "4d1a1f2e", "demo": "03-presupuestos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "sol_002.txt: requiere aprobación de dirección", "datos": {"id": "sol_002.txt"}}
+{"ts": "2026-12-28T23:45:10.361+00:00", "run": "4d1a1f2e", "demo": "03-presupuestos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "sol_003.txt: requiere aprobación de dirección", "datos": {"id": "sol_003.txt"}}
+{"ts": "2026-12-28T23:45:10.362+00:00", "run": "4d1a1f2e", "demo": "03-presupuestos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "sol_004.txt: concepto no encontrado en la tarifa o cantidad anómala", "datos": {"id": "sol_004.txt"}}
+{"ts": "2026-12-28T23:45:10.362+00:00", "run": "4d1a1f2e", "demo": "03-presupuestos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "sol_005.txt: solicitud incompleta", "datos": {"id": "sol_005.txt"}}
+{"ts": "2026-12-28T23:45:10.362+00:00", "run": "4d1a1f2e", "demo": "03-presupuestos", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 10 ms · 4 pendientes de revisión", "datos": {"ok": true}}

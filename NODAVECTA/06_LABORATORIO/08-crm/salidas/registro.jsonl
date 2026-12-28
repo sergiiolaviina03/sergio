@@ -1,9 +1,9 @@
-{"ts": "2026-12-28T19:41:55.660+00:00", "run": "652242ea", "demo": "08-crm", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
-{"ts": "2026-12-28T19:41:55.671+00:00", "run": "652242ea", "demo": "08-crm", "nivel": "INFO", "paso": "alta", "mensaje": "elena@example.com: Cualificado (65 puntos)"}
-{"ts": "2026-12-28T19:41:55.672+00:00", "run": "652242ea", "demo": "08-crm", "nivel": "INFO", "paso": "alta", "mensaje": "ruben@example.com: Cualificado (65 puntos)"}
-{"ts": "2026-12-28T19:41:55.672+00:00", "run": "652242ea", "demo": "08-crm", "nivel": "AVISO", "paso": "excepcion", "mensaje": "leads_feria.csv:4: origen sin consentimiento acreditado (lista comprada)", "datos": {"id": "leads_feria.csv:4"}}
-{"ts": "2026-12-28T19:41:55.673+00:00", "run": "652242ea", "demo": "08-crm", "nivel": "INFO", "paso": "actualizacion", "mensaje": "elena@example.com: contacto existente actualizado"}
-{"ts": "2026-12-28T19:41:55.673+00:00", "run": "652242ea", "demo": "08-crm", "nivel": "INFO", "paso": "alta", "mensaje": "david@example.org: Cualificado (100 puntos)"}
-{"ts": "2026-12-28T19:41:55.673+00:00", "run": "652242ea", "demo": "08-crm", "nivel": "INFO", "paso": "alta", "mensaje": "nora@example.net: Nuevo (25 puntos)"}
-{"ts": "2026-12-28T19:41:55.674+00:00", "run": "652242ea", "demo": "08-crm", "nivel": "AVISO", "paso": "excepcion", "mensaje": "leads_web.csv:5: email no válido o falta el nombre", "datos": {"id": "leads_web.csv:5"}}
-{"ts": "2026-12-28T19:41:55.679+00:00", "run": "652242ea", "demo": "08-crm", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 19 ms · 2 pendientes de revisión", "datos": {"ok": true}}
+{"ts": "2026-12-28T23:45:10.556+00:00", "run": "424f05b9", "demo": "08-crm", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
+{"ts": "2026-12-28T23:45:10.559+00:00", "run": "424f05b9", "demo": "08-crm", "nivel": "INFO", "paso": "alta", "mensaje": "elena@example.com: Cualificado (65 puntos)"}
+{"ts": "2026-12-28T23:45:10.559+00:00", "run": "424f05b9", "demo": "08-crm", "nivel": "INFO", "paso": "alta", "mensaje": "ruben@example.com: Cualificado (65 puntos)"}
+{"ts": "2026-12-28T23:45:10.559+00:00", "run": "424f05b9", "demo": "08-crm", "nivel": "AVISO", "paso": "excepcion", "mensaje": "leads_feria.csv:4: origen sin consentimiento acreditado (lista comprada)", "datos": {"id": "leads_feria.csv:4"}}
+{"ts": "2026-12-28T23:45:10.560+00:00", "run": "424f05b9", "demo": "08-crm", "nivel": "INFO", "paso": "actualizacion", "mensaje": "elena@example.com: contacto existente actualizado"}
+{"ts": "2026-12-28T23:45:10.560+00:00", "run": "424f05b9", "demo": "08-crm", "nivel": "INFO", "paso": "alta", "mensaje": "david@example.org: Cualificado (100 puntos)"}
+{"ts": "2026-12-28T23:45:10.560+00:00", "run": "424f05b9", "demo": "08-crm", "nivel": "INFO", "paso": "alta", "mensaje": "nora@example.net: Nuevo (25 puntos)"}
+{"ts": "2026-12-28T23:45:10.560+00:00", "run": "424f05b9", "demo": "08-crm", "nivel": "AVISO", "paso": "excepcion", "mensaje": "leads_web.csv:5: email no válido o falta el nombre", "datos": {"id": "leads_web.csv:5"}}
+{"ts": "2026-12-28T23:45:10.561+00:00", "run": "424f05b9", "demo": "08-crm", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 5 ms · 2 pendientes de revisión", "datos": {"ok": true}}

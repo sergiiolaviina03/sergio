@@ -1,8 +1,8 @@
-{"ts": "2026-12-28T19:41:57.230+00:00", "run": "567a9b5b", "demo": "12-informe-direccion", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
-{"ts": "2026-12-28T19:41:57.231+00:00", "run": "567a9b5b", "demo": "12-informe-direccion", "nivel": "AVISO", "paso": "excepcion", "mensaje": "ventas.csv:38: fila excluida del informe: fecha no reconocida: '31/12/2026x'", "datos": {"id": "ventas.csv:38"}}
-{"ts": "2026-12-28T19:41:57.232+00:00", "run": "567a9b5b", "demo": "12-informe-direccion", "nivel": "AVISO", "paso": "excepcion", "mensaje": "cobros.csv:6: fila excluida del informe: importe no reconocido: 'pendiente'", "datos": {"id": "cobros.csv:6"}}
-{"ts": "2026-12-28T19:41:57.269+00:00", "run": "567a9b5b", "demo": "12-informe-direccion", "nivel": "AVISO", "paso": "alerta", "mensaje": "Las ventas caen un 20% frente al mes anterior (umbral 10 %)."}
-{"ts": "2026-12-28T19:41:57.269+00:00", "run": "567a9b5b", "demo": "12-informe-direccion", "nivel": "AVISO", "paso": "alerta", "mensaje": "Lo vencido sin cobrar (2.040,00 €) supera el 15 % de las ventas del mes."}
-{"ts": "2026-12-28T19:41:57.269+00:00", "run": "567a9b5b", "demo": "12-informe-direccion", "nivel": "AVISO", "paso": "alerta", "mensaje": "La resolución media de incidencias supera las 24 horas."}
-{"ts": "2026-12-28T19:41:57.269+00:00", "run": "567a9b5b", "demo": "12-informe-direccion", "nivel": "INFO", "paso": "informe", "mensaje": "PDF y Excel de 2026-12 generados"}
-{"ts": "2026-12-28T19:41:57.270+00:00", "run": "567a9b5b", "demo": "12-informe-direccion", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 40 ms · 2 pendientes de revisión", "datos": {"ok": true}}
+{"ts": "2026-12-28T23:45:11.031+00:00", "run": "774bcac1", "demo": "12-informe-direccion", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
+{"ts": "2026-12-28T23:45:11.032+00:00", "run": "774bcac1", "demo": "12-informe-direccion", "nivel": "AVISO", "paso": "excepcion", "mensaje": "ventas.csv:38: fila excluida del informe: fecha no reconocida: '31/12/2026x'", "datos": {"id": "ventas.csv:38"}}
+{"ts": "2026-12-28T23:45:11.032+00:00", "run": "774bcac1", "demo": "12-informe-direccion", "nivel": "AVISO", "paso": "excepcion", "mensaje": "cobros.csv:6: fila excluida del informe: importe no reconocido: 'pendiente'", "datos": {"id": "cobros.csv:6"}}
+{"ts": "2026-12-28T23:45:11.046+00:00", "run": "774bcac1", "demo": "12-informe-direccion", "nivel": "AVISO", "paso": "alerta", "mensaje": "Las ventas caen un 20% frente al mes anterior (umbral 10 %)."}
+{"ts": "2026-12-28T23:45:11.046+00:00", "run": "774bcac1", "demo": "12-informe-direccion", "nivel": "AVISO", "paso": "alerta", "mensaje": "Lo vencido sin cobrar (2.040,00 €) supera el 15 % de las ventas del mes."}
+{"ts": "2026-12-28T23:45:11.046+00:00", "run": "774bcac1", "demo": "12-informe-direccion", "nivel": "AVISO", "paso": "alerta", "mensaje": "La resolución media de incidencias supera las 24 horas."}
+{"ts": "2026-12-28T23:45:11.046+00:00", "run": "774bcac1", "demo": "12-informe-direccion", "nivel": "INFO", "paso": "informe", "mensaje": "PDF y Excel de 2026-12 generados"}
+{"ts": "2026-12-28T23:45:11.046+00:00", "run": "774bcac1", "demo": "12-informe-direccion", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 15 ms · 2 pendientes de revisión", "datos": {"ok": true}}
