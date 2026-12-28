@@ -72,7 +72,9 @@ def paginas(ctx):
         sel('plazo', '¿Para cuándo?', [('1m', 'En un mes'), ('3m', 'En tres meses'), ('sin', 'Sin prisa')]), 'Pedir presupuesto',
         '<h2>Qué recibirás</h2>' + lista(['Alcance y exclusiones por escrito.', 'Precio y forma de pago.', 'Plazo y lo que necesitamos de ti.', 'Costes mensuales de terceros estimados.']) + '<p>Rango previo en el <a href="/herramientas/estimador/">estimador</a>.</p>')
 
-    body = cabecera_pagina('Formulario', 'Gracias.', 'Si el envío se ha completado, responderemos al correo que nos has indicado.') + \
-        seccion(f'<div class="callout aviso" id="aviso-local" hidden><b>No se ha enviado nada</b><p>Estás en la versión local. Para recibir solicitudes hay que configurar el servicio de formularios y publicar la web.</p></div><p>Mientras tanto:</p><div class="actions">{btn("Ver demostraciones", "/demos/")}{btn("Probar las herramientas", "/herramientas/", "linea")}{btn("Volver al inicio", "/", "linea")}</div>')
+    local = cfg['formularios']['modo'] == 'local'
+    body = cabecera_pagina('Formulario', 'No se ha enviado nada.' if local else 'Gracias.',
+                           'Esta es la versión local de la web: los formularios todavía no envían.' if local else 'Si el envío se ha completado, responderemos al correo que nos has indicado.') + \
+        seccion(f'<p>Mientras tanto:</p><div class="actions">{btn("Ver demostraciones", "/demos/")}{btn("Probar las herramientas", "/herramientas/", "linea")}{btn("Volver al inicio", "/", "linea")}</div>')
     out.append(Page('/gracias/', 'Gracias | Nodavecta', 'Confirmación de envío del formulario de Nodavecta.', body, scripts=['formularios'], sitemap=False, noindex=True))
     return out

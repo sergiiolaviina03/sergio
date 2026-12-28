@@ -69,26 +69,19 @@ Criterio de reparto: si el cliente puede nombrar la tarea, quién la hace, cuán
 
 Puntuación de 0 a 100. Cada criterio de 1 a 5. Fórmula: Índice = suma de peso × (v−1)/4, usando (6−v) en complejidad y riesgo. Redondeo al entero más próximo (0,5 hacia arriba).
 
-| Criterio | Peso | 1 | 5 |
-|---|---|---|---|
-| Frecuencia | 10 | Anual | Varias veces al día |
-| Tiempo por ejecución | 10 | Menos de 2 min | Más de 1 h |
-| Volumen mensual | 10 | Menos de 20 | Más de 1.000 |
-| Errores actuales | 10 | Casi nunca | Muy frecuentes o caros |
-| Estabilidad | 15 | Cambia cada semana | Reglas estables |
-| Datos | 10 | En papel o sin acceso | Digital y con API |
-| Retorno | 15 | Recuperación en más de 24 meses | En menos de 4 |
-| Complejidad (resta) | 10 | Simple | Muy compleja |
-| Riesgo (resta) | 10 | Molestia | Daño legal, económico o a personas |
+| Criterio (peso) | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Frecuencia (10) | Una vez al año o menos | Cada mes o cada trimestre | Cada semana | A diario | Varias veces al día |
+| Tiempo por ejecución (10) | Menos de 2 min | De 2 a menos de 5 min | De 5 a menos de 20 min | De 20 a 60 min | Más de 1 h |
+| Volumen mensual (10) | Menos de 20 al mes | De 20 a 79 al mes | De 80 a 299 al mes | De 300 a 1.000 al mes | Más de 1.000 al mes |
+| Errores actuales (10) | Casi nunca: menos de 1 de cada 100 | Ocasionales (1 a 3 de cada 100) y se corrigen en minutos | Habituales (más de 3 y hasta 10 de cada 100): obligan a rehacer trabajo | Frecuentes (más de 10 y hasta 20 de cada 100) o llegan al cliente | Muy frecuentes (más de 20 de cada 100) o caros: dinero, plazos o clientes |
+| Estabilidad del proceso (15) | Cambia cada semana | Cambia cada mes o cada persona lo hace a su manera | Reglas a medias, cambios cada trimestre y excepciones habituales | Reglas escritas, uno o dos cambios al año y pocas excepciones | Reglas estables y excepciones ya identificadas |
+| Disponibilidad de datos (10) | En papel o sin acceso | Digital sin estructura (escaneos, correos libres): hay que leerlo o teclearlo | Estructurado, pero se exporta a mano (Excel, CSV) | Estructurado, con importación o conector automático limitado | Digital y con API |
+| Retorno económico (15) | Recuperación en más de 24 meses o sin ahorro | Más de 12 y hasta 24 meses | Más de 8 y hasta 12 meses | De 4 a 8 meses | Menos de 4 meses |
+| Complejidad técnica (10, resta) | Simple: un sistema o dos con conector nativo y una regla | Dos sistemas con conector estándar y pocas ramas | Hasta tres sistemas, transformaciones y excepciones, o IA con revisión humana | Varios sistemas, API sin conector o código propio | Muy compleja: sin API, automatizando pantallas o con decisiones difíciles de fijar en reglas |
+| Riesgo si falla (10, resta) | Molestia: se repite y ya está | Retraso interno, recuperable en el día | Afecta a un cliente o proveedor, sin daño económico relevante | Pérdida económica o incidente con datos, reparable con esfuerzo | Daño legal, económico o a personas, difícil de deshacer |
 
-Valores intermedios (convención interna, para puntuar siempre igual):
-
-| Criterio | 2 | 3 | 4 |
-|---|---|---|---|
-| Frecuencia | Mensual | Semanal | Diaria |
-| Tiempo | 2 a menos de 5 min | 5 a menos de 15 | 15 a 60 |
-| Volumen | 20 a 99 | 100 a 299 | 300 a 1.000 |
-| Retorno (meses) | Más de 12 y hasta 24 | Más de 8 y hasta 12 | De 4 a 8 |
+Puntúa con datos observados, no de memoria. Si dudas entre dos niveles, elige el que baje el índice y anota por qué. El retorno es implantación dividida entre ahorro neto mensual.
 
 Bandas: **70 o más**, prioridad alta, candidato a piloto. **50 a 69**, con condiciones: simplificar o resolver dependencias. **Menos de 50**, no todavía.
 
@@ -119,6 +112,46 @@ Bandas: **70 o más**, prioridad alta, candidato a piloto. **50 a 69**, con cond
 - ☐ C a T: anexo técnico y entorno de pruebas.
 - ☐ T a A: informe de pruebas y acta de aceptación.
 
+### Criterios de aceptación de cada etapa
+
+**V · Ver** (Mapa actual y línea base)
+
+- ☐ El mapa del proceso actual lo confirma quien lo ejecuta.
+- ☐ La línea base recoge volumen, tiempo y errores, con su fuente y el periodo medido.
+- ☐ Se anota qué datos, sistemas y accesos hacen falta y quién los concede.
+
+**E · Evaluar** (Índice NODA y propuesta)
+
+- ☐ Cada proceso tiene sus nueve criterios puntuados y justificados.
+- ☐ La regla de veto está comprobada.
+- ☐ La propuesta fija alcance, exclusiones, precio, plazo y casos de aceptación.
+
+**C · Construir** (Flujo en entorno de pruebas)
+
+- ☐ El flujo se ejecuta en el entorno de pruebas con datos ficticios o anonimizados.
+- ☐ Cada regla y excepción acordada tiene un caso de prueba.
+- ☐ No hay credenciales en el código ni en las hojas.
+
+**T · Testar** (Informe de pruebas y acta de aceptación)
+
+- ☐ Pasan todos los casos del anexo técnico y no quedan fallos que impidan usarlo.
+- ☐ La persona responsable hace una ejecución completa sin ayuda.
+- ☐ Se entregan manual y forma de desactivarlo, y se firma el acta de aceptación.
+
+**A · Acompañar** (Informe de resultados)
+
+- ☐ Los resultados se comparan con la línea base usando el mismo método de medida.
+- ☐ Los fallos respecto a lo acordado están corregidos o fechados.
+- ☐ Decides por escrito si se mantiene, se mejora o se retira.
+
 ## 8. Plazos orientativos
 
-Diagnóstico: 2 semanas. Piloto: 2 a 6 semanas desde que hay accesos y muestras. Son referencias internas, no compromisos; el plazo que obliga es el de la propuesta.
+| Etapa | Piloto | Proyecto |
+|---|---|---|
+| V · Ver | 5 días laborables tras la sesión (informe de diagnóstico) | 10 a 20 días laborables |
+| E · Evaluar | 2 a 5 días laborables | 5 a 10 días laborables |
+| C · Construir | 5 a 15 días laborables | 15 a 30 días laborables |
+| T · Testar | 3 a 7 días laborables | 5 a 10 días laborables |
+| A · Acompañar | 30 días de corrección de defectos | 60 días de corrección de defectos |
+
+Plazos orientativos: el que obliga es el de cada propuesta. No cuentan los días de espera de accesos, ejemplos o respuestas del cliente. Cada entregable se aprueba o rechaza por escrito en 5 días laborables, según el contrato.

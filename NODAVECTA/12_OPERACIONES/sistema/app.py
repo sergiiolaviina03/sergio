@@ -126,6 +126,8 @@ class H(BaseHTTPRequestHandler):
         except N.Error as e:
             con.rollback(); self.pagina('No se pudo completar', f'<div class="err">{h(e)}</div><p>Usa «atrás» en el navegador para corregirlo.</p>', 400)
         except (BrokenPipeError, ConnectionResetError): pass
+        except OverflowError:   # identificador desmesurado en la dirección
+            con.rollback(); self.pagina('No encontrado', '', 404)
         except Exception as e:
             con.rollback()
             print(f'ERROR {type(e).__name__}: {e}', file=sys.stderr)

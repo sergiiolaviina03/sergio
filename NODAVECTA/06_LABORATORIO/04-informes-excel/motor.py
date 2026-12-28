@@ -45,6 +45,9 @@ def leer_libro(ruta):
         filas = []
         # límites explícitos: una sola celda en la columna XFD obligaría a rellenar 16.384 por fila
         for f in ws.iter_rows(values_only=True, max_row=MAX_FILAS + 1, max_col=MAX_COLUMNAS):
+            f = list(f)
+            while f and f[-1] in (None, ''):   # max_col rellena cada fila con celdas vacías
+                f.pop()
             filas.append(f)
             if len(filas) > MAX_FILAS:
                 raise EntradaInvalida(f'más de {MAX_FILAS} filas')
@@ -76,7 +79,7 @@ def motor(ctx):
                 if not reg['producto']:
                     raise ValueError('producto vacío')
             except (ValueError, TypeError) as e:
-                d = ctx.excepcion(ident, f'fila no interpretable: {e}', 'Contenido: ' + ' | '.join(str(v) for v in fila)[:200], aprobable=False)
+                d = ctx.excepcion(ident, f'fila no interpretable: {e}', 'Contenido: ' + ' | '.join('' if v is None else str(v) for v in fila)[:200], aprobable=False)
                 malas += 1; continue
             clave = (reg['fecha'], norm(reg['producto']), reg['unidades'], reg['importe'], norm(reg['vendedor']), f.name)
             motivo = 'fila idéntica repetida' if clave in vistos else 'importe negativo (¿devolución?)' if reg['importe'] < 0 else None

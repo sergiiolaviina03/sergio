@@ -362,8 +362,18 @@ def to_docx(meta, blocks, out, indice=True, nivel=0):
             # anchos proporcionales al contenido (mínimo por columna)
             ws=[max(6,min(60,sum(len(r[c]) for r in d if c<len(r))/len(d)+4)) for c in range(cols)]
             tot=sum(ws); tb.autofit=False
+            # ninguna columna más estrecha que su palabra más larga (evita cortes a media palabra)
+            minimos=[Mm(4.5+1.75*min(18,max((len(w) for r in d if c<len(r) for w in re.sub(r'\[([^\]]*)\]\([^)]*\)|[*`]',r'\1',r[c]).split()),default=1))) for c in range(cols)]
+            anchos=[usable*wd/tot for wd in ws]; fijas=set()
+            while True:
+                nuevas={c for c in range(cols) if c not in fijas and anchos[c]<minimos[c]}
+                if not nuevas: break
+                fijas|=nuevas
+                libre=usable-sum(minimos[c] for c in fijas); resto=sum(ws[c] for c in range(cols) if c not in fijas)
+                if libre<=0 or not resto: break
+                anchos=[minimos[c] if c in fijas else libre*ws[c]/resto for c in range(cols)]
             for c,wd in enumerate(ws):
-                W=int(usable*wd/tot); tb._tbl.tblGrid.findall(qn('w:gridCol'))[c].set(qn('w:w'),str(int(W/635)))
+                W=int(anchos[c]); tb._tbl.tblGrid.findall(qn('w:gridCol'))[c].set(qn('w:w'),str(int(W/635)))
                 for cell in tb.columns[c].cells: cell.width=Emu(W)
             for r,row in enumerate(d):
                 for c in range(cols):

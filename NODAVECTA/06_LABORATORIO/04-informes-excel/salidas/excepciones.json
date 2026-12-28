@@ -2,7 +2,7 @@
  {
   "id": "tienda_norte.xlsx!23",
   "motivo": "fila no interpretable: fecha no reconocida: '32/11/2026'",
-  "detalle": "Contenido: 32/11/2026 | Mochila | 1 | 32,00 € | Sergio P. | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None",
+  "detalle": "Contenido: 32/11/2026 | Mochila | 1 | 32,00 € | Sergio P.",
   "aprobable": false,
   "huella": "1b3b09bb7334",
   "datos": {}
@@ -10,7 +10,7 @@
  {
   "id": "tienda_norte.xlsx!24",
   "motivo": "fila no interpretable: importe no reconocido: 'gratis'",
-  "detalle": "Contenido: 03/11/2026 | Mochila | 1 | gratis | Sergio P. | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None ",
+  "detalle": "Contenido: 03/11/2026 | Mochila | 1 | gratis | Sergio P.",
   "aprobable": false,
   "huella": "84679d5e9524",
   "datos": {}

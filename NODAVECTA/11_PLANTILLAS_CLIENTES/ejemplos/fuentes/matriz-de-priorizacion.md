@@ -23,7 +23,7 @@ Impacto alto: horas liberadas de 15 o más al mes. Esfuerzo alto: complejidad t�
 | Proceso | Horas liberadas/mes | Complejidad | Índice |
 |---|---|---|---|
 | Captura y registro de facturas de proveedor | 26,2 | 3 | 70 |
-| Recordatorios de cobro | 7,8 | 2 | 51 |
+| Recordatorios de cobro | 7,8 | 2 | 54 |
 | Pedidos recibidos por correo | 22,5 | 4 | 48 |
 | Informe semanal de ventas | 8,7 | 2 | 54 |
 | Alta de clientes nuevos | 3,0 | 3 | 31 |

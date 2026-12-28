@@ -1,10 +1,10 @@
 // Capturas y vídeos REALES del banco de pruebas (app.py debe estar en marcha).
-// Uso: node herramientas/capturar.js http://127.0.0.1:8765 [--solo-capturas|--solo-videos]
+// Uso: node herramientas/capturar.js http://127.0.0.1:8765 [--solo-capturas|--solo-videos] [NN-slug ...]
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 let pw; try { pw = require('playwright'); } catch { pw = require('/opt/node22/lib/node_modules/playwright'); }
-const BASE = process.argv[2] || 'http://127.0.0.1:8765', modo = process.argv[3] || '';
+const BASE = process.argv[2] || 'http://127.0.0.1:8765', modo = process.argv[3] || '', SOLO = process.argv.slice(4);
 const OUT = path.resolve(__dirname, '../../07_CAPTURAS_REALES/laboratorio');
-const DEMOS = fs.readdirSync(path.resolve(__dirname, '..')).filter(d => /^\d\d-/.test(d)).sort();
+const DEMOS = fs.readdirSync(path.resolve(__dirname, '..')).filter(d => /^\d\d-/.test(d) && (!SOLO.length || SOLO.includes(d))).sort();
 const ajustar = p => p.evaluate(() => document.querySelectorAll('textarea').forEach(t => { t.style.height = 'auto'; t.style.height = (t.scrollHeight + 4) + 'px'; }));
 const restablecer = async (p, s) => { await p.goto(`${BASE}/demo/${s}`); await p.click('text=Restablecer datos de ejemplo'); await p.waitForLoadState(); };
 const ejecutar = async p => { await Promise.all([p.waitForURL(/#resultado/), p.click('button.principal')]); };
@@ -15,7 +15,7 @@ const ejecutar = async p => { await Promise.all([p.waitForURL(/#resultado/), p.c
     const ctx = await navegador.newContext({ viewport: { width: 1240, height: 860 }, deviceScaleFactor: 2, locale: 'es-ES' });
     const p = await ctx.newPage();
     await p.goto(BASE + '/'); await p.evaluate(() => document.fonts.ready);
-    await p.screenshot({ path: `${OUT}/00-portada.png`, fullPage: true });
+    if (!SOLO.length) await p.screenshot({ path: `${OUT}/00-portada.png`, fullPage: true });
     for (const s of DEMOS) {
       await restablecer(p, s); await ajustar(p);
       await p.locator('#entrada').screenshot({ path: `${OUT}/${s}_1-entrada.png` });

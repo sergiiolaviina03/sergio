@@ -52,10 +52,12 @@ fin: Asiento registrado en el programa de gestión
 
 ## 5. Puntuación de procesos
 
+Cada criterio se puntúa de 1 a 5 con las anclas del informe de oportunidades, a partir de datos observados.
+
 | Proceso | Índice NODA | Banda |
 |---|---|---|
 | Captura y registro de facturas de proveedor | 70 | Prioridad alta |
-| Recordatorios de cobro | 51 | Con condiciones |
+| Recordatorios de cobro | 54 | Con condiciones |
 | Pedidos recibidos por correo | 48 | No todavía |
 | Informe semanal de ventas | 54 | Con condiciones |
 | Alta de clientes nuevos | 31 | No todavía |

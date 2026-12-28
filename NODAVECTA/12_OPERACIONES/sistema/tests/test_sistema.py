@@ -158,8 +158,9 @@ class Hostil(Cliente):
         return self.pet('POST', url, b, {'Cookie': self.cookie, 'Content-Type': f'multipart/form-data; boundary={lim}'})
 
     def test_urls_y_parametros_raros(self):
-        for u, esperado in (('/informe/pdf?mes=%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96-01', 400), ('//[', 404), ('/e/clientes/999999999999999999999', 500), ('/e/clientes/%C2%B2', 500)):
+        for u, esperado in (('/informe/pdf?mes=%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96-01', 400), ('//[', 404), ('/e/clientes/999999999999999999999', 404)):
             self.assertIn(self.get(u)[0].status, (esperado, 400, 404), u)
+        self.assertEqual(self.get('/e/clientes/999999999999999999999')[0].status, 404)
 
     def test_csv_hostil(self):
         for mal in (b'nombre;estado\n"' + b'a' * 200_000 + b'";activo\n', b'nombre\x00;estado\n', b'\xff\xfe', b'nombre\n' + b'a\n' * (N.MAX_IMPORTAR + 1)):

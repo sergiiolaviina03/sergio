@@ -3,7 +3,7 @@ titulo: Mercado y competencia de la automatización para pymes
 subtitulo: Investigación de escritorio, contraste de precios y recomendación
 tipo: Informe
 version: 1.0
-docx_nivel: 1
+docx_nivel: 2
 fecha: 2026-12-28
 clasificacion: Interno
 aviso: Precios y normas cambian; verificar antes de citar a un cliente.

@@ -22,6 +22,8 @@ fecha_ejemplo: 2027-02-10
 | Marcha en paralelo | {{F6::11 a 17-03-2027}} | {{R6::Administración}} | Comparación diaria | 5 días sin diferencias sin explicar |
 | Aceptación | {{F7::18-03-2027}} | {{R7::Lucía Ferrer}} | Acta | Firma |
 
+Plazos orientativos: el que obliga es el de cada propuesta. No cuentan los días de espera de accesos, ejemplos o respuestas del cliente. Cada entregable se aprueba o rechaza por escrito en 5 días laborables, según el contrato.
+
 ## Riesgos
 
 | Riesgo | Señal | Respuesta |

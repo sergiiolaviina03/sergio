@@ -338,8 +338,7 @@ legend{margin-bottom:10px;padding:0}
 .form-split .persona{margin-top:28px;padding-top:24px;border-top:1px solid var(--linea);gap:16px}
 .form-split .persona-nodo{width:52px;height:52px;font-size:1.1rem}
 .form-split .persona-nombre{font-size:1.2rem}
-@media (max-width:820px){.form-split{display:flex;flex-direction:column-reverse;align-items:stretch}}
-.ft-resp{font-size:.88rem}
+.ft-resp{font-size:.88rem}.ft .ft-resp a{text-decoration:underline}
 .veredictos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
 .veredictos a{display:grid;gap:8px;align-content:start;height:100%;background:#fff;border:1px solid var(--linea);border-top:4px solid var(--senalt);padding:18px;text-decoration:none;color:var(--tinta)}
 .veredictos .si a{border-top-color:var(--ok)}
@@ -373,7 +372,6 @@ p.sh-intro+.cards,p.sh-intro+.tabla,p.sh-intro+.faq{margin-top:28px}
 @media (max-width:359px){.cta-m{display:none}}
 .btn.mas{margin-top:12px}
 .catalogo li{content-visibility:auto;contain-intrinsic-size:auto 230px}
-.ft,.cta{content-visibility:auto;contain-intrinsic-size:auto 500px}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{

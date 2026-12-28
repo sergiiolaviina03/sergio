@@ -96,8 +96,15 @@ const urls = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(x => x.isDi
       assert((await texto('.f-envio')).includes('Revisa el correo'));
       await p.fill('#email', 'prueba@example.com'); await p.click('.f-envio button[type=submit]'); assert((await texto('.f-envio')).includes('aceptación'));
       await p.check('[name=consentimiento]'); await p.click('.f-envio button[type=submit]');
-      await p.waitForURL('**/gracias/?local=1'); assert(await p.locator('#aviso-local').isVisible()); assert.deepStrictEqual(posts, []); p.off('request', f);
+      assert((await texto('.estado-form')).includes('No se ha enviado nada')); assert(p.url().endsWith(u), 'no debe redirigir'); assert.deepStrictEqual(posts, []); p.off('request', f);
     });
+  await caso('formularios: cada parámetro de la URL rellena solo su campo', async () => {
+    await ir('/diagnostico/?solucion=ADM-01&sector=gestorias'); assert.strictEqual(await p.inputValue('#sector'), 'gestorias');
+    await ir('/presupuesto/?solucion=ADM-01&sector=gestorias'); assert.strictEqual(await p.inputValue('#solucion'), 'ADM-01');
+  });
+  await caso('catálogo: muestra por tandas y «Mostrar más» amplía', async () => {
+    await ir('/soluciones/'); const n = await p.locator('#catalogo li:visible').count(); assert.strictEqual(n, 24); await p.click('.btn.mas'); assert.strictEqual(await p.locator('#catalogo li:visible').count(), 48);
+  });
   await caso('formulario: la trampa antispam bloquea', async () => {
     await ir('/contacto/'); await p.fill('#nombre', 'Bot'); await p.fill('#email', 'bot@example.com'); await p.fill('#mensaje', 'Mensaje automático de publicidad repetida.'); await p.check('[name=consentimiento]');
     await p.evaluate(() => { document.querySelector('[name=web]').value = 'http://spam.example'; }); await p.click('.f-envio button[type=submit]'); assert((await texto('.estado-form')).includes('no enviada'));

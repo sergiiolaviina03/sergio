@@ -13,7 +13,7 @@ const BASE = process.env.BASE || 'http://127.0.0.1:8931', OUT = path.resolve(__d
     await p.locator('#tablero .decide').waitFor({ state: 'visible', timeout: 20000 });
     if (movil) await p.locator('#tablero .lienzo').evaluate(x => window.scrollTo({ top: x.getBoundingClientRect().top + scrollY + 290, behavior: 'instant' }));
     await foto('02-inicio-flujo-espera-decision');
-    for (const [nombre, url, ancla] of [['03-precios', '/precios/', '.precios'], ['04-catalogo', '/soluciones/', '#filtros'], ['05-herramienta-ahorro', '/herramientas/calculadora-ahorro/', movil ? '#res' : '.tool'], ['06-formulario-contacto', '/contacto/', '.f-envio']]) {
+    for (const [nombre, url, ancla] of [['03-precios', '/precios/', '.precios'], ['04-catalogo', '/soluciones/', '#filtros'], ['05-herramienta-ahorro', '/herramientas/calculadora-ahorro/', movil ? '#res' : '.tool'], ['06-formulario-contacto', '/contacto/', '.f-envio'], ['07-quien-esta-al-frente', '/nosotros/', '.persona'], ['08-casos-cuando-compensa', '/casos/', '.veredictos']]) {
       await p.goto(BASE + url);
       await p.locator(ancla).first().evaluate(x => window.scrollTo({ top: x.getBoundingClientRect().top + scrollY - 92, behavior: 'instant' }));
       await foto(nombre);

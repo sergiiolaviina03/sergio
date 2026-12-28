@@ -30,7 +30,7 @@ PERSONA = {'Responsable en Nodavecta': NEG['empresa']['responsable'], 'Firma Nod
 # ops/mes, min manual, min auto, % excepciones, min por excepción, inversión, terceros/mes, puntuaciones
 PROCESOS = [
  ('p1','Captura y registro de facturas de proveedor',420,6,1.5,15,5, None,TERCEROS,(5,3,4,4,5,4,None,3,3)),
- ('p2','Recordatorios de cobro',90,7,1,10,8, 1900,9,(4,3,2,3,4,4,None,2,3)),
+ ('p2','Recordatorios de cobro',90,7,1,10,8, 1900,9,(4,3,3,3,4,4,None,2,3)),
  ('p3','Pedidos recibidos por correo',600,5,1.5,25,5, 5200,40,(5,3,4,4,3,3,None,4,4)),
  ('p4','Informe semanal de ventas',4,150,20,0,0, 1900,10,(3,5,1,2,4,4,None,2,1)),
  ('p5','Alta de clientes nuevos',12,25,8,20,10, 1900,10,(3,4,1,2,2,2,None,3,3)),

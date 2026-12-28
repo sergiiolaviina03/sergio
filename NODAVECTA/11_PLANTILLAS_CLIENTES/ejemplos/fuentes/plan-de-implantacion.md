@@ -26,6 +26,8 @@ aviso: EJEMPLO FICTICIO. La empresa, las personas, las fechas y las cifras son i
 | Marcha en paralelo | 11 a 17-03-2027 | Administración | Comparación diaria | 5 días sin diferencias sin explicar |
 | Aceptación | 18-03-2027 | Lucía Ferrer | Acta | Firma |
 
+Plazos orientativos: el que obliga es el de cada propuesta. No cuentan los días de espera de accesos, ejemplos o respuestas del cliente. Cada entregable se aprueba o rechaza por escrito en 5 días laborables, según el contrato.
+
 ## Riesgos
 
 | Riesgo | Señal | Respuesta |

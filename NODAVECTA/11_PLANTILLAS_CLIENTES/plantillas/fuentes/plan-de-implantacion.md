@@ -26,6 +26,8 @@ aviso: PLANTILLA. Sustituir todos los campos entre corchetes y borrar las notas 
 | Marcha en paralelo | [F6] | [R6] | Comparación diaria | 5 días sin diferencias sin explicar |
 | Aceptación | [F7] | [R7] | Acta | Firma |
 
+Plazos orientativos: el que obliga es el de cada propuesta. No cuentan los días de espera de accesos, ejemplos o respuestas del cliente. Cada entregable se aprueba o rechaza por escrito en 5 días laborables, según el contrato.
+
 ## Riesgos
 
 | Riesgo | Señal | Respuesta |

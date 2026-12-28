@@ -1,8 +1,6 @@
 (function () {
   'use strict';
   var d = document, q = new URLSearchParams(location.search);
-  if (q.get('local') && d.getElementById('aviso-local')) d.getElementById('aviso-local').hidden = false;
-
   var MSG = function (c) {
     var v = c.validity;
     if (c.type === 'checkbox') return v.valueMissing ? 'Necesitamos tu aceptación para poder responderte.' : '';
@@ -18,8 +16,7 @@
   d.querySelectorAll('.f-envio').forEach(function (f) {
     f.noValidate = true;
     var estado = f.querySelector('.estado-form');
-    var sol = q.get('solucion') || q.get('sector');
-    ['solucion', 'sector'].forEach(function (n) { if (q.get(n) && f.elements[n]) f.elements[n].value = sol; });
+    ['solucion', 'sector'].forEach(function (n) { if (q.get(n) && f.elements[n]) f.elements[n].value = q.get(n); });
     var campos = function () { return Array.prototype.filter.call(f.elements, function (c) { return c.name && c.type !== 'hidden' && c.type !== 'submit' && c.name !== 'web'; }); };
     var valida = function (c) {
       var m = MSG(c), caja = c.closest('.campo') || c.closest('.check').parentNode, id = 'err-' + c.name, p = d.getElementById(id);
@@ -36,7 +33,12 @@
       if (malos.length) { ev.preventDefault(); estado.textContent = 'Revisa ' + malos.length + (malos.length === 1 ? ' campo.' : ' campos.'); malos[0].focus(); return; }
       if (f.elements.web.value) { ev.preventDefault(); estado.textContent = 'Solicitud no enviada.'; return; }
       var modo = f.getAttribute('data-modo');
-      if (modo === 'local') { ev.preventDefault(); location.href = NV.url('/gracias/') + '?local=1'; return; }
+      if (modo === 'local') {
+        ev.preventDefault();
+        estado.textContent = '';
+        estado.appendChild(NV.el('p', 'No se ha enviado nada. Tus datos son válidos, pero esta es la versión local y todavía no hay un servicio que reciba el formulario. Lo que has escrito sigue en la página.', 'callout aviso'));
+        return;
+      }
       if (modo === 'endpoint') {
         ev.preventDefault();
         var b = f.querySelector('button[type="submit"]'); b.disabled = true; estado.textContent = 'Enviando…';

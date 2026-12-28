@@ -50,6 +50,8 @@ fin: {{Resultado actual::Asiento registrado en el programa de gestión}}
 
 ## 5. Puntuación de procesos
 
+Cada criterio se puntúa de 1 a 5 con las anclas del informe de oportunidades, a partir de datos observados.
+
 | Proceso | Índice NODA | Banda |
 |---|---|---|
 | {{Proceso 1::{p1_nombre}}} | {{Índice 1::{p1_idx}}} | {{Banda 1::{p1_banda}}} |

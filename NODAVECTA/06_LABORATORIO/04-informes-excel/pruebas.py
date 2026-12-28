@@ -12,6 +12,12 @@ class Excel(CasoDemo):
         self.assertIn('tienda_sur_danado.xlsx', self.ids(r))
         self.assertIn('tienda_norte.xlsx!23', self.ids(r))
 
+    def test_detalle_sin_celdas_de_relleno(self):
+        r = self.run_demo()
+        detalle = next(x['detalle'] for x in r['excepciones'] if x['id'] == 'tienda_norte.xlsx!23')
+        self.assertEqual(detalle, 'Contenido: 32/11/2026 | Mochila | 1 | 32,00 € | Sergio P.')
+        self.assertNotIn('None', str(r['excepciones']))
+
     def test_informe_con_formulas(self):
         self.run_demo()
         ws = load_workbook(self.salida / 'informe_ventas.xlsx')['Resumen']
