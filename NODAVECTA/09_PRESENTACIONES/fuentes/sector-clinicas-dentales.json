@@ -1,0 +1,182 @@
+{
+ "titulo": "Nodavecta · Clínicas dentales",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Clínicas con varios gabinetes, tratamientos por fases, presupuestos y financiación. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Agenda más llena y presupuestos con seguimiento, sin convertir la consulta en un centro de llamadas.",
+   "kicker": "Automatización por sector",
+   "titulo": "Clínicas dentales",
+   "sub": "El sillón vacío no se recupera; el recordatorio a tiempo sí se puede poner."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Huecos por cancelaciones de última hora; Presupuestos de tratamiento sin seguimiento; Pacientes que no vuelven a revisión; Caja con varios medios de pago. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Cancelaciones tardías",
+     "d": "Sillón parado y agenda descuadrada"
+    },
+    {
+     "t": "Presupuestos parados",
+     "d": "Tratamientos explicados que no se empiezan"
+    },
+    {
+     "t": "Revisiones olvidadas",
+     "d": "El paciente deja de venir sin avisar"
+    },
+    {
+     "t": "Caja sin cuadrar",
+     "d": "Diferencias que se buscan al final del día"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Confirmación de cita y lista de espera; Seguimiento respetuoso de presupuestos; Aviso de revisión a quien lo autorizó; Cuadre diario.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "El sillón queda vacío sin tiempo de reacción",
+    "El presupuesto se entrega y no se retoma",
+    "La revisión depende de la memoria",
+    "Se cuadra a mano con varios medios de pago"
+   ],
+   "despues": [
+    "Confirmación y lista de espera",
+    "Seguimiento respetuoso y con fecha",
+    "Aviso solo a quien lo autorizó",
+    "Cuadre diario con diferencias señaladas"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Cita creada el mismo día; Número erróneo; Respuesta con una pregunta libre. Necesitaremos: Consentimiento o base para el canal; Teléfonos correctos. Plazo orientativo: 6 a 12 días laborables.",
+   "kicker": "Primer flujo candidato · ATC-08",
+   "titulo": "Recordatorio y confirmación de citas",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Cita a 48 horas"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Enviar recordatorio con respuesta"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Procesar confirmación o cancelación"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Llamar a quien no responde en casos clave"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Agenda actualizada"
+    }
+   ],
+   "pie": "Decide una persona: Recepción decide a quién llamar y cómo cubrir el hueco."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Gestión de citas y reservas solicitadas por correo",
+     "Cuadrar una cita exige varios mensajes de ida y vuelta.",
+     "Recepción atiende urgencias, cambios complejos y cualquier dato sensible."
+    ],
+    [
+     "Reactivación de clientes inactivos con revisión",
+     "Clientes que compraban dejan de hacerlo y nadie lo ve.",
+     "Una persona aprueba la lista y puede quitar a quien no proceda."
+    ],
+    [
+     "Seguimiento de presupuestos enviados",
+     "Se envían ofertas y nadie vuelve a preguntar.",
+     "El comercial decide el mensaje y el momento."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 08-crm: Importa los contactos, los une por email, puntúa, asigna etapa y crea la siguiente tarea con fecha. En la ejecución: 4 contactos · 3 cualificados · 4 tareas con fecha. Decir en voz alta: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API. Puntuación de ejemplo con reglas fijas, no predictiva. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 08 · datos ficticios",
+   "titulo": "Contactos y seguimiento comercial (CRM)",
+   "imagen": "../img/08-crm-res.png",
+   "puntos": [
+    "La misma lógica para presupuestos: nadie sin siguiente paso con fecha.",
+    "2 a revisar"
+   ],
+   "pie": "Datos ficticios. Límite: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "2→0,3",
+     "t": "minutos por caso (400 casos al mes)"
+    },
+    {
+     "n": "11 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "1.900",
+     "t": "€ de implantación, desde; terceros 10 a 60 €/mes"
+    }
+   ],
+   "pie": "Una hora de gabinete vacía tiene un coste directo; basta anotar durante dos semanas las ausencias para calcular el caso propio. Cifras propias, no de clientes; coste hora supuesto: 18 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Datos de salud y de menores con consentimiento del representante"
+    ],
+    [
+     "Las comunicaciones de revisión requieren base válida y no deben revelar tratamientos"
+    ],
+    [
+     "La publicidad sanitaria está regulada y varía por comunidad autónoma"
+    ],
+    [
+     "El plan de tratamiento es siempre decisión del profesional"
+    ]
+   ],
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día. En sanidad no se propone piloto sin auditoría previa.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Agenda más llena y presupuestos con seguimiento, sin convertir la consulta en un centro de llamadas.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas las ausencias y los presupuestos sin seguimiento",
+    "Auditoría y análisis de protección de datos",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

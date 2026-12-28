@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Talleres mecánicos",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Talleres de automóvil, moto, chapa y pintura con cita previa y repuestos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Menos interrupciones en el elevador y presupuestos por escrito.",
+   "kicker": "Automatización por sector",
+   "titulo": "Talleres mecánicos",
+   "sub": "El cliente aprueba desde el móvil y el mecánico no deja la llave para coger el teléfono."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Llamadas para saber si está el coche; Presupuestos de palabra; Recambios que faltan; Clientes que no vuelven. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "¿Está ya el coche?",
+     "d": "El elevador se para por el teléfono"
+    },
+    {
+     "t": "Presupuestos de palabra",
+     "d": "Discusiones al entregar el coche"
+    },
+    {
+     "t": "Recambios que faltan",
+     "d": "El coche ocupa sitio esperando la pieza"
+    },
+    {
+     "t": "Clientes que no vuelven",
+     "d": "Las revisiones se hacen en otro taller"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Cita y recordatorio; Presupuesto desde baremo propio; Stock mínimo; Aviso de revisión autorizado.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "El mecánico deja la llave para coger el teléfono",
+    "El precio se da de palabra",
+    "La falta se descubre con el coche abierto",
+    "La próxima revisión nadie la recuerda"
+   ],
+   "despues": [
+    "Cita y aviso de estado",
+    "Presupuesto escrito desde baremo propio",
+    "Stock mínimo con alerta",
+    "Aviso autorizado de revisión"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Urgencia descrita en el mensaje; Cita para un menor; Cliente que propone una hora fuera de horario. Necesitaremos: Agenda digital única; Duración por tipo de servicio. Plazo orientativo: 10 a 20 días laborables.",
+   "kicker": "Primer flujo candidato · COR-09",
+   "titulo": "Gestión de citas y reservas solicitadas por correo",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Petición de cita"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Identificar servicio y preferencia"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Ofrecer huecos libres"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Atender casos especiales"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Comprobar que el hueco sigue libre"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Cita creada y confirmada"
+    }
+   ],
+   "pie": "Decide una persona: Recepción atiende urgencias, cambios complejos y cualquier dato sensible."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Recordatorio y confirmación de citas",
+     "Las ausencias sin aviso dejan huecos vacíos que no se pueden recuperar.",
+     "Recepción decide a quién llamar y cómo cubrir el hueco."
+    ],
+    [
+     "Generación de presupuestos desde tarifa y plantilla",
+     "Cada presupuesto se monta copiando uno anterior, con precios viejos y horas de retraso.",
+     "El comercial revisa alcance y precio antes de enviar."
+    ],
+    [
+     "Control de stock con alertas de reposición",
+     "Las roturas se descubren al ir a servir y sobra de lo que no rota.",
+     "Compras aprueba cada pedido y corrige por contexto."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 03-presupuestos: Lee la solicitud, localiza cada concepto en la tarifa, calcula descuentos, IVA y margen y genera el PDF. Si algo no cuadra, lo para. En la ejecución: 5 solicitudes · 1 presupuestos emitidos · 4 a revisión humana. Decir en voz alta: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación. Tarifa y reglas de descuento de ejemplo. No envía el presupuesto. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 03 · datos ficticios",
+   "titulo": "Presupuestos a partir de solicitudes",
+   "imagen": "../img/03-presupuestos-res.png",
+   "puntos": [
+    "El presupuesto sale por escrito; el cliente lo autoriza antes de reparar.",
+    "4 a revisión humana"
+   ],
+   "pie": "Datos ficticios. Límite: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "5→1",
+     "t": "minutos por caso (260 casos al mes)"
+    },
+    {
+     "n": "17 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.400",
+     "t": "€ de implantación, desde; terceros 12 a 50 €/mes"
+    }
+   ],
+   "pie": "Cada interrupción evitada es tiempo de taller facturable; hay que contarlas durante una semana antes de prometer nada. Cifras propias, no de clientes; coste hora supuesto: 18 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Autorización expresa del cliente antes de reparar y presupuesto conforme a la normativa de talleres"
+    ],
+    [
+     "Fotografías sin datos personales innecesarios"
+    ],
+    [
+     "Programas de gestión cerrados pueden exigir exportación manual"
+    ],
+    [
+     "El diagnóstico técnico es del mecánico"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Menos interrupciones en el elevador y presupuestos por escrito.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas las interrupciones al mecánico durante una semana",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

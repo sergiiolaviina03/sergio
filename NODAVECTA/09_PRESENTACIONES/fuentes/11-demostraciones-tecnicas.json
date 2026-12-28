@@ -1,0 +1,326 @@
+{
+ "titulo": "Nodavecta · Demostraciones técnicas",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Elegir 2 o 3 según el interés; no recorrer las 15. Arrancar: cd 06_LABORATORIO y python3 app.py.",
+   "kicker": "Demostraciones técnicas",
+   "titulo": "15 demos que se ejecutan",
+   "sub": "En local, con datos ficticios y límites declarados."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Público técnico: enseñar registro.jsonl tras ejecutar.",
+   "kicker": "Arquitectura",
+   "titulo": "Todas siguen el mismo patrón",
+   "puntos": [
+    {
+     "t": "Entrada",
+     "d": "Ficheros que se pueden editar o sustituir."
+    },
+    {
+     "t": "Reglas y controles",
+     "d": "Comprobaciones explícitas; sin modelo de lenguaje."
+    },
+    {
+     "t": "Cola de decisión",
+     "d": "Lo dudoso espera a una persona."
+    },
+    {
+     "t": "Registro",
+     "d": "Cada ejecución deja traza y ficheros de salida."
+    }
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Preguntar cuál quieren ver en vivo.",
+   "kicker": "Índice",
+   "titulo": "Demos 1 a 5",
+   "filas": [
+    [
+     "Demo",
+     "Qué hace",
+     "Límite principal"
+    ],
+    [
+     "Lectura y registro de facturas",
+     "Las facturas de proveedores se teclean a mano y los errores aparecen al cierre.",
+     "Solo PDF con texto: no hay OCR; los escaneados van a revisión."
+    ],
+    [
+     "Triaje y borradores de correo",
+     "El buzón compartido mezcla pedidos, incidencias y publicidad; lo urgente se pierde.",
+     "Clasificación por palabras clave ponderadas, sin modelo de lenguaje: no entiende ironías ni contexto."
+    ],
+    [
+     "Presupuestos a partir de solicitudes",
+     "Preparar un presupuesto exige buscar precios, calcular descuentos y maquetar; se envían tarde.",
+     "Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación."
+    ],
+    [
+     "Consolidación de Excel e informe",
+     "Cada tienda envía su Excel con columnas, fechas e importes distintos; consolidar lleva una mañana.",
+     "Reconoce los nombres de columna de una lista de sinónimos ampliable."
+    ],
+    [
+     "Limpieza de duplicados de clientes",
+     "El mismo cliente aparece tres veces con distintas grafías; se duplican envíos y se pierde el historial.",
+     "No modifica el fichero original: genera una propuesta y una tabla de correspondencias."
+    ]
+   ],
+   "pie": "Datos ficticios."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Preguntar cuál quieren ver en vivo.",
+   "kicker": "Índice",
+   "titulo": "Demos 6 a 10",
+   "filas": [
+    [
+     "Demo",
+     "Qué hace",
+     "Límite principal"
+    ],
+    [
+     "Registro y escalado de incidencias",
+     "Las incidencias llegan por varios canales, nadie sabe cuál va primero ni cuándo vence.",
+     "Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija."
+    ],
+    [
+     "Asistente sobre documentación interna",
+     "El equipo pregunta lo mismo a las mismas personas porque nadie encuentra el procedimiento.",
+     "No usa un modelo de lenguaje: no redacta ni resume, cita frases literales."
+    ],
+    [
+     "Contactos y seguimiento comercial (CRM)",
+     "Los contactos de la web, ferias y teléfono se apuntan en sitios distintos y se olvida llamar.",
+     "CRM de demostración en SQLite; en un cliente se conecta a su CRM por API."
+    ],
+    [
+     "Conciliación bancaria",
+     "Puntear el extracto contra las facturas es lento y los cobros parciales o agrupados se atascan.",
+     "Solo cobros (importes positivos); los pagos se listan aparte."
+    ],
+    [
+     "Archivo y vencimientos administrativos",
+     "«scan_0032.pdf», «contrato FINAL bueno.txt»: nadie encuentra nada y los contratos se renuevan solos.",
+     "No borra ni mueve los originales: copia."
+    ]
+   ],
+   "pie": "Datos ficticios."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Preguntar cuál quieren ver en vivo.",
+   "kicker": "Índice",
+   "titulo": "Demos 11 a 15",
+   "filas": [
+    [
+     "Demo",
+     "Qué hace",
+     "Límite principal"
+    ],
+    [
+     "Formularios validados antes de entrar al sistema",
+     "Los formularios llegan con NIF erróneos, repetidos o de robots, y alguien los limpia a mano.",
+     "No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones."
+    ],
+    [
+     "Informe mensual de dirección",
+     "El cierre del mes se monta a mano juntando ventas, cobros e incidencias y llega tarde.",
+     "Indicadores y umbrales de ejemplo, a acordar con cada cliente."
+    ],
+    [
+     "Control de existencias y reposición",
+     "Se compra por intuición: faltan unas referencias y sobran otras.",
+     "Consumo medio de los últimos 30 días; no modela estacionalidad."
+    ],
+    [
+     "Aprobación de gastos y compras",
+     "Las autorizaciones se piden de palabra o por mensajería y después nadie sabe quién aprobó qué.",
+     "Sin autenticación: en la demo quien pulsa «Aprobar» figura como responsable. En producción la identidad viene del inicio de sesión."
+    ],
+    [
+     "Agente con herramientas y supervisión",
+     "Atender una petición obliga a mirar documentación, clientes y almacén y después escribir en otro sistema.",
+     "El planificador son reglas: solo entiende las intenciones programadas. No razona ni improvisa."
+    ]
+   ],
+   "pie": "Datos ficticios."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 4 facturas en el registro · 990,55 € importe registrado · 5 a revisión humana. Problema: Las facturas de proveedores se teclean a mano y los errores aparecen al cierre. Qué hace: Lee cada PDF, extrae emisor, NIF, número, fecha e importes, comprueba cuadres y duplicados y genera el registro. Decir en voz alta: Solo PDF con texto: no hay OCR; los escaneados van a revisión. La extracción usa reglas sobre etiquetas habituales en castellano; un diseño de factura nuevo puede requerir ajustar reglas. Un solo tipo de IVA por factura; sin recargo de equivalencia ni rectificativas.",
+   "kicker": "Demo 01",
+   "titulo": "Lectura y registro de facturas",
+   "imagen": "../img/01-facturas-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: Solo PDF con texto: no hay OCR; los escaneados van a revisión."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 9 mensajes leídos · 4 borradores preparados · 4 a revisión humana · 0 correos enviados. Problema: El buzón compartido mezcla pedidos, incidencias y publicidad; lo urgente se pierde. Qué hace: Lee mensajes .eml, los clasifica por reglas, asigna prioridad y responsable y deja un borrador para que una persona lo revise y envíe. Decir en voz alta: Clasificación por palabras clave ponderadas, sin modelo de lenguaje: no entiende ironías ni contexto. Lee ficheros .eml; la conexión a un buzón real (IMAP o Microsoft 365) se configura en el proyecto del cliente. Nunca envía: solo genera borradores.",
+   "kicker": "Demo 02",
+   "titulo": "Triaje y borradores de correo",
+   "imagen": "../img/02-correos-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: Clasificación por palabras clave ponderadas, sin modelo de lenguaje: no entiende ironías ni contexto."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 5 solicitudes · 1 presupuestos emitidos · 4 a revisión humana. Problema: Preparar un presupuesto exige buscar precios, calcular descuentos y maquetar; se envían tarde. Qué hace: Lee la solicitud, localiza cada concepto en la tarifa, calcula descuentos, IVA y margen y genera el PDF. Si algo no cuadra, lo para. Decir en voz alta: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación. Tarifa y reglas de descuento de ejemplo. No envía el presupuesto.",
+   "kicker": "Demo 03",
+   "titulo": "Presupuestos a partir de solicitudes",
+   "imagen": "../img/03-presupuestos-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 62 filas consolidadas · 1.960,10 € ventas totales · 5 filas apartadas. Problema: Cada tienda envía su Excel con columnas, fechas e importes distintos; consolidar lleva una mañana. Qué hace: Detecta la cabecera y las columnas de cada libro, normaliza fechas e importes, aparta las filas dudosas y genera un informe con fórmulas y gráfico. Decir en voz alta: Reconoce los nombres de columna de una lista de sinónimos ampliable. Solo .xlsx (no .xls ni macros). Las fórmulas del informe se calculan al abrirlo en Excel o LibreOffice.",
+   "kicker": "Demo 04",
+   "titulo": "Consolidación de Excel e informe",
+   "imagen": "../img/04-informes-excel-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: Reconoce los nombres de columna de una lista de sinónimos ampliable."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 11 registros de entrada · 9 clientes distintos · 2 uniones · 1 parejas por decidir. Problema: El mismo cliente aparece tres veces con distintas grafías; se duplican envíos y se pierde el historial. Qué hace: Normaliza nombres, teléfonos y NIF, puntúa parejas, une solo las seguras y propone las dudosas para decidir. Decir en voz alta: No modifica el fichero original: genera una propuesta y una tabla de correspondencias. Similitud de cadenas, sin conocimiento externo: dos empresas con nombres casi iguales pueden requerir revisión. Comparación por bloques pensada para miles, no millones, de registros.",
+   "kicker": "Demo 05",
+   "titulo": "Limpieza de duplicados de clientes",
+   "imagen": "../img/05-duplicados-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: No modifica el fichero original: genera una propuesta y una tabla de correspondencias."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 8 avisos · 3 vencidas · 3 escalados nuevos · 2 para triaje humano. Problema: Las incidencias llegan por varios canales, nadie sabe cuál va primero ni cuándo vence. Qué hace: Clasifica cada incidencia, calcula la fecha límite en horario laborable, agrupa repetidas y marca las vencidas. Decir en voz alta: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija. Clasificación por palabras clave; los casos sin señal van a una persona. No envía avisos: los prepara.",
+   "kicker": "Demo 06",
+   "titulo": "Registro y escalado de incidencias",
+   "imagen": "../img/06-incidencias-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 8 fragmentos indexados · 6 respuestas con cita · 3 abstenciones o rechazos. Problema: El equipo pregunta lo mismo a las mismas personas porque nadie encuentra el procedimiento. Qué hace: Busca en los documentos, responde con frases literales citando documento y apartado y se abstiene si no hay evidencia. No usa un LLM. Decir en voz alta: No usa un modelo de lenguaje: no redacta ni resume, cita frases literales. La búsqueda es léxica (BM25): sinónimos no presentes en el texto pueden provocar abstención. Los umbrales de evidencia están ajustados a este corpus; hay que calibrarlos con preguntas reales del cliente. La detección de instrucciones inyectadas es por patrones y no es infalible.",
+   "kicker": "Demo 07",
+   "titulo": "Asistente sobre documentación interna",
+   "imagen": "../img/07-asistente-documental-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: No usa un modelo de lenguaje: no redacta ni resume, cita frases literales."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 4 contactos · 3 cualificados · 4 tareas con fecha · 2 a revisar. Problema: Los contactos de la web, ferias y teléfono se apuntan en sitios distintos y se olvida llamar. Qué hace: Importa los contactos, los une por email, puntúa, asigna etapa y crea la siguiente tarea con fecha. Decir en voz alta: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API. Puntuación de ejemplo con reglas fijas, no predictiva.",
+   "kicker": "Demo 08",
+   "titulo": "Contactos y seguimiento comercial (CRM)",
+   "imagen": "../img/08-crm-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 4/8 cobros conciliados · 3 por decidir · 3.775,00 € pendiente de cobro. Problema: Puntear el extracto contra las facturas es lento y los cobros parciales o agrupados se atascan. Qué hace: Casa por referencia, importe y nombre, detecta cobros agrupados y comisiones y propone las parejas dudosas. Decir en voz alta: Solo cobros (importes positivos); los pagos se listan aparte. Agrupaciones de hasta 3 facturas. El extracto se exporta a CSV desde la banca online; no hay conexión bancaria.",
+   "kicker": "Demo 09",
+   "titulo": "Conciliación bancaria",
+   "imagen": "../img/09-conciliacion-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: Solo cobros (importes positivos); los pagos se listan aparte."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 8 documentos · 5 archivados · 3 vencidos o por vencer · 2 a revisión. Problema: «scan_0032.pdf», «contrato FINAL bueno.txt»: nadie encuentra nada y los contratos se renuevan solos. Qué hace: Lee cada documento, lo clasifica, guarda una copia con nombre normalizado y avisa de los vencimientos próximos. Decir en voz alta: No borra ni mueve los originales: copia. Reconoce los tipos definidos en reglas (contrato, factura, nómina, póliza, acta). No hay OCR para documentos escaneados.",
+   "kicker": "Demo 10",
+   "titulo": "Archivo y vencimientos administrativos",
+   "imagen": "../img/10-tareas-admin-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: No borra ni mueve los originales: copia."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 2 altas válidas · 1 robots filtrados · 1 repetidos sin efecto · 6 rechazados o a revisar. Problema: Los formularios llegan con NIF erróneos, repetidos o de robots, y alguien los limpia a mano. Qué hace: Valida cada envío, filtra robots, exige consentimiento, evita duplicados y prepara el acuse de recibo. Decir en voz alta: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones. Comprueba el formato de NIF e IBAN, no que existan. El texto de consentimiento debe revisarlo un jurista.",
+   "kicker": "Demo 11",
+   "titulo": "Formularios validados antes de entrar al sistema",
+   "imagen": "../img/11-formularios-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 7.238,00 € ventas del mes · -20,3% frente al mes anterior · 3 alertas · 2 filas excluidas. Problema: El cierre del mes se monta a mano juntando ventas, cobros e incidencias y llega tarde. Qué hace: Calcula los indicadores del último mes, los compara con el anterior, dispara alertas por umbral y genera PDF y Excel. Decir en voz alta: Indicadores y umbrales de ejemplo, a acordar con cada cliente. Las alertas señalan desviaciones; no explican las causas. Texto generado por plantillas, sin modelo de lenguaje.",
+   "kicker": "Demo 12",
+   "titulo": "Informe mensual de dirección",
+   "imagen": "../img/12-informe-direccion-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: Indicadores y umbrales de ejemplo, a acordar con cada cliente."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 7 referencias · 4 roturas previstas · 3 pedidos propuestos · 4 por decidir o corregir. Problema: Se compra por intuición: faltan unas referencias y sobran otras. Qué hace: Calcula existencias desde los movimientos, estima el consumo, detecta roturas previstas y prepara pedidos para aprobar. Decir en voz alta: Consumo medio de los últimos 30 días; no modela estacionalidad. Los pedidos se generan como borrador: no se envían.",
+   "kicker": "Demo 13",
+   "titulo": "Control de existencias y reposición",
+   "imagen": "../img/13-inventario-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: Consumo medio de los últimos 30 días; no modela estacionalidad."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 6 solicitudes · 1 aprobadas · 3 pendientes de una persona · 6 apuntes de auditoría. Problema: Las autorizaciones se piden de palabra o por mensajería y después nadie sabe quién aprobó qué. Qué hace: Aplica las reglas de cada solicitud, aprueba solo lo menor, pide decisión a quien corresponde y deja un registro que delata manipulaciones. Decir en voz alta: Sin autenticación: en la demo quien pulsa «Aprobar» figura como responsable. En producción la identidad viene del inicio de sesión. La cadena de hashes detecta cambios en el registro, no los impide.",
+   "kicker": "Demo 14",
+   "titulo": "Aprobación de gastos y compras",
+   "imagen": "../img/14-aprobaciones-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: Sin autenticación: en la demo quien pulsa «Aprobar» figura como responsable. En producción la identidad viene del inicio de sesión."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En la ejecución: 8 peticiones · 12 pasos trazados · 0 acciones ejecutadas · 5 esperan a una persona. Problema: Atender una petición obliga a mirar documentación, clientes y almacén y después escribir en otro sistema. Qué hace: Entiende la petición por reglas, consulta herramientas de lectura, propone las acciones de escritura y solo las ejecuta si una persona las aprueba. No usa un LLM. Decir en voz alta: El planificador son reglas: solo entiende las intenciones programadas. No razona ni improvisa. Las acciones escriben en ficheros locales de la demo. La detección de inyección por patrones es un apoyo; la barrera real son los permisos y la aprobación.",
+   "kicker": "Demo 15",
+   "titulo": "Agente con herramientas y supervisión",
+   "imagen": "../img/15-agente-res.png",
+   "puntos": [],
+   "pie": "Datos ficticios. Límite: El planificador son reglas: solo entiende las intenciones programadas. No razona ni improvisa."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Enseñar la cola de decisión de la demo 14 y aprobar o rechazar un caso en vivo.",
+   "kicker": "Excepciones",
+   "titulo": "Aprobaciones: cada caso, su responsable",
+   "imagen": "../img/14-aprobaciones-exc.png",
+   "puntos": [],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Enseñar la cola de decisión de la demo 06 y aprobar o rechazar un caso en vivo.",
+   "kicker": "Excepciones",
+   "titulo": "Incidencias: lo ambiguo no se asigna",
+   "imagen": "../img/06-incidencias-exc.png",
+   "puntos": [],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Enseñar la cola de decisión de la demo 07 y aprobar o rechazar un caso en vivo.",
+   "kicker": "Excepciones",
+   "titulo": "Documentación: abstenerse también es responder",
+   "imagen": "../img/07-asistente-documental-exc.png",
+   "puntos": [],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "¿Qué caso vuestro lo rompería?",
+   "sub": "Esa excepción es el principio de la propuesta.",
+   "pasos": [
+    "Anotar la excepción",
+    "Probarla con datos de ejemplo vuestros",
+    "Acotar un piloto"
+   ]
+  }
+ ]
+}

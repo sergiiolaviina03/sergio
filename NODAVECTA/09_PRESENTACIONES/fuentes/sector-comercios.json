@@ -1,0 +1,182 @@
+{
+ "titulo": "Nodavecta · Comercios y tiendas físicas",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Tiendas de barrio, pequeñas cadenas y puntos de venta especializados. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Menos tiempo en la trastienda y más en el mostrador.",
+   "kicker": "Automatización por sector",
+   "titulo": "Comercios y tiendas físicas",
+   "sub": "Pedir lo justo antes de quedarse sin ello."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Roturas y sobrestock; Facturas de compra sin revisar; Escaparate digital abandonado; Clientes habituales que dejan de venir. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Roturas y sobrestock",
+     "d": "Falta lo que se vende y sobra lo que no"
+    },
+    {
+     "t": "Compras sin revisar",
+     "d": "Se paga de más sin enterarse"
+    },
+    {
+     "t": "Escaparate digital",
+     "d": "El negocio parece cerrado en internet"
+    },
+    {
+     "t": "Clientes que no vuelven",
+     "d": "La caja baja poco a poco"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Alertas de reposición; Cruce de compras; Calendario de publicaciones; Aviso a clientes que lo consintieron.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "Se pide por intuición",
+    "La factura de compra se paga sin cotejar",
+    "Las redes se publican cuando hay hueco",
+    "El habitual deja de venir sin que se note"
+   ],
+   "despues": [
+    "Alerta de reposición con datos",
+    "Cruce de compras y recepción",
+    "Calendario preparado y aprobado",
+    "Aviso a quien lo consintió"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Estacionalidad o promoción; Proveedor sin existencias; Merma no registrada. Necesitaremos: Movimientos registrados en el momento; Inventario inicial contado; Plazos de proveedor. Plazo orientativo: 10 a 22 días laborables.",
+   "kicker": "Primer flujo candidato · OPE-01",
+   "titulo": "Control de stock con alertas de reposición",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Movimiento de stock"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Actualizar existencias y consumo medio"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Calcular punto de reposición"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Compras ajusta y confirma pedido"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Pedido propuesto enviado"
+    }
+   ],
+   "pie": "Decide una persona: Compras aprueba cada pedido y corrige por contexto."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Cruce de albaranes, pedidos y facturas de compra",
+     "Se pagan facturas con precios o cantidades distintos de lo pedido y recibido.",
+     "Compras decide si reclama al proveedor o acepta el cambio de precio."
+    ],
+    [
+     "Cuadre de caja y cobros por canal",
+     "Efectivo, tarjeta y plataformas no cuadran con las ventas y se revisa de noche.",
+     "El encargado justifica y firma el cierre."
+    ],
+    [
+     "Calendario y programación de publicaciones",
+     "Se publica a ráfagas, sin aprobación clara y entrando en cada red por separado.",
+     "El responsable aprueba cada pieza y puede detener la cola."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 13-inventario: Calcula existencias desde los movimientos, estima el consumo, detecta roturas previstas y prepara pedidos para aprobar. En la ejecución: 7 referencias · 4 roturas previstas · 3 pedidos propuestos. Decir en voz alta: Consumo medio de los últimos 30 días; no modela estacionalidad. Los pedidos se generan como borrador: no se envían. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 13 · datos ficticios",
+   "titulo": "Control de existencias y reposición",
+   "imagen": "../img/13-inventario-res.png",
+   "puntos": [
+    "El punto de venta exporta; el flujo calcula y propone el pedido.",
+    "4 por decidir o corregir"
+   ],
+   "pie": "Datos ficticios. Límite: Consumo medio de los últimos 30 días; no modela estacionalidad."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "12→3",
+     "t": "minutos por caso (120 casos al mes)"
+    },
+    {
+     "n": "18 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.400",
+     "t": "€ de implantación, desde; terceros 0 a 35 €/mes"
+    }
+   ],
+   "pie": "En comercios pequeños el retorno es ajustado: suele convenir un único flujo barato y no un proyecto amplio. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Depende de que el punto de venta permita exportar"
+    ],
+    [
+     "Los inventarios teóricos fallan sin recuentos"
+    ],
+    [
+     "Programa de fidelización solo con información y base válida"
+    ],
+    [
+     "Presupuestos contenidos que obligan a priorizar"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Menos tiempo en la trastienda y más en el mostrador.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas las referencias que se rompen y las que sobran",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

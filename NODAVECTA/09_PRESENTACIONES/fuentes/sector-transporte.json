@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Transporte de mercancías y viajeros",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Empresas de flota, autónomos agrupados y agencias de transporte. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Facturar antes y planificar con los datos delante.",
+   "kicker": "Automatización por sector",
+   "titulo": "Transporte de mercancías y viajeros",
+   "sub": "La entrega de hoy, facturable hoy, con su firma."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Albaranes firmados que tardan; Planificación a mano; Pedidos de clientes en texto libre; Carnés y revisiones que caducan. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Albaranes que tardan",
+     "d": "Se factura y se cobra más tarde"
+    },
+    {
+     "t": "Planificación a mano",
+     "d": "Kilómetros en vacío y cambios de última hora"
+    },
+    {
+     "t": "Pedidos en texto libre",
+     "d": "Encargos mal copiados"
+    },
+    {
+     "t": "Caducidades",
+     "d": "Un vehículo o un conductor no puede salir"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Prueba de entrega en móvil; Propuesta de rutas; Extracción de encargos; Avisos de vencimientos.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "El albarán firmado llega con el camión",
+    "Las rutas se montan de memoria",
+    "El encargo se copia desde un correo",
+    "El carné caduca sin previo aviso"
+   ],
+   "despues": [
+    "Prueba de entrega desde el móvil",
+    "Propuesta de ruta que decide tráfico",
+    "Extracción del encargo con revisión",
+    "Avisos de vencimientos"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Entrega parcial; Receptor que no firma; Móvil sin batería. Necesitaremos: Servicios identificados con código; Aceptación del cliente de la prueba digital. Plazo orientativo: 10 a 22 días laborables.",
+   "kicker": "Primer flujo candidato · OPE-12",
+   "titulo": "Seguimiento de envíos y prueba de entrega",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Entrega realizada"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Capturar firma, foto y hora"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Asociar con el servicio"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Revisar entregas con incidencia"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Marcar como facturable"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Cliente con justificante"
+    }
+   ],
+   "pie": "Decide una persona: Tráfico resuelve rechazos y reclamaciones."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Planificación asistida de rutas y visitas",
+     "Las rutas se arman de memoria, con kilómetros de más y franjas incumplidas.",
+     "El jefe de tráfico decide la ruta final."
+    ],
+    [
+     "Extracción de pedidos recibidos por correo",
+     "Los clientes piden en texto libre o con hojas adjuntas y alguien lo transcribe.",
+     "Ventas confirma cantidades atípicas y referencias no casadas antes de grabar."
+    ],
+    [
+     "Vencimientos de formación, certificados y reconocimientos",
+     "Un carné o curso obligatorio caduca y se detecta en una inspección.",
+     "El responsable decide la asignación; la herramienta solo advierte."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 11-formularios: Valida cada envío, filtra robots, exige consentimiento, evita duplicados y prepara el acuse de recibo. En la ejecución: 2 altas válidas · 1 robots filtrados · 1 repetidos sin efecto. Decir en voz alta: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones. Comprueba el formato de NIF e IBAN, no que existan. El texto de consentimiento debe revisarlo un jurista. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 11 · datos ficticios",
+   "titulo": "Formularios validados antes de entrar al sistema",
+   "imagen": "../img/11-formularios-res.png",
+   "puntos": [
+    "Los datos de la entrega llegan validados desde un formulario móvil.",
+    "6 rechazados o a revisar"
+   ],
+   "pie": "Datos ficticios. Límite: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "3→0,8",
+     "t": "minutos por caso (600 casos al mes)"
+    },
+    {
+     "n": "22 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.400",
+     "t": "€ de implantación, desde; terceros 15 a 80 €/mes"
+    }
+   ],
+   "pie": "Adelantar una semana la facturación mejora la caja sin vender más; el efecto se calcula con la facturación mensual y el plazo actual. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Tiempos de conducción y descanso y tacógrafo según normativa"
+    ],
+    [
+     "Geolocalización de conductores solo informada y proporcionada"
+    ],
+    [
+     "Cobertura irregular en ruta"
+    ],
+    [
+     "Documentos de control de transporte con requisitos propios"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Facturar antes y planificar con los datos delante.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas los días que pasan desde la entrega hasta la factura",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

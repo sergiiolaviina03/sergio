@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Corredurías y agencias de seguros",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Mediadores que gestionan pólizas, recibos, siniestros y renovaciones con varias compañías. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Mediadores dedicados al cliente, no a los portales.",
+   "kicker": "Automatización por sector",
+   "titulo": "Corredurías y agencias de seguros",
+   "sub": "El recibo devuelto y la póliza que vence aparecen antes de que llame el cliente."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Portales de compañías sin integración; Renovaciones tardías; Siniestros con documentación dispersa; Liquidaciones por cuadrar. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Portales sin integración",
+     "d": "Horas de descarga antes de empezar a trabajar"
+    },
+    {
+     "t": "Renovaciones tardías",
+     "d": "El cliente compara por su cuenta"
+    },
+    {
+     "t": "Siniestros dispersos",
+     "d": "El asegurado llama y nadie sabe el estado"
+    },
+    {
+     "t": "Liquidaciones",
+     "d": "Diferencias que se detectan tarde"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Descarga y conciliación programadas; Aviso de vencimientos; Agente que prepara expedientes; Resumen de llamadas validado.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "Se entra portal a portal a descargar",
+    "La póliza vence sin llamada previa",
+    "La documentación del siniestro se busca",
+    "La liquidación se cuadra a mano"
+   ],
+   "despues": [
+    "Recogida programada donde se autorice",
+    "Aviso de vencimientos con margen",
+    "Agente que prepara el expediente",
+    "Cruce con diferencias señaladas"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Captcha o doble factor; Portal en mantenimiento; Cambio de diseño. Necesitaremos: Permiso de la fuente para automatizar; Credenciales en gestor de secretos. Plazo orientativo: 8 a 18 días laborables.",
+   "kicker": "Primer flujo candidato · INT-11",
+   "titulo": "Recogida programada de ficheros en portales",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Hora programada"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Conectar con cada fuente autorizada"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Descargar y nombrar"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Comprobar que no falta periodo"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Atender accesos fallidos"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Archivos disponibles para procesar"
+    }
+   ],
+   "pie": "Decide una persona: Una persona resuelve autenticaciones y renueva contraseñas."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Avisos de renovación y venta recurrente",
+     "Las renovaciones se preparan tarde y los clientes se van sin que nadie lo note.",
+     "El gestor decide condiciones y habla con el cliente."
+    ],
+    [
+     "Agente acotado para preparar expedientes",
+     "Reunir datos de cinco sitios para abrir un expediente ocupa la mayor parte del trabajo previo.",
+     "Una persona revisa la traza y ejecuta o aprueba cualquier envío o cambio."
+    ],
+    [
+     "Robot para una aplicación sin API (RPA)",
+     "Un programa antiguo o un portal externo obliga a repetir clics y teclear los mismos datos.",
+     "Una persona resuelve excepciones y decide cuándo relanzar."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 15-agente: Entiende la petición por reglas, consulta herramientas de lectura, propone las acciones de escritura y solo las ejecuta si una persona las aprueba. No usa un LLM. En la ejecución: 8 peticiones · 12 pasos trazados · 0 acciones ejecutadas. Decir en voz alta: El planificador son reglas: solo entiende las intenciones programadas. No razona ni improvisa. Las acciones escriben en ficheros locales de la demo. La detección de inyección por patrones es un apoyo; la barrera real son los permisos y la aprobación. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 15 · datos ficticios",
+   "titulo": "Agente con herramientas y supervisión",
+   "imagen": "../img/15-agente-res.png",
+   "puntos": [
+    "El agente consulta y propone; escribir solo con vuestra aprobación.",
+    "5 esperan a una persona"
+   ],
+   "pie": "Datos ficticios. Límite: El planificador son reglas: solo entiende las intenciones programadas. No razona ni improvisa."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "5→0,5",
+     "t": "minutos por caso (150 casos al mes)"
+    },
+    {
+     "n": "11 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.200",
+     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+    }
+   ],
+   "pie": "Con 150 descargas y cruces mensuales el ahorro es claro; la mejora de renovaciones es el valor mayor y el más incierto. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Secreto profesional y datos de salud en ramos de vida y salud"
+    ],
+    [
+     "La selección de riesgo, coberturas y resolución de siniestros no se deciden automáticamente"
+    ],
+    [
+     "La tarificación con IA en vida y salud es de alto riesgo en el Reglamento europeo"
+    ],
+    [
+     "Normativa de distribución de seguros y supervisión del asesoramiento"
+    ]
+   ],
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Mediadores dedicados al cliente, no a los portales.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas las descargas y cruces repetidos de cada mes",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

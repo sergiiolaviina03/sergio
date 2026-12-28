@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Industria y talleres de fabricación",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Fabricantes pequeños y medianos, mecanizado, alimentación y transformación. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Información de planta que llega a la oficina el mismo día.",
+   "kicker": "Automatización por sector",
+   "titulo": "Industria y talleres de fabricación",
+   "sub": "La avería previsible y el procedimiento vigente, a un clic."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Calidad en carpetas; Averías que paran la línea sin aviso; Precios de materia prima sin contrastar; Trazabilidad manual. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Calidad en carpetas",
+     "d": "El mismo defecto vuelve a aparecer"
+    },
+    {
+     "t": "Averías sin aviso",
+     "d": "Turno parado esperando reparación"
+    },
+    {
+     "t": "Precios sin contrastar",
+     "d": "Subidas que erosionan el margen"
+    },
+    {
+     "t": "Trazabilidad manual",
+     "d": "Horas para reconstruir un lote"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: No conformidades con responsable; Preventivo por horas de máquina; Contraste de pedido, albarán y factura; Lotes registrados.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "La no conformidad queda en una carpeta",
+    "La avería se conoce cuando para la línea",
+    "El precio de compra no se compara",
+    "El lote se apunta en papel"
+   ],
+   "despues": [
+    "No conformidad con responsable y fecha",
+    "Preventivo por horas de máquina",
+    "Cruce de pedido, albarán y factura",
+    "Lote registrado al entrar"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Causa fuera de la empresa; No conformidad repetida; Auditor que pide histórico. Necesitaremos: Procedimiento de calidad; Responsables con tiempo asignado. Plazo orientativo: 10 a 22 días laborables.",
+   "kicker": "Primer flujo candidato · OPE-09",
+   "titulo": "Control documental de calidad y no conformidades",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "No conformidad detectada"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Registrar y asignar"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Analizar causa y definir acción"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Seguir plazos"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Verificar eficacia"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Cierre documentado"
+    }
+   ],
+   "pie": "Decide una persona: Calidad analiza cada desviación, fija la acción correctora y da el cierre."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Mantenimiento preventivo programado",
+     "Las revisiones se aplazan sin querer y acaban en avería o incumplimiento.",
+     "El técnico certifica el trabajo y el encargado reprograma."
+    ],
+    [
+     "Trazabilidad de lotes y caducidades",
+     "Ante una retirada de producto no se sabe qué lotes entraron ni dónde acabaron.",
+     "El responsable de calidad decide retiradas y firma registros."
+    ],
+    [
+     "Cruce de albaranes, pedidos y facturas de compra",
+     "Se pagan facturas con precios o cantidades distintos de lo pedido y recibido.",
+     "Compras decide si reclama al proveedor o acepta el cambio de precio."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 14-aprobaciones: Aplica las reglas de cada solicitud, aprueba solo lo menor, pide decisión a quien corresponde y deja un registro que delata manipulaciones. En la ejecución: 6 solicitudes · 1 aprobadas · 3 pendientes de una persona. Decir en voz alta: Sin autenticación: en la demo quien pulsa «Aprobar» figura como responsable. En producción la identidad viene del inicio de sesión. La cadena de hashes detecta cambios en el registro, no los impide. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 14 · datos ficticios",
+   "titulo": "Aprobación de gastos y compras",
+   "imagen": "../img/14-aprobaciones-res.png",
+   "puntos": [
+    "Cada autorización con responsable y registro que delata cambios.",
+    "6 apuntes de auditoría"
+   ],
+   "pie": "Datos ficticios. Límite: Sin autenticación: en la demo quien pulsa «Aprobar» figura como responsable. En producción la identidad viene del inicio de sesión."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "25→8",
+     "t": "minutos por caso (40 casos al mes)"
+    },
+    {
+     "n": "11 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.400",
+     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+    }
+   ],
+   "pie": "Una parada evitada puede valer más que el proyecto, pero es un evento incierto: conviene justificar por horas y registros, y tratar lo demás como extra. Cifras propias, no de clientes; coste hora supuesto: 24 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "No se conecta con control de maquinaria ni con sistemas de seguridad sin ingeniería específica"
+    ],
+    [
+     "Certificaciones de calidad las mantiene la empresa y su auditor"
+    ],
+    [
+     "Redes de planta aisladas"
+    ],
+    [
+     "Formación por turnos"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Información de planta que llega a la oficina el mismo día.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas las horas de parada y los registros que faltan",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

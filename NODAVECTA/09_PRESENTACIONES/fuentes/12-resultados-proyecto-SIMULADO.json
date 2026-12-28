@@ -1,0 +1,215 @@
+{
+ "titulo": "Nodavecta · Informe de resultados (SIMULADO)",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Recordar en voz alta que es un proyecto inventado para enseñar el formato del informe. Ninguna cifra es de un cliente. ",
+   "kicker": "SIMULADO · EJEMPLO FICTICIO",
+   "titulo": "Así presentaremos los resultados",
+   "sub": "SIMULADO: «Gestoría Ejemplo» no existe y ninguna cifra es real."
+  },
+  {
+   "tipo": "frase",
+   "notas": "Recordar en voz alta que es un proyecto inventado para enseñar el formato del informe. Ninguna cifra es de un cliente. Alcance: un flujo y dos sistemas.",
+   "kicker": "SIMULADO · Encargo",
+   "titulo": "Dejar de perseguir la documentación cliente a cliente.",
+   "sub": "EJEMPLO FICTICIO: 90 carteras, piloto sobre la recogida mensual (ADM-11)."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Recordar en voz alta que es un proyecto inventado para enseñar el formato del informe. Ninguna cifra es de un cliente. ",
+   "kicker": "SIMULADO · Línea base",
+   "titulo": "Qué se midió antes",
+   "filas": [
+    [
+     "Indicador",
+     "Antes (SIMULADO)",
+     "Cómo se mide"
+    ],
+    [
+     "Minutos por cliente y mes",
+     "18",
+     "Hoja de tiempos, 2 semanas"
+    ],
+    [
+     "Clientes completos a día 10",
+     "41 de 90",
+     "Lista de pendientes"
+    ],
+    [
+     "Documentos sin identificar",
+     "12 %",
+     "Muestra de 100"
+    ],
+    [
+     "Recordatorios manuales",
+     "160 al mes",
+     "Buzón"
+    ]
+   ],
+   "pie": "SIMULADO. Sin línea base no hay resultado que presentar."
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Recordar en voz alta que es un proyecto inventado para enseñar el formato del informe. Ninguna cifra es de un cliente. ",
+   "kicker": "SIMULADO · Cambio",
+   "titulo": "Antes y después del piloto",
+   "antes": [
+    "Peticiones correo a correo",
+    "Pendientes en la cabeza de cada uno",
+    "Adjuntos sin nombre",
+    "Recordatorios cuando alguien se acuerda"
+   ],
+   "despues": [
+    "Lista de pendientes por cliente",
+    "Panel común con responsable",
+    "Subida con tipo de documento",
+    "Borradores de recordatorio que se aprueban"
+   ],
+   "pie": "SIMULADO."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Recordar en voz alta que es un proyecto inventado para enseñar el formato del informe. Ninguna cifra es de un cliente. ",
+   "kicker": "SIMULADO · Resultado",
+   "titulo": "Segundo mes tras la implantación",
+   "cifras": [
+    {
+     "n": "18→7",
+     "t": "minutos por cliente y mes"
+    },
+    {
+     "n": "16 h",
+     "t": "liberadas al mes"
+    },
+    {
+     "n": "61/90",
+     "t": "clientes que usan la subida"
+    },
+    {
+     "n": "63/90",
+     "t": "completos a día 10"
+    }
+   ],
+   "pie": "SIMULADO. 90 × 11 minutos = 16,5 horas. No mide calidad del asesoramiento ni ingresos."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Recordar en voz alta que es un proyecto inventado para enseñar el formato del informe. Ninguna cifra es de un cliente. Este es el mensaje principal: se informa también de lo que no salió.",
+   "kicker": "SIMULADO · Honestidad",
+   "titulo": "Lo previsto frente a lo medido",
+   "filas": [
+    [
+     "Indicador",
+     "Previsto",
+     "Medido"
+    ],
+    [
+     "Minutos por cliente",
+     "5",
+     "7"
+    ],
+    [
+     "Adopción de la subida",
+     "80 clientes",
+     "61 clientes"
+    ],
+    [
+     "Documentos sin identificar",
+     "3 %",
+     "6 %"
+    ],
+    [
+     "Plazo de implantación",
+     "4 semanas",
+     "6 semanas"
+    ]
+   ],
+   "pie": "SIMULADO. Las desviaciones se enseñan en la primera página, no en un anexo."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Recordar en voz alta que es un proyecto inventado para enseñar el formato del informe. Ninguna cifra es de un cliente. ",
+   "kicker": "SIMULADO · Aprendizajes",
+   "titulo": "Lo que no salió como se esperaba",
+   "puntos": [
+    {
+     "t": "Fotos ilegibles",
+     "d": "Parte de los clientes manda fotos; se añade aviso al subir."
+    },
+    {
+     "t": "Adopción",
+     "d": "29 clientes siguen por correo; se les acompaña, sin forzar."
+    },
+    {
+     "t": "Plazo",
+     "d": "Faltaban accesos; se piden antes de empezar."
+    },
+    {
+     "t": "Excepciones",
+     "d": "Dos carteras tienen criterios propios, fuera del flujo."
+    }
+   ]
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Recordar en voz alta que es un proyecto inventado para enseñar el formato del informe. Ninguna cifra es de un cliente. No hay retorno rápido y se dice.",
+   "kicker": "SIMULADO · Economía",
+   "titulo": "La cuenta completa",
+   "cifras": [
+    {
+     "n": "363 €",
+     "t": "al mes en tiempo (16,5 h × 22 €)"
+    },
+    {
+     "n": "−160 €",
+     "t": "mantenimiento y licencias"
+    },
+    {
+     "n": "2.675",
+     "t": "€ entre piloto y diagnóstico"
+    },
+    {
+     "n": "≈13",
+     "t": "meses para recuperar"
+    }
+   ],
+   "pie": "SIMULADO. 2.400 + 550 − 275 € de descuento. Neto de 203 €/mes. Las horas solo son dinero si se usan en otra cosa."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Recordar en voz alta que es un proyecto inventado para enseñar el formato del informe. Ninguna cifra es de un cliente. ",
+   "kicker": "SIMULADO · Decisión",
+   "titulo": "Qué se propone ahora",
+   "puntos": [
+    {
+     "t": "Mantener",
+     "d": "Cuidado Base, revisión mensual."
+    },
+    {
+     "t": "Corregir",
+     "d": "Aviso de foto ilegible antes de ampliar."
+    },
+    {
+     "t": "Medir",
+     "d": "Repetir la medición a los tres meses."
+    },
+    {
+     "t": "Retirar si no",
+     "d": "Si la adopción no sube, se revisa o se apaga."
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Recordar en voz alta que es un proyecto inventado para enseñar el formato del informe. Ninguna cifra es de un cliente. ",
+   "titulo": "SIMULADO: la decisión es vuestra",
+   "sub": "Continuar, corregir, ampliar o retirar.",
+   "pasos": [
+    "Revisar indicadores juntos",
+    "Elegir una de las cuatro opciones",
+    "Fijar la siguiente medición"
+   ]
+  }
+ ]
+}

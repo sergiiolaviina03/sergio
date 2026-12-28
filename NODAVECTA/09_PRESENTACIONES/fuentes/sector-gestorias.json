@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Gestorías administrativas",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Despachos que tramitan para terceros contabilidad, vehículos, extranjería y gestiones ante la Administración, con picos ligados a plazos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Dedicar el cierre a revisar y asesorar en lugar de perseguir y teclear.",
+   "kicker": "Automatización por sector",
+   "titulo": "Gestorías administrativas",
+   "sub": "Menos correos para pedir papeles y el expediente de cada cliente a la vista antes de que empiece la campaña."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Perseguir documentación cliente a cliente cada trimestre; Teclear facturas de muchas carteras con criterios distintos; Portales oficiales y de compañías sin API que obligan a repetir pasos; Notificaciones y vencimientos repartidos entre varias bandejas. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Perseguir papeles",
+     "d": "El cierre empieza tarde porque falta un papel"
+    },
+    {
+     "t": "Teclear facturas",
+     "d": "Horas de teclado y criterios que no coinciden"
+    },
+    {
+     "t": "Portales sin API",
+     "d": "La misma gestión, rehecha portal a portal"
+    },
+    {
+     "t": "Avisos dispersos",
+     "d": "Un plazo se escapa porque nadie lo vio"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Lista de pendientes por cliente con subida segura; Lectura de facturas y propuesta de cuenta según precedentes; Robot acotado para portales sin integración; Registro único de avisos con responsable.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "Se pide la documentación correo a correo",
+    "Las facturas se teclean cartera a cartera",
+    "El extracto se puntea línea a línea",
+    "El aviso vive en la bandeja de quien lo abrió"
+   ],
+   "despues": [
+    "Cada cliente ve su lista de pendientes",
+    "Se propone el asiento y se revisa",
+    "Lo seguro casa solo; lo dudoso se decide",
+    "Un registro único con responsable y plazo"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Cliente que envía todo por WhatsApp; Documento de otro periodo; Cuenta bancaria nueva no declarada. Necesitaremos: Lista de obligaciones por cliente; Espacio de almacenamiento con permisos individuales. Plazo orientativo: 10 a 20 días laborables.",
+   "kicker": "Primer flujo candidato · ADM-11",
+   "titulo": "Recogida mensual de documentación contable",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Apertura del periodo"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Generar lista de documentos por cliente"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Enviar enlace de subida y recordatorios"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Comprobar formato y periodo de cada archivo"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Dar por completo el expediente"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Listo para contabilizar"
+    }
+   ],
+   "pie": "Decide una persona: El asesor confirma que el expediente está completo y contacta a quien no responde."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Sugerencia de cuenta contable para revisión",
+     "Codificar cada apunte según el criterio de cada cliente es lento y desigual.",
+     "El contable decide el criterio y responde de él."
+    ],
+    [
+     "Captura de facturas de proveedor con OCR",
+     "Las facturas llegan en PDF, foto o papel y alguien teclea proveedor, importes e IVA una a una.",
+     "Administración revisa los campos dudosos y contabiliza; nada se contabiliza en firme sin su aceptación."
+    ],
+    [
+     "Preparación de datos para modelos fiscales",
+     "Antes de cada liquidación se rehacen sumas y cuadres a mano desde varios libros.",
+     "El asesor revisa, decide el criterio fiscal y presenta; la automatización no presenta modelos."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 09-conciliacion: Casa por referencia, importe y nombre, detecta cobros agrupados y comisiones y propone las parejas dudosas. En la ejecución: 4/8 cobros conciliados · 3 por decidir · 3.775,00 € pendiente de cobro. Decir en voz alta: Solo cobros (importes positivos); los pagos se listan aparte. Agrupaciones de hasta 3 facturas. El extracto se exporta a CSV desde la banca online; no hay conexión bancaria. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 09 · datos ficticios",
+   "titulo": "Conciliar cobros, con las dudas aparte",
+   "imagen": "../img/09-conciliacion-res.png",
+   "puntos": [
+    "El punteo de cada cliente: comisiones y cobros parciales quedan para el técnico.",
+    "3.775,00 € pendiente de cobro"
+   ],
+   "pie": "Datos ficticios. Límite: Solo cobros (importes positivos); los pagos se listan aparte."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "18→5",
+     "t": "minutos por caso (90 casos al mes)"
+    },
+    {
+     "n": "20 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.400",
+     "t": "€ de implantación, desde; terceros 10 a 50 €/mes"
+    }
+   ],
+   "pie": "Con 90 carteras, pasar de 18 a 5 minutos de seguimiento por cliente y periodo libera unas 20 horas en cada ciclo; es una hipótesis que se mide en las dos primeras semanas. Cifras propias, no de clientes; coste hora supuesto: 21 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Deber de confidencialidad y secreto profesional sobre la documentación de clientes"
+    ],
+    [
+     "Contrato de encargo de tratamiento con cada proveedor tecnológico"
+    ],
+    [
+     "La presentación de modelos y trámites la decide y firma el profesional"
+    ],
+    [
+     "Uso de certificados digitales solo con apoderamiento y custodia controlada"
+    ]
+   ],
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Dedicar el cierre a revisar y asesorar en lugar de perseguir y teclear.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas cuántos minutos cuesta perseguir los papeles de cada cliente",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

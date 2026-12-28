@@ -1,0 +1,192 @@
+{
+ "titulo": "Nodavecta · IA aplicada",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Preguntar qué esperan de la IA y qué les preocupa.",
+   "kicker": "Inteligencia artificial aplicada",
+   "titulo": "IA donde aporta. Reglas donde bastan.",
+   "sub": "Con fuentes citadas, permisos acotados y una persona al final."
+  },
+  {
+   "tipo": "frase",
+   "notas": "Desactivar la expectativa de «una IA que lo haga todo».",
+   "kicker": "Criterio",
+   "titulo": "Si una regla lo resuelve, no hace falta un modelo de lenguaje.",
+   "sub": "Es más barato, predecible y fácil de probar."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Pedir que coloquen una tarea suya en una fila.",
+   "kicker": "Elegir herramienta",
+   "titulo": "Regla, modelo o persona",
+   "filas": [
+    [
+     "Tarea",
+     "Se resuelve con",
+     "Por qué"
+    ],
+    [
+     "Cuadrar una factura",
+     "Reglas",
+     "La aritmética no se opina"
+    ],
+    [
+     "Leer un formato libre",
+     "Modelo y validación",
+     "Varía cada vez"
+    ],
+    [
+     "Responder con un manual",
+     "Búsqueda con citas",
+     "Hay que ver la fuente"
+    ],
+    [
+     "Aceptar una reclamación",
+     "Persona",
+     "Tiene consecuencias"
+    ],
+    [
+     "Filtrar candidatos",
+     "No lo proponemos",
+     "Alto riesgo en el Reglamento de IA"
+    ]
+   ],
+   "pie": "La clasificación legal de cada caso se revisa con asesoramiento jurídico."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "La idea clave: propone, no decide.",
+   "kicker": "Patrón seguro",
+   "titulo": "Cómo entra un modelo en un flujo",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Documento o pregunta"
+    },
+    {
+     "tipo": "paso",
+     "texto": "El modelo propone"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Reglas comprueban"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Persona revisa lo dudoso"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Acción registrada"
+    }
+   ],
+   "pie": "El modelo no escribe directamente en vuestros sistemas."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Ser explícito: esta demo no es IA generativa; enseña el comportamiento que exigiremos cuando la haya.",
+   "kicker": "Demo sin modelo de lenguaje",
+   "titulo": "Responder citando, o callarse",
+   "imagen": "../img/07-asistente-documental-exc.png",
+   "puntos": [
+    "Se abstiene si no hay evidencia",
+    "Excluye un documento con instrucciones ocultas"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios. La demo busca por texto (BM25): no usa un LLM."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Reconocer que la detección de inyecciones no es infalible: la barrera real son los permisos.",
+   "kicker": "Riesgos",
+   "titulo": "Lo que puede salir mal y cómo se acota",
+   "puntos": [
+    {
+     "t": "Inventar",
+     "d": "Citas obligatorias y abstención si no hay evidencia."
+    },
+    {
+     "t": "Manipulación",
+     "d": "El contenido de documentos se trata como dato, no como orden."
+    },
+    {
+     "t": "Fuga de datos",
+     "d": "Mínimos datos, proveedor y ubicación conocidos, sin entrenar con ellos."
+    },
+    {
+     "t": "Coste y deriva",
+     "d": "Banco de preguntas de prueba y límite de consumo (IAA-10)."
+    }
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Preguntar cuál tiene ejemplos disponibles para probar.",
+   "kicker": "Del catálogo",
+   "titulo": "Cinco usos candidatos",
+   "filas": [
+    [
+     "Uso",
+     "Quién decide"
+    ],
+    [
+     "Asistente sobre documentación interna",
+     "El responsable de cada documento"
+    ],
+    [
+     "Clasificar documentos en lote",
+     "Revisión de los dudosos"
+    ],
+    [
+     "Sugerir cuenta contable",
+     "El contable"
+    ],
+    [
+     "Revisar contratos contra una lista",
+     "El profesional"
+    ],
+    [
+     "Leer formularios manuscritos",
+     "Revisión de baja confianza"
+    ]
+   ],
+   "pie": "Ninguno se ofrece sin pruebas con ejemplos vuestros."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Si falta alguna, se prepara primero.",
+   "kicker": "Antes de empezar",
+   "titulo": "Cuatro condiciones",
+   "puntos": [
+    {
+     "t": "Ejemplos reales",
+     "d": "Muestra representativa, con casos difíciles y datos tapados."
+    },
+    {
+     "t": "Criterio de acierto",
+     "d": "Qué es correcto y cuánto error es aceptable."
+    },
+    {
+     "t": "Responsable",
+     "d": "Alguien que revise y pueda apagarlo."
+    },
+    {
+     "t": "Datos en regla",
+     "d": "Base jurídica, encargo y, si procede, evaluación de impacto."
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Probar en pequeño",
+   "sub": "Un caso, un banco de pruebas y un responsable.",
+   "pasos": [
+    "20 minutos sin coste: nos cuentas una tarea que pese",
+    "Medimos dos semanas con una hoja sencilla",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con criterio de aceptación"
+   ]
+  }
+ ]
+}

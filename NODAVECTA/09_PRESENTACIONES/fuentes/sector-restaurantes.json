@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Restaurantes y hostelería",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Restaurantes, bares, catering y obradores con márgenes ajustados y personal en turnos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Saber el margen de cada plato y cerrar el día sin calculadora.",
+   "kicker": "Automatización por sector",
+   "titulo": "Restaurantes y hostelería",
+   "sub": "Antes de subir la carta, ver qué platos se han quedado sin margen."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Subidas de precio de compra que se notan tarde; Albaranes sin cotejar; Caja que no cuadra con plataformas; Reservas repartidas entre teléfono y apps. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Precios que suben",
+     "d": "El plato pierde margen sin que se note"
+    },
+    {
+     "t": "Albaranes sin cotejar",
+     "d": "Se paga lo que no ha llegado"
+    },
+    {
+     "t": "Caja que no cuadra",
+     "d": "El descuadre se investiga de memoria"
+    },
+    {
+     "t": "Reservas repartidas",
+     "d": "Mesas dobladas o huecos sin ocupar"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Escandallos vivos; Cruce de albarán, pedido y factura; Cierre por medio de pago; Disponibilidad única de reservas.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "La subida del proveedor se ve a fin de mes",
+    "El albarán se firma sin mirar el pedido",
+    "Plataformas y caja no suman lo mismo",
+    "Teléfono y aplicaciones por separado"
+   ],
+   "despues": [
+    "Escandallo actualizado con cada compra",
+    "Cruce de albarán, pedido y factura",
+    "Cierre por medio de pago",
+    "Disponibilidad única"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Producto de temporada; Ingrediente sustituido; Precio puntual anómalo. Necesitaremos: Recetas con cantidades y mermas; Unidades normalizadas. Plazo orientativo: 8 a 18 días laborables.",
+   "kicker": "Primer flujo candidato · OPE-11",
+   "titulo": "Escandallos y coste de platos o productos",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Nuevo precio de compra"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Actualizar coste de ingredientes"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Recalcular recetas y márgenes"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Señalar desviaciones"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Decidir precio o receta"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Carta o tarifa revisada"
+    }
+   ],
+   "pie": "Decide una persona: Gerencia decide precios y recetas."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Cruce de albaranes, pedidos y facturas de compra",
+     "Se pagan facturas con precios o cantidades distintos de lo pedido y recibido.",
+     "Compras decide si reclama al proveedor o acepta el cambio de precio."
+    ],
+    [
+     "Cuadre de caja y cobros por canal",
+     "Efectivo, tarjeta y plataformas no cuadran con las ventas y se revisa de noche.",
+     "El encargado justifica y firma el cierre."
+    ],
+    [
+     "Reservas y sincronización de disponibilidad",
+     "Reservas de varios canales provocan sobreventa o huecos fantasma.",
+     "Recepción reubica y compensa cuando haya conflicto."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 13-inventario: Calcula existencias desde los movimientos, estima el consumo, detecta roturas previstas y prepara pedidos para aprobar. En la ejecución: 7 referencias · 4 roturas previstas · 3 pedidos propuestos. Decir en voz alta: Consumo medio de los últimos 30 días; no modela estacionalidad. Los pedidos se generan como borrador: no se envían. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 13 · datos ficticios",
+   "titulo": "Control de existencias y reposición",
+   "imagen": "../img/13-inventario-res.png",
+   "puntos": [
+    "Consumo, rotura prevista y pedido en borrador para aprobar.",
+    "4 por decidir o corregir"
+   ],
+   "pie": "Datos ficticios. Límite: Consumo medio de los últimos 30 días; no modela estacionalidad."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "20→4",
+     "t": "minutos por caso (60 casos al mes)"
+    },
+    {
+     "n": "16 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "1.900",
+     "t": "€ de implantación, desde; terceros 0 a 20 €/mes"
+    }
+   ],
+   "pie": "Un punto de coste de materia prima sobre 400.000 € de ventas son 4.000 € al año; detectar desviaciones es la palanca, pero el resultado depende de actuar sobre ellas. Cifras propias, no de clientes; coste hora supuesto: 22 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Información de alérgenos revisada siempre por una persona"
+    ],
+    [
+     "Registros de higiene conforme al plan de autocontrol"
+    ],
+    [
+     "Cobertura y uso de móviles en sala y cocina"
+    ],
+    [
+     "Registro de jornada y turnos según convenio"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Saber el margen de cada plato y cerrar el día sin calculadora.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas las desviaciones de coste de los platos más vendidos",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

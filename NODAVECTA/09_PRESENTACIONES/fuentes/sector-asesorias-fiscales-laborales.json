@@ -1,0 +1,182 @@
+{
+ "titulo": "Nodavecta · Asesorías fiscales y laborales",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Firmas que llevan impuestos, contabilidad y nóminas de pymes y autónomos, con responsabilidad directa sobre plazos y cálculos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Menos riesgo de error en los días de cierre y más tiempo para explicar números al cliente.",
+   "kicker": "Automatización por sector",
+   "titulo": "Asesorías fiscales y laborales",
+   "sub": "Que las incidencias lleguen completas y los descuadres aparezcan antes de presentar, no después."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Incidencias de nómina que llegan tarde y en formatos dispares; Cuadres de IVA y retenciones rehechos a mano; Cambios normativos que hay que detectar a tiempo; Requerimientos con plazo corto. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Incidencias tardías",
+     "d": "La nómina se calcula dos veces"
+    },
+    {
+     "t": "Cuadres a mano",
+     "d": "Horas de cuadre justo antes de presentar"
+    },
+    {
+     "t": "Cambios normativos",
+     "d": "Se aplica tarde un cambio que ya era obligatorio"
+    },
+    {
+     "t": "Plazos cortos",
+     "d": "Todo se vuelve urgente a la vez"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Plantilla validada de variables de nómina; Hoja de cuadre automática antes de liquidar; Boletín interno de fuentes oficiales; Escalado de notificaciones sin confirmar.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "Cada empresa envía sus incidencias a su manera",
+    "El cuadre de IVA se rehace antes de presentar",
+    "La norma nueva se conoce tarde",
+    "El requerimiento espera a que alguien lo vea"
+   ],
+   "despues": [
+    "Plantilla única, validada al entrar",
+    "Hoja de cuadre antes de liquidar",
+    "Boletín interno de fuentes oficiales",
+    "Aviso escalado si nadie confirma"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Alta a mitad de mes; Incidencia del mes anterior; Embargo comunicado. Necesitaremos: Conceptos y códigos acordados con la gestoría; Fecha de corte fija. Plazo orientativo: 10 a 18 días laborables.",
+   "kicker": "Primer flujo candidato · RRH-10",
+   "titulo": "Preparación de incidencias para la nómina",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Fecha de corte"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Recoger variables por responsable"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Cruzar con jornada y ausencias aprobadas"
+    },
+    {
+     "tipo": "humano",
+     "texto": "RR. HH. valida diferencias"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Fichero para la gestoría"
+    }
+   ],
+   "pie": "Decide una persona: Una persona valida el fichero completo antes de enviarlo."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Preparación de datos para modelos fiscales",
+     "Antes de cada liquidación se rehacen sumas y cuadres a mano desde varios libros.",
+     "El asesor revisa, decide el criterio fiscal y presenta; la automatización no presenta modelos."
+    ],
+    [
+     "Registro de notificaciones y plazos administrativos",
+     "Los avisos de sedes electrónicas y juzgados llegan por varios canales y un plazo perdido es grave.",
+     "El profesional calcula o confirma cada plazo; la herramienta solo recuerda y escala."
+    ],
+    [
+     "Recopilación mensual de documentación contable del cliente",
+     "El despacho persigue a cada cliente por facturas y extractos y el trimestre se cierra con prisas.",
+     "El asesor confirma que el expediente está completo y contacta a quien no responde."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 09-conciliacion: Casa por referencia, importe y nombre, detecta cobros agrupados y comisiones y propone las parejas dudosas. En la ejecución: 4/8 cobros conciliados · 3 por decidir · 3.775,00 € pendiente de cobro. Decir en voz alta: Solo cobros (importes positivos); los pagos se listan aparte. Agrupaciones de hasta 3 facturas. El extracto se exporta a CSV desde la banca online; no hay conexión bancaria. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 09 · datos ficticios",
+   "titulo": "Conciliar cobros, con las dudas aparte",
+   "imagen": "../img/09-conciliacion-res.png",
+   "puntos": [
+    "Antes de liquidar, cobros y facturas cuadrados o marcados como duda.",
+    "3.775,00 € pendiente de cobro"
+   ],
+   "pie": "Datos ficticios. Límite: Solo cobros (importes positivos); los pagos se listan aparte."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "10→3",
+     "t": "minutos por caso (90 casos al mes)"
+    },
+    {
+     "n": "10 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.400",
+     "t": "€ de implantación, desde; terceros 0 a 20 €/mes"
+    }
+   ],
+   "pie": "Evitar unas pocas declaraciones complementarias y nóminas rectificadas al año suele pesar tanto como las horas ahorradas; conviene contar ambas cosas por separado. Cifras propias, no de clientes; coste hora supuesto: 23 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Secreto profesional y categorías especiales de datos en nóminas (salud, afiliación)"
+    ],
+    [
+     "Las reglas fiscales y laborales las valida un técnico y se revisan con cada cambio normativo"
+    ],
+    [
+     "Ninguna presentación ante organismos se automatiza sin aprobación"
+    ],
+    [
+     "Trazabilidad de quién validó cada cálculo"
+    ]
+   ],
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Menos riesgo de error en los días de cierre y más tiempo para explicar números al cliente.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas cuántas nóminas se rectifican y por qué",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

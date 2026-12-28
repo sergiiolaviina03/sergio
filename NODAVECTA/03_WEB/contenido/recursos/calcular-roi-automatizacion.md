@@ -33,10 +33,10 @@ Una empresa registra a mano 400 facturas de proveedor al mes, a 6 minutos cada u
 | Horas tras automatizar | 400 × 1,5 / 60 | 10 h |
 | Horas liberadas al mes | 40 − 10 | 30 h |
 | Valor anual de las horas | 30 × 12 × 22 € | 7.920 € |
-| Inversión (piloto 1.200 € + 8 h internas a 22 €) | 1.200 + 176 | 1.376 € |
+| Inversión (piloto 1.900 € + 8 h internas a 22 €) | 1.900 + 176 | 2.076 € |
 | Coste anual recurrente (terceros 40 €/mes + mantenimiento 120 €/mes) | (40 + 120) × 12 | 1.920 € |
 
-Con las horas valoradas al 100 %: beneficio neto del primer año = 7.920 − 1.920 − 1.376 = 4.624 €. ROI = 4.624 / 1.376 = **336 %**. La recuperación: beneficio mensual neto = 660 − 160 = 500 €, así que la inversión se recupera en 2,8 meses.
+Con las horas valoradas al 100 %: beneficio neto del primer año = 7.920 − 1.920 − 2.076 = 3.924 €. ROI = 3.924 / 2.076 = **189 %**. La recuperación: beneficio mensual neto = 660 − 160 = 500 €, así que la inversión se recupera en 4,2 meses.
 
 Ese resultado es el techo, no la previsión. Los precios de piloto y mantenimiento usados son los orientativos de Nodavecta sin IVA; las licencias son un supuesto.
 
@@ -46,11 +46,11 @@ Las horas liberadas solo son dinero si se usan. Define qué parte se convierte e
 
 | Escenario | Aprovechamiento | Beneficio anual | Neto primer año | ROI |
 |---|---|---|---|---|
-| Prudente | 30 % | 2.376 € | −920 € | −67 % |
-| Central | 60 % | 4.752 € | 1.456 € | 106 % |
-| Optimista | 100 % | 7.920 € | 4.624 € | 336 % |
+| Prudente | 30 % | 2.376 € | −1.620 € | −78 % |
+| Central | 60 % | 4.752 € | 756 € | 36 % |
+| Optimista | 100 % | 7.920 € | 3.924 € | 189 % |
 
-Cálculo del prudente: 7.920 × 30 % = 2.376; 2.376 − 1.920 − 1.376 = −920. El mismo proyecto pierde dinero el primer año si las horas recuperadas se diluyen. Conviene saberlo antes de firmar, no después. La diferencia entre tiempo y dinero se explica en [ahorro de tiempo frente a ahorro real](/recursos/ahorro-tiempo-vs-ahorro-real/).
+Cálculo del prudente: 7.920 × 30 % = 2.376; 2.376 − 1.920 − 2.076 = −1.620. El mismo proyecto pierde dinero el primer año si las horas recuperadas se diluyen. Conviene saberlo antes de firmar, no después. La diferencia entre tiempo y dinero se explica en [ahorro de tiempo frente a ahorro real](/recursos/ahorro-tiempo-vs-ahorro-real/).
 
 ## Paso 5. Añadir los beneficios que sí puedes demostrar
 

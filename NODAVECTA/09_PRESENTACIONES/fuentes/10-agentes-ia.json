@@ -1,0 +1,184 @@
+{
+ "titulo": "Nodavecta · Agentes de IA",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Público con curiosidad por «agentes». Ajustar expectativas pronto.",
+   "kicker": "Agentes de IA",
+   "titulo": "Un agente propone. Vosotros autorizáis.",
+   "sub": "Herramientas acotadas, permisos mínimos y traza de cada paso."
+  },
+  {
+   "tipo": "frase",
+   "notas": "Explicar con el ejemplo de un empleado nuevo: acceso de lectura primero.",
+   "kicker": "Definición",
+   "titulo": "Un agente elige qué herramienta usar. Por eso necesita límites.",
+   "sub": "Consultar puede ir solo. Escribir requiere permiso."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "La mayoría de casos caben en las dos primeras columnas.",
+   "kicker": "No todo es un agente",
+   "titulo": "Tres niveles de automatización",
+   "filas": [
+    [
+     "",
+     "Flujo fijo",
+     "Asistente",
+     "Agente"
+    ],
+    [
+     "Decide el camino",
+     "No",
+     "No",
+     "Sí, acotado"
+    ],
+    [
+     "Escribe en sistemas",
+     "Sí, definido",
+     "No",
+     "Con aprobación"
+    ],
+    [
+     "Previsibilidad",
+     "Alta",
+     "Media",
+     "Menor"
+    ],
+    [
+     "Cuándo",
+     "Reglas claras",
+     "Consultas",
+     "Peticiones variadas"
+    ]
+   ],
+   "pie": "Se elige el nivel más simple que resuelva el caso."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Señalar que borrar un cliente está denegado por permisos, no por buena voluntad.",
+   "kicker": "Bucle",
+   "titulo": "Cómo atiende una petición",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Petición"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Consultar datos"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Proponer acción"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Aprobar o rechazar"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Ejecutar y registrar"
+    }
+   ],
+   "pie": "Las acciones prohibidas no existen como herramienta disponible."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Decirlo claro: la demo enseña la arquitectura de control, no la comprensión de lenguaje.",
+   "kicker": "Demo 15 · planificador por reglas",
+   "titulo": "La traza, paso a paso",
+   "imagen": "../img/15-agente-res.png",
+   "puntos": [
+    "12 pasos trazados, 0 acciones ejecutadas",
+    "Lectura libre; escritura pendiente"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios. No usa un LLM: entiende solo lo programado."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "La detección de inyección por patrones es un apoyo; la barrera son permisos y aprobación.",
+   "kicker": "Demo 15",
+   "titulo": "Lo que no hace",
+   "imagen": "../img/15-agente-exc.png",
+   "puntos": [
+    "Sin existencias: no reserva",
+    "Sin permiso: no borra",
+    "Instrucción maliciosa: se bloquea"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "matriz",
+   "notas": "Pedir que coloquen una acción suya.",
+   "kicker": "Autonomía",
+   "titulo": "Cuánta libertad dar",
+   "eje_x": "Autonomía del agente",
+   "eje_y": "Daño si falla",
+   "items": [
+    {
+     "t": "Consultar stock",
+     "x": 0.8,
+     "y": 0.12
+    },
+    {
+     "t": "Abrir un ticket",
+     "x": 0.55,
+     "y": 0.35
+    },
+    {
+     "t": "Reservar material",
+     "x": 0.35,
+     "y": 0.55
+    },
+    {
+     "t": "Enviar al cliente",
+     "x": 0.25,
+     "y": 0.68
+    },
+    {
+     "t": "Pagar o borrar",
+     "x": 0.02,
+     "y": 0.95
+    }
+   ],
+   "pie": "Orientativo. Cuanto más daño, menos autonomía."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Preguntar quién sería el responsable de aprobar.",
+   "kicker": "Controles",
+   "titulo": "Lo mínimo exigible",
+   "puntos": [
+    {
+     "t": "Permisos",
+     "d": "Cada herramienta, lectura o escritura, con su propio límite."
+    },
+    {
+     "t": "Aprobación",
+     "d": "Toda escritura sensible espera a una persona."
+    },
+    {
+     "t": "Registro",
+     "d": "Cada paso con su resultado, para revisar."
+    },
+    {
+     "t": "Interruptor",
+     "d": "Se puede apagar y volver al proceso manual."
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empezad en modo lectura",
+   "sub": "La escritura llega cuando haya confianza medida.",
+   "pasos": [
+    "20 minutos sin coste: nos cuentas una tarea que pese",
+    "Medimos dos semanas con una hoja sencilla",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con criterio de aceptación"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "titulo": "Nodavecta · Automatización administrativa",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Público: gerencia y responsable de administración.",
+   "kicker": "Administración",
+   "titulo": "La oficina sin papeles perdidos",
+   "sub": "Archivo, vencimientos, formularios y aprobaciones."
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Preguntar cuál de las cuatro les ha costado dinero.",
+   "kicker": "Antes y después",
+   "titulo": "El día de administración",
+   "antes": [
+    "Ficheros «scan_0032.pdf» sin orden",
+    "Contratos que se renuevan solos",
+    "Formularios con NIF erróneos",
+    "Autorizaciones de palabra"
+   ],
+   "despues": [
+    "Copia archivada con nombre claro",
+    "Aviso antes de cada vencimiento",
+    "Validación al entrar",
+    "Aprobación registrada"
+   ],
+   "pie": "Los originales no se borran ni se mueven en la demo."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Destacar que no se inventa la clasificación.",
+   "kicker": "Flujo tipo",
+   "titulo": "Del fichero suelto al aviso",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Documento entra"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Clasificar por reglas"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Copiar y renombrar"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Revisar lo no identificado"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Aviso de vencimiento"
+    }
+   ],
+   "pie": "Lo que no encaja en ningún tipo no se fuerza: va a revisión."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Enseñar cómo «contrato FINAL bueno.txt» acaba con fecha, tipo y entidad.",
+   "kicker": "Demo 10",
+   "titulo": "Archivo y vencimientos",
+   "imagen": "../img/10-tareas-admin-res.png",
+   "puntos": [],
+   "pie": "Captura real (recortada) con datos ficticios. 8 documentos, 5 archivados, 3 vencidos o por vencer, 2 a revisión. No hay OCR."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "El texto de consentimiento debe revisarlo un jurista.",
+   "kicker": "Demo 11",
+   "titulo": "Formularios validados",
+   "imagen": "../img/11-formularios-res.png",
+   "puntos": [
+    "2 altas válidas de 10 envíos",
+    "Robots, repetidos y sin consentimiento, fuera"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios. Comprueba el formato de NIF, no que exista."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "En producción la identidad viene del inicio de sesión. El registro detecta cambios, no los impide.",
+   "kicker": "Demo 14",
+   "titulo": "Quién aprobó qué",
+   "imagen": "../img/14-aprobaciones-res.png",
+   "puntos": [
+    "Automático solo hasta 50 €",
+    "El resto espera a su responsable"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios. Sin autenticación en la demo."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Elegir con ellos cuál de las tres se parece más a su problema.",
+   "kicker": "Del catálogo",
+   "titulo": "Candidatas para empezar",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Archivo automático y localización de documentos administrativos",
+     "Encontrar un justificante obliga a buscar en correos, escritorios y carpetas con nombres arbitrarios.",
+     "Administración clasifica lo dudoso y revisa la estructura cada trimestre."
+    ],
+    [
+     "Control de vencimientos de contratos y suscripciones",
+     "Renovaciones tácitas, seguros y licencias se pagan un año más porque nadie vigila el preaviso.",
+     "El responsable toma la decisión y redacta o firma la comunicación al proveedor."
+    ],
+    [
+     "Circuito de aprobación de compras y pagos",
+     "Las aprobaciones viajan por mensajes sueltos y nadie puede demostrar quién autorizó qué.",
+     "La aprobación es siempre de una persona autorizada; el flujo solo la enruta y la documenta."
+    ]
+   ],
+   "pie": "El orden sale de puntuar vuestros procesos, no de esta lista."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Dar el rango sin rodeos y callar. Todo precio es orientativo y sin IVA; no se cierra cifra sin ver el proceso y sus excepciones.",
+   "kicker": "Cómo se empieza",
+   "titulo": "Precios visibles, en escalones",
+   "filas": [
+    [
+     "Paso",
+     "Precio (sin IVA)",
+     "Qué te llevas"
+    ],
+    [
+     "Conversación, 20 min",
+     "Sin coste",
+     "Saber si tiene sentido seguir"
+    ],
+    [
+     "Diagnóstico NODA",
+     "550 €",
+     "Hasta 5 procesos puntuados y hoja de ruta"
+    ],
+    [
+     "Auditoría",
+     "desde 1.700 €",
+     "Mapas, tiempos medidos y escenarios"
+    ],
+    [
+     "Piloto",
+     "desde 1.900 €",
+     "1 flujo probado, manual y formación"
+    ],
+    [
+     "Proyecto",
+     "desde 5.200 €",
+     "Varios flujos, pruebas, alertas y reversión"
+    ],
+    [
+     "Mantenimiento",
+     "120 a 590 €/mes",
+     "Opcional. Revisión y ajustes"
+    ]
+   ],
+   "pie": "Licencias y consumos de terceros, aparte. El 50 % del diagnóstico se descuenta si hay piloto en 60 días."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Un viernes sin buscar papeles",
+   "sub": "Empezamos por una carpeta.",
+   "pasos": [
+    "20 minutos sin coste: nos cuentas una tarea que pese",
+    "Medimos dos semanas con una hoja sencilla",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con criterio de aceptación"
+   ]
+  }
+ ]
+}

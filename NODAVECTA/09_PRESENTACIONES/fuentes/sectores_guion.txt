@@ -1,0 +1,150 @@
+#gestorias|ADM-11|09-conciliacion|cuántos minutos cuesta perseguir los papeles de cada cliente
+T|Perseguir papeles|Teclear facturas|Portales sin API|Avisos dispersos
+A|Se pide la documentación correo a correo|Las facturas se teclean cartera a cartera|El extracto se puntea línea a línea|El aviso vive en la bandeja de quien lo abrió
+D|Cada cliente ve su lista de pendientes|Se propone el asiento y se revisa|Lo seguro casa solo; lo dudoso se decide|Un registro único con responsable y plazo
+P|El punteo de cada cliente: comisiones y cobros parciales quedan para el técnico.
+C|El cierre empieza tarde porque falta un papel|Horas de teclado y criterios que no coinciden|La misma gestión, rehecha portal a portal|Un plazo se escapa porque nadie lo vio
+#asesorias-fiscales-laborales|RRH-10|09-conciliacion|cuántas nóminas se rectifican y por qué
+T|Incidencias tardías|Cuadres a mano|Cambios normativos|Plazos cortos
+A|Cada empresa envía sus incidencias a su manera|El cuadre de IVA se rehace antes de presentar|La norma nueva se conoce tarde|El requerimiento espera a que alguien lo vea
+D|Plantilla única, validada al entrar|Hoja de cuadre antes de liquidar|Boletín interno de fuentes oficiales|Aviso escalado si nadie confirma
+P|Antes de liquidar, cobros y facturas cuadrados o marcados como duda.
+C|La nómina se calcula dos veces|Horas de cuadre justo antes de presentar|Se aplica tarde un cambio que ya era obligatorio|Todo se vuelve urgente a la vez
+#despachos-profesionales|COR-03|07-asistente-documental|cuánto tiempo trabajado no llega a factura
+T|Correo fuera de expediente|Plazos a mano|Contratos con prisa|Horas sin facturar
+A|El adjunto se queda en un buzón personal|El plazo se apunta en una agenda|El contrato se revisa de memoria|El tiempo se reconstruye a fin de mes
+D|Cada correo, propuesto a su asunto|Plazo registrado, con dos avisos|Contraste con vuestra propia lista|Margen visible por asunto
+P|Responde citando documento y apartado. Sin evidencia, se abstiene.
+C|El expediente está incompleto cuando hace falta|Todo depende de que la agenda esté al día|Una cláusula desfavorable pasa sin ver|Trabajo hecho que nunca se cobra
+#inmobiliarias|VEN-11|08-crm|cuánto tarda hoy la primera respuesta a un portal
+T|Respuesta tardía|Demandas sin cruzar|Firmas en papel|Anuncios atrasados
+A|El contacto del portal espera al día siguiente|La captación nueva no se cruza con demandas|La hoja de visita se archiva en papel|Cada portal se actualiza a mano
+D|Acuse y visita propuesta al momento|Cruce automático al dar de alta|Firma electrónica y archivo|Una ficha publica en todos
+P|Cada interesado queda con etapa y próxima tarea con fecha.
+C|El interesado habla antes con otra agencia|Una venta posible que nadie ve|Desplazamientos y archivos para una firma|Llamadas por inmuebles que ya no están
+#clinicas|ATC-08|11-formularios|la tasa actual de ausencias y las llamadas por cita
+T|Teléfono saturado|Ausencias sin aviso|Papel transcrito|Reseñas sin respuesta
+A|Recepción confirma citas por teléfono|El hueco se descubre a la hora de la cita|El formulario en papel se vuelve a teclear|Las reseñas se miran cuando hay tiempo
+D|Recordatorio sin datos clínicos|Respuesta previa y lista de espera|Formulario digital validado al entrar|Aviso y borrador para revisar
+P|Datos validados y consentimiento exigido antes de entrar en el sistema.
+C|Nadie puede atender el mostrador|Huecos que ya no se pueden ocupar|Errores al copiar y tiempo de recepción|Dudas sin contestar a la vista de todos
+#clinicas-dentales|ATC-08|08-crm|las ausencias y los presupuestos sin seguimiento
+T|Cancelaciones tardías|Presupuestos parados|Revisiones olvidadas|Caja sin cuadrar
+A|El sillón queda vacío sin tiempo de reacción|El presupuesto se entrega y no se retoma|La revisión depende de la memoria|Se cuadra a mano con varios medios de pago
+D|Confirmación y lista de espera|Seguimiento respetuoso y con fecha|Aviso solo a quien lo autorizó|Cuadre diario con diferencias señaladas
+P|La misma lógica para presupuestos: nadie sin siguiente paso con fecha.
+C|Sillón parado y agenda descuadrada|Tratamientos explicados que no se empiezan|El paciente deja de venir sin avisar|Diferencias que se buscan al final del día
+#academias|ADM-08|02-correos|los minutos por recibo y las devoluciones
+T|Consultas repetidas|Cuotas a mano|Avisos improvisados|Antiguos alumnos
+A|Se responde lo mismo decenas de veces|La remesa se prepara recibo a recibo|El cambio de aula se avisa por grupos sueltos|Quien terminó no vuelve a saber nada
+D|Borrador con la fuente, para revisar|Cuotas emitidas desde los contratos|Aviso segmentado y registrado|Secuencias según interés declarado
+P|Las consultas de matrícula se clasifican y salen como borrador.
+C|La secretaría no llega en campaña|Devoluciones y recibos mal emitidos|Alumnos que van al aula equivocada|Se pierde quien ya confiaba en el centro
+#centros-educativos|DAT-06|11-formularios|cuántos documentos se generan uno a uno cada curso
+T|Certificados uno a uno|Listas desactualizadas|Matrículas en papel|Dudas internas
+A|Cada certificado se rellena y revisa a mano|La lista de familias tiene versiones distintas|La matrícula en papel se transcribe|La norma del centro se pregunta de palabra
+D|Generación desde datos verificados|Envío por grupo sin exponer direcciones|Inscripción digital validada|Consulta con cita de la norma
+P|La inscripción llega validada, sin duplicados y con consentimiento.
+C|Secretaría repite el mismo trabajo|Familias que no reciben el aviso|Datos copiados con errores en plena campaña|Interrupciones constantes a las mismas personas
+#restaurantes|OPE-11|13-inventario|las desviaciones de coste de los platos más vendidos
+T|Precios que suben|Albaranes sin cotejar|Caja que no cuadra|Reservas repartidas
+A|La subida del proveedor se ve a fin de mes|El albarán se firma sin mirar el pedido|Plataformas y caja no suman lo mismo|Teléfono y aplicaciones por separado
+D|Escandallo actualizado con cada compra|Cruce de albarán, pedido y factura|Cierre por medio de pago|Disponibilidad única
+P|Consumo, rotura prevista y pedido en borrador para aprobar.
+C|El plato pierde margen sin que se note|Se paga lo que no ha llegado|El descuadre se investiga de memoria|Mesas dobladas o huecos sin ocupar
+#hoteles|OPE-10|06-incidencias|las sobreventas y compensaciones del último año
+T|Sobreventa|Preguntas a deshora|Comentarios sin leer|Averías reactivas
+A|Cada canal se actualiza por separado|La pregunta nocturna espera a la mañana|Las reseñas se leen sin sacar temas|Se repara cuando el huésped se queja
+D|Disponibilidad sincronizada|Respuesta con la información y relevo|Temas de reseñas agrupados|Órdenes preventivas programadas
+P|Cada aviso con prioridad, plazo y escalado; lo ambiguo, a una persona.
+C|Compensaciones y huéspedes enfadados|Respuestas tarde o con datos distintos|Se repiten las mismas quejas|La avería aparece con la habitación ocupada
+#ecommerce|INT-01|13-inventario|los minutos por pedido y las ventas sin stock
+T|Stock desigual|Dónde está mi envío|Devoluciones a mano|Fichas una a una
+A|Cada canal dice un stock distinto|El cliente escribe para preguntar su envío|Cada devolución se gestiona desde cero|La ficha se edita canal por canal
+D|La venta descuenta stock una sola vez|Estado del pedido sin esperas|Devolución con reglas y excepciones|Catálogo desde una fuente única
+P|Roturas previstas y pedidos al proveedor, preparados para aprobar.
+C|Ventas que luego hay que cancelar|Consultas que ocupan la jornada|Reembolsos lentos y sin criterio común|Cambiar un precio lleva horas
+#comercios|OPE-01|13-inventario|las referencias que se rompen y las que sobran
+T|Roturas y sobrestock|Compras sin revisar|Escaparate digital|Clientes que no vuelven
+A|Se pide por intuición|La factura de compra se paga sin cotejar|Las redes se publican cuando hay hueco|El habitual deja de venir sin que se note
+D|Alerta de reposición con datos|Cruce de compras y recepción|Calendario preparado y aprobado|Aviso a quien lo consintió
+P|El punto de venta exporta; el flujo calcula y propone el pedido.
+C|Falta lo que se vende y sobra lo que no|Se paga de más sin enterarse|El negocio parece cerrado en internet|La caja baja poco a poco
+#logistica|OPE-05|06-incidencias|las diferencias de recepción y los días de albarán a factura
+T|Recepción sin contraste|Consultas de estado|Formatos distintos|Incidencias sin rastro
+A|El bulto entra sin comparar con el pedido|El cliente llama para saber dónde está|Cada cliente envía su fichero a su manera|La incidencia se cuenta de palabra
+D|Contraste en muelle al recibir|Estado consultable|Importación validada|Registro con plazo y escalado
+P|La incidencia se registra una vez, con vencimiento y responsable.
+C|La falta se descubre semanas después|Tiempo de oficina contestando llamadas|Cargas manuales y errores de importación|No se puede demostrar qué pasó
+#transporte|OPE-12|11-formularios|los días que pasan desde la entrega hasta la factura
+T|Albaranes que tardan|Planificación a mano|Pedidos en texto libre|Caducidades
+A|El albarán firmado llega con el camión|Las rutas se montan de memoria|El encargo se copia desde un correo|El carné caduca sin previo aviso
+D|Prueba de entrega desde el móvil|Propuesta de ruta que decide tráfico|Extracción del encargo con revisión|Avisos de vencimientos
+P|Los datos de la entrega llegan validados desde un formulario móvil.
+C|Se factura y se cobra más tarde|Kilómetros en vacío y cambios de última hora|Encargos mal copiados|Un vehículo o un conductor no puede salir
+#constructoras|VEN-03|03-presupuestos|cuántos extras se hicieron y no se cobraron
+T|Presupuestos lentos|Extras de palabra|Material sin cuadrar|Papeles caducados
+A|Cada presupuesto se maqueta desde cero|El extra se pacta en obra y se olvida|La factura de material no se asigna a obra|La documentación de la subcontrata caduca
+D|Presupuesto desde partidas propias|Parte diario con foto y aprobación|Compras contrastadas por obra|Vencimientos con aviso previo
+P|Margen bajo o importe alto: se para y pide aprobación de dirección.
+C|El cliente acepta antes a otro|Trabajo hecho que no se cobra|El margen de la obra se conoce al final|Riesgo de paralizar o de sanción
+#mantenimiento|ATC-01|06-incidencias|un mes de partes: horas y materiales no facturados
+T|Avisos por todas partes|Partes en papel|Contratos que vencen|Preventivos aplazados
+A|El aviso entra por teléfono, correo o chat|El parte llega a la oficina días después|La renovación se descubre tarde|La revisión se aplaza sin registro
+D|Registro único con prioridad|Parte móvil firmado|Renovación avisada con antelación|Plan de revisiones por equipo
+P|Plazo en horario laborable, repetidos agrupados y vencidos a la vista.
+C|Avisos que se pierden entre canales|Se factura tarde o incompleto|Ingresos recurrentes que se escapan|Más averías urgentes y más caras
+#agencias-marketing|MKT-02|12-informe-direccion|las horas reales dedicadas a cada informe
+T|Informes manuales|Aprobaciones dispersas|Cuentas sin margen|Arranques caóticos
+A|El informe se arma copiando capturas|El visto bueno queda en un chat|Nadie sabe qué cuenta consume más|Cada alta de cliente empieza distinta
+D|Datos reunidos y borrador de informe|Calendario con aprobación registrada|Margen por cliente|Alta con lista de pasos
+P|Indicadores, alertas y documento generado. Las conclusiones las escribís vosotros.
+C|Días del mes que no se facturan|Se publica algo sin visto bueno claro|Se trabaja a pérdida sin saberlo|El proyecto empieza con accesos y datos a medias
+#servicios-profesionales|VEN-03|03-presupuestos|las horas que cuesta cada propuesta
+T|Propuestas lentas|Saber en pocas cabezas|Reuniones sin acta|Horas sin imputar
+A|La propuesta se rehace desde la última|Preguntar siempre a la misma persona|Los acuerdos se recuerdan distinto|Las horas se apuntan de memoria
+D|Presupuesto desde tarifa y biblioteca|Base de conocimiento con citas|Acta con tareas y responsable|Rentabilidad por proyecto
+P|Tarifa, descuento y margen aplicados; lo que no cuadra se para.
+C|La oportunidad se enfría|Si alguien falta, el trabajo se para|Tareas que nadie asume|No se sabe qué proyecto gana dinero
+#talleres|COR-09|03-presupuestos|las interrupciones al mecánico durante una semana
+T|¿Está ya el coche?|Presupuestos de palabra|Recambios que faltan|Clientes que no vuelven
+A|El mecánico deja la llave para coger el teléfono|El precio se da de palabra|La falta se descubre con el coche abierto|La próxima revisión nadie la recuerda
+D|Cita y aviso de estado|Presupuesto escrito desde baremo propio|Stock mínimo con alerta|Aviso autorizado de revisión
+P|El presupuesto sale por escrito; el cliente lo autoriza antes de reparar.
+C|El elevador se para por el teléfono|Discusiones al entregar el coche|El coche ocupa sitio esperando la pieza|Las revisiones se hacen en otro taller
+#concesionarios|VEN-01|08-crm|los contactos de portales sin ninguna llamada
+T|Contactos sin seguir|Demandas olvidadas|Comisiones discutidas|Posventa sin aviso
+A|El contacto del portal se queda en un correo|Quien buscaba ese coche ya no está apuntado|La comisión se calcula a mano|La revisión o garantía pasa de fecha
+D|Alta sin duplicados y con dueño|Cruce de demanda y stock|Liquidación trazable|Aviso programado de posventa
+P|Contactos unidos, puntuados y con la siguiente llamada fechada.
+C|El comprador se va a otro concesionario|El coche entra y nadie avisa a quien lo pidió|Tiempo de gerencia y desconfianza|El cliente solo vuelve si se acuerda
+#seguros|INT-11|15-agente|las descargas y cruces repetidos de cada mes
+T|Portales sin integración|Renovaciones tardías|Siniestros dispersos|Liquidaciones
+A|Se entra portal a portal a descargar|La póliza vence sin llamada previa|La documentación del siniestro se busca|La liquidación se cuadra a mano
+D|Recogida programada donde se autorice|Aviso de vencimientos con margen|Agente que prepara el expediente|Cruce con diferencias señaladas
+P|El agente consulta y propone; escribir solo con vuestra aprobación.
+C|Horas de descarga antes de empezar a trabajar|El cliente compara por su cuenta|El asegurado llama y nadie sabe el estado|Diferencias que se detectan tarde
+#distribuidores|COR-06|13-inventario|los minutos por pedido y las devoluciones por error
+T|Pedidos transcritos|Tarifas en PDF|Faltas en recepción|Visitas a ciegas
+A|El pedido del correo se vuelve a teclear|La tarifa nueva se copia línea a línea|La falta aparece al servir|El comercial visita sin saber lo pendiente
+D|Pedido extraído y dudas marcadas|Importación validada|Recepción contra pedido|Ficha previa a la visita
+P|Existencias calculadas, roturas previstas y compra en borrador.
+C|Errores de cantidad o referencia al servir|Se vende con precios antiguos|Se promete género que no está|Se ofrece a quien tiene recibos pendientes
+#industria|OPE-09|14-aprobaciones|las horas de parada y los registros que faltan
+T|Calidad en carpetas|Averías sin aviso|Precios sin contrastar|Trazabilidad manual
+A|La no conformidad queda en una carpeta|La avería se conoce cuando para la línea|El precio de compra no se compara|El lote se apunta en papel
+D|No conformidad con responsable y fecha|Preventivo por horas de máquina|Cruce de pedido, albarán y factura|Lote registrado al entrar
+P|Cada autorización con responsable y registro que delata cambios.
+C|El mismo defecto vuelve a aparecer|Turno parado esperando reparación|Subidas que erosionan el margen|Horas para reconstruir un lote
+#administradores-fincas|ATC-01|06-incidencias|las horas por junta y por avería en un mes normal
+T|Avisos repetidos|Juntas eternas|Remesas y morosidad|Ofertas difíciles
+A|Seis vecinos llaman por la misma avería|El acta y las tareas se hacen a mano|La remesa se revisa recibo a recibo|Comparar ofertas lleva una tarde
+D|Una avería, un expediente|Acuerdos convertidos en tareas|Remesa validada antes de enviar|Comparativa en la misma tabla
+P|Agrupa repetidos, calcula plazos y prepara el escalado. No envía.
+C|La oficina atiende seis veces lo mismo|Acuerdos que tardan en ejecutarse|Recibos devueltos y cuentas atrasadas|La comunidad decide sin poder comparar
+#seleccion-personal|RRH-06|02-correos|los minutos de gestión por candidatura
+T|Currículos dispersos|Candidatos sin respuesta|Agendas a mano|Plazos de borrado
+A|Las candidaturas llegan a varios buzones|Quien no sigue no recibe contestación|La entrevista se cuadra a base de correos|Nadie controla cuándo borrar
+D|Registro y acuse, sin puntuar personas|Borrador de respuesta para todos|Elección de huecos por el candidato|Borrado programado y registrado
+P|Clasifica mensajes y prepara borradores. Nunca envía ni puntúa personas.
+C|Candidaturas que nadie abre|Mala imagen de la empresa y del cliente|Días perdidos entre propuesta y entrevista|Datos guardados más tiempo del debido

@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Inmobiliarias",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Agencias de compraventa y alquiler que compiten por responder antes y mantener la cartera al día. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Contestar en minutos y no perder a quien ya preguntó.",
+   "kicker": "Automatización por sector",
+   "titulo": "Inmobiliarias",
+   "sub": "El comprador que escribe a las diez de la noche recibe respuesta y hora de visita."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Solicitudes de portales contestadas tarde; Demandas que no se cruzan con nuevas captaciones; Hojas de visita y contratos en papel; Anuncios desactualizados. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Respuesta tardía",
+     "d": "El interesado habla antes con otra agencia"
+    },
+    {
+     "t": "Demandas sin cruzar",
+     "d": "Una venta posible que nadie ve"
+    },
+    {
+     "t": "Firmas en papel",
+     "d": "Desplazamientos y archivos para una firma"
+    },
+    {
+     "t": "Anuncios atrasados",
+     "d": "Llamadas por inmuebles que ya no están"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Respuesta inicial inmediata con visita propuesta; Cruce de demandas y altas; Firma electrónica de documentos; Publicación desde una única ficha.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "El contacto del portal espera al día siguiente",
+    "La captación nueva no se cruza con demandas",
+    "La hoja de visita se archiva en papel",
+    "Cada portal se actualiza a mano"
+   ],
+   "despues": [
+    "Acuse y visita propuesta al momento",
+    "Cruce automático al dar de alta",
+    "Firma electrónica y archivo",
+    "Una ficha publica en todos"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Inmueble ya reservado; Interesado que pregunta por varios; Posible fraude de alquiler. Necesitaremos: Referencia del inmueble en cada anuncio; Texto de respuesta aprobado. Plazo orientativo: 8 a 16 días laborables.",
+   "kicker": "Primer flujo candidato · VEN-11",
+   "titulo": "Respuesta a solicitudes de portales inmobiliarios",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Aviso de portal"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Extraer interesado e inmueble"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Comprobar que el inmueble sigue disponible"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Enviar respuesta inicial aprobada"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Agente cualifica y visita"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Visita agendada o descartada"
+    }
+   ],
+   "pie": "Decide una persona: El agente decide la visita y toda negociación."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Cruce de demandas y ofertas de inmuebles o vehículos",
+     "Entra un producto que encaja con alguien que preguntó hace semanas y nadie lo relaciona.",
+     "El agente decide cada envío."
+    ],
+    [
+     "Firma electrónica y archivo del documento firmado",
+     "Los contratos se imprimen, se firman, se escanean y el ejemplar final se pierde.",
+     "Una persona autorizada revisa antes de enviar y decide la validez del procedimiento."
+    ],
+    [
+     "Actualización de catálogo en web y marketplaces",
+     "Precios y disponibilidad difieren entre la web, el marketplace y la tienda.",
+     "El responsable de producto aprueba cambios sensibles."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 08-crm: Importa los contactos, los une por email, puntúa, asigna etapa y crea la siguiente tarea con fecha. En la ejecución: 4 contactos · 3 cualificados · 4 tareas con fecha. Decir en voz alta: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API. Puntuación de ejemplo con reglas fijas, no predictiva. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 08 · datos ficticios",
+   "titulo": "Contactos y seguimiento comercial (CRM)",
+   "imagen": "../img/08-crm-res.png",
+   "puntos": [
+    "Cada interesado queda con etapa y próxima tarea con fecha.",
+    "2 a revisar"
+   ],
+   "pie": "Datos ficticios. Límite: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "7→1,5",
+     "t": "minutos por caso (250 casos al mes)"
+    },
+    {
+     "n": "23 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.400",
+     "t": "€ de implantación, desde; terceros 10 a 40 €/mes"
+    }
+   ],
+   "pie": "Si la automatización permite atender una sola operación más al año, la comisión puede superar la inversión de un piloto; es un escenario posible, no una promesa. Cifras propias, no de clientes; coste hora supuesto: 20 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Prohibido filtrar o priorizar interesados por características personales"
+    ],
+    [
+     "Documentación de solvencia e identidad con acceso restringido y plazo de borrado"
+    ],
+    [
+     "Obligaciones de prevención del blanqueo que debe verificar una persona"
+    ],
+    [
+     "Condiciones de uso de cada portal"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Contestar en minutos y no perder a quien ya preguntó.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas cuánto tarda hoy la primera respuesta a un portal",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

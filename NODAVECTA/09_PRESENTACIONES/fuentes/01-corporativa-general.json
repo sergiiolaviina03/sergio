@@ -1,0 +1,290 @@
+{
+ "titulo": "Nodavecta · Presentación corporativa",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Presentarse en 30 segundos y preguntar: «¿qué tarea os ha molestado esta semana?». La respuesta orienta el resto.",
+   "kicker": "Presentación corporativa",
+   "titulo": "Procesos que avanzan. Decisiones que siguen siendo tuyas.",
+   "sub": "Automatización, integración e IA aplicada para pymes en España."
+  },
+  {
+   "tipo": "frase",
+   "notas": "Pausa. Pedir un ejemplo propio. No enseñar nada más hasta que lo den.",
+   "kicker": "El problema",
+   "titulo": "Alguien de tu equipo copia datos de un sitio a otro. Cada día.",
+   "sub": "Y cuando se equivoca, se descubre tarde."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "No recitar el catálogo. Elegir la columna que responde al ejemplo que acaban de dar.",
+   "kicker": "Qué hacemos",
+   "titulo": "Cuatro trabajos, un mismo criterio",
+   "puntos": [
+    {
+     "t": "Automatizar tareas",
+     "d": "Documentos, correo, avisos, informes y traspasos entre programas."
+    },
+    {
+     "t": "Integrar sistemas",
+     "d": "Que el dato se escriba una vez y llegue donde hace falta."
+    },
+    {
+     "t": "IA con supervisión",
+     "d": "Solo donde las reglas no bastan, con fuente citada y revisión humana."
+    },
+    {
+     "t": "Mejorar el proceso",
+     "d": "Antes de automatizar, quitar pasos que sobran."
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Señalar la línea que más se parezca a su caso y preguntar cuántas veces pasó el mes pasado.",
+   "kicker": "Antes y después",
+   "titulo": "La misma tarea, con y sin flujo",
+   "antes": [
+    "Se teclea cada documento",
+    "El error aparece en el cierre",
+    "Depende de que alguien se acuerde",
+    "Nadie sabe quién aprobó qué"
+   ],
+   "despues": [
+    "Se lee, se valida y se propone",
+    "El descuadre se para en la entrada",
+    "Cada caso tiene plazo y responsable",
+    "Cada decisión queda registrada"
+   ],
+   "pie": "La columna derecha describe cómo se diseña un flujo, no resultados obtenidos con clientes."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Recorrer las filas en un minuto. Cada etapa termina en una decisión del cliente y «no automatizar» es una salida válida.",
+   "kicker": "Método VECTA",
+   "titulo": "Cinco etapas y una decisión al final de cada una",
+   "filas": [
+    [
+     "Etapa",
+     "Qué entregamos",
+     "Qué decidís"
+    ],
+    [
+     "V · Ver",
+     "Mapa actual y línea base",
+     "¿Merece la pena estudiarlo?"
+    ],
+    [
+     "E · Evaluar",
+     "Índice NODA y propuesta",
+     "¿Se construye, se simplifica o se descarta?"
+    ],
+    [
+     "C · Construir",
+     "Flujo en entorno de pruebas",
+     "¿Hace lo acordado?"
+    ],
+    [
+     "T · Testar",
+     "Informe de pruebas y acta de aceptación",
+     "¿Puede usarse con datos reales?"
+    ],
+    [
+     "A · Acompañar",
+     "Informe de resultados",
+     "¿Qué se mejora o se retira?"
+    ]
+   ],
+   "pie": "En cada puerta se puede parar. Nada pasa a datos reales sin aceptación por escrito."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Explicar las bandas: 70 o más, candidato a piloto; 50 a 69, con condiciones; menos de 50, todavía no. La fórmula es la misma en la web y en la hoja de cálculo.",
+   "kicker": "Índice NODA",
+   "titulo": "Priorizamos con una nota que puedes rehacer",
+   "puntos": [
+    {
+     "t": "Cuánto pesa hoy",
+     "d": "Frecuencia, tiempo por ejecución, volumen y errores."
+    },
+    {
+     "t": "Cuánto se puede",
+     "d": "Estabilidad del proceso y disponibilidad de los datos."
+    },
+    {
+     "t": "Cuánto devuelve",
+     "d": "Retorno económico, calculado con tus cifras."
+    },
+    {
+     "t": "Cuánto cuesta fallar",
+     "d": "Complejidad y riesgo restan. Riesgo 5 o sin datos: veto."
+    }
+   ]
+  },
+  {
+   "tipo": "matriz",
+   "notas": "Empezar por arriba a la derecha. El agente está arriba pero lejos: se deja para después de tener datos ordenados.",
+   "kicker": "Ejemplo ilustrativo",
+   "titulo": "Qué se hace primero",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Registro de facturas",
+     "x": 0.55,
+     "y": 0.78
+    },
+    {
+     "t": "Aviso de vencimientos",
+     "x": 0.8,
+     "y": 0.62
+    },
+    {
+     "t": "Triaje de correo",
+     "x": 0.45,
+     "y": 0.55
+    },
+    {
+     "t": "Agente de expedientes",
+     "x": 0.1,
+     "y": 0.7
+    },
+    {
+     "t": "Informe mensual",
+     "x": 0.68,
+     "y": 0.4
+    }
+   ],
+   "pie": "EJEMPLO FICTICIO de priorización; las posiciones reales salen de puntuar tus procesos."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Si hay ordenador, pasar a la demo real (python3 app.py). Si no, contar la fila del descuadre: base más IVA no cuadra con el total.",
+   "kicker": "Demo ejecutable",
+   "titulo": "Lo enseñamos funcionando, no en diapositivas",
+   "imagen": "../img/01-facturas-res.png",
+   "puntos": [
+    "9 PDF leídos: 4 registrados y 5 a revisión",
+    "El descuadre y el NIF erróneo no entran solos"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Preguntar: «¿qué caso vuestro rompería esto?». Anotarlo como excepción; es material para la propuesta.",
+   "kicker": "La frontera",
+   "titulo": "Lo dudoso lo decide una persona",
+   "imagen": "../img/01-facturas-exc.png",
+   "puntos": [
+    "Cada excepción con su motivo",
+    "Aprobar o rechazar, y queda escrito"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Dar el rango sin rodeos y callar. Todo precio es orientativo y sin IVA; no se cierra cifra sin ver el proceso y sus excepciones.",
+   "kicker": "Cómo se empieza",
+   "titulo": "Precios visibles, en escalones",
+   "filas": [
+    [
+     "Paso",
+     "Precio (sin IVA)",
+     "Qué te llevas"
+    ],
+    [
+     "Conversación, 20 min",
+     "Sin coste",
+     "Saber si tiene sentido seguir"
+    ],
+    [
+     "Diagnóstico NODA",
+     "550 €",
+     "Hasta 5 procesos puntuados y hoja de ruta"
+    ],
+    [
+     "Auditoría",
+     "desde 1.700 €",
+     "Mapas, tiempos medidos y escenarios"
+    ],
+    [
+     "Piloto",
+     "desde 1.900 €",
+     "1 flujo probado, manual y formación"
+    ],
+    [
+     "Proyecto",
+     "desde 5.200 €",
+     "Varios flujos, pruebas, alertas y reversión"
+    ],
+    [
+     "Mantenimiento",
+     "120 a 590 €/mes",
+     "Opcional. Revisión y ajustes"
+    ]
+   ],
+   "pie": "Licencias y consumos de terceros, aparte. El 50 % del diagnóstico se descuenta si hay piloto en 60 días."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Decirlo sin disculparse. La garantía es el piloto acotado con aceptación por escrito, no un logo ajeno.",
+   "kicker": "Dónde estamos",
+   "titulo": "Empezamos ahora: esto es lo que puedes comprobar",
+   "cifras": [
+    {
+     "n": "118",
+     "t": "automatizaciones descritas en el catálogo, con sus excepciones"
+    },
+    {
+     "n": "15",
+     "t": "demos ejecutables en local, con datos ficticios"
+    },
+    {
+     "n": "25",
+     "t": "sectores analizados"
+    },
+    {
+     "n": "0",
+     "t": "clientes todavía. No mostramos casos que no existen"
+    }
+   ],
+   "pie": "Proyecto en fase de lanzamiento. Las demos prueban el método; no prueban resultados en tu empresa: para eso está el piloto."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Enlazar con la objeción de dependencia del proveedor: documentación, exportación y reversión.",
+   "kicker": "Compromisos",
+   "titulo": "Lo que puedes exigirnos",
+   "puntos": [
+    {
+     "t": "Cuentas a tu nombre",
+     "d": "Flujos, credenciales y datos son tuyos. Plan de salida documentado."
+    },
+    {
+     "t": "Datos mínimos",
+     "d": "Encargo de tratamiento y lista de proveedores antes de tocar datos reales."
+    },
+    {
+     "t": "Sin cifras mágicas",
+     "d": "No garantizamos ahorros. Medimos antes y después."
+    },
+    {
+     "t": "Un «no» a tiempo",
+     "d": "Si no compensa, lo decimos y explicamos por qué."
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Una sola, la que más pese.",
+   "pasos": [
+    "20 minutos sin coste: nos cuentas una tarea que pese",
+    "Medimos dos semanas con una hoja sencilla",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con criterio de aceptación"
+   ]
+  }
+ ]
+}

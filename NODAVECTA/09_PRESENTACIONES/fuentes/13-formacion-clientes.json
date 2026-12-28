@@ -1,0 +1,213 @@
+{
+ "titulo": "Nodavecta · Formación para clientes",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Presentarse y aclarar el objetivo: que mañana puedan resolver la cola sin ayuda.",
+   "kicker": "Formación práctica",
+   "titulo": "Trabajar con vuestro flujo",
+   "sub": "Sesión de 3 horas, hasta 10 personas."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Pedir que cada persona traiga un caso raro que recuerde.",
+   "kicker": "Agenda",
+   "titulo": "Tres horas, casi todo práctica",
+   "filas": [
+    [
+     "Bloque",
+     "Minutos",
+     "Al terminar sabréis"
+    ],
+    [
+     "Qué hace y qué no",
+     "20",
+     "Dónde está la frontera"
+    ],
+    [
+     "La cola de excepciones",
+     "60",
+     "Resolver casos"
+    ],
+    [
+     "Cuando algo falla",
+     "40",
+     "A quién avisar y cómo seguir"
+    ],
+    [
+     "Datos y seguridad",
+     "30",
+     "Qué no hacer"
+    ],
+    [
+     "Ejercicio final",
+     "30",
+     "Hacerlo solos"
+    ]
+   ],
+   "pie": "La formación se hace con casos de ejemplo o con datos tapados."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Acordar en la sala el responsable y su suplente.",
+   "kicker": "Vuestro día",
+   "titulo": "Cómo convive el flujo con vosotros",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Llegan los casos"
+    },
+    {
+     "tipo": "paso",
+     "texto": "El flujo hace lo repetido"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Miráis la cola"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Aprobáis, rechazáis o corregís"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Queda registrado"
+    }
+   ],
+   "pie": "La cola se revisa a diario; fijad quién y a qué hora."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Ejecutar la demo 01 y que cada persona resuelva un caso.",
+   "kicker": "Práctica 1",
+   "titulo": "Vuestra cola de decisiones",
+   "imagen": "../img/01-facturas-exc.png",
+   "puntos": [
+    "Primero leer el motivo",
+    "Luego mirar el original"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Insistir: aprobar sin mirar anula el control.",
+   "kicker": "Tres acciones",
+   "titulo": "Aprobar, rechazar o corregir",
+   "puntos": [
+    {
+     "t": "Aprobar",
+     "d": "El dato es correcto y lo habéis comprobado con el original."
+    },
+    {
+     "t": "Rechazar",
+     "d": "No debe entrar. Dejad una nota con el porqué."
+    },
+    {
+     "t": "Corregir",
+     "d": "Arreglad la entrada y volved a ejecutar."
+    },
+    {
+     "t": "Ante la duda",
+     "d": "No aprobéis. Preguntad al responsable."
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Revisar juntos las reglas reales de la empresa, no las de ejemplo.",
+   "kicker": "Práctica 2",
+   "titulo": "Quién puede aprobar qué",
+   "imagen": "../img/14-aprobaciones-res.png",
+   "puntos": [
+    "Cada importe tiene responsable",
+    "Lo que falta se devuelve"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Ensayar la vuelta al proceso manual una vez.",
+   "kicker": "Incidencias",
+   "titulo": "Si algo falla",
+   "filas": [
+    [
+     "Señal",
+     "Qué hacéis"
+    ],
+    [
+     "No llegan casos",
+     "Comprobar la entrada y avisar"
+    ],
+    [
+     "Datos raros",
+     "No aprobar; apartar un ejemplo"
+    ],
+    [
+     "Error repetido",
+     "Avisar con el registro de la ejecución"
+    ],
+    [
+     "Hay urgencia",
+     "Proceso manual previsto en el plan"
+    ],
+    [
+     "Posible fraude",
+     "Parar y confirmar por otro canal"
+    ]
+   ],
+   "pie": "El plazo de respuesta es el del plan de mantenimiento contratado."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Explicar que una brecha tiene plazos legales: avisar pronto importa.",
+   "kicker": "Seguridad",
+   "titulo": "Cuatro normas",
+   "puntos": [
+    {
+     "t": "Contraseñas",
+     "d": "Nunca por correo ni mensajería. Gestor de contraseñas."
+    },
+    {
+     "t": "Datos",
+     "d": "No pegar datos personales en herramientas no autorizadas."
+    },
+    {
+     "t": "Accesos",
+     "d": "Cada persona el suyo. Se retiran al marcharse."
+    },
+    {
+     "t": "Avisar",
+     "d": "Un envío erróneo se comunica el mismo día."
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Recoger las preocupaciones abiertamente.",
+   "kicker": "Vuestro trabajo",
+   "titulo": "Lo que cambia para el equipo",
+   "antes": [
+    "Teclear y copiar",
+    "Buscar el fichero",
+    "Recordar de memoria"
+   ],
+   "despues": [
+    "Revisar excepciones",
+    "Decidir con el motivo delante",
+    "Proponer reglas nuevas"
+   ],
+   "pie": "Las reglas mejoran con vuestras observaciones."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Cerrar con acta de formación y el manual entregado.",
+   "titulo": "Ahora, vosotros",
+   "sub": "Ejercicio: resolver la cola sin ayuda.",
+   "pasos": [
+    "Cada persona resuelve dos casos",
+    "Anotar una regla que falta",
+    "Confirmar responsable y suplente"
+   ]
+  }
+ ]
+}

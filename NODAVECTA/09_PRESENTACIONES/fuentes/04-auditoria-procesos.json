@@ -1,0 +1,221 @@
+{
+ "titulo": "Nodavecta · Auditoría de procesos",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Para quien no sabe por dónde empezar o sospecha que el problema es el proceso.",
+   "kicker": "Auditoría de procesos",
+   "titulo": "Saber dónde se va el tiempo antes de gastar",
+   "sub": "Hasta 3 departamentos y 15 procesos. Desde 1.700 €."
+  },
+  {
+   "tipo": "frase",
+   "notas": "Usar un ejemplo suyo: un paso que existe «porque siempre se ha hecho».",
+   "kicker": "Por qué",
+   "titulo": "Automatizar un proceso malo solo lo estropea más deprisa.",
+   "sub": "Primero se observa, después se simplifica y al final se automatiza."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Aclarar que no es un control de rendimiento.",
+   "kicker": "Cómo la hacemos",
+   "titulo": "De la observación a un plan",
+   "filas": [
+    [
+     "Paso",
+     "Qué pasa",
+     "Qué queda"
+    ],
+    [
+     "1 · Alcance",
+     "Acordamos departamentos y procesos",
+     "Lista y responsables"
+    ],
+    [
+     "2 · Observación",
+     "Medimos la tarea, no a las personas",
+     "Tiempos y volúmenes"
+    ],
+    [
+     "3 · Mapas",
+     "Cómo se hace y cómo se propone",
+     "Mapa actual y propuesto"
+    ],
+    [
+     "4 · Puntuación",
+     "Índice NODA por proceso",
+     "Orden de prioridad"
+    ],
+    [
+     "5 · Devolución",
+     "Decidís vosotros",
+     "Plan de implantación"
+    ]
+   ],
+   "pie": "Antes de observar se informa al equipo de para qué es."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "El plan sirve aunque se ejecute con otro proveedor.",
+   "kicker": "Entregables",
+   "titulo": "Lo que queda en vuestra mano",
+   "puntos": [
+    {
+     "t": "Mapas",
+     "d": "Cómo se trabaja hoy y cómo se propone, con excepciones."
+    },
+    {
+     "t": "Línea base",
+     "d": "Tiempos y volúmenes medidos, no supuestos."
+    },
+    {
+     "t": "Análisis económico",
+     "d": "Escenarios prudente, medio y favorable."
+    },
+    {
+     "t": "Plan",
+     "d": "Orden, coste orientativo, riesgos y qué no tocar."
+    }
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Si dudan, empezar por el diagnóstico.",
+   "kicker": "Qué elegir",
+   "titulo": "Diagnóstico o auditoría",
+   "filas": [
+    [
+     "",
+     "Diagnóstico NODA",
+     "Auditoría"
+    ],
+    [
+     "Precio",
+     "550 €",
+     "desde 1.700 €"
+    ],
+    [
+     "Alcance",
+     "Hasta 5 procesos",
+     "3 departamentos, 15 procesos"
+    ],
+    [
+     "Tiempos",
+     "Declarados",
+     "Observados y medidos"
+    ],
+    [
+     "Economía",
+     "Orientativa",
+     "Por escenarios"
+    ],
+    [
+     "Incluye desarrollo",
+     "No",
+     "No"
+    ]
+   ],
+   "pie": "El 50 % del diagnóstico se descuenta si se contrata un piloto en 60 días."
+  },
+  {
+   "tipo": "matriz",
+   "notas": "Explicar los cuadrantes: hacer ya, preparar, si sobra tiempo, descartar.",
+   "kicker": "EJEMPLO FICTICIO",
+   "titulo": "El resultado cabe en una hoja",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Cuadre de caja",
+     "x": 0.75,
+     "y": 0.55
+    },
+    {
+     "t": "Pedidos por correo",
+     "x": 0.42,
+     "y": 0.82
+    },
+    {
+     "t": "Vacaciones",
+     "x": 0.8,
+     "y": 0.28
+    },
+    {
+     "t": "Planificación rutas",
+     "x": 0.12,
+     "y": 0.6
+    },
+    {
+     "t": "Cobros pendientes",
+     "x": 0.62,
+     "y": 0.74
+    }
+   ],
+   "pie": "Posiciones inventadas para ilustrar el formato del entregable."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Enseñar la resta: 293 menos 120 son 173 al mes. No esconderla.",
+   "kicker": "EJEMPLO DE CÁLCULO",
+   "titulo": "Una tarea, en números que se pueden discutir",
+   "cifras": [
+    {
+     "n": "200",
+     "t": "casos al mes (hipótesis)"
+    },
+    {
+     "n": "6→2",
+     "t": "minutos por caso"
+    },
+    {
+     "n": "13 h",
+     "t": "al mes liberables"
+    },
+    {
+     "n": "293 €",
+     "t": "al mes a 22 €/h, antes de costes"
+    }
+   ],
+   "pie": "Ejemplo ficticio. A eso hay que restar licencias y mantenimiento. Con piloto de 1.900 € y 120 €/mes de cuidado: unos 11 meses, sin contar licencias. En el catálogo, la recuperación mediana estimada ronda los 14 meses."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Decirlo antes de que lo supongan incluido.",
+   "kicker": "Límites",
+   "titulo": "Lo que la auditoría no hace",
+   "filas": [
+    [
+     "No incluido"
+    ],
+    [
+     "Desarrollo de automatizaciones"
+    ],
+    [
+     "Licencias de terceros"
+    ],
+    [
+     "Certificación legal ni auditoría de cumplimiento"
+    ],
+    [
+     "Evaluación individual de personas"
+    ],
+    [
+     "Cifras de ahorro garantizadas"
+    ]
+   ],
+   "pie": "Los límites se escriben en la propuesta."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Medir antes de construir",
+   "sub": "Una decisión con datos propios.",
+   "pasos": [
+    "Conversación de 20 minutos",
+    "Acordar departamentos y procesos",
+    "Calendario de observación",
+    "Informe y devolución"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Concesionarios y compraventa de vehículos",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Venta de vehículos nuevos y de ocasión con taller y posventa. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Cada contacto con dueño y cada coche publicado correctamente.",
+   "kicker": "Automatización por sector",
+   "titulo": "Concesionarios y compraventa de vehículos",
+   "sub": "Quien preguntó por un familiar diésel se entera el día que entra."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Contactos de portales sin seguimiento; Demandas olvidadas; Comisiones discutidas; Renovaciones de garantía y revisiones. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Contactos sin seguir",
+     "d": "El comprador se va a otro concesionario"
+    },
+    {
+     "t": "Demandas olvidadas",
+     "d": "El coche entra y nadie avisa a quien lo pidió"
+    },
+    {
+     "t": "Comisiones discutidas",
+     "d": "Tiempo de gerencia y desconfianza"
+    },
+    {
+     "t": "Posventa sin aviso",
+     "d": "El cliente solo vuelve si se acuerda"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Captura y asignación de contactos; Cruce de demanda y stock; Liquidación trazable; Avisos de posventa.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "El contacto del portal se queda en un correo",
+    "Quien buscaba ese coche ya no está apuntado",
+    "La comisión se calcula a mano",
+    "La revisión o garantía pasa de fecha"
+   ],
+   "despues": [
+    "Alta sin duplicados y con dueño",
+    "Cruce de demanda y stock",
+    "Liquidación trazable",
+    "Aviso programado de posventa"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Envío repetido por doble clic; Proveedor que ofrece servicios por el formulario; Teléfono de empresa compartido. Necesitaremos: CRM con API; Casilla de información de protección de datos; Regla de asignación. Plazo orientativo: 5 a 10 días laborables.",
+   "kicker": "Primer flujo candidato · VEN-01",
+   "titulo": "Captura de contactos web al CRM sin duplicados",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Formulario enviado"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Validar datos y antispam"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Buscar por correo y teléfono"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Crear o actualizar oportunidad"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Comercial hace el primer contacto"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Seguimiento con fecha"
+    }
+   ],
+   "pie": "Decide una persona: El comercial cualifica y llama."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Cruce de demandas y ofertas de inmuebles o vehículos",
+     "Entra un producto que encaja con alguien que preguntó hace semanas y nadie lo relaciona.",
+     "El agente decide cada envío."
+    ],
+    [
+     "Fichas de cliente antes de la visita",
+     "El comercial visita sin saber que hay facturas vencidas o una incidencia abierta.",
+     "El comercial interpreta y decide qué tratar."
+    ],
+    [
+     "Liquidación de comisiones comerciales",
+     "El cálculo de comisiones en hojas heredadas genera discusiones y correcciones cada mes.",
+     "Dirección comercial aprueba la liquidación y resuelve reclamaciones; no se altera ningún pago sin firma."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 08-crm: Importa los contactos, los une por email, puntúa, asigna etapa y crea la siguiente tarea con fecha. En la ejecución: 4 contactos · 3 cualificados · 4 tareas con fecha. Decir en voz alta: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API. Puntuación de ejemplo con reglas fijas, no predictiva. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 08 · datos ficticios",
+   "titulo": "Contactos y seguimiento comercial (CRM)",
+   "imagen": "../img/08-crm-res.png",
+   "puntos": [
+    "Contactos unidos, puntuados y con la siguiente llamada fechada.",
+    "2 a revisar"
+   ],
+   "pie": "Datos ficticios. Límite: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "6→0,5",
+     "t": "minutos por caso (100 casos al mes)"
+    },
+    {
+     "n": "9 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "1.900",
+     "t": "€ de implantación, desde; terceros 9 a 35 €/mes"
+    }
+   ],
+   "pie": "El margen de una venta adicional al trimestre puede superar el coste del piloto; es un escenario y depende del equipo comercial. Cifras propias, no de clientes; coste hora supuesto: 20 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Sistemas del fabricante con integraciones restringidas"
+    ],
+    [
+     "Información de precio y financiación sujeta a normativa de consumo y crédito"
+    ],
+    [
+     "Publicidad solo con consentimiento"
+    ],
+    [
+     "La tasación la decide una persona"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Cada contacto con dueño y cada coche publicado correctamente.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas los contactos de portales sin ninguna llamada",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

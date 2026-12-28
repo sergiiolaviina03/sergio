@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Constructoras y empresas de reformas",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Obra nueva, rehabilitación y reformas con subcontratas y compras por obra. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Que el margen de la obra se vea durante la obra y no al liquidarla.",
+   "kicker": "Automatización por sector",
+   "titulo": "Constructoras y empresas de reformas",
+   "sub": "El extra se aprueba antes de taparlo, y queda la foto."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Presupuestos lentos; Ampliaciones de obra pactadas de palabra; Facturas de material sin cuadrar; Documentación de subcontratas caducada. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Presupuestos lentos",
+     "d": "El cliente acepta antes a otro"
+    },
+    {
+     "t": "Extras de palabra",
+     "d": "Trabajo hecho que no se cobra"
+    },
+    {
+     "t": "Material sin cuadrar",
+     "d": "El margen de la obra se conoce al final"
+    },
+    {
+     "t": "Papeles caducados",
+     "d": "Riesgo de paralizar o de sanción"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Presupuesto desde partidas; Parte diario con fotos; Contraste de compras por obra; Control de vencimientos.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "Cada presupuesto se maqueta desde cero",
+    "El extra se pacta en obra y se olvida",
+    "La factura de material no se asigna a obra",
+    "La documentación de la subcontrata caduca"
+   ],
+   "despues": [
+    "Presupuesto desde partidas propias",
+    "Parte diario con foto y aprobación",
+    "Compras contrastadas por obra",
+    "Vencimientos con aviso previo"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Partida fuera de catálogo; Obra que requiere visita; Cliente con tarifa especial. Necesitaremos: Tarifa única y mantenida; Plantilla aprobada con condiciones. Plazo orientativo: 10 a 20 días laborables.",
+   "kicker": "Primer flujo candidato · VEN-03",
+   "titulo": "Generación de presupuestos desde tarifa y plantilla",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Datos de la solicitud"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Aplicar tarifa y descuentos vigentes"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Comprobar margen mínimo"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Revisar y aprobar"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Generar PDF y enviar"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Oportunidad con importe y caducidad"
+    }
+   ],
+   "pie": "Decide una persona: El comercial revisa alcance y precio antes de enviar."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Seguimiento de obra con parte diario y fotos",
+     "La oficina conoce el avance y los imprevistos con días de retraso.",
+     "El jefe de obra valida y decide los extras con el cliente."
+    ],
+    [
+     "Cruce de albaranes, pedidos y facturas de compra",
+     "Se pagan facturas con precios o cantidades distintos de lo pedido y recibido.",
+     "Compras decide si reclama al proveedor o acepta el cambio de precio."
+    ],
+    [
+     "Comparación de presupuestos de proveedores",
+     "Las ofertas tienen partidas y unidades distintas y comparar lleva horas.",
+     "La adjudicación la decide el comprador o la comunidad."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 03-presupuestos: Lee la solicitud, localiza cada concepto en la tarifa, calcula descuentos, IVA y margen y genera el PDF. Si algo no cuadra, lo para. En la ejecución: 5 solicitudes · 1 presupuestos emitidos · 4 a revisión humana. Decir en voz alta: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación. Tarifa y reglas de descuento de ejemplo. No envía el presupuesto. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 03 · datos ficticios",
+   "titulo": "Presupuestos a partir de solicitudes",
+   "imagen": "../img/03-presupuestos-res.png",
+   "puntos": [
+    "Margen bajo o importe alto: se para y pide aprobación de dirección.",
+    "4 a revisión humana"
+   ],
+   "pie": "Datos ficticios. Límite: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "45→12",
+     "t": "minutos por caso (60 casos al mes)"
+    },
+    {
+     "n": "33 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.400",
+     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+    }
+   ],
+   "pie": "Cobrar un solo extra bien documentado puede cubrir el piloto; no es un ingreso garantizado y conviene revisar cuántos se perdieron el año anterior. Cifras propias, no de clientes; coste hora supuesto: 24 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Coordinación de actividades y prevención de riesgos con responsable técnico"
+    ],
+    [
+     "Imágenes de obra y trabajadores con información previa"
+    ],
+    [
+     "Certificaciones y mediciones las firma el técnico"
+    ],
+    [
+     "Uso en exteriores con conectividad limitada"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Que el margen de la obra se vea durante la obra y no al liquidarla.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas cuántos extras se hicieron y no se cobraron",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

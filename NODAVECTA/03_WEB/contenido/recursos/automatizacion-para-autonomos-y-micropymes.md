@@ -61,7 +61,7 @@ Contratar cuatro suscripciones que se solapan. Depender de un conocido que mont�
 
 ## Presupuesto realista
 
-Antes de encargar un desarrollo, calcula: coste anual de las herramientas más horas tuyas de puesta en marcha frente a las horas que recuperas. Si no sale en un año, quédate con las funciones nativas. Un piloto de Nodavecta parte de 1.200 € sin IVA; para muchos autónomos no tendrá sentido, y preferimos decirlo.
+Antes de encargar un desarrollo, calcula: coste anual de las herramientas más horas tuyas de puesta en marcha frente a las horas que recuperas. Si no sale en un año, quédate con las funciones nativas. Un piloto de Nodavecta parte de 1.900 € sin IVA; para muchos autónomos no tendrá sentido, y preferimos decirlo.
 
 ## Plan de cuatro semanas (orientativo)
 

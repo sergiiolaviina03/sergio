@@ -1,0 +1,187 @@
+{
+ "titulo": "Nodavecta · Primera reunión",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Pedir permiso para tomar notas. No grabar sin informar y acordarlo.",
+   "kicker": "Primera reunión",
+   "titulo": "Antes de proponer nada, escuchar",
+   "sub": "90 minutos para entender cómo trabajáis."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Acordar la agenda y los tiempos. Si solo hay 45 minutos, mirar dos procesos, no cinco por encima.",
+   "kicker": "Agenda",
+   "titulo": "Cómo usamos los 90 minutos",
+   "filas": [
+    [
+     "Minutos",
+     "Qué hacemos",
+     "Qué aportáis"
+    ],
+    [
+     "5",
+     "Objetivo y agenda",
+     "Permiso para tomar notas"
+    ],
+    [
+     "20",
+     "Vuestro negocio",
+     "Cómo entra un pedido o expediente"
+    ],
+    [
+     "45",
+     "Hasta 5 procesos",
+     "Quien hace la tarea, con datos tapados"
+    ],
+    [
+     "10",
+     "Puntuar en voz alta",
+     "Frecuencia, errores, estabilidad"
+    ],
+    [
+     "10",
+     "Siguientes pasos",
+     "Material y fecha de devolución"
+    ]
+   ],
+   "pie": "Nunca pedimos contraseñas en la reunión ni por correo."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Callar y dejar que lo enseñen. No proponer soluciones todavía.",
+   "kicker": "Preguntas",
+   "titulo": "Enséñanos el último caso real",
+   "puntos": [
+    {
+     "t": "Qué la dispara",
+     "d": "¿Cómo empieza la tarea y cómo sabéis que ha terminado?"
+    },
+    {
+     "t": "Quién la hace",
+     "d": "¿Qué pasa cuando esa persona no está?"
+    },
+    {
+     "t": "Qué sobra",
+     "d": "¿Qué pasos existen solo «por si acaso»?"
+    },
+    {
+     "t": "Qué no delegar",
+     "d": "¿Qué decisión nunca dejaríais a un programa?"
+    }
+   ]
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Si son impresiones, anotarlo como hipótesis y proponer medir dos semanas antes de calcular ningún retorno.",
+   "kicker": "Números",
+   "titulo": "Sin medida no hay cálculo",
+   "puntos": [
+    {
+     "t": "Volumen",
+     "d": "¿Cuántas veces ocurrió el mes pasado? ¿Hay meses punta?"
+    },
+    {
+     "t": "Tiempo",
+     "d": "Minutos de un caso normal y de uno complicado."
+    },
+    {
+     "t": "Errores",
+     "d": "El último error y cuánto costó arreglarlo."
+    },
+    {
+     "t": "Excepciones",
+     "d": "De cada 10 casos, ¿cuántos se salen de lo normal?"
+    }
+   ]
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Si hay datos sensibles, decir ya que hará falta análisis previo de protección de datos.",
+   "kicker": "Sistemas y datos",
+   "titulo": "Lo que decide la viabilidad",
+   "puntos": [
+    {
+     "t": "Programas",
+     "d": "¿Cuáles intervienen y quién los administra?"
+    },
+    {
+     "t": "Acceso",
+     "d": "¿Exportación o API? ¿Qué plan tenéis contratado?"
+    },
+    {
+     "t": "Datos personales",
+     "d": "¿Los hay de salud, menores o financieros?"
+    },
+    {
+     "t": "Decisión",
+     "d": "¿Quién decide, con qué presupuesto y para cuándo?"
+    }
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Cerrar fechas en la misma reunión.",
+   "kicker": "Intercambio",
+   "titulo": "Lo que pedimos y lo que os dejamos",
+   "filas": [
+    [
+     "Nos dais",
+     "Os dejamos"
+    ],
+    [
+     "90 minutos con quien hace la tarea",
+     "Resumen escrito el mismo día"
+    ],
+    [
+     "3 a 5 ejemplos con datos tapados",
+     "Procesos puntuados con Índice NODA"
+    ],
+    [
+     "Un responsable que decida",
+     "Recomendación, incluso si es «no»"
+    ],
+    [
+     "Medir dos semanas si no hay datos",
+     "Fecha concreta de devolución"
+    ]
+   ],
+   "pie": "El informe de diagnóstico se entrega en 5 días laborables tras la sesión."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Preguntar en cuál se reconocen.",
+   "kicker": "Después",
+   "titulo": "Dos rutas posibles",
+   "filas": [
+    [
+     "Ruta",
+     "Para quién",
+     "Pasos"
+    ],
+    [
+     "Descubrimiento",
+     "No sabes qué automatizar.",
+     "Conversación → Diagnóstico o auditoría → Priorización con Índice NODA → Piloto"
+    ],
+    [
+     "Proceso concreto",
+     "Ya sabes qué tarea quieres automatizar.",
+     "Conversación → Ficha de proceso y excepciones → Viabilidad y presupuesto → Piloto o proyecto"
+    ]
+   ],
+   "pie": "En las dos, cada paso se decide antes de dar el siguiente."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Manos a la obra",
+   "sub": "Empezamos por vuestro último caso real.",
+   "pasos": [
+    "Resumen por escrito hoy",
+    "Nos enviáis ejemplos con datos tapados",
+    "Sesión de devolución de 45 minutos"
+   ]
+  }
+ ]
+}

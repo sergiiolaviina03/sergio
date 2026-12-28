@@ -1,0 +1,182 @@
+{
+ "titulo": "Nodavecta · Clínicas y centros sanitarios",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Consultas médicas, fisioterapia, psicología y diagnóstico, con agenda intensa y datos especialmente protegidos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Recepción atiende a quien tiene delante; la agenda se confirma sola dentro de límites claros.",
+   "kicker": "Automatización por sector",
+   "titulo": "Clínicas y centros sanitarios",
+   "sub": "Menos huecos vacíos y menos llamadas, sin que el motivo de ninguna visita salga de la historia clínica."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Teléfono saturado para citas; Ausencias sin aviso; Formularios en papel transcritos; Reseñas sin responder. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Teléfono saturado",
+     "d": "Nadie puede atender el mostrador"
+    },
+    {
+     "t": "Ausencias sin aviso",
+     "d": "Huecos que ya no se pueden ocupar"
+    },
+    {
+     "t": "Papel transcrito",
+     "d": "Errores al copiar y tiempo de recepción"
+    },
+    {
+     "t": "Reseñas sin respuesta",
+     "d": "Dudas sin contestar a la vista de todos"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Recordatorios sin datos clínicos; Cita a partir de la solicitud; Formularios digitales verificados; Registro de caducidades y certificados.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "Recepción confirma citas por teléfono",
+    "El hueco se descubre a la hora de la cita",
+    "El formulario en papel se vuelve a teclear",
+    "Las reseñas se miran cuando hay tiempo"
+   ],
+   "despues": [
+    "Recordatorio sin datos clínicos",
+    "Respuesta previa y lista de espera",
+    "Formulario digital validado al entrar",
+    "Aviso y borrador para revisar"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Cita creada el mismo día; Número erróneo; Respuesta con una pregunta libre. Necesitaremos: Consentimiento o base para el canal; Teléfonos correctos. Plazo orientativo: 6 a 12 días laborables.",
+   "kicker": "Primer flujo candidato · ATC-08",
+   "titulo": "Recordatorio y confirmación de citas",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Cita a 48 horas"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Enviar recordatorio con respuesta"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Procesar confirmación o cancelación"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Llamar a quien no responde en casos clave"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Agenda actualizada"
+    }
+   ],
+   "pie": "Decide una persona: Recepción decide a quién llamar y cómo cubrir el hueco."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Gestión de citas y reservas solicitadas por correo",
+     "Cuadrar una cita exige varios mensajes de ida y vuelta.",
+     "Recepción atiende urgencias, cambios complejos y cualquier dato sensible."
+    ],
+    [
+     "Extracción de datos de formularios manuscritos",
+     "Hojas rellenadas a mano se transcriben semanas después.",
+     "Toda cifra o dato crítico dudoso lo confirma una persona."
+    ],
+    [
+     "Vencimientos de formación, certificados y reconocimientos",
+     "Un carné o curso obligatorio caduca y se detecta en una inspección.",
+     "El responsable decide la asignación; la herramienta solo advierte."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 11-formularios: Valida cada envío, filtra robots, exige consentimiento, evita duplicados y prepara el acuse de recibo. En la ejecución: 2 altas válidas · 1 robots filtrados · 1 repetidos sin efecto. Decir en voz alta: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones. Comprueba el formato de NIF e IBAN, no que existan. El texto de consentimiento debe revisarlo un jurista. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 11 · datos ficticios",
+   "titulo": "Formularios validados antes de entrar al sistema",
+   "imagen": "../img/11-formularios-res.png",
+   "puntos": [
+    "Datos validados y consentimiento exigido antes de entrar en el sistema.",
+    "6 rechazados o a revisar"
+   ],
+   "pie": "Datos ficticios. Límite: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "2→0,3",
+     "t": "minutos por caso (400 casos al mes)"
+    },
+    {
+     "n": "11 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "1.900",
+     "t": "€ de implantación, desde; terceros 10 a 60 €/mes"
+    }
+   ],
+   "pie": "Con 400 citas al mes, reducir las ausencias unos pocos puntos puede recuperar varias consultas semanales; hay que medir la tasa actual antes de estimar. Cifras propias, no de clientes; coste hora supuesto: 18 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Datos de salud: categoría especial que exige base jurídica, medidas reforzadas y normalmente evaluación de impacto"
+    ],
+    [
+     "Secreto profesional de todo el personal"
+    ],
+    [
+     "Ninguna decisión clínica ni triaje automático; las urgencias van a una persona"
+    ],
+    [
+     "No enviar historiales a servicios de IA genéricos ni diagnósticos por mensajería"
+    ]
+   ],
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día. En sanidad no se propone piloto sin auditoría previa.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Recepción atiende a quien tiene delante; la agenda se confirma sola dentro de límites claros.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas la tasa actual de ausencias y las llamadas por cita",
+    "Auditoría y análisis de protección de datos",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

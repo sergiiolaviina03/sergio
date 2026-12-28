@@ -1,0 +1,181 @@
+{
+ "titulo": "Nodavecta · Despachos de abogados y otros despachos",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Bufetes, notarías colaboradoras, arquitectos e ingenierías que trabajan por expediente y facturan su tiempo. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Expedientes completos y plazos visibles sin delegar el criterio profesional.",
+   "kicker": "Automatización por sector",
+   "titulo": "Despachos de abogados y otros despachos",
+   "sub": "Cada documento en su asunto y cada plazo con nombre y apellidos."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Correos y adjuntos fuera del expediente; Plazos anotados a mano; Contratos revisados con prisa; Tiempo trabajado que no llega a facturarse. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Correo fuera de expediente",
+     "d": "El expediente está incompleto cuando hace falta"
+    },
+    {
+     "t": "Plazos a mano",
+     "d": "Todo depende de que la agenda esté al día"
+    },
+    {
+     "t": "Contratos con prisa",
+     "d": "Una cláusula desfavorable pasa sin ver"
+    },
+    {
+     "t": "Horas sin facturar",
+     "d": "Trabajo hecho que nunca se cobra"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Vinculación de correo a expediente; Registro y escalado de plazos; Contraste de contratos con lista propia; Margen por asunto.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "El adjunto se queda en un buzón personal",
+    "El plazo se apunta en una agenda",
+    "El contrato se revisa de memoria",
+    "El tiempo se reconstruye a fin de mes"
+   ],
+   "despues": [
+    "Cada correo, propuesto a su asunto",
+    "Plazo registrado, con dos avisos",
+    "Contraste con vuestra propia lista",
+    "Margen visible por asunto"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Cliente con varios asuntos abiertos; Adjunto cifrado; Correo que menciona a un tercero ajeno. Necesitaremos: Referencia única por expediente; Política sobre correo personal y confidencial. Plazo orientativo: 10 a 22 días laborables.",
+   "kicker": "Primer flujo candidato · COR-03",
+   "titulo": "Archivo de correos y adjuntos en el expediente",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Correo enviado o recibido"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Identificar referencia de expediente"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Comprobar permisos del expediente"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Asignar los no identificados"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Copia y adjuntos en el expediente"
+    }
+   ],
+   "pie": "Decide una persona: El responsable del expediente confirma asignaciones dudosas y qué es confidencial."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Registro de notificaciones y plazos administrativos",
+     "Los avisos de sedes electrónicas y juzgados llegan por varios canales y un plazo perdido es grave.",
+     "El profesional calcula o confirma cada plazo; la herramienta solo recuerda y escala."
+    ],
+    [
+     "Revisión asistida de contratos contra una lista propia",
+     "Se firma sin advertir cláusulas de renovación, penalización o responsabilidad.",
+     "La valoración jurídica y la negociación son del profesional."
+    ],
+    [
+     "Asistente sobre documentación interna con citas (RAG)",
+     "La información existe en manuales y contratos, pero encontrarla cuesta más que preguntar a un compañero.",
+     "El usuario contrasta la cita; las decisiones no se delegan al asistente."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 07-asistente-documental: Busca en los documentos, responde con frases literales citando documento y apartado y se abstiene si no hay evidencia. No usa un LLM. En la ejecución: 8 fragmentos indexados · 6 respuestas con cita · 3 abstenciones o rechazos. Decir en voz alta: No usa un modelo de lenguaje: no redacta ni resume, cita frases literales. La búsqueda es léxica (BM25): sinónimos no presentes en el texto pueden provocar abstención. Los umbrales de evidencia están ajustados a este corpus; hay que calibrarlos con preguntas reales del cliente. La detección de instrucciones inyectadas es por patrones y no es infalible. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 07 · datos ficticios",
+   "titulo": "Responder citando, o abstenerse",
+   "imagen": "../img/07-asistente-documental-exc.png",
+   "puntos": [
+    "Responde citando documento y apartado. Sin evidencia, se abstiene."
+   ],
+   "pie": "Datos ficticios. Límite: No usa un modelo de lenguaje: no redacta ni resume, cita frases literales."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "1,5→0,3",
+     "t": "minutos por caso (600 casos al mes)"
+    },
+    {
+     "n": "12 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.500",
+     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+    }
+   ],
+   "pie": "Recuperar 2 horas facturables por profesional y mes, en un despacho de cuatro personas, puede cubrir el coste de un piloto en menos de un año; depende de cuánto de ese tiempo se facture de verdad. Cifras propias, no de clientes; coste hora supuesto: 24 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Secreto profesional: hay que decidir qué documentos pueden salir a servicios externos y cuáles no"
+    ],
+    [
+     "Conflictos de interés y muros de información entre asuntos"
+    ],
+    [
+     "La valoración jurídica y el cómputo de plazos son del profesional"
+    ],
+    [
+     "Proveedores de IA sin entrenamiento con los datos y con ubicación conocida"
+    ]
+   ],
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Expedientes completos y plazos visibles sin delegar el criterio profesional.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas cuánto tiempo trabajado no llega a factura",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

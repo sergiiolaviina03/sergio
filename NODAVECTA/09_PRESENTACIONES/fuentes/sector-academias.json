@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Academias y centros de formación",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Centros de idiomas, oposiciones, refuerzo o formación profesional con matrículas y cuotas recurrentes. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Septiembre sin desbordamiento y cuotas sin sustos.",
+   "kicker": "Automatización por sector",
+   "titulo": "Academias y centros de formación",
+   "sub": "Matrículas atendidas a tiempo y recibos que salen bien a la primera."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Consultas repetidas en campaña de matrícula; Cuotas y remesas preparadas a mano; Avisos de cambios por grupos improvisados; Antiguos alumnos olvidados. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Consultas repetidas",
+     "d": "La secretaría no llega en campaña"
+    },
+    {
+     "t": "Cuotas a mano",
+     "d": "Devoluciones y recibos mal emitidos"
+    },
+    {
+     "t": "Avisos improvisados",
+     "d": "Alumnos que van al aula equivocada"
+    },
+    {
+     "t": "Antiguos alumnos",
+     "d": "Se pierde quien ya confiaba en el centro"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Respuesta con fuente a preguntas frecuentes; Emisión de cuotas desde los contratos; Avisos segmentados; Secuencias según interés.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "Se responde lo mismo decenas de veces",
+    "La remesa se prepara recibo a recibo",
+    "El cambio de aula se avisa por grupos sueltos",
+    "Quien terminó no vuelve a saber nada"
+   ],
+   "despues": [
+    "Borrador con la fuente, para revisar",
+    "Cuotas emitidas desde los contratos",
+    "Aviso segmentado y registrado",
+    "Secuencias según interés declarado"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Baja comunicada a mitad de mes; Descuento temporal que caduca; Cliente que cambia de sociedad. Necesitaremos: Contratos con importe, fecha de alta y de baja; Programa de facturación que cumpla la normativa de registro aplicable. Plazo orientativo: 8 a 18 días laborables.",
+   "kicker": "Primer flujo candidato · ADM-08",
+   "titulo": "Emisión periódica de facturas de cuotas",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Fecha de facturación"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Leer contratos vigentes"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Calcular prorrateos y conceptos variables"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Revisar resumen antes de emitir"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Emitir en el programa de facturación"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Facturas enviadas y registradas"
+    }
+   ],
+   "pie": "Decide una persona: Una persona revisa el resumen de variaciones y lanza la emisión."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Generación de remesas SEPA con control previo",
+     "Preparar el fichero de domiciliaciones a mano provoca cargos a bajas, IBAN erróneos y devoluciones.",
+     "Gerencia aprueba los totales y sube el fichero al banco con sus credenciales; el sistema no las guarda."
+    ],
+    [
+     "Comunicaciones segmentadas de servicio a clientes",
+     "Avisos de cambios, cortes o plazos se envían con copia oculta desde listas desactualizadas.",
+     "El responsable aprueba cada envío masivo."
+    ],
+    [
+     "Asistente web de preguntas frecuentes con derivación",
+     "El equipo repite por teléfono información que ya está en la web y fuera de horario nadie responde.",
+     "Una persona atiende las derivaciones y revisa cada semana las respuestas erróneas."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 02-correos: Lee mensajes .eml, los clasifica por reglas, asigna prioridad y responsable y deja un borrador para que una persona lo revise y envíe. En la ejecución: 9 mensajes leídos · 4 borradores preparados · 4 a revisión humana. Decir en voz alta: Clasificación por palabras clave ponderadas, sin modelo de lenguaje: no entiende ironías ni contexto. Lee ficheros .eml; la conexión a un buzón real (IMAP o Microsoft 365) se configura en el proyecto del cliente. Nunca envía: solo genera borradores. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 02 · datos ficticios",
+   "titulo": "Triaje y borradores de correo",
+   "imagen": "../img/02-correos-res.png",
+   "puntos": [
+    "Las consultas de matrícula se clasifican y salen como borrador.",
+    "0 correos enviados"
+   ],
+   "pie": "Datos ficticios. Límite: Clasificación por palabras clave ponderadas, sin modelo de lenguaje: no entiende ironías ni contexto."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "5→0,7",
+     "t": "minutos por caso (150 casos al mes)"
+    },
+    {
+     "n": "11 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "1.900",
+     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+    }
+   ],
+   "pie": "Con 140 cuotas mensuales, pasar de 5 minutos a menos de 1 por recibo ahorra unas 10 horas al mes y reduce devoluciones; la segunda parte depende de la calidad de los mandatos. Cifras propias, no de clientes; coste hora supuesto: 20 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Menores: consentimiento de madres, padres o tutores y límite a lo necesario"
+    ],
+    [
+     "Cuidado con imágenes en redes"
+    ],
+    [
+     "Publicidad solo con base válida y baja sencilla"
+    ],
+    [
+     "Las notas y evaluaciones no se deciden de forma automática"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Septiembre sin desbordamiento y cuotas sin sustos.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas los minutos por recibo y las devoluciones",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

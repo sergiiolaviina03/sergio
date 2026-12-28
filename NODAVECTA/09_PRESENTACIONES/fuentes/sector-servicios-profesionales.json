@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Consultoras y servicios profesionales",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Consultorías, estudios técnicos, informática y otros negocios que venden conocimiento y horas. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Reutilizar lo que ya se sabe y seguir cada oportunidad.",
+   "kicker": "Automatización por sector",
+   "titulo": "Consultoras y servicios profesionales",
+   "sub": "La siguiente propuesta no empieza en blanco."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Propuestas lentas; Conocimiento en la cabeza de pocos; Reuniones sin acta; Horas sin imputar. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Propuestas lentas",
+     "d": "La oportunidad se enfría"
+    },
+    {
+     "t": "Saber en pocas cabezas",
+     "d": "Si alguien falta, el trabajo se para"
+    },
+    {
+     "t": "Reuniones sin acta",
+     "d": "Tareas que nadie asume"
+    },
+    {
+     "t": "Horas sin imputar",
+     "d": "No se sabe qué proyecto gana dinero"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Presupuesto y biblioteca de propuestas; Base de conocimiento; Actas con tareas; Rentabilidad por proyecto.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "La propuesta se rehace desde la última",
+    "Preguntar siempre a la misma persona",
+    "Los acuerdos se recuerdan distinto",
+    "Las horas se apuntan de memoria"
+   ],
+   "despues": [
+    "Presupuesto desde tarifa y biblioteca",
+    "Base de conocimiento con citas",
+    "Acta con tareas y responsable",
+    "Rentabilidad por proyecto"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Partida fuera de catálogo; Obra que requiere visita; Cliente con tarifa especial. Necesitaremos: Tarifa única y mantenida; Plantilla aprobada con condiciones. Plazo orientativo: 10 a 20 días laborables.",
+   "kicker": "Primer flujo candidato · VEN-03",
+   "titulo": "Generación de presupuestos desde tarifa y plantilla",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Datos de la solicitud"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Aplicar tarifa y descuentos vigentes"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Comprobar margen mínimo"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Revisar y aprobar"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Generar PDF y enviar"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Oportunidad con importe y caducidad"
+    }
+   ],
+   "pie": "Decide una persona: El comercial revisa alcance y precio antes de enviar."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Actas y próximos pasos de reuniones comerciales",
+     "Tras la reunión, los acuerdos quedan en notas sueltas y el seguimiento se enfría.",
+     "El comercial filtra y aprueba antes de guardar o enviar."
+    ],
+    [
+     "Asistente sobre documentación interna con citas (RAG)",
+     "La información existe en manuales y contratos, pero encontrarla cuesta más que preguntar a un compañero.",
+     "El usuario contrasta la cita; las decisiones no se delegan al asistente."
+    ],
+    [
+     "Base de conocimiento alimentada por casos resueltos",
+     "La solución de un problema vive en la cabeza de quien lo resolvió.",
+     "Un experto aprueba cada artículo."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 03-presupuestos: Lee la solicitud, localiza cada concepto en la tarifa, calcula descuentos, IVA y margen y genera el PDF. Si algo no cuadra, lo para. En la ejecución: 5 solicitudes · 1 presupuestos emitidos · 4 a revisión humana. Decir en voz alta: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación. Tarifa y reglas de descuento de ejemplo. No envía el presupuesto. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 03 · datos ficticios",
+   "titulo": "Presupuestos a partir de solicitudes",
+   "imagen": "../img/03-presupuestos-res.png",
+   "puntos": [
+    "Tarifa, descuento y margen aplicados; lo que no cuadra se para.",
+    "4 a revisión humana"
+   ],
+   "pie": "Datos ficticios. Límite: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "45→12",
+     "t": "minutos por caso (60 casos al mes)"
+    },
+    {
+     "n": "33 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.400",
+     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+    }
+   ],
+   "pie": "Cada propuesta acelerada libera horas de perfiles caros; el beneficio existe si esas horas se venden o mejoran la tasa de aceptación. Cifras propias, no de clientes; coste hora supuesto: 24 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Confidencialidad de datos de clientes en bibliotecas compartidas"
+    ],
+    [
+     "Los contenidos generados los revisa un experto"
+    ],
+    [
+     "Adopción: sin disciplina de registro no hay dato"
+    ],
+    [
+     "Contratos con clientes que limiten el uso de terceros"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Reutilizar lo que ya se sabe y seguir cada oportunidad.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas las horas que cuesta cada propuesta",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

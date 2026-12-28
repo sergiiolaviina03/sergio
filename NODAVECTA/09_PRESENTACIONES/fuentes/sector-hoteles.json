@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Hoteles y alojamientos",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Hoteles, hostales, apartamentos turísticos y casas rurales con venta por múltiples canales. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Huéspedes atendidos fuera de horario y habitaciones que no se venden dos veces.",
+   "kicker": "Automatización por sector",
+   "titulo": "Hoteles y alojamientos",
+   "sub": "La pregunta de las once de la noche, contestada; la avería previsible, revisada antes."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Sobreventa entre canales; Preguntas repetidas a cualquier hora; Comentarios sin analizar; Mantenimiento reactivo. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Sobreventa",
+     "d": "Compensaciones y huéspedes enfadados"
+    },
+    {
+     "t": "Preguntas a deshora",
+     "d": "Respuestas tarde o con datos distintos"
+    },
+    {
+     "t": "Comentarios sin leer",
+     "d": "Se repiten las mismas quejas"
+    },
+    {
+     "t": "Averías reactivas",
+     "d": "La avería aparece con la habitación ocupada"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Sincronización de disponibilidad; Asistente con la información del alojamiento y relevo humano; Temas de reseñas; Órdenes preventivas.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "Cada canal se actualiza por separado",
+    "La pregunta nocturna espera a la mañana",
+    "Las reseñas se leen sin sacar temas",
+    "Se repara cuando el huésped se queja"
+   ],
+   "despues": [
+    "Disponibilidad sincronizada",
+    "Respuesta con la información y relevo",
+    "Temas de reseñas agrupados",
+    "Órdenes preventivas programadas"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Sincronización con retraso; Modificación parcial de una reserva; Grupo que ocupa varios recursos. Necesitaremos: Canales con API o calendario compartible; Inventario de recursos definido. Plazo orientativo: 15 a 30 días laborables.",
+   "kicker": "Primer flujo candidato · OPE-10",
+   "titulo": "Reservas y sincronización de disponibilidad",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Reserva o anulación"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Actualizar disponibilidad central"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Propagar a canales"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Detectar solapes"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Recepción resuelve conflictos"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Confirmación al cliente"
+    }
+   ],
+   "pie": "Decide una persona: Recepción reubica y compensa cuando haya conflicto."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Asistente web de preguntas frecuentes con derivación",
+     "El equipo repite por teléfono información que ya está en la web y fuera de horario nadie responde.",
+     "Una persona atiende las derivaciones y revisa cada semana las respuestas erróneas."
+    ],
+    [
+     "Traducción de comunicaciones y fichas con glosario",
+     "Traducir cartas, fichas y avisos se retrasa o sale con términos inconsistentes.",
+     "Una persona competente revisa lo legal, sanitario y de seguridad."
+    ],
+    [
+     "Análisis de comentarios y motivos de contacto",
+     "Cientos de comentarios abiertos quedan sin leer y los problemas se repiten.",
+     "El equipo valida la clasificación y decide acciones."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 06-incidencias: Clasifica cada incidencia, calcula la fecha límite en horario laborable, agrupa repetidas y marca las vencidas. En la ejecución: 8 avisos · 3 vencidas · 3 escalados nuevos. Decir en voz alta: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija. Clasificación por palabras clave; los casos sin señal van a una persona. No envía avisos: los prepara. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 06 · datos ficticios",
+   "titulo": "Registro y escalado de incidencias",
+   "imagen": "../img/06-incidencias-res.png",
+   "puntos": [
+    "Cada aviso con prioridad, plazo y escalado; lo ambiguo, a una persona.",
+    "2 para triaje humano"
+   ],
+   "pie": "Datos ficticios. Límite: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "4→0,5",
+     "t": "minutos por caso (400 casos al mes)"
+    },
+    {
+     "n": "23 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "5.200",
+     "t": "€ de implantación, desde; terceros 20 a 100 €/mes"
+    }
+   ],
+   "pie": "Evitar unas pocas sobreventas y sus compensaciones por temporada puede justificar la sincronización; conviene sacar el número real del último año. Cifras propias, no de clientes; coste hora supuesto: 18 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Registro documental de viajeros según la normativa vigente, con datos tratados solo para ese fin"
+    ],
+    [
+     "Las alergias y necesidades de accesibilidad se derivan a una persona"
+    ],
+    [
+     "Dependencia de gestores de canales y sus condiciones"
+    ],
+    [
+     "Estacionalidad que distorsiona las medias"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Huéspedes atendidos fuera de horario y habitaciones que no se venden dos veces.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas las sobreventas y compensaciones del último año",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

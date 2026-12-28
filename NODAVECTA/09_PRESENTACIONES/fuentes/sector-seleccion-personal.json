@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Empresas de selección de personal",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Consultoras de selección y agencias de colocación que gestionan muchas candidaturas y clientes. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Más tiempo para entrevistar y ningún candidato sin respuesta, con la decisión siempre en manos humanas.",
+   "kicker": "Automatización por sector",
+   "titulo": "Empresas de selección de personal",
+   "sub": "Todos reciben respuesta; nadie es descartado por un algoritmo."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Currículos en varios buzones; Candidatos sin respuesta; Coordinación de agendas; Plazos de conservación incumplidos. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Currículos dispersos",
+     "d": "Candidaturas que nadie abre"
+    },
+    {
+     "t": "Candidatos sin respuesta",
+     "d": "Mala imagen de la empresa y del cliente"
+    },
+    {
+     "t": "Agendas a mano",
+     "d": "Días perdidos entre propuesta y entrevista"
+    },
+    {
+     "t": "Plazos de borrado",
+     "d": "Datos guardados más tiempo del debido"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Registro y acuse sin puntuar personas; Elección de huecos; Documentos y firmas; Borrado programado.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "Las candidaturas llegan a varios buzones",
+    "Quien no sigue no recibe contestación",
+    "La entrevista se cuadra a base de correos",
+    "Nadie controla cuándo borrar"
+   ],
+   "despues": [
+    "Registro y acuse, sin puntuar personas",
+    "Borrador de respuesta para todos",
+    "Elección de huecos por el candidato",
+    "Borrado programado y registrado"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Candidatura espontánea; Currículo con datos especialmente protegidos; Misma persona en dos ofertas. Necesitaremos: Cláusula informativa; Plazo de conservación definido. Plazo orientativo: 7 a 14 días laborables.",
+   "kicker": "Primer flujo candidato · RRH-06",
+   "titulo": "Organización de candidaturas sin filtrado automático",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Candidatura recibida"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Registrar y vincular a la oferta"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Enviar acuse e información de datos"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Personas revisan y deciden"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Aplicar plazo de conservación"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Candidatura cerrada o borrada"
+    }
+   ],
+   "pie": "Decide una persona: La preselección, entrevista y decisión son íntegramente de personas."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Coordinación de entrevistas",
+     "Encajar agendas de candidato y entrevistadores cuesta varios mensajes.",
+     "Quién se convoca y qué ocurre después lo decide el equipo."
+    ],
+    [
+     "Firma electrónica y archivo del documento firmado",
+     "Los contratos se imprimen, se firman, se escanean y el ejemplar final se pierde.",
+     "Una persona autorizada revisa antes de enviar y decide la validez del procedimiento."
+    ],
+    [
+     "Generación masiva de documentos personalizados",
+     "Certificados, cartas o anexos se rellenan uno a uno copiando de una hoja.",
+     "Quien firma revisa la muestra y autoriza el lote."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 02-correos: Lee mensajes .eml, los clasifica por reglas, asigna prioridad y responsable y deja un borrador para que una persona lo revise y envíe. En la ejecución: 9 mensajes leídos · 4 borradores preparados · 4 a revisión humana. Decir en voz alta: Clasificación por palabras clave ponderadas, sin modelo de lenguaje: no entiende ironías ni contexto. Lee ficheros .eml; la conexión a un buzón real (IMAP o Microsoft 365) se configura en el proyecto del cliente. Nunca envía: solo genera borradores. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 02 · datos ficticios",
+   "titulo": "Triaje y borradores de correo",
+   "imagen": "../img/02-correos-res.png",
+   "puntos": [
+    "Clasifica mensajes y prepara borradores. Nunca envía ni puntúa personas.",
+    "0 correos enviados"
+   ],
+   "pie": "Datos ficticios. Límite: Clasificación por palabras clave ponderadas, sin modelo de lenguaje: no entiende ironías ni contexto."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "4→1",
+     "t": "minutos por caso (200 casos al mes)"
+    },
+    {
+     "n": "10 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "1.900",
+     "t": "€ de implantación, desde; terceros 0 a 35 €/mes"
+    }
+   ],
+   "pie": "200 candidaturas a 4 minutos de gestión son más de 13 horas al mes que pueden bajar a 3; la selección en sí no se automatiza. Cifras propias, no de clientes; coste hora supuesto: 20 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "La IA para filtrar o puntuar candidatos es de alto riesgo según el Reglamento europeo y queda fuera de nuestras propuestas"
+    ],
+    [
+     "Derecho a no ser objeto de decisiones automatizadas e información a candidatos"
+    ],
+    [
+     "Prohibidos criterios discriminatorios"
+    ],
+    [
+     "Cesión a clientes solo con conocimiento del candidato"
+    ]
+   ],
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Más tiempo para entrevistar y ningún candidato sin respuesta, con la decisión siempre en manos humanas.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas los minutos de gestión por candidatura",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

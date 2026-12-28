@@ -1,0 +1,182 @@
+{
+ "titulo": "Nodavecta · Comercio electrónico",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Tiendas en línea propias o en marketplaces, de catálogo pequeño o medio. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Crecer en pedidos sin crecer al mismo ritmo en trabajo administrativo.",
+   "kicker": "Automatización por sector",
+   "titulo": "Comercio electrónico",
+   "sub": "Cada venta descuenta stock una sola vez y el cliente sabe dónde está su paquete."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Stock distinto en cada canal; Consultas sobre envíos; Devoluciones manuales; Fichas que actualizar una a una. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Stock desigual",
+     "d": "Ventas que luego hay que cancelar"
+    },
+    {
+     "t": "Dónde está mi envío",
+     "d": "Consultas que ocupan la jornada"
+    },
+    {
+     "t": "Devoluciones a mano",
+     "d": "Reembolsos lentos y sin criterio común"
+    },
+    {
+     "t": "Fichas una a una",
+     "d": "Cambiar un precio lleva horas"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Sincronización tienda-gestión; Estado de pedido autoservicio; Devoluciones con reglas; Catálogo desde una fuente única.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "Cada canal dice un stock distinto",
+    "El cliente escribe para preguntar su envío",
+    "Cada devolución se gestiona desde cero",
+    "La ficha se edita canal por canal"
+   ],
+   "despues": [
+    "La venta descuenta stock una sola vez",
+    "Estado del pedido sin esperas",
+    "Devolución con reglas y excepciones",
+    "Catálogo desde una fuente única"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Límite de peticiones alcanzado; Producto con variantes no mapeadas; Pedido modificado tras enviarse. Necesitaremos: Ambos sistemas con API; Sistema maestro por dato; Entorno de pruebas. Plazo orientativo: 20 a 40 días laborables.",
+   "kicker": "Primer flujo candidato · INT-01",
+   "titulo": "Integración entre tienda en línea y programa de gestión",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Cambio en tienda o gestión"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Transformar y enviar por API"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Comprobar respuesta y clave única"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Resolver conflictos"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Sistemas alineados y registrados"
+    }
+   ],
+   "pie": "Decide una persona: Un responsable resuelve la cola y aprueba cambios de correspondencias."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Consulta automática del estado de pedidos y envíos",
+     "La pregunta «¿dónde está mi pedido?» satura el teléfono en campañas.",
+     "Atención al cliente actúa en retrasos y extravíos."
+    ],
+    [
+     "Gestión de devoluciones y cambios",
+     "Cada devolución requiere varios correos, comprobaciones y un reembolso que se demora.",
+     "Almacén valida el producto y una persona autoriza el reembolso fuera de regla."
+    ],
+    [
+     "Actualización de catálogo en web y marketplaces",
+     "Precios y disponibilidad difieren entre la web, el marketplace y la tienda.",
+     "El responsable de producto aprueba cambios sensibles."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 13-inventario: Calcula existencias desde los movimientos, estima el consumo, detecta roturas previstas y prepara pedidos para aprobar. En la ejecución: 7 referencias · 4 roturas previstas · 3 pedidos propuestos. Decir en voz alta: Consumo medio de los últimos 30 días; no modela estacionalidad. Los pedidos se generan como borrador: no se envían. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 13 · datos ficticios",
+   "titulo": "Control de existencias y reposición",
+   "imagen": "../img/13-inventario-res.png",
+   "puntos": [
+    "Roturas previstas y pedidos al proveedor, preparados para aprobar.",
+    "4 por decidir o corregir"
+   ],
+   "pie": "Datos ficticios. Límite: Consumo medio de los últimos 30 días; no modela estacionalidad."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "3→0,3",
+     "t": "minutos por caso (900 casos al mes)"
+    },
+    {
+     "n": "40 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "5.300",
+     "t": "€ de implantación, desde; terceros 20 a 100 €/mes"
+    }
+   ],
+   "pie": "A 900 pedidos al mes, cada minuto ahorrado por pedido son 15 horas; las campañas multiplican el efecto y también el riesgo de un fallo. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Derechos de consumo: desistimiento, plazos de reembolso y precios anteriores en rebajas"
+    ],
+    [
+     "Consentimiento para comunicaciones y cookies"
+    ],
+    [
+     "Datos de pago siempre en la pasarela, nunca en los flujos"
+    ],
+    [
+     "Límites de las API de cada plataforma"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Crecer en pedidos sin crecer al mismo ritmo en trabajo administrativo.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas los minutos por pedido y las ventas sin stock",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

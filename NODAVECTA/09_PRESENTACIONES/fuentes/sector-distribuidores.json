@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Distribuidores y mayoristas",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Comercio al por mayor con pedidos recurrentes, tarifas por cliente y almacén propio. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: El pedido entra una vez y bien.",
+   "kicker": "Automatización por sector",
+   "titulo": "Distribuidores y mayoristas",
+   "sub": "De la hoja del cliente al programa sin teclear, con las dudas a la vista."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Pedidos por correo y teléfono transcritos; Tarifas de proveedor en PDF; Faltas en recepción; Comerciales sin información de cobros. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Pedidos transcritos",
+     "d": "Errores de cantidad o referencia al servir"
+    },
+    {
+     "t": "Tarifas en PDF",
+     "d": "Se vende con precios antiguos"
+    },
+    {
+     "t": "Faltas en recepción",
+     "d": "Se promete género que no está"
+    },
+    {
+     "t": "Visitas a ciegas",
+     "d": "Se ofrece a quien tiene recibos pendientes"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Extracción de pedidos; Importación validada de tarifas; Recepción contra pedido; Ficha previa a la visita.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "El pedido del correo se vuelve a teclear",
+    "La tarifa nueva se copia línea a línea",
+    "La falta aparece al servir",
+    "El comercial visita sin saber lo pendiente"
+   ],
+   "despues": [
+    "Pedido extraído y dudas marcadas",
+    "Importación validada",
+    "Recepción contra pedido",
+    "Ficha previa a la visita"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: «Lo de siempre» sin detalle; Pedido modificado en una respuesta posterior; Unidad confundida entre cajas y unidades. Necesitaremos: Catálogo con sinónimos habituales; Clientes identificables por dirección. Plazo orientativo: 15 a 30 días laborables.",
+   "kicker": "Primer flujo candidato · COR-06",
+   "titulo": "Extracción de pedidos recibidos por correo",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Correo de pedido"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Extraer líneas, cantidades y fecha"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Casar con referencias del catálogo"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Confirmar líneas ambiguas"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Grabar pedido"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Acuse de recibo al cliente"
+    }
+   ],
+   "pie": "Decide una persona: Ventas confirma cantidades atípicas y referencias no casadas antes de grabar."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Importación validada de ficheros de terceros",
+     "Cada proveedor o compañía manda su fichero y las importaciones fallan o meten basura.",
+     "El responsable decide sobre rechazos y altas."
+    ],
+    [
+     "Conversión de PDF tabulares a datos",
+     "Tarifas, listados y mediciones llegan en PDF y se transcriben.",
+     "Una persona revisa marcas y valida antes de usar precios."
+    ],
+    [
+     "Recepción de mercancía con comprobación contra pedido",
+     "Se firma sin contar y las faltas se descubren semanas después.",
+     "El mozo o responsable acepta, rechaza o acepta con reserva."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 13-inventario: Calcula existencias desde los movimientos, estima el consumo, detecta roturas previstas y prepara pedidos para aprobar. En la ejecución: 7 referencias · 4 roturas previstas · 3 pedidos propuestos. Decir en voz alta: Consumo medio de los últimos 30 días; no modela estacionalidad. Los pedidos se generan como borrador: no se envían. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 13 · datos ficticios",
+   "titulo": "Control de existencias y reposición",
+   "imagen": "../img/13-inventario-res.png",
+   "puntos": [
+    "Existencias calculadas, roturas previstas y compra en borrador.",
+    "4 por decidir o corregir"
+   ],
+   "pie": "Datos ficticios. Límite: Consumo medio de los últimos 30 días; no modela estacionalidad."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "6→1,5",
+     "t": "minutos por caso (500 casos al mes)"
+    },
+    {
+     "n": "38 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "4.000",
+     "t": "€ de implantación, desde; terceros 15 a 70 €/mes"
+    }
+   ],
+   "pie": "500 pedidos al mes con 4 minutos y medio de ahorro son unas 37 horas; las devoluciones evitadas se suman aparte. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Catálogo y equivalencias sucios limitan la extracción"
+    ],
+    [
+     "Condiciones comerciales confidenciales por cliente"
+    ],
+    [
+     "ERP antiguos con integración costosa"
+    ],
+    [
+     "Pedidos atípicos siempre confirmados"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "El pedido entra una vez y bien.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas los minutos por pedido y las devoluciones por error",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

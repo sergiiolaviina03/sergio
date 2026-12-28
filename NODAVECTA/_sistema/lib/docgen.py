@@ -63,7 +63,7 @@ def parse(path):
             rows = []
             while i < len(lines) and lines[i].strip().startswith('|'):
                 cells = [c.strip() for c in lines[i].strip().strip('|').split('|')]
-                if not all(re.fullmatch(r':?-+:?', c or '-') for c in cells): rows.append(cells)
+                if not (all(re.fullmatch(r':?-*:?', c) for c in cells) and '-' in ''.join(cells)): rows.append(cells)
                 i += 1
             blocks.append(('tabla', rows)); continue
         if s.startswith('>'):
@@ -80,6 +80,7 @@ def parse(path):
                 if n and not (items and not n.group(1) and n.group(2)[0].isdigit()!=ordered): items.append([len(n.group(1))//2, n.group(3)]); i += 1
                 elif lines[i].startswith('  ') and lines[i].strip() and items: items[-1][1] += ' '+lines[i].strip(); i += 1
                 else: break
+            for it in items: it[1] = re.sub(r'^\[ \]', '☐', re.sub(r'^\[[xX]\]', '☑', it[1]))
             blocks.append(('ol' if ordered else 'ul', items)); continue
         para = [s]; i += 1
         while i < len(lines) and lines[i].strip() and not re.match(r'(#|\||>|```|!\[|<!--|\s*([-*]|\d+\.)\s)', lines[i]):

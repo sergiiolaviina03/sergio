@@ -47,7 +47,7 @@ aviso: Estimación. Importes consultados el 28 de diciembre de 2026; impuestos i
 
 ## Equivalencia con los precios propuestos
 
-Sin contar impuestos ni tiempo de venta, los 1.190,27 € del escenario recomendado equivalen aproximadamente a un piloto (desde 1.200 €). Es una comparación de magnitudes, no una previsión de ventas.
+Sin contar impuestos ni tiempo de venta, los 1.190,27 € del escenario recomendado son menos que un solo piloto (desde 1.900 €). Es una comparación de magnitudes, no una previsión de ventas.
 
 ## Fuentes
 

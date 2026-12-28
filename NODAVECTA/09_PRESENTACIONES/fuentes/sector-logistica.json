@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Logística y almacenaje",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Operadores de almacén, preparación de pedidos y última milla. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Que cada bulto tenga un dato fiable desde el muelle hasta la firma.",
+   "kicker": "Automatización por sector",
+   "titulo": "Logística y almacenaje",
+   "sub": "La diferencia se anota en el muelle, no en la reclamación del mes siguiente."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Recepciones sin contraste; Consultas de estado; Ficheros de clientes en formatos distintos; Incidencias sin trazabilidad. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Recepción sin contraste",
+     "d": "La falta se descubre semanas después"
+    },
+    {
+     "t": "Consultas de estado",
+     "d": "Tiempo de oficina contestando llamadas"
+    },
+    {
+     "t": "Formatos distintos",
+     "d": "Cargas manuales y errores de importación"
+    },
+    {
+     "t": "Incidencias sin rastro",
+     "d": "No se puede demostrar qué pasó"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Contraste en muelle de lo recibido; Importación validada; Prueba de entrega digital; Escalado de incidencias.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "El bulto entra sin comparar con el pedido",
+    "El cliente llama para saber dónde está",
+    "Cada cliente envía su fichero a su manera",
+    "La incidencia se cuenta de palabra"
+   ],
+   "despues": [
+    "Contraste en muelle al recibir",
+    "Estado consultable",
+    "Importación validada",
+    "Registro con plazo y escalado"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Sustitución de referencia por el proveedor; Palé mixto sin etiqueta; Entrega sin pedido. Necesitaremos: Pedidos abiertos consultables; Códigos en los artículos o tabla de equivalencias. Plazo orientativo: 14 a 28 días laborables.",
+   "kicker": "Primer flujo candidato · OPE-05",
+   "titulo": "Recepción de mercancía contra pedido",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Llegada de mercancía"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Leer albarán o códigos"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Comparar con pedido abierto"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Responsable anota faltas y daños"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Actualizar stock"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Recepción cerrada y reclamación preparada"
+    }
+   ],
+   "pie": "Decide una persona: El mozo o responsable acepta, rechaza o acepta con reserva."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Importación validada de ficheros de terceros",
+     "Cada proveedor o compañía manda su fichero y las importaciones fallan o meten basura.",
+     "El responsable decide sobre rechazos y altas."
+    ],
+    [
+     "Seguimiento de envíos y prueba de entrega",
+     "Para facturar hay que reunir albaranes firmados que llegan tarde o se pierden.",
+     "Tráfico resuelve rechazos y reclamaciones."
+    ],
+    [
+     "Priorización y escalado por plazos de servicio",
+     "Lo urgente compite con lo trivial y el incumplimiento se descubre cuando el cliente protesta.",
+     "El responsable de servicio decide reasignaciones y excepciones de plazo."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 06-incidencias: Clasifica cada incidencia, calcula la fecha límite en horario laborable, agrupa repetidas y marca las vencidas. En la ejecución: 8 avisos · 3 vencidas · 3 escalados nuevos. Decir en voz alta: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija. Clasificación por palabras clave; los casos sin señal van a una persona. No envía avisos: los prepara. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 06 · datos ficticios",
+   "titulo": "Registro y escalado de incidencias",
+   "imagen": "../img/06-incidencias-res.png",
+   "puntos": [
+    "La incidencia se registra una vez, con vencimiento y responsable.",
+    "2 para triaje humano"
+   ],
+   "pie": "Datos ficticios. Límite: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "10→3,5",
+     "t": "minutos por caso (250 casos al mes)"
+    },
+    {
+     "n": "27 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "3.200",
+     "t": "€ de implantación, desde; terceros 5 a 45 €/mes"
+    }
+   ],
+   "pie": "El valor está en errores evitados y facturación más temprana; hay que medir diferencias de recepción y días de albarán a factura. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Cobertura en naves y lectores adecuados"
+    ],
+    [
+     "Integración condicionada por el sistema de almacén del operador o del cliente"
+    ],
+    [
+     "Turnos y picos que exigen plan de contingencia en papel"
+    ],
+    [
+     "Sin vigilancia individual de rendimiento"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Que cada bulto tenga un dato fiable desde el muelle hasta la firma.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas las diferencias de recepción y los días de albarán a factura",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

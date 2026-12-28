@@ -41,10 +41,10 @@ Sin IVA, propuestos para validar en el mercado; licencias y consumos de terceros
 | Servicio | Precio | Qué es |
 | --- | --- | --- |
 | Conversación inicial | 0 € (20 min) | Ver si tiene sentido seguir |
-| Diagnóstico NODA | 450 € | Hasta 5 procesos puntuados; la auditoría presencial es aparte |
-| Auditoría de procesos | Desde 1.400 € | Observación, medición y plan |
-| Piloto | Desde 1.200 € | Un flujo, hasta dos sistemas |
-| Proyecto | Desde 3.500 € | Varios flujos o hasta cuatro sistemas |
+| Diagnóstico NODA | 550 € | Hasta 5 procesos puntuados; la auditoría presencial es aparte |
+| Auditoría de procesos | Desde 1.700 € | Observación, medición y plan |
+| Piloto | Desde 1.900 € | Un flujo, hasta dos sistemas |
+| Proyecto | Desde 5.200 € | Varios flujos o hasta cuatro sistemas |
 
 El 50 % del diagnóstico se descuenta si contrata un piloto en 60 días. Más detalle en [precios](/precios/).
 

@@ -106,7 +106,7 @@ Sí, y con datos ficticios o anonimizados. Pide ver qué ocurre cuando algo fall
 
 Ni las preguntas ni el contrato garantizan el resultado. Si el proceso cambia mucho o la calidad de los datos es mala, incluso un proveedor bueno fallará. Las referencias se pueden preparar; lo que mejor filtra es un piloto con criterios claros.
 
-Como referencia, nuestros [precios orientativos](/precios/) (sin IVA) están publicados: diagnóstico desde 450 €, piloto desde 1.200 €. También puedes leer nuestro [método](/metodologia/), la [política de seguridad](/seguridad/) y cómo tratar [datos personales en automatizaciones](/recursos/rgpd-en-automatizaciones/).
+Como referencia, nuestros [precios orientativos](/precios/) (sin IVA) están publicados: diagnóstico 550 €, piloto desde 1.900 €. También puedes leer nuestro [método](/metodologia/), la [política de seguridad](/seguridad/) y cómo tratar [datos personales en automatizaciones](/recursos/rgpd-en-automatizaciones/).
 
 ## Fuentes
 

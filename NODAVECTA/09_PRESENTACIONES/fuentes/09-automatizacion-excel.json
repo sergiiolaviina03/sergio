@@ -1,0 +1,177 @@
+{
+ "titulo": "Nodavecta · Automatización con Excel",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Tranquilizar: no se trata de quitar Excel.",
+   "kicker": "Excel",
+   "titulo": "Seguid usando Excel. Sin copiar y pegar.",
+   "sub": "Consolidar, limpiar y generar informes a partir de vuestros libros."
+  },
+  {
+   "tipo": "frase",
+   "notas": "Preguntar cuántos ficheros juntan y quién lo hace.",
+   "kicker": "El síntoma",
+   "titulo": "La primera mañana del mes se va en juntar hojas.",
+   "sub": "Columnas distintas, fechas distintas, importes como texto."
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Si tienen macros, hay que verlas antes de presupuestar.",
+   "kicker": "Antes y después",
+   "titulo": "Consolidar",
+   "antes": [
+    "Abrir libro por libro",
+    "Arreglar fechas e importes",
+    "Filas repetidas sin ver",
+    "Fórmulas rotas al pegar"
+   ],
+   "despues": [
+    "Carpeta de entrada",
+    "Formatos normalizados",
+    "Dudas apartadas con motivo",
+    "Informe nuevo con fórmulas"
+   ],
+   "pie": "Solo .xlsx; no .xls ni macros."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Enseñar la lista de sinónimos de columnas como ejemplo de regla ampliable.",
+   "kicker": "Flujo",
+   "titulo": "De varios libros a uno",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Libros de cada tienda"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Detectar cabecera y columnas"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Validar fechas e importes"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Decidir filas dudosas"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Informe con gráfico"
+    }
+   ],
+   "pie": "Las fórmulas se calculan al abrir el informe."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Cada fichero dice en qué fila encontró la cabecera.",
+   "kicker": "Demo 04",
+   "titulo": "62 filas de 4 ficheros",
+   "imagen": "../img/04-informes-excel-res.png",
+   "puntos": [
+    "Un fichero dañado no para el resto",
+    "5 filas apartadas"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Pregunta: «¿qué hacéis hoy con una devolución?».",
+   "kicker": "Demo 04",
+   "titulo": "Lo que no se adivina",
+   "imagen": "../img/04-informes-excel-exc.png",
+   "puntos": [
+    "Fecha imposible",
+    "Importe «gratis» y negativo"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "La pareja dudosa (85 %) queda para decidir.",
+   "kicker": "Demo 05",
+   "titulo": "Clientes repetidos",
+   "imagen": "../img/05-duplicados-res.png",
+   "puntos": [],
+   "pie": "Captura real (recortada) con datos ficticios. 11 registros, 9 clientes distintos. Une solo lo seguro; el original no se modifica."
+  },
+  {
+   "tipo": "matriz",
+   "notas": "Ser honesto: a veces la respuesta es un módulo que ya pagan.",
+   "kicker": "Orientación",
+   "titulo": "¿Sigue valiendo una hoja?",
+   "eje_x": "Personas que escriben a la vez",
+   "eje_y": "Volumen y riesgo",
+   "items": [
+    {
+     "t": "Hoja personal",
+     "x": 0.1,
+     "y": 0.15
+    },
+    {
+     "t": "Lista compartida pequeña",
+     "x": 0.45,
+     "y": 0.28
+    },
+    {
+     "t": "Consolidado mensual",
+     "x": 0.25,
+     "y": 0.55
+    },
+    {
+     "t": "Stock en varios canales",
+     "x": 0.72,
+     "y": 0.8
+    },
+    {
+     "t": "Cobros y pedidos",
+     "x": 0.55,
+     "y": 0.68
+    }
+   ],
+   "pie": "Orientativo. Arriba a la derecha conviene una base de datos o el programa de gestión."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Relacionar con los ficheros que acaben de describir.",
+   "kicker": "Del catálogo",
+   "titulo": "Candidatas para empezar",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Consolidación de hojas de varias sedes o personas",
+     "Cada sede envía su Excel con columnas distintas y juntar el dato lleva medio día.",
+     "Quien consolida revisa rechazos y pide correcciones al origen."
+    ],
+    [
+     "Limpieza y normalización de bases de datos",
+     "Teléfonos, provincias y nombres escritos de diez formas impiden filtrar o migrar.",
+     "El propietario del dato decide lo ambiguo."
+    ],
+    [
+     "Importación validada de ficheros de terceros",
+     "Cada proveedor o compañía manda su fichero y las importaciones fallan o meten basura.",
+     "El responsable decide sobre rechazos y altas."
+    ]
+   ],
+   "pie": "El orden sale de puntuar vuestros procesos, no de esta lista."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Traednos un libro",
+   "sub": "Con datos tapados basta.",
+   "pasos": [
+    "20 minutos sin coste: nos cuentas una tarea que pese",
+    "Medimos dos semanas con una hoja sencilla",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con criterio de aceptación"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Agencias de marketing y comunicación",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Agencias pequeñas y medianas con varios clientes, cuotas y bolsas de horas. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Menos horas no facturables y clientes que reciben informes iguales de claros cada mes.",
+   "kicker": "Automatización por sector",
+   "titulo": "Agencias de marketing y comunicación",
+   "sub": "El informe se monta solo; las conclusiones siguen siendo vuestras."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Informes mensuales manuales; Aprobaciones dispersas; Cuentas que consumen más de lo facturado; Arranques de cliente desordenados. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Informes manuales",
+     "d": "Días del mes que no se facturan"
+    },
+    {
+     "t": "Aprobaciones dispersas",
+     "d": "Se publica algo sin visto bueno claro"
+    },
+    {
+     "t": "Cuentas sin margen",
+     "d": "Se trabaja a pérdida sin saberlo"
+    },
+    {
+     "t": "Arranques caóticos",
+     "d": "El proyecto empieza con accesos y datos a medias"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Informe multiplataforma; Calendario con aprobación; Margen por cliente; Alta automatizada.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "El informe se arma copiando capturas",
+    "El visto bueno queda en un chat",
+    "Nadie sabe qué cuenta consume más",
+    "Cada alta de cliente empieza distinta"
+   ],
+   "despues": [
+    "Datos reunidos y borrador de informe",
+    "Calendario con aprobación registrada",
+    "Margen por cliente",
+    "Alta con lista de pasos"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Plataforma que reatribuye datos días después; Campaña sin convención; Cambio de API. Necesitaremos: Accesos de solo lectura; Convención de nombres de campaña. Plazo orientativo: 12 a 22 días laborables.",
+   "kicker": "Primer flujo candidato · MKT-02",
+   "titulo": "Informe de campañas con datos de varias plataformas",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Cierre del mes"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Extraer gasto y resultados"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Homogeneizar campañas y monedas"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Cuadrar gasto con factura de la plataforma"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Redactar conclusiones"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Informe entregado"
+    }
+   ],
+   "pie": "Decide una persona: El especialista interpreta y recomienda; no se envía sin revisar."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Calendario y programación de publicaciones",
+     "Se publica a ráfagas, sin aprobación clara y entrando en cada red por separado.",
+     "El responsable aprueba cada pieza y puede detener la cola."
+    ],
+    [
+     "Panel de rentabilidad por cliente o proyecto",
+     "Hay clientes que consumen más horas de las que pagan y no se sabe cuáles.",
+     "Dirección interpreta antes de actuar con el cliente."
+    ],
+    [
+     "Alta de cliente y expediente al ganar una venta",
+     "Cuando se gana un cliente, carpetas, ficha contable y tareas se crean a destiempo.",
+     "El responsable de cuenta confirma alcance y envía la bienvenida."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 12-informe-direccion: Calcula los indicadores del último mes, los compara con el anterior, dispara alertas por umbral y genera PDF y Excel. En la ejecución: 7.238,00 € ventas del mes · -20,3% frente al mes anterior · 3 alertas. Decir en voz alta: Indicadores y umbrales de ejemplo, a acordar con cada cliente. Las alertas señalan desviaciones; no explican las causas. Texto generado por plantillas, sin modelo de lenguaje. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 12 · datos ficticios",
+   "titulo": "Informe mensual de dirección",
+   "imagen": "../img/12-informe-direccion-res.png",
+   "puntos": [
+    "Indicadores, alertas y documento generado. Las conclusiones las escribís vosotros.",
+    "2 filas excluidas"
+   ],
+   "pie": "Datos ficticios. Límite: Indicadores y umbrales de ejemplo, a acordar con cada cliente."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "150→30",
+     "t": "minutos por caso (25 casos al mes)"
+    },
+    {
+     "n": "50 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.800",
+     "t": "€ de implantación, desde; terceros 10 a 60 €/mes"
+    }
+   ],
+   "pie": "25 informes a 2,5 horas son más de 60 horas al mes; aun dejando 30 minutos de análisis, la diferencia es relevante. Cifras propias, no de clientes; coste hora supuesto: 26 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Accesos a cuentas de clientes con permisos mínimos y revocables"
+    ],
+    [
+     "Cambios frecuentes en las API publicitarias"
+    ],
+    [
+     "Derechos de autor e imagen y transparencia en contenido generado"
+    ],
+    [
+     "La agencia suele actuar como encargada del tratamiento"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Menos horas no facturables y clientes que reciben informes iguales de claros cada mes.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas las horas reales dedicadas a cada informe",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}

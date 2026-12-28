@@ -10,13 +10,16 @@ def run(*a, cwd=R):
 PRUEBAS = [(R/'06_LABORATORIO', ['py','-m','unittest']),
            (R/'12_OPERACIONES/sistema', ['py','-m','unittest']),
            (R/'05_CATALOGO_AUTOMATIZACIONES', ['py','validar.py']),
-           (R/'11_PLANTILLAS_CLIENTES', ['py','comprobar.py'])]
+           (R/'11_PLANTILLAS_CLIENTES', ['py','comprobar.py']),
+           (R/'09_PRESENTACIONES', ['py','comprobar.py'])]
 
 if '--solo-comprobar' not in sys.argv:
     run('py','_sistema/lib/brand.py'); run('py','_sistema/lib/identidad_extra.py')
     run('py','05_CATALOGO_AUTOMATIZACIONES/datos/origen/construir_catalogo.py')
     run('py','05_CATALOGO_AUTOMATIZACIONES/generar.py')
     run('py','11_PLANTILLAS_CLIENTES/generar.py')
+    for extra in ('08_DOCUMENTACION_COMERCIAL/fuentes/recortar.py','09_PRESENTACIONES/recortar.py','09_PRESENTACIONES/construir_specs.py'):
+        run('py', extra)
     hechos = {R/'02_IDENTIDAD_CORPORATIVA'}
     for f in sorted(R.glob('*/**/fuentes/*.md')):
         if 'node_modules' in f.parts or R/'18_ARCHIVO_VERSION_ANTERIOR' in f.parents or R/'02_IDENTIDAD_CORPORATIVA' in f.parents: continue

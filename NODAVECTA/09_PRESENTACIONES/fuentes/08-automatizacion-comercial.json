@@ -1,0 +1,161 @@
+{
+ "titulo": "Nodavecta · Automatización comercial",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Público: propietario y comercial.",
+   "kicker": "Ventas",
+   "titulo": "Ningún interesado sin siguiente paso",
+   "sub": "Contactos, presupuestos y seguimiento."
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Preguntar cuántos presupuestos sin respuesta hay hoy.",
+   "kicker": "Antes y después",
+   "titulo": "El recorrido de un contacto",
+   "antes": [
+    "Apuntado en tres sitios",
+    "Nadie llama a tiempo",
+    "El presupuesto tarda días",
+    "No se sabe qué está pendiente"
+   ],
+   "despues": [
+    "Un contacto, sin duplicados",
+    "Tarea con fecha y responsable",
+    "Borrador de presupuesto desde tarifa",
+    "Embudo visible"
+   ],
+   "pie": "No enviamos comunicaciones comerciales sin base para ello."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Ofrecer cambiar las reglas con ellos en directo.",
+   "kicker": "Flujo tipo",
+   "titulo": "Del formulario a la llamada",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Contacto de web o feria"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Unir y puntuar"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Crear tarea"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Llama una persona"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Etapa actualizada"
+    }
+   ],
+   "pie": "La puntuación usa reglas visibles, no predicción."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "CRM de demostración; con el cliente se conecta al suyo por API.",
+   "kicker": "Demo 08",
+   "titulo": "Embudo ordenado",
+   "imagen": "../img/08-crm-res.png",
+   "puntos": [
+    "4 contactos, 3 cualificados",
+    "Lista comprada sin consentimiento: apartada"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "El dato que importa: se para cuando algo no cuadra.",
+   "kicker": "Demo 03",
+   "titulo": "Presupuestos con freno",
+   "imagen": "../img/03-presupuestos-res.png",
+   "puntos": [
+    "1 emitido de 5 solicitudes",
+    "Margen bajo o importe alto: aprobación"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios. Tarifa de ejemplo."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Nunca envía: una persona revisa.",
+   "kicker": "Demo 02",
+   "titulo": "Correo clasificado",
+   "imagen": "../img/02-correos-res.png",
+   "puntos": [
+    "4 borradores preparados",
+    "0 correos enviados"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios. Clasifica por palabras clave."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Seguimiento de presupuestos suele ser la de recuperación más visible; hay que medirlo.",
+   "kicker": "Del catálogo",
+   "titulo": "Candidatas para empezar",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Captura de contactos web al CRM sin duplicados",
+     "Las solicitudes de la web llegan a un correo y tardan en entrar al CRM, si entran.",
+     "El comercial cualifica y llama."
+    ],
+    [
+     "Generación de presupuestos desde tarifa y plantilla",
+     "Cada presupuesto se monta copiando uno anterior, con precios viejos y horas de retraso.",
+     "El comercial revisa alcance y precio antes de enviar."
+    ],
+    [
+     "Seguimiento de presupuestos enviados",
+     "Se envían ofertas y nadie vuelve a preguntar.",
+     "El comercial decide el mensaje y el momento."
+    ]
+   ],
+   "pie": "El orden sale de puntuar vuestros procesos, no de esta lista."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Evitar dar consejo jurídico: remitir a su asesor.",
+   "kicker": "Consentimiento",
+   "titulo": "Vender sin molestar",
+   "puntos": [
+    {
+     "t": "Base jurídica",
+     "d": "Se comprueba el origen antes de contactar."
+    },
+    {
+     "t": "Baja sencilla",
+     "d": "Se respeta de inmediato y queda registrada."
+    },
+    {
+     "t": "Sin listas compradas",
+     "d": "No entran en el embudo sin revisión."
+    },
+    {
+     "t": "Persona al envío",
+     "d": "Lo que sale con vuestro nombre lo aprobáis."
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Que no se enfríe nadie",
+   "sub": "Empezamos por los presupuestos pendientes.",
+   "pasos": [
+    "20 minutos sin coste: nos cuentas una tarea que pese",
+    "Medimos dos semanas con una hoja sencilla",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con criterio de aceptación"
+   ]
+  }
+ ]
+}

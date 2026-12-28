@@ -1,0 +1,132 @@
+{
+ "titulo": "Nodavecta · Presentación comercial breve",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Para reuniones cortas o ferias. Pregunta inicial: «¿qué copiáis a mano?».",
+   "kicker": "En 10 minutos",
+   "titulo": "Menos teclear. Más decidir.",
+   "sub": "Automatización para pymes, con las excepciones a la vista."
+  },
+  {
+   "tipo": "frase",
+   "notas": "Explicar el código de color: aparecerá en todos los diagramas.",
+   "kicker": "La idea",
+   "titulo": "Lo repetido lo hace el flujo. Lo dudoso lo decides tú.",
+   "sub": "Azul: fluye solo. Naranja: decide una persona."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Contarlo con el documento que ellos manejan: factura, pedido, parte o solicitud.",
+   "kicker": "Cómo funciona",
+   "titulo": "Un flujo típico de entrada de documentos",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Llega un documento"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Se leen los datos"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Se comprueban cuadres y duplicados"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Revisas solo lo dudoso"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Registro y archivo"
+    }
+   ],
+   "pie": "Nada se contabiliza en firme sin aceptación."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Detenerse en la factura duplicada: es el ejemplo que todo el mundo reconoce.",
+   "kicker": "Demo real",
+   "titulo": "Así se ve el resultado",
+   "imagen": "../img/01-facturas-res.png",
+   "puntos": [
+    "4 facturas registradas",
+    "5 apartadas con su motivo"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Ser claro con el plazo: se gana antes control que dinero.",
+   "kicker": "Qué cambia",
+   "titulo": "En la práctica",
+   "antes": [
+    "Teclear y buscar",
+    "Perseguir a quien falta",
+    "Descubrir errores tarde"
+   ],
+   "despues": [
+    "Revisar excepciones",
+    "Ver pendientes con responsable",
+    "Parar el error al entrar"
+   ],
+   "pie": "Descripción del diseño, no resultados de clientes. En el catálogo, la recuperación mediana estimada ronda los 14 meses."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Dar el rango sin rodeos y callar. Todo precio es orientativo y sin IVA; no se cierra cifra sin ver el proceso y sus excepciones.",
+   "kicker": "Cómo se empieza",
+   "titulo": "Precios visibles, en escalones",
+   "filas": [
+    [
+     "Paso",
+     "Precio (sin IVA)",
+     "Qué te llevas"
+    ],
+    [
+     "Conversación, 20 min",
+     "Sin coste",
+     "Saber si tiene sentido seguir"
+    ],
+    [
+     "Diagnóstico NODA",
+     "550 €",
+     "Hasta 5 procesos puntuados y hoja de ruta"
+    ],
+    [
+     "Auditoría",
+     "desde 1.700 €",
+     "Mapas, tiempos medidos y escenarios"
+    ],
+    [
+     "Piloto",
+     "desde 1.900 €",
+     "1 flujo probado, manual y formación"
+    ],
+    [
+     "Proyecto",
+     "desde 5.200 €",
+     "Varios flujos, pruebas, alertas y reversión"
+    ],
+    [
+     "Mantenimiento",
+     "120 a 590 €/mes",
+     "Opcional. Revisión y ajustes"
+    ]
+   ],
+   "pie": "Licencias y consumos de terceros, aparte. El 50 % del diagnóstico se descuenta si hay piloto en 60 días."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "¿Hablamos 20 minutos?",
+   "sub": "Sin coste y sin compromiso.",
+   "pasos": [
+    "20 minutos sin coste: nos cuentas una tarea que pese",
+    "Medimos dos semanas con una hoja sencilla",
+    "Diagnóstico NODA (550 €) o ficha de proceso"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "titulo": "Nodavecta · Automatización financiera",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Público: gerencia y contabilidad. No sustituimos a la asesoría.",
+   "kicker": "Finanzas",
+   "titulo": "Cerrar el mes sin sorpresas",
+   "sub": "Facturas, bancos, cobros e informe de dirección."
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Fijar esta frontera antes de seguir.",
+   "kicker": "Antes y después",
+   "titulo": "El cierre",
+   "antes": [
+    "Facturas tecleadas una a una",
+    "Extracto punteado a mano",
+    "Cobros vencidos sin seguimiento",
+    "El informe llega tarde"
+   ],
+   "despues": [
+    "Datos leídos y comprobados",
+    "Lo seguro casa; lo dudoso se decide",
+    "Pendientes con fecha",
+    "Indicadores y alertas generados"
+   ],
+   "pie": "Nada se paga ni se contabiliza en firme de forma automática."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Preguntar qué porcentaje les llega en foto: cambia el diseño.",
+   "kicker": "Facturas",
+   "titulo": "De PDF a registro",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Factura en PDF"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Extraer campos"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Cuadres, NIF y duplicados"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Revisar lo dudoso"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Registro exportable"
+    }
+   ],
+   "pie": "La demo lee PDF con texto; los escaneados van a revisión."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Leer el descuadre en voz alta: 430,76 frente a 440,00.",
+   "kicker": "Demo 01",
+   "titulo": "Nueve facturas, cinco dudas",
+   "imagen": "../img/01-facturas-res.png",
+   "puntos": [
+    "4 registradas, 990,55 €",
+    "5 a revisión con motivo"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Método visible en cada fila: referencia, importe y nombre.",
+   "kicker": "Demo 09",
+   "titulo": "Conciliación bancaria",
+   "imagen": "../img/09-conciliacion-res.png",
+   "puntos": [
+    "4 de 8 cobros casados",
+    "Cobro agrupado: dos facturas"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios. Parte de un CSV; no hay conexión bancaria."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Es la parte que más tranquiliza a contabilidad.",
+   "kicker": "Demo 09",
+   "titulo": "Lo que no casa solo",
+   "imagen": "../img/09-conciliacion-exc.png",
+   "puntos": [
+    "Comisión, parcial y sin referencia",
+    "Propuesta, no decisión"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Los indicadores y umbrales se acuerdan con el cliente.",
+   "kicker": "Demo 12",
+   "titulo": "Informe mensual",
+   "imagen": "../img/12-informe-direccion-res.png",
+   "puntos": [
+    "Ventas, incidencias y cobros",
+    "Alertas por umbral"
+   ],
+   "pie": "Captura real (recortada) con datos ficticios. Las alertas señalan; no explican causas."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "La previsión de tesorería requiere datos ordenados: suele ir después.",
+   "kicker": "Del catálogo",
+   "titulo": "Candidatas para empezar",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Conciliación bancaria asistida",
+     "Casar movimientos del banco con facturas consume horas cada mes y los descuadres aparecen tarde.",
+     "Contabilidad decide las parejas dudosas y aprueba el cierre del periodo."
+    ],
+    [
+     "Recordatorios de cobro escalonados",
+     "Las facturas vencidas se reclaman cuando alguien se acuerda y con tono distinto cada vez.",
+     "Administración autoriza el tono firme y cualquier paso hacia reclamación formal."
+    ],
+    [
+     "Previsión de tesorería a 13 semanas",
+     "La falta de caja se descubre la semana en que toca pagar nóminas o impuestos.",
+     "Dirección valida supuestos y decide aplazamientos o financiación."
+    ]
+   ],
+   "pie": "El orden sale de puntuar vuestros procesos, no de esta lista."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Recordar la demo de correo: el cambio de cuenta urgente va a revisión humana.",
+   "kicker": "Control",
+   "titulo": "Cuatro reglas en todo flujo de dinero",
+   "puntos": [
+    {
+     "t": "Sin pagos solos",
+     "d": "Toda orden de pago la autoriza una persona."
+    },
+    {
+     "t": "Cambio de cuenta",
+     "d": "Se verifica por otro canal: es un fraude habitual."
+    },
+    {
+     "t": "Trazabilidad",
+     "d": "Quién validó, cuándo y con qué datos."
+    },
+    {
+     "t": "Reversión",
+     "d": "Se puede volver al proceso manual."
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Menos cierre, más análisis",
+   "sub": "Empezamos por las facturas o el banco.",
+   "pasos": [
+    "20 minutos sin coste: nos cuentas una tarea que pese",
+    "Medimos dos semanas con una hoja sencilla",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con criterio de aceptación"
+   ]
+  }
+ ]
+}

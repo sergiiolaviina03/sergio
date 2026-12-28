@@ -1,0 +1,186 @@
+{
+ "titulo": "Nodavecta · Empresas de mantenimiento e instalaciones",
+ "slides": [
+  {
+   "tipo": "portada",
+   "notas": "Climatización, ascensores, electricidad, fontanería y servicios técnicos con contratos periódicos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Del aviso a la factura sin reescribir nada.",
+   "kicker": "Automatización por sector",
+   "titulo": "Empresas de mantenimiento e instalaciones",
+   "sub": "El técnico cierra el parte y la oficina ya puede facturarlo."
+  },
+  {
+   "tipo": "puntos",
+   "notas": "Situaciones típicas: Avisos que llegan por todas partes; Partes en papel; Contratos que vencen sin gestión; Preventivos aplazados. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "kicker": "Lo que suele pasar",
+   "titulo": "Cuatro cosas que se comen el tiempo",
+   "puntos": [
+    {
+     "t": "Avisos por todas partes",
+     "d": "Avisos que se pierden entre canales"
+    },
+    {
+     "t": "Partes en papel",
+     "d": "Se factura tarde o incompleto"
+    },
+    {
+     "t": "Contratos que vencen",
+     "d": "Ingresos recurrentes que se escapan"
+    },
+    {
+     "t": "Preventivos aplazados",
+     "d": "Más averías urgentes y más caras"
+    }
+   ]
+  },
+  {
+   "tipo": "antes_despues",
+   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Registro único con prioridad; Parte móvil firmado; Renovaciones anticipadas; Plan de revisiones por equipo.",
+   "kicker": "Un día normal",
+   "titulo": "Antes y después",
+   "antes": [
+    "El aviso entra por teléfono, correo o chat",
+    "El parte llega a la oficina días después",
+    "La renovación se descubre tarde",
+    "La revisión se aplaza sin registro"
+   ],
+   "despues": [
+    "Registro único con prioridad",
+    "Parte móvil firmado",
+    "Renovación avisada con antelación",
+    "Plan de revisiones por equipo"
+   ],
+   "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "flujo",
+   "notas": "Excepciones que hay que preguntar: Cliente que escribe desde un correo personal; Incidencia que afecta a muchos a la vez; Aviso que en realidad es una venta. Necesitaremos: Catálogo de motivos; Prioridades con plazos; Disciplina de registrar las llamadas. Plazo orientativo: 8 a 18 días laborables.",
+   "kicker": "Primer flujo candidato · ATC-01",
+   "titulo": "Registro único de incidencias desde cualquier canal",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "Aviso por cualquier canal"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Crear caso y buscar al cliente"
+    },
+    {
+     "tipo": "ok",
+     "texto": "Detectar caso abierto igual"
+    },
+    {
+     "tipo": "humano",
+     "texto": "Completar y confirmar prioridad"
+    },
+    {
+     "tipo": "paso",
+     "texto": "Enviar número de seguimiento"
+    },
+    {
+     "tipo": "fin",
+     "texto": "Caso en cola con plazo"
+    }
+   ],
+   "pie": "Decide una persona: El agente fija la prioridad final y es dueño de la respuesta."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
+   "kicker": "Después del primero",
+   "titulo": "Por dónde seguir",
+   "filas": [
+    [
+     "Automatización",
+     "Problema que ataca",
+     "Decide una persona"
+    ],
+    [
+     "Priorización y escalado por plazos de servicio",
+     "Lo urgente compite con lo trivial y el incumplimiento se descubre cuando el cliente protesta.",
+     "El responsable de servicio decide reasignaciones y excepciones de plazo."
+    ],
+    [
+     "Partes de trabajo digitales desde el móvil",
+     "Los partes en papel llegan tarde, ilegibles y la factura se retrasa.",
+     "El técnico redacta y oficina valida lo facturable."
+    ],
+    [
+     "Asignación y aviso de órdenes de servicio",
+     "Se llama a varios técnicos para saber quién puede ir.",
+     "El coordinador asigna y puede ignorar la propuesta."
+    ]
+   ],
+   "pie": "No se abre la segunda hasta que la primera esté medida."
+  },
+  {
+   "tipo": "imagen",
+   "notas": "Demo 06-incidencias: Clasifica cada incidencia, calcula la fecha límite en horario laborable, agrupa repetidas y marca las vencidas. En la ejecución: 8 avisos · 3 vencidas · 3 escalados nuevos. Decir en voz alta: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija. Clasificación por palabras clave; los casos sin señal van a una persona. No envía avisos: los prepara. Si hay ordenador, ejecutarla.",
+   "kicker": "Demo 06 · datos ficticios",
+   "titulo": "Registro y escalado de incidencias",
+   "imagen": "../img/06-incidencias-res.png",
+   "puntos": [
+    "Plazo en horario laborable, repetidos agrupados y vencidos a la vista.",
+    "2 para triaje humano"
+   ],
+   "pie": "Datos ficticios. Límite: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija."
+  },
+  {
+   "tipo": "cifras",
+   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "kicker": "Hipótesis de partida",
+   "titulo": "Las cuentas, para corregirlas juntos",
+   "cifras": [
+    {
+     "n": "6→2",
+     "t": "minutos por caso (250 casos al mes)"
+    },
+    {
+     "n": "17 h",
+     "t": "liberables al mes, si la hipótesis se cumple"
+    },
+    {
+     "n": "2.100",
+     "t": "€ de implantación, desde; terceros 10 a 60 €/mes"
+    }
+   ],
+   "pie": "Recuperar horas y materiales no facturados suele pesar más que el ahorro administrativo; basta auditar un mes de partes para estimarlo. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Revisiones reglamentarias solo por empresa habilitada y con sus registros oficiales"
+    ],
+    [
+     "Guardias y urgencias no se delegan a un flujo"
+    ],
+    [
+     "Datos de acceso a domicilios restringidos"
+    ],
+    [
+     "Modo sin conexión imprescindible"
+    ]
+   ],
+   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+  },
+  {
+   "tipo": "cierre",
+   "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
+   "titulo": "Empecemos por una tarea",
+   "sub": "Del aviso a la factura sin reescribir nada.",
+   "pasos": [
+    "20 minutos sin coste, sobre una sola tarea",
+    "Medir dos semanas un mes de partes: horas y materiales no facturados",
+    "Diagnóstico NODA (550 €) o ficha de proceso",
+    "Piloto acotado, con aceptación por escrito"
+   ]
+  }
+ ]
+}
