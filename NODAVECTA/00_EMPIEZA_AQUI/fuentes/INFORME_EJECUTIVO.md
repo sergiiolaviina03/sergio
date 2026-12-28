@@ -11,7 +11,7 @@ Nodavecta tiene web, identidad, catálogo, laboratorio de demostraciones, docume
 
 > [!AVISO] La revisión independiente concluye que hoy una pyme no contrataría: no hay persona visible, ni forma de contacto, ni dominio propio. Es lo primero que hay que resolver.
 
-# Qué se ha creado
+## Qué se ha creado
 | Área | Contenido | Carpeta |
 |---|---|---|
 | Identidad | Logotipos, favicon, iconos, papelería, plantillas y manual | 02_IDENTIDAD_CORPORATIVA |
@@ -26,7 +26,7 @@ Nodavecta tiene web, identidad, catálogo, laboratorio de demostraciones, docume
 | Negocio | Informe de mercado, modelo financiero a 36 meses | 01 y 14 |
 | Legal y lanzamiento | Contratos y políticas modelo, alojamiento y guía de publicación | 15 y 16 |
 
-# Qué se ha mejorado y sustituido
+## Qué se ha mejorado y sustituido
 | Versión inicial | Ahora |
 |---|---|
 | Unas 30 páginas, sin probar en navegador | 253 páginas probadas en navegador |
@@ -37,7 +37,7 @@ Nodavecta tiene web, identidad, catálogo, laboratorio de demostraciones, docume
 
 La versión inicial está íntegra en `18_ARCHIVO_VERSION_ANTERIOR`.
 
-# Qué se ha probado
+## Qué se ha probado
 | Prueba | Resultado |
 |---|---|
 | Laboratorio | 59 de 59 pruebas |
@@ -51,7 +51,7 @@ La versión inicial está íntegra en `18_ARCHIVO_VERSION_ANTERIOR`.
 
 Lighthouse se midió en local sobre una versión de producción con datos ficticios, no en un alojamiento real.
 
-# Limitaciones
+## Limitaciones
 - No se ha probado en Safari, Firefox, móviles reales, lectores de pantalla, Microsoft Word ni PowerPoint.
 - La revisión visual de documentos fue por muestra, no página a página.
 - Las demos usan datos sintéticos, no leen documentos escaneados y no usan un modelo de lenguaje.
@@ -65,27 +65,27 @@ Lighthouse se midió en local sobre una versión de producción con datos fictic
 - Los 40 artículos son breves (unas 900–1.100 palabras) y necesitan lectura editorial.
 - No se pudo consultar OEPM, TMview ni EUIPO: el acceso fue rechazado o bloqueado.
 
-# Servicios externos y credenciales
+## Servicios externos y credenciales
 Las demos básicas no necesitan ninguno. Para clientes reales: proveedor de modelos de lenguaje, OCR, cuentas de automatización, APIs de sus sistemas y WhatsApp Business. Para la web: dominio, alojamiento, formularios y correo.
 
-# Acciones legales y administrativas
+## Acciones legales y administrativas
 1. Comprobar la marca y registrar el dominio.
 2. Alta de actividad con una gestoría y seguro de responsabilidad civil.
 3. Revisión jurídica de contratos, textos legales y encargo de tratamiento.
 
 La lista completa está en `PENDING_EXTERNAL_ACTIONS.md`.
 
-# Cómo empezar a vender
+## Cómo empezar a vender
 1. Pon tu nombre, trayectoria y contacto en «Quiénes somos».
 2. Resuelve dominio, correo y alta fiscal.
 3. Ensaya las demos de facturas, correos y aprobaciones.
 4. Elige un solo sector y sigue el plan de 30 días de `13_VENTAS`.
 5. Busca un primer piloto que acepte medirse antes y después.
 
-# Cómo publicar la web
+## Cómo publicar la web
 Sigue `16_LANZAMIENTO/manual-de-publicacion.pdf`. Recomendado: Cloudflare Pages; alternativa: Netlify. Rellena los datos reales y ejecuta `03_WEB/configurar.py`, que se niega a generar producción si faltan.
 
-# Coste de puesta en marcha, primer año
+## Coste de puesta en marcha, primer año
 | Escenario | Importe |
 |---|---|
 | Solo presencia: dominio, alojamiento y un buzón | 19,55 € más impuestos |
