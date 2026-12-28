@@ -5,6 +5,16 @@ from PIL import Image
 base = Path(__file__).resolve().parents[2] / '07_CAPTURAS_REALES/laboratorio'
 dest = Path(__file__).resolve().parents[1] / 'recortes'
 dest.mkdir(exist_ok=True)
+def ajustar(im):
+    """Quita el margen derecho vacío (deja la maqueta completa hasta el último texto)."""
+    g = im.convert('L').point(lambda v: 255 if v < 170 else 0)
+    ancho, alto, px = g.width, g.height, g.load()
+    derecha = 0
+    for y in range(0, alto, 2):
+        xs = [x for x in range(8, ancho - 8, 2) if px[x, y]]
+        if xs and len(xs) < ancho * .4: derecha = max(derecha, xs[-1])   # las filas macizas son adornos
+    return im.crop((0, 0, min(ancho, max(derecha + 48, int(ancho * .55))), alto))
+
 # nombre de salida: (captura, altura en píxeles que se conserva)
 R = {
  'facturas-resultado': ('01-facturas_2-resultado', 1185),
@@ -25,4 +35,8 @@ R = {
 for n, (src, h) in R.items():
     im = Image.open(base / f'{src}.png').convert('RGB')
     top = {'agente-traza': 1310, 'asistente-resultado': 440}.get(n, 0)
-    im.crop((0, top, im.width, min(h, im.height))).save(dest / f'{n}.png', optimize=True)
+    ajustar(im.crop((0, top, im.width, min(h, im.height)))).save(dest / f'{n}.png', optimize=True)
+# capturas de excepciones: mismo recorte lateral para que la letra se lea al imprimir
+for n, src in {'facturas-excepciones': '01-facturas_3-excepciones', 'correos-excepciones': '02-correos_3-excepciones',
+               'informes-excepciones': '04-informes-excel_3-excepciones', 'agente-excepciones': '15-agente_3-excepciones'}.items():
+    ajustar(Image.open(base / f'{src}.png').convert('RGB')).save(dest / f'{n}.png', optimize=True)

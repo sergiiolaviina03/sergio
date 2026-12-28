@@ -5,9 +5,23 @@ from comun import *
 def vecta_detalle():
     out = ''
     for x in MET['etapas']:
+        plazo = x.get('plazo')
+        plz = f'<dl class="datos"><div><dt>Plazo en un piloto</dt><dd class="dd-s">{e(plazo["piloto"])}</dd></div><div><dt>Plazo en un proyecto</dt><dd class="dd-s">{e(plazo["proyecto"])}</dd></div></dl>' if plazo else ''
+        crit = f'<h3 class="h4">Se acepta cuando</h3>{lista(map(e, x["criterios_aceptacion"]))}' if x.get('criterios_aceptacion') else ''
         out += (f'<article class="split split-a sec-mini"><div><p class="vecta-l">{x["letra"]}</p><h2>{x["nombre"]}</h2></div><div class="panel borde">'
-                f'<ul class="chips">{"".join(f"<li>{e(f)}</li>" for f in x["fases"])}</ul><p><strong>Entregable:</strong> {e(x["entregable"])}</p><p><strong>Decisión al final:</strong> {e(x["decision"])}</p></div></article>')
+                f'<ul class="chips">{"".join(f"<li>{e(f)}</li>" for f in x["fases"])}</ul><p><strong>Entregable:</strong> {e(x["entregable"])}</p><p><strong>Decisión al final:</strong> {e(x["decision"])}</p>{plz}{crit}</div></article>')
+    if MET.get('reglas_plazos'):
+        out += f'<p class="hero-nota">{e(MET["reglas_plazos"])}</p>'
     return out
+
+
+def anclas_html():
+    filas = ''.join(f'<details><summary>{e(c["nombre"])}{" (resta)" if c["inverso"] else ""} · peso {c["peso"]}</summary><div><ol>' +
+                    ''.join(f'<li>{e(t)}</li>' for _, t in sorted(c['anclas'].items())) + '</ol></div></details>' for c in NODA['criterios'] if c.get('anclas'))
+    if not filas:
+        return ''
+    como = f'<p class="sh-intro">{e(NODA["como_puntuar"])}</p>' if NODA.get('como_puntuar') else ''
+    return f'<h3>Qué significa cada nivel, del 1 al 5</h3>{como}<div class="faq anclas">{filas}</div>'
 
 
 def tabla(cab, filas):
@@ -20,7 +34,7 @@ TEC = {
     'make': ('Make', 'Editor visual de escenarios en la nube.', 'Make para automatizar tu pyme: cuándo usarlo', 'Cuándo usar Make para automatizar procesos de una pyme, qué límites tiene, cómo se cobra y qué cuidamos al diseñar escenarios.',
              'Un lienzo donde cada módulo es un paso. Se ve el recorrido de los datos y se depura ejecución a ejecución.',
              ['Flujos entre aplicaciones en la nube con ramas y transformaciones', 'Equipos que quieren ver y retocar el flujo', 'Volumen bajo o medio'],
-             ['Datos que no pueden salir de vuestra infraestructura', 'Volúmenes muy altos: el cobro por uso crece', 'Lógica que acaba siendo código disfrazado'],
+             ['Datos que no pueden salir de tu infraestructura', 'Volúmenes muy altos: el cobro por uso crece', 'Lógica que acaba siendo código disfrazado'],
              ['Gestores de error en cada módulo con efecto externo', 'Filtros antes de consumir operaciones', 'Cuentas y conexiones a nombre del cliente'],
              'El plan se basa en consumo de créditos u operaciones: cada paso ejecutado cuenta.', 'https://www.make.com/en/pricing'),
     'n8n': ('n8n', 'Automatización con opción de alojarlo tú.', 'n8n para pymes: flujos propios y autoalojados', 'n8n permite alojar tus automatizaciones y escribir código. Cuándo conviene, qué exige mantenerlo y qué revisar de su licencia.',
@@ -32,7 +46,7 @@ TEC = {
     'power-automate': ('Power Automate', 'La opción natural si vivís en Microsoft 365.', 'Power Automate para pymes con Microsoft 365', 'Cuándo usar Power Automate en una pyme con Microsoft 365: flujos en la nube, escritorio para programas antiguos y licencias a revisar.',
                        'Flujos en la nube integrados con Outlook, SharePoint, Excel y Teams, y flujos de escritorio para programas sin API.',
                        ['Outlook, SharePoint, Teams y Excel ya son el centro', 'Aprobaciones internas', 'RPA de escritorio en Windows'],
-                       ['Ecosistema principal fuera de Microsoft', 'No se ha revisado qué incluye vuestra licencia'],
+                       ['Ecosistema principal fuera de Microsoft', 'No se ha revisado qué incluye tu licencia'],
                        ['Cuentas de servicio y propietarios suplentes', 'Políticas de prevención de pérdida de datos', 'Soluciones separadas para pruebas y producción'],
                        'Parte se incluye en algunas suscripciones de Microsoft 365; los conectores premium y la RPA desatendida suelen requerir licencia adicional.', 'https://www.microsoft.com/es-es/power-platform/products/power-automate/pricing'),
     'zapier': ('Zapier', 'Lo más rápido para conectar aplicaciones comunes.', 'Zapier para pequeñas empresas: ventajas y límites', 'Zapier conecta aplicaciones habituales en minutos. Cuándo basta, cuándo se queda corto y cómo controlar el coste por tareas.',
@@ -47,47 +61,89 @@ def preguntas(MEDIANA):
     return [
         ('Empezar', [('No sé qué automatizar. ¿Por dónde empiezo?', 'Por medir. Apunta durante una semana las tareas que se repiten y cuánto duran. Con eso, el <a href="/herramientas/diagnostico-inicial/">diagnóstico inicial</a> o una conversación ya son útiles.'),
                      ('¿Mi empresa es demasiado pequeña?', 'El tamaño importa menos que la repetición. Un autónomo con 80 facturas al mes puede tener más que ganar que una empresa de treinta sin tareas repetidas.'),
-                     ('¿Tenéis clientes o casos de éxito?', 'Todavía no. Nodavecta está en fase de lanzamiento, así que no publicamos testimonios ni resultados. Lo que hay son <a href="/demos/">demostraciones con datos ficticios</a> y <a href="/casos/">casos simulados</a> rotulados como tales.')]),
+                     ('¿Hay clientes o casos de éxito?', 'Todavía no. Nodavecta está en fase de lanzamiento, así que no publicamos testimonios ni resultados. Lo que hay son <a href="/demos/">demostraciones con datos ficticios</a> y <a href="/casos/">casos simulados</a> rotulados como tales.')]),
         ('Precio y plazos', [('¿Cuánto cuesta?', 'El diagnóstico cuesta ' + eur(paquete('diagnostico')['precio']) + ', un piloto desde ' + eur(paquete('piloto')['precio']) + ' y un proyecto desde ' + eur(paquete('proyecto')['precio']) + ', sin IVA. <a href="/precios/">Detalle</a>.'),
                             ('¿Hay costes mensuales?', 'Casi siempre: licencias de plataformas, consumo de IA o lectura de documentos y, si lo quieres, mantenimiento. Se estiman antes de firmar.'),
                             ('¿En cuánto se recupera la inversión?', f'Depende de tu volumen. Con las hipótesis de ejemplo de nuestro catálogo, {frase_recuperacion(MEDIANA)}. Conviene saberlo antes de encargar nada.'),
-                        ('¿Garantizáis un ahorro?', 'No. Damos una estimación con hipótesis visibles y medimos después. Prometer una cifra sin haber medido sería inventarla.')]),
-        ('Técnica y datos', [('¿Tenemos que cambiar de programas?', 'Normalmente no. Primero se intenta conectar lo que ya usáis. Si un programa no lo permite, se explica y se valora.'),
-                             ('¿Dónde quedan nuestros datos?', 'En vuestros sistemas y en los proveedores que se acuerden por escrito. Antes de usar datos personales se firma el encargo de tratamiento que corresponda. <a href="/seguridad/">Seguridad</a>.'),
+                        ('¿Se garantiza un ahorro?', 'No. Damos una estimación con hipótesis visibles y medimos después. Prometer una cifra sin haber medido sería inventarla.')]),
+        ('Técnica y datos', [('¿Tenemos que cambiar de programas?', 'Normalmente no. Primero se intenta conectar lo que ya usas. Si un programa no lo permite, se explica y se valora.'),
+                             ('¿Dónde quedan nuestros datos?', 'En tus sistemas y en los proveedores que se acuerden por escrito. Antes de usar datos personales se firma el encargo de tratamiento que corresponda. <a href="/seguridad/">Seguridad</a>.'),
                              ('¿Qué pasa si algo falla?', 'El flujo se detiene, avisa y deja constancia. Cada entrega incluye cómo seguir a mano.'),
                              ('¿La IA puede equivocarse?', 'Sí. Por eso las salidas se validan y lo dudoso lo revisa una persona.')]),
     ]
 
+# Todas las cifras son supuestos. «sistema» incluye mantenimiento (Cuidado Base o Activo) y licencias o consumos.
 CASOS = [
-    ('Asesoría de 6 personas: facturas de clientes', 'administracion', ['Cada cliente envía facturas por correo en formatos distintos.', 'Dos personas las teclean a fin de mes.', 'Los duplicados aparecen al conciliar.'],
-     ['Buzón único de entrada', 'Lectura y validación de cada factura', 'Bandeja de excepciones con motivo', 'Exportación al programa contable'], dict(ops=900, minManual=4, minAuto=0.5, pctExcepciones=15, minExcepcion=5, costeHora=20, gastoEvitable=0, costeMensual=120), paquete('proyecto')['precio'],
-     'Los picos de fin de mes se suavizan. No hay ahorro en caja salvo que se eviten horas extra.', '01-facturas'),
-    ('Clínica dental: recordatorios y huecos', 'atencion-cliente', ['Se llama una a una para confirmar citas.', 'Los huecos libres se cubren tarde.'],
-     ['Recordatorio 48 h antes con confirmación', 'Aviso a recepción de cancelaciones', 'Lista de espera propuesta a una persona'], dict(ops=500, minManual=2.5, minAuto=0.2, pctExcepciones=12, minExcepcion=4, costeHora=16, gastoEvitable=0, costeMensual=90), paquete('piloto')['precio'],
-     'Se liberan horas de recepción. El efecto sobre las ausencias habría que medirlo: no se asume ninguno.', '02-correos'),
-    ('Tienda online: stock y pedidos', 'operaciones', ['El stock se actualiza a mano al final del día.', 'Se venden unidades que ya no existen.'],
-     ['Sincronización tras cada pedido', 'Alerta de rotura de stock', 'Conciliación nocturna'], dict(ops=600, minManual=2, minAuto=0.1, pctExcepciones=5, minExcepcion=6, costeHora=15, gastoEvitable=150, costeMensual=80), paquete('proyecto')['precio'],
-     'Aquí sí hay un gasto evitado supuesto (anulaciones y envíos repetidos): 150 € al mes.', '13-inventario'),
+    dict(titulo='Distribuidora: pedidos que llegan por correo', corto='Distribuidora: pedidos por correo',
+         antes=['Los pedidos llegan por correo y en PDF, cada cliente a su manera.', 'Un servicio externo graba parte de ellos y se paga por horas.', 'Los errores de referencia se descubren al entregar.'],
+         despues=['Lectura de cada pedido y comprobación de referencias y precios', 'Alta en el programa de gestión solo si todo cuadra', 'Bandeja de excepciones con motivo para una persona'],
+         ops=1200, min_manual=6, min_auto=0.5, pct=10, min_exc=6, coste_hora=20, gasto=1260, mantenimiento=290, licencias=90,
+         inversion=paquete('diagnostico')['precio'] + paquete('proyecto')['precio'], demo='02-correos',
+         gasto_txt='Se deja de contratar el servicio externo de grabación: 70 horas al mes a 18 €.',
+         lectura='Compensa porque hay un gasto que desaparece de verdad. Si solo desapareciera la mitad, la recuperación pasaría a 23 meses; si no desapareciera ninguno, no se recuperaría nunca. Esa es la primera pregunta que haríamos.'),
+    dict(titulo='Asesoría de 6 personas: facturas de clientes', corto='Asesoría: facturas de clientes',
+         antes=['Cada cliente envía facturas por correo en formatos distintos.', 'Dos personas las teclean a fin de mes.', 'Los duplicados aparecen al conciliar.'],
+         despues=['Buzón único de entrada', 'Lectura y validación de cada factura', 'Bandeja de excepciones con motivo', 'Exportación al programa contable'],
+         ops=900, min_manual=4, min_auto=0.5, pct=15, min_exc=5, coste_hora=20, gasto=0, mantenimiento=120, licencias=40,
+         inversion=paquete('proyecto')['precio'], demo='01-facturas', gasto_txt='',
+         lectura='Los picos de fin de mes se suavizan, pero no hay ahorro en caja salvo que se eviten horas extra. Solo tiene sentido si esas horas se van a dedicar a algo que hoy se queda sin hacer.'),
+    dict(titulo='Clínica dental: recordatorios y huecos', corto='Clínica dental: recordatorios',
+         antes=['Se llama una a una para confirmar citas.', 'Los huecos libres se cubren tarde.'],
+         despues=['Recordatorio 48 h antes con confirmación', 'Aviso a recepción de cancelaciones', 'Lista de espera propuesta a una persona'],
+         ops=500, min_manual=2.5, min_auto=0.2, pct=12, min_exc=4, coste_hora=16, gasto=0, mantenimiento=120, licencias=30,
+         inversion=paquete('piloto')['precio'], demo='02-correos', gasto_txt='',
+         lectura='Se liberan horas de recepción. El efecto sobre las ausencias habría que medirlo: aquí no se asume ninguno.'),
+    dict(titulo='Tienda online: stock y pedidos', corto='Tienda online: stock',
+         antes=['El stock se actualiza a mano al final del día.', 'Se venden unidades que ya no existen.'],
+         despues=['Sincronización tras cada pedido', 'Alerta de rotura de stock', 'Conciliación nocturna'],
+         ops=600, min_manual=2, min_auto=0.1, pct=5, min_exc=6, coste_hora=15, gasto=150, mantenimiento=120, licencias=30,
+         inversion=paquete('proyecto')['precio'], demo='13-inventario', gasto_txt='Anulaciones y envíos repetidos que dejan de pagarse.',
+         lectura='El gasto evitado apenas cubre el sistema. Con estas cifras el proyecto no se paga: propondríamos antes una alerta sencilla de stock.'),
 ]
+
+
+def cuenta(c):
+    antes = c['ops'] * c['min_manual'] / 60
+    despues = c['ops'] * (c['min_auto'] + c['pct'] / 100 * c['min_exc']) / 60
+    sistema = c['mantenimiento'] + c['licencias']
+    neto = c['gasto'] - sistema
+    meses = c['inversion'] / neto if neto > 0 else None
+    return dict(antes=antes, despues=despues, capacidad=max(0, antes - despues) * c['coste_hora'], sistema=sistema, neto=neto, meses=meses,
+                anio1=neto * 12 - c['inversion'], compensa=meses is not None and meses <= 24)
+
+
+def resumen_casos():
+    filas = []
+    for i, c in enumerate(CASOS):
+        r = cuenta(c)
+        plazo = f'{num(r["meses"], 1)} meses' if r['meses'] else 'No se recupera'
+        filas.append(f'<li class="{"si" if r["compensa"] else "no"}"><a href="/casos/#caso-{i + 1}"><span class="v-tag">{"Sí compensa" if r["compensa"] else "No compensa en caja"}</span>'
+                     f'<strong>{e(c["corto"])}</strong><span>Recuperación: {plazo}</span></a></li>')
+    return f'<ul class="veredictos">{"".join(filas)}</ul>'
 
 
 def paginas(ctx):
     out = []
     d = ctx['demos_slug']
     # nosotros
-    body = cabecera_pagina('Quiénes somos', 'Una consultora pequeña que enseña sus cartas.', EMP['descripcion'] + ' En fase de lanzamiento: sin clientes todavía y sin fingir lo contrario.',
-                           btn('Hablar', '/contacto/') + btn('Ver demostraciones', '/demos/', 'linea')) + \
-        seccion(f'<div class="split split-a"><h2>El nombre</h2><div class="prose"><p>Nodavecta une <em>nodo</em> y <em>vector</em>: un proceso es un recorrido entre puntos con una dirección. En nuestros diagramas el azul es lo que fluye solo y el naranja lo que decide una persona. No es un adorno: es el criterio de diseño.</p><p>{e(EMP["estado"])}</p></div></div>') + \
-        seccion('<div class="cols3"><div><h3>Medir antes de construir</h3><p>Sin línea base no hay forma de saber si algo mejoró. La tomamos al principio y volvemos a medir.</p></div><div><h3>La persona manda</h3><p>Pagos, altas, envíos delicados y decisiones sobre personas pasan por alguien con nombre.</p></div><div><h3>Todo es vuestro</h3><p>Cuentas a nombre del cliente, documentación y forma de desconectarnos sin romper nada.</p></div><div><h3>Decir que no</h3><p>Si una regla simple, un cambio de formulario o nada resuelve el problema, eso es lo que recomendamos.</p></div><div><h3>Sin cifras inventadas</h3><p>No publicamos porcentajes de ahorro medio porque todavía no tenemos proyectos que los respalden.</p></div><div><h3>Sin ataduras ocultas</h3><p>No somos distribuidores de ninguna plataforma ni cobramos comisiones por recomendarla.</p></div></div>', 'blanco', 'Cómo pensamos') + cta()
-    out.append(Page('/nosotros/', 'Quiénes somos | Nodavecta', 'Nodavecta: consultoría de automatización e IA para pymes en España, en fase de lanzamiento. Qué principios seguimos y qué no prometemos.', body, [('Quiénes somos', '/nosotros/')]))
+    cfg = ctx['cfg']
+    persona = ficha_persona(f'<p>Es la cara visible de {e(EMP["nombre"])} y la persona de referencia para tu consulta, la propuesta y el trabajo que se acuerde.</p>'
+                            '<p>La empresa está empezando: aquí no vas a encontrar clientes, certificaciones ni una trayectoria adornada. Lo que puedes comprobar hoy son las demostraciones, el método y los precios.</p>'
+                            + (f'<p>{contacto_directo(cfg)}</p>' if contacto_directo(cfg) else ''), btn('Escribir a Nodavecta', '/contacto/') + btn('Ver demostraciones', '/demos/', 'linea'))
+    body = cabecera_pagina('Quiénes somos', 'Una consultora pequeña, con nombre y apellidos.', EMP['descripcion'] + ' En fase de lanzamiento: sin clientes todavía y sin fingir lo contrario.') + \
+        seccion(persona, 'blanco', 'Quién está al frente') + \
+        seccion('<div class="cols3 c3f"><div><h3>Medir antes de construir</h3><p>Sin línea base no hay forma de saber si algo mejoró. La tomamos al principio y volvemos a medir.</p></div><div><h3>La persona manda</h3><p>Pagos, altas, envíos delicados y decisiones sobre personas pasan por alguien con nombre.</p></div><div><h3>Todo es tuyo</h3><p>Cuentas a nombre del cliente, documentación y forma de desconectarnos sin romper nada.</p></div><div><h3>Decir que no</h3><p>Si una regla simple, un cambio de formulario o nada resuelve el problema, eso es lo que recomendamos.</p></div><div><h3>Sin cifras inventadas</h3><p>No publicamos porcentajes de ahorro medio porque todavía no tenemos proyectos que los respalden.</p></div><div><h3>Sin ataduras ocultas</h3><p>No somos distribuidores de ninguna plataforma ni cobramos comisiones por recomendarla.</p></div></div>', 'blanco', 'Cómo pensamos') + \
+        seccion(f'<div class="split split-a"><h2>El nombre</h2><div class="prose"><p>Nodavecta une <em>nodo</em> y <em>vector</em>: un proceso es un recorrido entre puntos con una dirección. En nuestros diagramas el azul es lo que fluye solo y el naranja lo que decide una persona. No es un adorno: es el criterio de diseño.</p><p>{e(EMP["estado"])}</p></div></div>', 'blanco') + cta()
+    out.append(Page('/nosotros/', 'Quiénes somos | Nodavecta', f'{RESP}, al frente de Nodavecta: consultoría de automatización e IA para pymes en España, en fase de lanzamiento. Cómo pensamos.', body, [('Quiénes somos', '/nosotros/')],
+                    [{'@type': 'AboutPage', 'url': '{BASE}/nosotros/', 'about': {'@id': '{BASE}/#org'}}, organizacion_ld(cfg), persona_ld()]))
 
     # metodología
     rutas = ''.join(f'<div class="panel borde"><h3>{e(r["nombre"])}</h3><p>{e(r["para"])}</p><ol class="ruta">{"".join(f"<li>{e(p)}</li>" for p in r["pasos"])}</ol></div>' for r in MET['rutas'])
     crit = tabla(['Criterio', 'Peso', 'Escala'], [[c['nombre'] + (' (resta)' if c['inverso'] else ''), c['peso'], e(c['ayuda'])] for c in NODA['criterios']])
     body = cabecera_pagina('Método VECTA', 'Ver, Evaluar, Construir, Testar, Acompañar.', MET['resumen'] + ' Puedes parar en cualquiera sin perder lo entregado hasta ese punto.', btn('Pedir diagnóstico', '/diagnostico/') + btn('Probar el Índice NODA', '/herramientas/indice-noda/', 'linea')) + \
         seccion(f'<div class="grid-2">{rutas}</div>', '', 'Dos rutas de entrada') + seccion(vecta_detalle(), 'blanco', 'Las cinco etapas') + \
-        seccion(f'<p class="sh-intro">{e(NODA["descripcion"])}</p>{crit}' + tabla(['Puntuación', 'Lectura', 'Qué hacemos'], [[f'{b["desde"]} o más', b['nombre'], b['accion']] for b in NODA['bandas']]) + f'<div class="callout aviso"><b>Regla de veto</b><p>{e(NODA["regla_veto"])}</p></div>', '', 'Índice NODA', 'Cómo priorizamos') + \
-        seccion('<div class="split"><div><h2>Lo que necesitamos de vosotros</h2>' + lista(['Una persona responsable del proceso, con tiempo reservado.', 'Ejemplos reales, incluidos los raros, anonimizados cuando se pueda.', 'Accesos con los permisos mínimos y revocables.', 'Decisiones sobre reglas y excepciones en plazo.']) + '</div><div><h2>Lo que recibís</h2>' + lista(['Un entregable al final de cada etapa.', 'Cambios de alcance por escrito antes de ejecutarse.', 'Documentación suficiente para que otra persona lo mantenga.']) + '</div></div>', 'blanco') + cta()
+        seccion(f'<p class="sh-intro">{e(NODA["descripcion"])}</p>{crit}' + tabla(['Puntuación', 'Lectura', 'Qué hacemos'], [[f'{b["desde"]} o más', b['nombre'], b['accion']] for b in NODA['bandas']]) + f'<div class="callout aviso"><b>Regla de veto</b><p>{e(NODA["regla_veto"])}</p></div>{anclas_html()}', '', 'Índice NODA', 'Cómo priorizamos') + \
+        seccion('<div class="split"><div><h2>Lo que necesitamos de ti</h2>' + lista(['Una persona responsable del proceso, con tiempo reservado.', 'Ejemplos reales, incluidos los raros, anonimizados cuando se pueda.', 'Accesos con los permisos mínimos y revocables.', 'Decisiones sobre reglas y excepciones en plazo.']) + '</div><div><h2>Lo que recibes</h2>' + lista(['Un entregable al final de cada etapa.', 'Cambios de alcance por escrito antes de ejecutarse.', 'Documentación suficiente para que otra persona lo mantenga.']) + '</div></div>', 'blanco') + cta()
     out.append(Page('/metodologia/', 'Método VECTA e Índice NODA | Nodavecta', 'Nuestra metodología en cinco etapas con entregable y decisión en cada una, dos rutas de entrada y una fórmula pública para priorizar.', body, [('Método', '/metodologia/')]))
 
     # precios
@@ -109,17 +165,23 @@ def paginas(ctx):
 
     # casos simulados
     bloques = ''
-    for i, (tit, dep, antes, despues, hip, inv, lectura, demo) in enumerate(CASOS):
-        manual = hip['ops'] * hip['minManual'] / 60
-        nuevo = hip['ops'] * (hip['minAuto'] + hip['pctExcepciones'] / 100 * hip['minExcepcion']) / 60
-        h = max(0, manual - nuevo)
-        real = hip['gastoEvitable'] - hip['costeMensual']
-        dl = f'<dl class="datos"><div><dt>Tiempo</dt><dd>{num(manual)} → {num(nuevo)} h<small>al mes</small></dd></div><div><dt>Capacidad</dt><dd>{eur(h * hip["costeHora"])}<small>al mes, no es caja</small></dd></div><div><dt>Ahorro real</dt><dd>{eur(real)}<small>gasto evitado menos sistema</small></dd></div><div><dt>Implantación supuesta</dt><dd>{eur(inv)}<small>sin IVA</small></dd></div></dl>'
-        dm = f'<p><a href="/demos/{demo}/">Demostración relacionada: {e(d[demo]["nombre"])}</a></p>' if demo in d else ''
-        sup = f'<p class="hero-nota">Supuestos: {hip["ops"]} operaciones/mes, {num(hip["minManual"], 1)} min a mano, {num(hip["minAuto"], 1)} min automatizado, {hip["pctExcepciones"]} % de excepciones de {hip["minExcepcion"]} min, {hip["costeHora"]} €/h, sistema {hip["costeMensual"]} €/mes.</p>'
-        bloques += seccion(f'<p><span class="sello">Simulado · caso ficticio</span></p><h2>{e(tit)}</h2><div class="split"><div><h3>Situación</h3>{lista(antes, "ticks no")}<h3>Propuesta</h3>{lista(despues)}</div><div>{dl}<p>{lectura}</p>{sup}{dm}</div></div>', 'blanco' if i % 2 else '')
-    body = cabecera_pagina('Casos prácticos', 'Tres casos inventados, con la cuenta completa.', 'No son clientes: todavía no tenemos. Son situaciones plausibles para enseñar cómo razonamos, con todos los supuestos a la vista para que los discutas.', btn('Calcular mi caso', '/herramientas/calculadora-ahorro/')) + bloques + cta()
-    out.append(Page('/casos/', 'Casos prácticos simulados de automatización | Nodavecta', 'Tres casos ficticios rotulados como simulados: asesoría, clínica dental y tienda online, con supuestos, tiempo, capacidad y ahorro real.', body, [('Casos prácticos', '/casos/')]))
+    for i, c in enumerate(CASOS):
+        r = cuenta(c)
+        plazo = f'{num(r["meses"], 1)} meses' if r['meses'] else 'Nunca'
+        celdas = [('Tiempo', f'{num(r["antes"])} → {num(r["despues"])} h', 'al mes'), ('Capacidad liberada', eur(r['capacidad']), 'al mes, no es caja'),
+                  ('Gasto que desaparece', eur(c['gasto']), 'al mes'), ('Sistema', eur(r['sistema']), 'al mes: mantenimiento y licencias'),
+                  ('Ahorro neto en caja', eur(r['neto']), 'al mes'), ('Inversión supuesta', eur(c['inversion']), 'una vez, sin IVA'),
+                  ('Recuperación', plazo, 'inversión ÷ ahorro neto'), ('Primer año', eur(r['anio1']), 'ahorro neto de 12 meses menos inversión')]
+        dl = '<dl class="datos cuenta4">' + ''.join(f'<div><dt>{a_}</dt><dd>{b_}<small>{c_}</small></dd></div>' for a_, b_, c_ in celdas) + '</dl>'
+        dm = f'<p><a href="/demos/{c["demo"]}/">Demostración relacionada: {e(d[c["demo"]]["nombre"])}</a></p>' if c['demo'] in d else ''
+        sup = (f'<p class="hero-nota">Supuestos: {num(c["ops"])} operaciones/mes, {num(c["min_manual"], 1)} min a mano, {num(c["min_auto"], 1)} min automatizado, {c["pct"]} % de excepciones de {c["min_exc"]} min, '
+               f'{c["coste_hora"]} €/h, mantenimiento {c["mantenimiento"]} €/mes, licencias y consumos {c["licencias"]} €/mes. {c["gasto_txt"]} No incluye las semanas de puesta en marcha.</p>')
+        sello = f'<span class="v-tag {"si" if r["compensa"] else "no"}">{"Sí compensa" if r["compensa"] else "No compensa en caja"}</span>'
+        bloques += seccion(f'<p class="sellos"><span class="sello">Simulado · caso ficticio</span> {sello}</p><h2>{e(c["titulo"])}</h2><div class="split"><div><h3>Situación</h3>{lista(c["antes"], "ticks no")}<h3>Propuesta</h3>{lista(c["despues"])}{dm}</div>'
+                           f'<div>{dl}<p>{c["lectura"]}</p>{sup}</div></div>', 'blanco' if i % 2 else '', ident=f'caso-{i + 1}')
+    body = cabecera_pagina('Casos prácticos', 'Cuándo compensa y cuándo no.', 'Cuatro casos simulados, no clientes: todavía no los tenemos. La cuenta completa, con mantenimiento incluido y todos los supuestos a la vista para que los discutas.', btn('Calcular mi caso', '/herramientas/calculadora-ahorro/') + btn('Comentar el mío', '/contacto/', 'linea')) + \
+        seccion(resumen_casos(), 'blanco') + bloques + cta()
+    out.append(Page('/casos/', 'Casos simulados: cuándo compensa automatizar | Nodavecta', 'Cuatro casos ficticios rotulados como simulados: cuándo una automatización se paga y cuándo no, con mantenimiento y supuestos a la vista.', body, [('Casos prácticos', '/casos/')]))
 
     # FAQ
     FAQS = preguntas(ctx['cat']['automatizaciones'])
@@ -144,7 +206,7 @@ def paginas(ctx):
                                f'<div class="panel borde"><h2 class="h4">Cómo se cobra</h2><p>{coste}</p><p><a href="{fuente}" rel="noopener">Precios oficiales</a> (consultar: cambian)</p></div>') + \
             seccion(f'<div class="split"><div class="panel borde"><h2>Buena elección si…</h2>{lista(si)}</div><div class="panel h"><h2>Mejor otra cosa si…</h2>{lista(no, "ticks no")}</div></div>') + \
             seccion(f'<div class="split"><h2>Lo que cuidamos</h2><div>{lista(cuidado)}<p><a href="/recursos/make-vs-n8n-vs-power-automate/">Comparativa razonada</a> · <a href="/recursos/idempotencia-y-reintentos/">Reintentos sin duplicar</a></p><p class="hero-nota">{nom} es una marca de su titular. Nodavecta no es partner certificado ni distribuidor.</p></div></div>', 'blanco') + rel_html + cta()
-        out.append(Page(url, corta(t + ' | Nodavecta', 60) if len(t) > 48 else t + ' | Nodavecta', desc, body, [('Tecnologías', '/tecnologias/'), (nom, url)]))
+        out.append(Page(url, titulo(t), desc, body, [('Tecnologías', '/tecnologias/'), (nom, url)]))
     filas = '<ul class="filas">' + ''.join(f'<li><a href="/tecnologias/{s}/"><strong>{v[0]}</strong><span>{v[1]}</span>{ARROW}</a></li>' for s, v in TEC.items()) + '</ul>'
     out.append(Page('/tecnologias/', 'Tecnologías: Make, n8n, Power Automate, Zapier | Nodavecta', 'Cómo elegimos plataforma de automatización: dónde viven los datos, quién la mantiene y cuánto cuesta cada ejecución.',
                     cabecera_pagina('Tecnologías', 'La herramienta se elige la última.', 'Primero el proceso y sus excepciones. Luego dónde pueden estar los datos, quién lo va a mantener y qué cuesta ejecutarlo.', btn('Comparador interactivo', '/herramientas/comparador/')) + seccion(filas) +
@@ -152,7 +214,7 @@ def paginas(ctx):
 
     out += legales(ctx)
     body404 = cabecera_pagina('Error 404', 'Este nodo no lleva a ninguna parte.', 'La página no existe o ha cambiado de dirección.', btn('Ir al inicio', '/') + btn('Ver soluciones', '/soluciones/', 'linea'))
-    out.append(Page('/404.html', 'Página no encontrada | Nodavecta', 'La página que buscas no existe en la web de Nodavecta.', body404, sitemap=False))
+    out.append(Page('/404.html', 'Página no encontrada | Nodavecta', 'La página que buscas no existe en la web de Nodavecta.', body404, sitemap=False, noindex=True))
     return out
 
 

@@ -7,9 +7,10 @@ cluster: tecnologias
 keyword: make vs n8n vs power automate
 intencion: comparar
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: zapier-vs-make, rpa-vs-api, idempotencia-y-reintentos, webhooks-explicados
 ---
-Respuesta corta: elija **Power Automate** si su empresa ya vive en Microsoft 365 y sus sistemas tienen conector; **Make** si necesita integrar aplicaciones en la nube con un editor visual y quiere que lo mantenga alguien no programador; **n8n** si tiene a alguien técnico, necesita alojar los datos en su propia infraestructura o el volumen de pasos hace caro cobrar por operación. Ninguna es mejor en general. Lo que decide es dónde están sus datos, cuánto se va a ejecutar y quién lo va a cuidar dentro de un año.
+Respuesta corta: elige **Power Automate** si tu empresa ya vive en Microsoft 365 y tus sistemas tienen conector; **Make** si necesitas integrar aplicaciones en la nube con un editor visual y quieres que lo mantenga alguien no programador; **n8n** si tienes a alguien técnico, necesitas alojar los datos en tu propia infraestructura o el volumen de pasos hace caro cobrar por operación. Ninguna es mejor en general. Lo que decide es dónde están tus datos, cuánto se va a ejecutar y quién lo va a cuidar dentro de un año.
 
 ## Cómo cobra cada una (y por qué importa más que el precio de entrada)
 
@@ -21,13 +22,13 @@ La unidad de facturación cambia el diseño del flujo. Un proceso de ocho pasos 
 | n8n Cloud | Ejecución completa del flujo, tenga los pasos que tenga | Starter 20 € al mes (2.500 ejecuciones) y Pro 50 € (10.000), facturación anual | Los flujos largos no encarecen |
 | Power Automate | Licencia por usuario o por bot | Premium 13 € por usuario y mes, Process 130 € por bot y mes (sin IVA, anual) | El coste depende de quién y cuántos procesos desatendidos |
 
-Son precios de las páginas oficiales en la fecha de consulta, sin impuestos cuando así lo indican, y cambian con frecuencia. La propia página de Microsoft avisa de variaciones según país y configuración, y distintas versiones regionales muestran importes diferentes. Compruébelos antes de presupuestar.
+Son precios de las páginas oficiales en la fecha de consulta, sin impuestos cuando así lo indican, y cambian con frecuencia. La propia página de Microsoft avisa de variaciones según país y configuración, y distintas versiones regionales muestran importes diferentes. Compruébalos antes de presupuestar.
 
 n8n tiene además una edición Community que se puede alojar sin coste de licencia. «Sin coste de licencia» no es gratis: hay que pagar el servidor, las copias, las actualizaciones y las horas de quien responde cuando se cae.
 
 ## La licencia de n8n, explicada sin atajos
 
-n8n no es software libre en el sentido habitual: se distribuye con la Sustainable Use License. Según sus preguntas frecuentes, sí permite el uso interno en su empresa y que un consultor construya, ejecute y mantenga flujos para clientes, e incluso cobre por instalarlo en la infraestructura del cliente. No permite ofrecer n8n como servicio en el que terceros creen sus propios flujos, ni meterlo dentro de un producto en el que el usuario final los configure. Si su caso es intermedio, hay que preguntar a n8n antes de construir.
+n8n no es software libre en el sentido habitual: se distribuye con la Sustainable Use License. Según sus preguntas frecuentes, sí permite el uso interno en tu empresa y que un consultor construya, ejecute y mantenga flujos para clientes, e incluso cobre por instalarlo en la infraestructura del cliente. No permite ofrecer n8n como servicio en el que terceros creen sus propios flujos, ni meterlo dentro de un producto en el que el usuario final los configure. Si tu caso es intermedio, hay que preguntar a n8n antes de construir.
 
 ## Un ejemplo concreto
 
@@ -48,39 +49,39 @@ fin: Aviso al comercial y registro
 
 ## Lista de decisión
 
-Puntúe cada respuesta afirmativa hacia la plataforma indicada.
+Puntúa cada respuesta afirmativa hacia la plataforma indicada.
 
-- ¿Casi todo su trabajo está en Outlook, Teams, SharePoint y Excel? Power Automate.
-- ¿Tiene que automatizar un programa de escritorio sin API? Power Automate con flujos de escritorio, o revise antes [RPA frente a API](/recursos/rpa-vs-api/).
-- ¿Conecta varias aplicaciones web y quiere que un perfil administrativo entienda el diagrama? Make.
-- ¿Los datos no pueden salir de su servidor, o necesita código dentro del flujo? n8n autoalojado.
-- ¿No tiene a nadie que actualice y vigile un servidor? Descarte el autoalojamiento.
-- ¿Ya paga Zapier y funciona? No migre por moda; lea [Zapier frente a Make](/recursos/zapier-vs-make/).
+- ¿Casi todo tu trabajo está en Outlook, Teams, SharePoint y Excel? Power Automate.
+- ¿Tienes que automatizar un programa de escritorio sin API? Power Automate con flujos de escritorio, o revisa antes [RPA frente a API](/recursos/rpa-vs-api/).
+- ¿Conectas varias aplicaciones web y quieres que un perfil administrativo entienda el diagrama? Make.
+- ¿Los datos no pueden salir de tu servidor, o necesitas código dentro del flujo? n8n autoalojado.
+- ¿No tienes a nadie que actualice y vigile un servidor? Descarta el autoalojamiento.
+- ¿Ya pagas Zapier y funciona? No migres por moda; lee [Zapier frente a Make](/recursos/zapier-vs-make/).
 
 ## Lo que ninguna resuelve sola
 
-Las tres permiten reintentos y gestión de errores, pero no los diseñan por usted. Hay que decidir qué pasa cuando el ERP no responde, cómo se evita crear dos veces el mismo pedido y quién recibe el aviso. Está explicado en [idempotencia y reintentos](/recursos/idempotencia-y-reintentos/).
+Las tres permiten reintentos y gestión de errores, pero no los diseñan por ti. Hay que decidir qué pasa cuando el ERP no responde, cómo se evita crear dos veces el mismo pedido y quién recibe el aviso. Está explicado en [idempotencia y reintentos](/recursos/idempotencia-y-reintentos/).
 
-Tampoco resuelven la protección de datos por el hecho de elegirlas. Si el flujo trata datos personales, hay que revisar contrato de encargo, ubicación del tratamiento y subencargados: vea [RGPD en automatizaciones](/recursos/rgpd-en-automatizaciones/).
+Tampoco resuelven la protección de datos por el hecho de elegirlas. Si el flujo trata datos personales, hay que revisar contrato de encargo, ubicación del tratamiento y subencargados: mira [RGPD en automatizaciones](/recursos/rgpd-en-automatizaciones/).
 
 ## Coste total: lo que falta en la tabla de precios
 
 - Horas de construcción y de pruebas con casos raros.
 - Licencias o consumos de los sistemas conectados (un ERP puede cobrar el acceso por API).
 - Mantenimiento: las API cambian, las credenciales caducan, los formularios se rediseñan.
-- Coste de salida: ninguna plataforma exporta a otra. Migrar es reconstruir, así que documente la lógica fuera de la herramienta.
+- Coste de salida: ninguna plataforma exporta a otra. Migrar es reconstruir, así que documenta la lógica fuera de la herramienta.
 
-En Nodavecta partimos del proceso, no de la herramienta. Puede ver el enfoque por plataforma en Make, n8n y Power Automate, y el detalle de integraciones en integraciones y API.
+En Nodavecta partimos del proceso, no de la herramienta. Puedes ver el enfoque por plataforma en [Make](/tecnologias/make/), [n8n](/tecnologias/n8n/) y [Power Automate](/tecnologias/power-automate/), y el detalle en [integraciones y API](/servicios/integraciones-api/).
 
 ## Cómo hacer una prueba de dos semanas que sirva
 
-No decida con la demo del fabricante. Elija un proceso pequeño pero real y constrúyalo, como mínimo, en la candidata principal:
+No decidas con la demo del fabricante. Elige un proceso pequeño pero real y constrúyelo, como mínimo, en la candidata principal:
 
-1. Escriba antes el resultado esperado y diez casos raros: adjunto vacío, referencia inexistente, pedido repetido.
-2. Construya el flujo y anote las horas, incluidas las de entender errores.
-3. Ejecute los diez casos y mire qué ve una persona no técnica cuando algo falla.
-4. Calcule el consumo con el volumen mensual real y con el doble.
-5. Entregue el flujo a otra persona y pídale que explique qué hace.
+1. Escribe antes el resultado esperado y diez casos raros: adjunto vacío, referencia inexistente, pedido repetido.
+2. Construye el flujo y anota las horas, incluidas las de entender errores.
+3. Ejecuta los diez casos y mira qué ve una persona no técnica cuando algo falla.
+4. Calcula el consumo con el volumen mensual real y con el doble.
+5. Entrega el flujo a otra persona y pídele que explique qué hace.
 
 El quinto punto es el que más predice el coste a un año. Un flujo que solo entiende su autor es una dependencia, sea cual sea la marca.
 
@@ -88,12 +89,32 @@ El quinto punto es el que más predice el coste a un año. Un flujo que solo ent
 
 Quién es el titular de la cuenta, cómo se dan y quitan accesos, dónde se guardan las credenciales, quién recibe los avisos de fallo y qué ocurre si la tarjeta de pago caduca. Son preguntas aburridas que evitan la mayoría de los paros que no tienen que ver con la tecnología.
 
+## Cómo contar el consumo antes de elegir
+
+Toma tu proceso y lista sus pasos. Ejemplo ficticio con 300 pedidos al mes y 5 líneas de media: leer correo, leer adjunto, validar cada línea, crear el pedido y avisar. En Make, si validar una línea es un módulo, cada pedido usa unos 3 + 5 + 1 = 9 créditos, unos 2.700 al mes, a los que hay que sumar las ejecuciones que solo comprueban si hay correo. En n8n, los mismos 300 pedidos son 300 ejecuciones, con independencia de las líneas. En Power Automate, el coste lo marca la licencia y no el número de pedidos, salvo los límites de cada plan. Repite la cuenta con el doble de volumen: las tres respuestas divergen y es ahí donde se decide.
+
+## Errores de elección que se repiten
+
+- Elegir por el número de conectores sin comprobar la acción concreta.
+- Contratar el plan según el mes medio y quedarse sin consumo en campaña.
+- Autoalojar para ahorrar licencia sin nadie que actualice el servidor.
+- Construir en la cuenta personal de un empleado.
+- Ignorar que la licencia de n8n limita revenderlo como servicio.
+
+## Si ya tienes una plataforma
+
+Cambiar de herramienta cuesta horas de reconstrucción y pruebas. Antes de migrar, comprueba si el problema es de la plataforma o del diseño: un escenario que gasta créditos en exceso suele arreglarse filtrando antes o agrupando líneas. Si el problema es de propiedad o de conocimiento, se resuelve documentando y cambiando cuentas, sin migrar.
+
+## Decisión por escrito
+
+Deja en una página la herramienta elegida, los dos motivos principales, lo que se descartó y por qué, el coste estimado a doce meses y el día en que se revisará. Dentro de un año nadie recordará los motivos, y esa página evita volver a discutirlos desde cero. Para tareas de escritorio sin API, contrasta antes [RPA frente a API](/recursos/rpa-vs-api/).
+
 ## Límites de esta comparativa
 
-No hemos medido rendimiento ni disponibilidad de las tres plataformas, y no incluimos planes Enterprise, que se negocian. Los catálogos de conectores cambian cada mes: antes de decidir, compruebe que el conector concreto de su programa tiene la acción que necesita, no solo su logotipo en la lista.
+No hemos medido rendimiento ni disponibilidad de las tres plataformas, y no incluimos planes Enterprise, que se negocian. Los catálogos de conectores cambian cada mes: antes de decidir, comprueba que el conector concreto de tu programa tiene la acción que necesita, no solo su logotipo en la lista.
 
 > [!CTA]
-> Traiga un proceso real y le decimos qué plataforma encaja y cuánto cuesta mantenerla. Use el [comparador](/herramientas/comparador/) o pida una [conversación inicial](/contacto/).
+> Trae un proceso real y te decimos qué plataforma encaja y cuánto cuesta mantenerla. Usa el [comparador](/herramientas/comparador/) o pide una [conversación inicial](/contacto/).
 
 ## Fuentes
 

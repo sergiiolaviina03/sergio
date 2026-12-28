@@ -1,6 +1,6 @@
 """Núcleo del sistema interno: esquema, validación, cálculos, CSV, copias y presupuestos.
 Solo biblioteca estándar (el PDF usa WeasyPrint, opcional). Sin interfaz web aquí."""
-import contextlib, csv, io, json, re, sqlite3, tempfile, datetime as dt
+import contextlib, csv, io, json, os, re, sqlite3, tempfile, datetime as dt
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
@@ -81,15 +81,19 @@ def esquema():
 
 def tablas(): return [*ENT, 'presupuestos', 'lineas', 'contadores', 'ajustes']
 
+def privado(ruta, modo=0o600):
+    """La base y las copias contienen datos personales: solo las lee su propietario (en Windows no tiene efecto)."""
+    with contextlib.suppress(OSError): os.chmod(ruta, modo)
+
 def conectar(ruta):
-    Path(ruta).parent.mkdir(parents=True, exist_ok=True)
+    Path(ruta).parent.mkdir(parents=True, exist_ok=True, mode=0o700)
     con = sqlite3.connect(ruta, timeout=10)
     con.row_factory = sqlite3.Row
     con.execute('PRAGMA foreign_keys=ON')
     return con
 
 def iniciar(ruta):
-    con = conectar(ruta); con.executescript(esquema()); con.commit(); con.close()
+    con = conectar(ruta); con.executescript(esquema()); con.commit(); con.close(); privado(ruta)
 
 def filas(con, sql, p=()): return [dict(r) for r in con.execute(sql, p)]
 
@@ -266,6 +270,7 @@ def pdf_de_html(doc):
     return HTML(string=doc, base_url=str(ROOT)).write_pdf()
 
 # ---------- CSV ----------
+MAX_IMPORTAR = 20000
 PELIGRO = ('=', '+', '-', '@', '\t', '\r', '\n', '＝', '＋', '－', '＠')
 
 def celda_segura(v):
@@ -284,6 +289,7 @@ def importar_csv(con, ent, data):
     """Añade filas nuevas (ignora la columna id). Todo o nada."""
     try: texto = data.decode('utf-8-sig')
     except UnicodeDecodeError: raise Error('El archivo debe estar en UTF-8')
+    if '\0' in texto: raise Error('El archivo contiene bytes nulos: no es un CSV')
     cab = texto.split('\n', 1)[0]
     r = csv.DictReader(io.StringIO(texto), delimiter=';' if cab.count(';') >= cab.count(',') else ',')
     conocidas = {c['n'] for c in ENT[ent][1]}
@@ -292,10 +298,13 @@ def importar_csv(con, ent, data):
     con.execute('SAVEPOINT imp')
     try:
         for i, fila in enumerate(r, start=2):
+            if i > MAX_IMPORTAR + 1: raise Error(f'Demasiadas filas (máximo {MAX_IMPORTAR} por archivo)')
             d = {k: (v[1:] if v and v.startswith("'") and v[1:].startswith(PELIGRO) else v) for k, v in fila.items() if k in conocidas}
             try: guardar(con, ent, d)
             except Error as x: raise Error(f'Fila {i}: {x}')
             n += 1
+    except csv.Error as x:
+        con.execute('ROLLBACK TO imp'); con.execute('RELEASE imp'); raise Error(f'CSV mal formado: {x}')
     except Exception:
         con.execute('ROLLBACK TO imp'); con.execute('RELEASE imp'); raise
     con.execute('RELEASE imp')
@@ -305,6 +314,7 @@ def importar_csv(con, ent, data):
 def copia(ruta_bd, destino):
     with contextlib.closing(sqlite3.connect(ruta_bd)) as o, contextlib.closing(sqlite3.connect(destino)) as d:
         with d: o.backup(d)
+    privado(destino)
     return Path(destino)
 
 def _volcar(o, d):
@@ -319,7 +329,36 @@ def _volcar(o, d):
         sel = ','.join(cols)
         d.executemany(f"INSERT INTO {t} ({sel}) VALUES ({','.join('?'*len(cols))})", o.execute(f'SELECT {sel} FROM {t}'))
     if d.execute('PRAGMA foreign_key_check').fetchone(): raise Error('La copia tiene referencias rotas')
+    _validar_datos(d)
     d.commit()
+
+def _validar_datos(d):
+    """SQLite admite texto en columnas numéricas: se rechaza la copia antes de que rompa la aplicación."""
+    malo = Error('La copia contiene datos no válidos')
+    for t in tablas():
+        for c in d.execute(f'PRAGMA table_info({t})').fetchall():
+            admitidos = {'INTEGER': "'integer'", 'REAL': "'real','integer'", 'TEXT': "'text'"}[c[2]] + ",'null'"
+            if d.execute(f'SELECT 1 FROM {t} WHERE typeof({c[1]}) NOT IN ({admitidos})').fetchone(): raise malo
+    try:
+        for ent, (_, campos, _c) in ENT.items():
+            for c in campos:
+                if c['t'] == 'fecha':
+                    for r in d.execute(f"SELECT {c['n']} FROM {ent} WHERE {c['n']} IS NOT NULL"): dt.date.fromisoformat(r[0])
+                elif c['t'] == 'lista' and d.execute(f"SELECT 1 FROM {ent} WHERE {c['n']} NOT IN ({','.join('?'*len(c['ops']))})", c['ops']).fetchone(): raise malo
+        for r in d.execute('SELECT fecha, estado, instantanea FROM presupuestos'):
+            dt.date.fromisoformat(r[0])
+            if r[1] not in TRANSICIONES: raise malo
+            if r[2] and not all(isinstance(json.loads(r[2])[k], dict) for k in ('cliente', 'emisor')): raise malo
+    except (ValueError, KeyError, TypeError): raise malo
+
+def _limitar(con):
+    """Un archivo ajeno puede traer columnas calculadas que consuman memoria o tiempo sin fin."""
+    if hasattr(con, 'setlimit'): con.setlimit(sqlite3.SQLITE_LIMIT_LENGTH, 2_000_000)   # Python 3.11+
+    pasos = [0]
+    def tope():
+        pasos[0] += 1
+        return pasos[0] > 100_000
+    con.set_progress_handler(tope, 1000)
 
 def restaurar(ruta_bd, data, dir_copias):
     """Restaura copiando solo DATOS a un esquema propio (no se confía en el esquema del archivo).
@@ -331,9 +370,10 @@ def restaurar(ruta_bd, data, dir_copias):
         iniciar(nueva)
         try:
             with contextlib.closing(sqlite3.connect(sub)) as o, contextlib.closing(conectar(nueva)) as d:
+                _limitar(o)
                 _volcar(o, d)
         except sqlite3.DatabaseError: raise Error('La copia no se puede leer o sus datos no son válidos')
-        Path(dir_copias).mkdir(parents=True, exist_ok=True)
+        Path(dir_copias).mkdir(parents=True, exist_ok=True, mode=0o700)
         previa = copia(ruta_bd, Path(dir_copias)/f"antes-de-restaurar-{dt.datetime.now():%Y%m%d-%H%M%S-%f}.db")
         copia(nueva, ruta_bd)
     return previa
@@ -375,7 +415,7 @@ def kpis(con, hoy):
             ('Incidencias abiertas', str(uno("SELECT COUNT(*) FROM incidencias WHERE estado!='resuelta'")))]
 
 def informe(con, mes):
-    if not re.fullmatch(r'\d{4}-(0[1-9]|1[0-2])', mes): raise Error('Mes en formato AAAA-MM')
+    if not re.fullmatch(r'[0-9]{4}-(0[1-9]|1[0-2])', mes): raise Error('Mes en formato AAAA-MM')
     uno = lambda s: con.execute(s, (mes,)).fetchone()[0] or 0
     acept = [presupuesto(con, r['id']) for r in filas(con, "SELECT id FROM presupuestos WHERE estado='aceptado' AND substr(fecha,1,7)=?", (mes,))]
     fin = mes + '-31'
@@ -383,7 +423,7 @@ def informe(con, mes):
     return [('Clientes dados de alta', str(uno("SELECT COUNT(*) FROM clientes WHERE substr(creado,1,7)=?"))),
             ('Presupuestos emitidos (fecha del mes)', str(uno("SELECT COUNT(*) FROM presupuestos WHERE estado!='borrador' AND substr(fecha,1,7)=?"))),
             ('Presupuestos aceptados', str(len(acept))), ('Importe aceptado sin IVA', eur(sum((p['base'] for p in acept), Decimal(0)))),
-            ('Horas registradas', f"{uno('SELECT SUM(horas) FROM horas WHERE substr(fecha,1,7)=?'):g}"),
+            ('Horas registradas', f"{uno('SELECT SUM(horas) FROM horas WHERE substr(fecha,1,7)=?'):g}".replace('.', ',')),
             ('Entregables entregados', str(uno("SELECT COUNT(*) FROM entregables WHERE substr(fecha_entrega,1,7)=?"))),
             ('Incidencias abiertas en el mes', str(uno("SELECT COUNT(*) FROM incidencias WHERE substr(abierta_el,1,7)=?"))),
             ('Incidencias resueltas en el mes', str(uno("SELECT COUNT(*) FROM incidencias WHERE substr(resuelta_el,1,7)=?"))),

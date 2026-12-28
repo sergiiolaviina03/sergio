@@ -7,7 +7,7 @@ fecha: 2026-12-28
 clasificacion: Público
 aviso: Los ejemplos y datos son SIMULADOS. Nodavecta está en fase de lanzamiento y todavía no tiene clientes.
 ---
-## Primero, distinga tres tipos de factura
+## Primero, distingue tres tipos de factura
 
 | Tipo | Cómo llega | Tratamiento |
 |---|---|---|
@@ -17,7 +17,7 @@ aviso: Los ejemplos y datos son SIMULADOS. Nodavecta está en fase de lanzamient
 
 ## Calendario que condiciona la decisión
 
-El Real Decreto 238/2026 desarrolla la factura electrónica obligatoria entre empresarios y profesionales: desde el **6 de octubre de 2027** para quienes superen 8 millones de euros de volumen de operaciones y desde el **6 de octubre de 2028** para el resto, con plazos propios para algunas comunicaciones de estado. Los sistemas de facturación deberán estar adaptados a Verifactu antes del 6 de octubre de 2028. Confirme con su gestoría. Seguirá habiendo tickets y facturas extranjeras, así que el control de entrada no desaparece.
+El Real Decreto 238/2026 desarrolla la factura electrónica obligatoria entre empresarios y profesionales: desde el **6 de octubre de 2027** para quienes superen 8 millones de euros de volumen de operaciones y desde el **6 de octubre de 2028** para el resto, con plazos propios para algunas comunicaciones de estado. Los sistemas de facturación deberán estar adaptados a Verifactu antes del 6 de octubre de 2028. Confírmalo con tu gestoría. Seguirá habiendo tickets y facturas extranjeras, así que el control de entrada no desaparece.
 
 ## El recorrido recomendado
 
@@ -50,13 +50,13 @@ Demostración ejecutada con nueve PDF ficticios: cuatro registrados (990,55 €)
 
 ![Qué pasa con cada fichero](../recortes/facturas-resultado.png)
 
-![Las excepciones llegan con el motivo y la acción](../../07_CAPTURAS_REALES/laboratorio/01-facturas_3-excepciones.png)
+![Las excepciones llegan con el motivo y la acción](../recortes/facturas-excepciones.png)
 
-Límites de la demo: sin OCR, un solo tipo de IVA por factura, sin rectificativas ni recargo de equivalencia, y reglas ajustadas a etiquetas habituales en castellano. Un proyecto real define su propio conjunto de facturas de prueba. Pruébela en [la web](https://nodavecta.es/demos/01-facturas/).
+Límites de la demo: sin OCR, un solo tipo de IVA por factura, sin rectificativas ni recargo de equivalencia, y reglas ajustadas a etiquetas habituales en castellano. Un proyecto real define su propio conjunto de facturas de prueba. Pruébala en [la web](https://nodavecta.es/demos/01-facturas/).
 
 ## Cómo probar antes de confiar
 
-Reúna 100 facturas de los últimos meses, incluidas las feas. Para cada campo anote si el sistema acertó, falló o dudó. Lo que más importa no es el porcentaje global sino **cuántos errores pasaron sin avisar**. Más en [OCR de facturas](https://nodavecta.es/recursos/ocr-facturas/).
+Reúne 100 facturas de los últimos meses, incluidas las feas. Para cada campo anota si el sistema acertó, falló o dudó. Lo que más importa no es el porcentaje global sino **cuántos errores pasaron sin avisar**. Más en [OCR de facturas](https://nodavecta.es/recursos/ocr-facturas/).
 
 ## Las que se quedan fuera
 
@@ -69,7 +69,7 @@ Reúna 100 facturas de los últimos meses, incluidas las feas. Para cada campo a
 
 ## ¿Sale la cuenta?
 
-Ejemplo SIMULADO: 220 facturas al mes, de 5 a 1,5 minutos, 20 €/h. Unas 12,8 horas liberadas, 256 €. Con implantación orientativa de 2.400 a 4.800 € y 15 a 60 € al mes de terceros, la recuperación ronda los 16 meses sin mantenimiento y supera los 36 con Cuidado Base. Con poco volumen, mejor la función de lectura de su programa contable, si la tiene.
+Ejemplo SIMULADO: 220 facturas al mes, de 5 a 1,5 minutos, 20 €/h. Unas 12,8 horas liberadas, 256 €. Con implantación orientativa de 2.400 a 4.800 € y 15 a 60 € al mes de terceros, la recuperación ronda los 16 meses sin mantenimiento y supera los 36 con Cuidado Base. Con poco volumen, mejor la función de lectura de tu programa contable, si la tiene.
 
 Medidas que vigilar: porcentaje de facturas sin correcciones, días desde recepción hasta registro y errores detectados al cierre.
 
@@ -82,4 +82,4 @@ No recomendamos el registro en firme sin aceptación. El sistema propone y admin
 Son flujos hermanos: [conciliación](https://nodavecta.es/demos/09-conciliacion/) y aprobación de pagos. Conviene empezar por la entrada.
 
 > [!CTA]
-> Envíenos diez facturas anonimizadas y le diremos qué se puede extraer con fiabilidad. [Contacto](https://nodavecta.es/contacto/).
+> Envíanos diez facturas anonimizadas y te diremos qué se puede extraer con fiabilidad. [Contacto](https://nodavecta.es/contacto/).

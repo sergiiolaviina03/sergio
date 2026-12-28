@@ -2066,7 +2066,7 @@ fin: Cita creada y confirmada
 **Sectores:** Clínicas y centros sanitarios, Clínicas dentales, Talleres mecánicos, Concesionarios y compraventa de vehículos, Academias y centros de formación, Restaurantes y hostelería. **Tecnologías:** IA (LLM), API, Make.
 
 > [!EJEMPLO]
-> EJEMPLO FICTICIO: «¿tenéis el viernes por la tarde para la revisión?» recibe dos huecos y la cita se crea al responder «el de las 17:30».
+> EJEMPLO FICTICIO: «¿hay hueco el viernes por la tarde para la revisión?» recibe dos huecos y la cita se crea al responder «el de las 17:30».
 
 # Atención al cliente
 

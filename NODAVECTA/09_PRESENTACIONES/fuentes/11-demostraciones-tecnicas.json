@@ -36,7 +36,7 @@
    "tipo": "tabla",
    "notas": "Preguntar cuál quieren ver en vivo.",
    "kicker": "Índice",
-   "titulo": "Demos 1 a 5",
+   "titulo": "Demos 1 a 3",
    "filas": [
     [
      "Demo",
@@ -57,6 +57,20 @@
      "Presupuestos a partir de solicitudes",
      "Preparar un presupuesto exige buscar precios, calcular descuentos y maquetar; se envían tarde.",
      "Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación."
+    ]
+   ],
+   "pie": "Datos ficticios."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Preguntar cuál quieren ver en vivo.",
+   "kicker": "Índice",
+   "titulo": "Demos 4 a 6",
+   "filas": [
+    [
+     "Demo",
+     "Qué hace",
+     "Límite principal"
     ],
     [
      "Consolidación de Excel e informe",
@@ -67,6 +81,11 @@
      "Limpieza de duplicados de clientes",
      "El mismo cliente aparece tres veces con distintas grafías; se duplican envíos y se pierde el historial.",
      "No modifica el fichero original: genera una propuesta y una tabla de correspondencias."
+    ],
+    [
+     "Registro y escalado de incidencias",
+     "Las incidencias llegan por varios canales, nadie sabe cuál va primero ni cuándo vence.",
+     "Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija."
     ]
    ],
    "pie": "Datos ficticios."
@@ -75,17 +94,12 @@
    "tipo": "tabla",
    "notas": "Preguntar cuál quieren ver en vivo.",
    "kicker": "Índice",
-   "titulo": "Demos 6 a 10",
+   "titulo": "Demos 7 a 9",
    "filas": [
     [
      "Demo",
      "Qué hace",
      "Límite principal"
-    ],
-    [
-     "Registro y escalado de incidencias",
-     "Las incidencias llegan por varios canales, nadie sabe cuál va primero ni cuándo vence.",
-     "Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija."
     ],
     [
      "Asistente sobre documentación interna",
@@ -101,11 +115,6 @@
      "Conciliación bancaria",
      "Puntear el extracto contra las facturas es lento y los cobros parciales o agrupados se atascan.",
      "Solo cobros (importes positivos); los pagos se listan aparte."
-    ],
-    [
-     "Archivo y vencimientos administrativos",
-     "«scan_0032.pdf», «contrato FINAL bueno.txt»: nadie encuentra nada y los contratos se renuevan solos.",
-     "No borra ni mueve los originales: copia."
     ]
    ],
    "pie": "Datos ficticios."
@@ -114,12 +123,17 @@
    "tipo": "tabla",
    "notas": "Preguntar cuál quieren ver en vivo.",
    "kicker": "Índice",
-   "titulo": "Demos 11 a 15",
+   "titulo": "Demos 10 a 12",
    "filas": [
     [
      "Demo",
      "Qué hace",
      "Límite principal"
+    ],
+    [
+     "Archivo y vencimientos administrativos",
+     "«scan_0032.pdf», «contrato FINAL bueno.txt»: nadie encuentra nada y los contratos se renuevan solos.",
+     "No borra ni mueve los originales: copia."
     ],
     [
      "Formularios validados antes de entrar al sistema",
@@ -130,6 +144,20 @@
      "Informe mensual de dirección",
      "El cierre del mes se monta a mano juntando ventas, cobros e incidencias y llega tarde.",
      "Indicadores y umbrales de ejemplo, a acordar con cada cliente."
+    ]
+   ],
+   "pie": "Datos ficticios."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Preguntar cuál quieren ver en vivo.",
+   "kicker": "Índice",
+   "titulo": "Demos 13 a 15",
+   "filas": [
+    [
+     "Demo",
+     "Qué hace",
+     "Límite principal"
     ],
     [
      "Control de existencias y reposición",
@@ -314,11 +342,11 @@
   {
    "tipo": "cierre",
    "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
-   "titulo": "¿Qué caso vuestro lo rompería?",
+   "titulo": "¿Qué caso tuyo lo rompería?",
    "sub": "Esa excepción es el principio de la propuesta.",
    "pasos": [
     "Anotar la excepción",
-    "Probarla con datos de ejemplo vuestros",
+    "Probarla con datos de ejemplo tuyos",
     "Acotar un piloto"
    ]
   }

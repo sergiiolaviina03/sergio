@@ -9,7 +9,7 @@ aviso: Los ejemplos y datos son SIMULADOS. Nodavecta está en fase de lanzamient
 ---
 ## Excel no es el problema
 
-El problema es usar la hoja como base de datos, como formulario y como informe a la vez. Separe las tres cosas y la mayoría de los disgustos desaparecen.
+El problema es usar la hoja como base de datos, como formulario y como informe a la vez. Separa las tres cosas y la mayoría de los disgustos desaparecen.
 
 | Capa | Regla |
 |---|---|
@@ -44,13 +44,13 @@ La demostración procesa cuatro libros ficticios con cabeceras en filas distinta
 
 ![Lectura de cada fichero y ventas por mes](../recortes/informes-resultado.png)
 
-![Las filas apartadas esperan corrección](../../07_CAPTURAS_REALES/laboratorio/04-informes-excel_3-excepciones.png)
+![Las filas apartadas esperan corrección](../recortes/informes-excepciones.png)
 
 Límites: solo .xlsx, sin macros; los nombres de columna se reconocen por una lista de sinónimos. [Probarla](https://nodavecta.es/demos/04-informes-excel/).
 
 ## Limpiar duplicados sin destruir datos
 
-Nunca borre filas sobre el original. Genere una propuesta: uniones seguras (mismo NIF), parejas dudosas para decidir y una tabla de correspondencias.
+Nunca borres filas sobre el original. Genera una propuesta: uniones seguras (mismo NIF), parejas dudosas para decidir y una tabla de correspondencias.
 
 ![Demostración 05: uniones automáticas con motivo y fichero maestro propuesto](../recortes/duplicados-resultado.png)
 
@@ -74,4 +74,4 @@ Si varias personas editan a la vez y se pisan, si hay que saber quién cambió q
 Ejemplo SIMULADO: 30 consolidaciones al mes, de 30 a 4 minutos, a 21 €/h: 13 horas, unos 273 €. Implantación orientativa de 1.900 a 3.300 € y hasta 10 € al mes de terceros.
 
 > [!CTA]
-> Enséñenos el informe que más tarda y le diremos si basta con Power Query. [Contacto](https://nodavecta.es/contacto/).
+> Enséñanos el informe que más tarda y te diremos si basta con Power Query. [Contacto](https://nodavecta.es/contacto/).

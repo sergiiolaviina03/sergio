@@ -3,16 +3,37 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Despachos que tramitan para terceros contabilidad, vehículos, extranjería y gestiones ante la Administración, con picos ligados a plazos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Dedicar el cierre a revisar y asesorar en lugar de perseguir y teclear.",
+   "notas": "Despachos que tramitan para terceros contabilidad, vehículos, extranjería y gestiones ante la Administración, con picos ligados a plazos. Abrir preguntando qué situación te suena más. Propuesta de valor: Dedicar el cierre a revisar y asesorar en lugar de perseguir y teclear.",
    "kicker": "Automatización por sector",
    "titulo": "Gestorías administrativas",
    "sub": "Menos correos para pedir papeles y el expediente de cada cliente a la vista antes de que empiece la campaña."
   },
   {
+   "tipo": "hub",
+   "notas": "Pedir que señalen la entrada que más les cuesta ordenar en plena campaña. Por ahí se empieza. Es un escenario típico, no un cliente real.",
+   "kicker": "Gestorías administrativas · escenario típico",
+   "titulo": "Todo tiene que acabar en un expediente",
+   "centro": "Expediente de cada cliente",
+   "fuentes": [
+    "Correo y adjuntos",
+    "Portales sin API",
+    "Notificaciones",
+    "Fotos por mensajería",
+    "Extracto del banco",
+    "Papel en mostrador"
+   ],
+   "salidas": [
+    "Lista de pendientes",
+    "Asiento propuesto",
+    "Plazo con responsable"
+   ],
+   "pie": "La idea: cada entrada cae en un expediente con dueño, venga por donde venga."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Perseguir documentación cliente a cliente cada trimestre; Teclear facturas de muchas carteras con criterios distintos; Portales oficiales y de compañías sin API que obligan a repetir pasos; Notificaciones y vencimientos repartidos entre varias bandejas. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Perseguir documentación cliente a cliente cada trimestre; Teclear facturas de muchas carteras con criterios distintos; Portales oficiales y de compañías sin API que obligan a repetir pasos; Notificaciones y vencimientos repartidos entre varias bandejas. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Dónde se atasca una campaña",
    "puntos": [
     {
      "t": "Perseguir papeles",
@@ -30,26 +51,32 @@
      "t": "Avisos dispersos",
      "d": "Un plazo se escapa porque nadie lo vio"
     }
-   ]
+   ],
+   "forma": "rejilla"
   },
   {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Lista de pendientes por cliente con subida segura; Lectura de facturas y propuesta de cuenta según precedentes; Robot acotado para portales sin integración; Registro único de avisos con responsable.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "Se pide la documentación correo a correo",
-    "Las facturas se teclean cartera a cartera",
-    "El extracto se puntea línea a línea",
-    "El aviso vive en la bandeja de quien lo abrió"
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Deber de confidencialidad y secreto profesional sobre la documentación de clientes"
+    ],
+    [
+     "Contrato de encargo de tratamiento con cada proveedor tecnológico"
+    ],
+    [
+     "La presentación de modelos y trámites la decide y firma el profesional"
+    ],
+    [
+     "Uso de certificados digitales solo con apoderamiento y custodia controlada"
+    ]
    ],
-   "despues": [
-    "Cada cliente ve su lista de pendientes",
-    "Se propone el asiento y se revisa",
-    "Lo seguro casa solo; lo dudoso se decide",
-    "Un registro único con responsable y plazo"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "flujo",
@@ -85,35 +112,6 @@
    "pie": "Decide una persona: El asesor confirma que el expediente está completo y contacta a quien no responde."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Sugerencia de cuenta contable para revisión",
-     "Codificar cada apunte según el criterio de cada cliente es lento y desigual.",
-     "El contable decide el criterio y responde de él."
-    ],
-    [
-     "Captura de facturas de proveedor con OCR",
-     "Las facturas llegan en PDF, foto o papel y alguien teclea proveedor, importes e IVA una a una.",
-     "Administración revisa los campos dudosos y contabiliza; nada se contabiliza en firme sin su aceptación."
-    ],
-    [
-     "Preparación de datos para modelos fiscales",
-     "Antes de cada liquidación se rehacen sumas y cuadres a mano desde varios libros.",
-     "El asesor revisa, decide el criterio fiscal y presenta; la automatización no presenta modelos."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 09-conciliacion: Casa por referencia, importe y nombre, detecta cobros agrupados y comisiones y propone las parejas dudosas. En la ejecución: 4/8 cobros conciliados · 3 por decidir · 3.775,00 € pendiente de cobro. Decir en voz alta: Solo cobros (importes positivos); los pagos se listan aparte. Agrupaciones de hasta 3 facturas. El extracto se exporta a CSV desde la banca online; no hay conexión bancaria. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 09 · datos ficticios",
@@ -126,8 +124,44 @@
    "pie": "Datos ficticios. Límite: Solo cobros (importes positivos); los pagos se listan aparte."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Sugerencia de cuenta contable para revisión: decide una persona: El contable decide el criterio y responde de él. Captura de facturas de proveedor con OCR: decide una persona: Administración revisa los campos dudosos y contabiliza; nada se contabiliza en firme sin su aceptación. Preparación de datos para modelos fiscales: decide una persona: El asesor revisa, decide el criterio fiscal y presenta; la automatización no presenta modelos. Registro de notificaciones y plazos administrativos: decide una persona: El profesional calcula o confirma cada plazo; la herramienta solo recuerda y escala.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Recopilación mensual de documentación contable del cliente",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Sugerencia de cuenta contable para revisión",
+     "x": 0.5681818181818181,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Captura de facturas de proveedor con OCR",
+     "x": 0.6818181818181818,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Preparación de datos para modelos fiscales",
+     "x": 0.45454545454545453,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Registro de notificaciones y plazos administrativos",
+     "x": 0.22727272727272727,
+     "y": 0.6363636363636362
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,35 +174,11 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.400",
-     "t": "€ de implantación, desde; terceros 10 a 50 €/mes"
+     "n": "2.400 €",
+     "t": "de implantación, desde; terceros 10 a 50 €/mes"
     }
    ],
    "pie": "Con 90 carteras, pasar de 18 a 5 minutos de seguimiento por cliente y periodo libera unas 20 horas en cada ciclo; es una hipótesis que se mide en las dos primeras semanas. Cifras propias, no de clientes; coste hora supuesto: 21 €. Sin IVA."
-  },
-  {
-   "tipo": "tabla",
-   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
-   "kicker": "Lo que hay que respetar",
-   "titulo": "Condiciones que fijamos por escrito",
-   "filas": [
-    [
-     "Antes de tocar datos reales"
-    ],
-    [
-     "Deber de confidencialidad y secreto profesional sobre la documentación de clientes"
-    ],
-    [
-     "Contrato de encargo de tratamiento con cada proveedor tecnológico"
-    ],
-    [
-     "La presentación de modelos y trámites la decide y firma el profesional"
-    ],
-    [
-     "Uso de certificados digitales solo con apoderamiento y custodia controlada"
-    ]
-   ],
-   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
   },
   {
    "tipo": "cierre",

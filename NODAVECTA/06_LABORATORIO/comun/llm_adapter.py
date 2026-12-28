@@ -25,11 +25,16 @@ def construir_mensajes(pregunta, fragmentos):
     limpios = [f for f in fragmentos if not sospechas(f)]
     bloque = '\n'.join(f'[{i}] ' + f.replace('<', '‹').replace('>', '›') for i, f in enumerate(limpios, 1))
     return [{'role': 'system', 'content': SISTEMA},
-            {'role': 'user', 'content': f'<fragmentos>\n{bloque}\n</fragmentos>\nPregunta: {pregunta[:500]}'}], len(limpios)
+            {'role': 'user', 'content': f'<fragmentos>\n{bloque}\n</fragmentos>\nPregunta: {pregunta[:500].replace('<', '‹').replace('>', '›')}'}], len(limpios)
 
 def validar_respuesta(texto, n):
     citas = [int(x) for x in re.findall(r'\[(\d+)\]', texto or '')]
     return bool(citas) and all(1 <= c <= n for c in citas) and 'SIN_EVIDENCIA' not in texto and not sospechas(texto)
+
+class _SinRedirecciones(urllib.request.HTTPRedirectHandler):
+    """urllib reenvía la cabecera Authorization al seguir una redirección: no se sigue ninguna."""
+    def redirect_request(self, *a):
+        return None
 
 def redactar(pregunta, fragmentos, timeout=30):
     """Devuelve el texto del modelo validado, o None para usar la respuesta extractiva."""
@@ -42,7 +47,7 @@ def redactar(pregunta, fragmentos, timeout=30):
         data=json.dumps({'model': os.environ['NODAVECTA_LLM_MODELO'], 'messages': mensajes, 'temperature': 0}).encode(),
         headers={'Authorization': 'Bearer ' + os.environ['NODAVECTA_LLM_CLAVE'], 'Content-Type': 'application/json'})
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
+        with urllib.request.build_opener(_SinRedirecciones).open(req, timeout=timeout) as r:
             texto = json.load(r)['choices'][0]['message']['content']
     except (OSError, KeyError, ValueError, IndexError):
         return None

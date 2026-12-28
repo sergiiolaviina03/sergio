@@ -3,16 +3,50 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Talleres de automóvil, moto, chapa y pintura con cita previa y repuestos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Menos interrupciones en el elevador y presupuestos por escrito.",
+   "notas": "Talleres de automóvil, moto, chapa y pintura con cita previa y repuestos. Abrir preguntando qué situación te suena más. Propuesta de valor: Menos interrupciones en el elevador y presupuestos por escrito.",
    "kicker": "Automatización por sector",
    "titulo": "Talleres mecánicos",
    "sub": "El cliente aprueba desde el móvil y el mecánico no deja la llave para coger el teléfono."
   },
   {
+   "tipo": "linea",
+   "notas": "Preguntar cuántas veces suena el teléfono con «¿está ya el coche?». Es un escenario típico, no un cliente real.",
+   "kicker": "Talleres mecánicos · escenario típico",
+   "titulo": "Un coche, de la llamada a la entrega",
+   "hitos": [
+    {
+     "m": "Cita",
+     "t": "Solicitud por correo registrada",
+     "h": false
+    },
+    {
+     "m": "Recepción",
+     "t": "Presupuesto escrito",
+     "h": false
+    },
+    {
+     "m": "Autorización",
+     "t": "El cliente dice sí o no",
+     "h": true
+    },
+    {
+     "m": "Reparación",
+     "t": "Aviso de estado sin llamar",
+     "h": false
+    },
+    {
+     "m": "Entrega",
+     "t": "Próxima revisión anotada",
+     "h": false
+    }
+   ],
+   "pie": "El presupuesto escrito y la autorización previa se guardan con la orden de trabajo."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Llamadas para saber si está el coche; Presupuestos de palabra; Recambios que faltan; Clientes que no vuelven. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Llamadas para saber si está el coche; Presupuestos de palabra; Recambios que faltan; Clientes que no vuelven. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Interrupciones con el coche en el elevador",
    "puntos": [
     {
      "t": "¿Está ya el coche?",
@@ -30,26 +64,8 @@
      "t": "Clientes que no vuelven",
      "d": "Las revisiones se hacen en otro taller"
     }
-   ]
-  },
-  {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Cita y recordatorio; Presupuesto desde baremo propio; Stock mínimo; Aviso de revisión autorizado.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "El mecánico deja la llave para coger el teléfono",
-    "El precio se da de palabra",
-    "La falta se descubre con el coche abierto",
-    "La próxima revisión nadie la recuerda"
    ],
-   "despues": [
-    "Cita y aviso de estado",
-    "Presupuesto escrito desde baremo propio",
-    "Stock mínimo con alerta",
-    "Aviso autorizado de revisión"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "forma": "rejilla"
   },
   {
    "tipo": "flujo",
@@ -85,35 +101,6 @@
    "pie": "Decide una persona: Recepción atiende urgencias, cambios complejos y cualquier dato sensible."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Recordatorio y confirmación de citas",
-     "Las ausencias sin aviso dejan huecos vacíos que no se pueden recuperar.",
-     "Recepción decide a quién llamar y cómo cubrir el hueco."
-    ],
-    [
-     "Generación de presupuestos desde tarifa y plantilla",
-     "Cada presupuesto se monta copiando uno anterior, con precios viejos y horas de retraso.",
-     "El comercial revisa alcance y precio antes de enviar."
-    ],
-    [
-     "Control de stock con alertas de reposición",
-     "Las roturas se descubren al ir a servir y sobra de lo que no rota.",
-     "Compras aprueba cada pedido y corrige por contexto."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 03-presupuestos: Lee la solicitud, localiza cada concepto en la tarifa, calcula descuentos, IVA y margen y genera el PDF. Si algo no cuadra, lo para. En la ejecución: 5 solicitudes · 1 presupuestos emitidos · 4 a revisión humana. Decir en voz alta: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación. Tarifa y reglas de descuento de ejemplo. No envía el presupuesto. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 03 · datos ficticios",
@@ -126,8 +113,44 @@
    "pie": "Datos ficticios. Límite: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Recordatorio y confirmación de citas: decide una persona: Recepción decide a quién llamar y cómo cubrir el hueco. Generación de presupuestos desde tarifa y plantilla: decide una persona: El comercial revisa alcance y precio antes de enviar. Control de stock con alertas de reposición: decide una persona: Compras aprueba cada pedido y corrige por contexto. Lectura de imágenes de daños o estado con revisión: decide una persona: El profesional determina daño, causa e importe.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Gestión de citas y reservas solicitadas por correo",
+     "x": 0.45454545454545453,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Recordatorio y confirmación de citas",
+     "x": 1.0,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Generación de presupuestos desde tarifa y plantilla",
+     "x": 0.5681818181818181,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Control de stock con alertas de reposición",
+     "x": 0.45454545454545453,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Lectura de imágenes de daños o estado con revisión",
+     "x": 0.3409090909090909,
+     "y": 0.36363636363636354
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +163,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.400",
-     "t": "€ de implantación, desde; terceros 12 a 50 €/mes"
+     "n": "2.400 €",
+     "t": "de implantación, desde; terceros 12 a 50 €/mes"
     }
    ],
    "pie": "Cada interrupción evitada es tiempo de taller facturable; hay que contarlas durante una semana antes de prometer nada. Cifras propias, no de clientes; coste hora supuesto: 18 €. Sin IVA."
@@ -168,7 +191,7 @@
      "El diagnóstico técnico es del mecánico"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

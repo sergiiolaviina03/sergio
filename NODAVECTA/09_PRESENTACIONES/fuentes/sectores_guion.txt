@@ -13,7 +13,7 @@ C|La nómina se calcula dos veces|Horas de cuadre justo antes de presentar|Se ap
 #despachos-profesionales|COR-03|07-asistente-documental|cuánto tiempo trabajado no llega a factura
 T|Correo fuera de expediente|Plazos a mano|Contratos con prisa|Horas sin facturar
 A|El adjunto se queda en un buzón personal|El plazo se apunta en una agenda|El contrato se revisa de memoria|El tiempo se reconstruye a fin de mes
-D|Cada correo, propuesto a su asunto|Plazo registrado, con dos avisos|Contraste con vuestra propia lista|Margen visible por asunto
+D|Cada correo, propuesto a su asunto|Plazo registrado, con dos avisos|Contraste con tu propia lista|Margen visible por asunto
 P|Responde citando documento y apartado. Sin evidencia, se abstiene.
 C|El expediente está incompleto cuando hace falta|Todo depende de que la agenda esté al día|Una cláusula desfavorable pasa sin ver|Trabajo hecho que nunca se cobra
 #inmobiliarias|VEN-11|08-crm|cuánto tarda hoy la primera respuesta a un portal
@@ -98,7 +98,7 @@ C|Avisos que se pierden entre canales|Se factura tarde o incompleto|Ingresos rec
 T|Informes manuales|Aprobaciones dispersas|Cuentas sin margen|Arranques caóticos
 A|El informe se arma copiando capturas|El visto bueno queda en un chat|Nadie sabe qué cuenta consume más|Cada alta de cliente empieza distinta
 D|Datos reunidos y borrador de informe|Calendario con aprobación registrada|Margen por cliente|Alta con lista de pasos
-P|Indicadores, alertas y documento generado. Las conclusiones las escribís vosotros.
+P|Indicadores, alertas y documento generado. Las conclusiones las escribes tú.
 C|Días del mes que no se facturan|Se publica algo sin visto bueno claro|Se trabaja a pérdida sin saberlo|El proyecto empieza con accesos y datos a medias
 #servicios-profesionales|VEN-03|03-presupuestos|las horas que cuesta cada propuesta
 T|Propuestas lentas|Saber en pocas cabezas|Reuniones sin acta|Horas sin imputar
@@ -122,7 +122,7 @@ C|El comprador se va a otro concesionario|El coche entra y nadie avisa a quien l
 T|Portales sin integración|Renovaciones tardías|Siniestros dispersos|Liquidaciones
 A|Se entra portal a portal a descargar|La póliza vence sin llamada previa|La documentación del siniestro se busca|La liquidación se cuadra a mano
 D|Recogida programada donde se autorice|Aviso de vencimientos con margen|Agente que prepara el expediente|Cruce con diferencias señaladas
-P|El agente consulta y propone; escribir solo con vuestra aprobación.
+P|El agente consulta y propone; escribir solo con tu aprobación.
 C|Horas de descarga antes de empezar a trabajar|El cliente compara por su cuenta|El asegurado llama y nadie sabe el estado|Diferencias que se detectan tarde
 #distribuidores|COR-06|13-inventario|los minutos por pedido y las devoluciones por error
 T|Pedidos transcritos|Tarifas en PDF|Faltas en recepción|Visitas a ciegas

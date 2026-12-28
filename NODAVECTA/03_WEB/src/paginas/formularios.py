@@ -46,15 +46,13 @@ def paginas(ctx):
     cfg = ctx['cfg']
     secs_op = [(s['slug'], s['nombre']) for s in ctx['sectores'].values()] + [('otro', 'Otro')]
     autos_op = [(a['id'], f'{a["id"]} · {a["nombre"]}') for a in ctx['cat']['automatizaciones']]
-    directo = ''
-    if cfg.get('email') and not cfg['email'].startswith('['):
-        directo = f'<p>También puedes escribir a <a href="mailto:{e(cfg["email"])}">{e(cfg["email"])}</a>' + (f' o llamar al {e(cfg["telefono"])}' if not cfg['telefono'].startswith('[') else '') + '.</p>'
-    else:
-        directo = '<p>El correo y el teléfono de contacto se publicarán cuando la empresa esté dada de alta.</p>'
+    directo = (f'<p>También puedes usar el contacto directo: {contacto_directo(cfg)}.</p>' if contacto_directo(cfg)
+               else '<p>El correo y el teléfono de contacto se publicarán cuando la empresa esté dada de alta.</p>')
+    quien = ficha_persona('<p>Es la persona de referencia para tu solicitud.</p>', nivel='p')
     out = []
 
     def pag(url, title, desc, etq, h1, entra, nombre, campos, boton, lateral):
-        body = cabecera_pagina(etq, h1, entra) + seccion(f'<div class="split split-a"><div>{lateral}</div><div class="panel">{formulario(nombre, campos, boton, cfg)}</div></div>')
+        body = cabecera_pagina(etq, h1, entra) + seccion(f'<div class="split split-a form-split"><div>{lateral}{quien}</div><div class="panel">{formulario(nombre, campos, boton, cfg)}</div></div>')
         out.append(Page(url, title, desc, body, [(etq, url)], scripts=['formularios']))
 
     pag('/contacto/', 'Contacto | Nodavecta', 'Cuéntanos una tarea que se repite. Conversación inicial de 20 minutos sin coste para saber si tiene sentido automatizarla.',
@@ -65,16 +63,16 @@ def paginas(ctx):
     pag('/diagnostico/', 'Pedir Diagnóstico NODA | Nodavecta', f'Diagnóstico NODA: una sesión, hasta 5 procesos puntuados, matriz y hoja de ruta. {precio_txt(d)} + IVA. Solicítalo aquí.',
         'Diagnóstico', 'Pide el Diagnóstico NODA.', f'{precio_txt(d)} + IVA. {d["descuento"]}. Enviar el formulario no te compromete ni genera ningún cargo.',
         'diagnostico', contacto_base() + '<div class="row2">' + sel('sector', 'Sector', secs_op) + sel('personas', 'Personas en la empresa', [(x, x) for x in ['1-2', '3-10', '11-50', 'Más de 50']]) + '</div>' +
-        area('procesos', '¿Qué procesos quieres revisar?', ayuda='Hasta cinco. Una línea por proceso es suficiente.') + inp('programas', 'Programas que usáis', ayuda='Por ejemplo: correo, hoja de cálculo, programa de facturación.'), 'Solicitar diagnóstico',
+        area('procesos', '¿Qué procesos quieres revisar?', ayuda='Hasta cinco. Una línea por proceso es suficiente.') + inp('programas', 'Programas que usas', ayuda='Por ejemplo: correo, hoja de cálculo, programa de facturación.'), 'Solicitar diagnóstico',
         f'<h2>Qué incluye</h2>{lista(d["incluye"])}<h3>No incluye</h3>{lista(d["excluye"], "ticks no")}<p><a href="/metodologia/">Cómo es el método</a></p>')
     pag('/presupuesto/', 'Pedir presupuesto de automatización | Nodavecta', 'Pide presupuesto para una automatización concreta: describe la tarea, los programas y el volumen. Propuesta con alcance y exclusiones.',
         'Presupuesto', 'Presupuesto para algo concreto.', 'Cuanto mejor describas la tarea, menos supuestos habrá en la propuesta. Si todavía no la tienes clara, empieza por el diagnóstico.',
         'presupuesto', contacto_base() + sel('solucion', 'Solución del catálogo', autos_op + [('otra', 'Otra / no está en la lista')], False) +
         area('descripcion', 'Describe la tarea de principio a fin') + '<div class="row2">' + inp('programas', 'Programas implicados', req=True) + inp('volumen', 'Veces al mes', 'number', True) + '</div>' +
         sel('plazo', '¿Para cuándo?', [('1m', 'En un mes'), ('3m', 'En tres meses'), ('sin', 'Sin prisa')]), 'Pedir presupuesto',
-        '<h2>Qué recibirás</h2>' + lista(['Alcance y exclusiones por escrito.', 'Precio y forma de pago.', 'Plazo y lo que necesitamos de vosotros.', 'Costes mensuales de terceros estimados.']) + '<p>Rango previo en el <a href="/herramientas/estimador/">estimador</a>.</p>')
+        '<h2>Qué recibirás</h2>' + lista(['Alcance y exclusiones por escrito.', 'Precio y forma de pago.', 'Plazo y lo que necesitamos de ti.', 'Costes mensuales de terceros estimados.']) + '<p>Rango previo en el <a href="/herramientas/estimador/">estimador</a>.</p>')
 
     body = cabecera_pagina('Formulario', 'Gracias.', 'Si el envío se ha completado, responderemos al correo que nos has indicado.') + \
         seccion(f'<div class="callout aviso" id="aviso-local" hidden><b>No se ha enviado nada</b><p>Estás en la versión local. Para recibir solicitudes hay que configurar el servicio de formularios y publicar la web.</p></div><p>Mientras tanto:</p><div class="actions">{btn("Ver demostraciones", "/demos/")}{btn("Probar las herramientas", "/herramientas/", "linea")}{btn("Volver al inicio", "/", "linea")}</div>')
-    out.append(Page('/gracias/', 'Gracias | Nodavecta', 'Confirmación de envío del formulario de Nodavecta.', body, scripts=['formularios'], sitemap=False))
+    out.append(Page('/gracias/', 'Gracias | Nodavecta', 'Confirmación de envío del formulario de Nodavecta.', body, scripts=['formularios'], sitemap=False, noindex=True))
     return out

@@ -1,5 +1,6 @@
 """Portada: tablero de proceso interactivo, antes/después y selector por departamento."""
 from comun import *
+from paginas.empresa import resumen_casos
 
 NODOS = [('ENTRADA', 'Llega la factura'), ('AUTOMÁTICO', 'Leer y extraer'), ('CONTROL', 'Comprobar cifras'),
          ('PERSONA', 'Tú decides'), ('AUTOMÁTICO', 'Registrar'), ('SALIDA', 'Archivar y avisar')]
@@ -92,6 +93,8 @@ def paginas(ctx):
         seccion(selector(cat, ctx['autos_dep']), 'blanco', '¿Dónde se te va el tiempo?', 'Por departamento',
                 f'{len(cat["automatizaciones"])} automatizaciones descritas con sus entradas, excepciones, riesgos y coste orientativo.') + \
         seccion(filas + f'<div class="actions">{btn("Todos los servicios", "/servicios/", "linea")}</div>', '', 'Qué hacemos', 'Servicios') + \
+        seccion('<div class="split split-a"><div>' + ficha_persona('<p>La cara visible de Nodavecta y tu persona de referencia.</p>', btn('Quiénes somos', '/nosotros/', 'linea'), 'h3') +
+                f'</div><div>{resumen_casos()}<p class="hero-nota">Casos SIMULADOS con supuestos a la vista y mantenimiento incluido. <a href="/casos/">Ver la cuenta completa</a>.</p></div></div>', '', 'Cuándo compensa y cuándo no', 'Con nombre y con cuentas') + \
         seccion(vecta + f'<div class="actions">{btn("Cómo trabajamos", "/metodologia/", "linea")}</div>', 'blanco', 'Cinco etapas. Cada una termina en una decisión.', 'Método VECTA', MET['resumen']) + \
         seccion(f'<div class="grid-2">{rutas}</div><p class="hero-nota">Diagnóstico NODA: {precio_txt(d)} + IVA. {e(d["descuento"])}.</p><div class="actions">{btn("Ver precios", "/precios/", "linea")}</div>',
                 '', 'Dos puertas de entrada', 'Por dónde empezar') + \
@@ -99,8 +102,7 @@ def paginas(ctx):
 <ul class="ticks"><li><a href="/herramientas/calculadora-ahorro/">Calculadora de ahorro</a>: separa tiempo, capacidad y dinero real</li><li><a href="/herramientas/indice-noda/">Índice NODA</a>: puntúa si una tarea merece automatizarse</li><li><a href="/herramientas/estimador/">Estimador de presupuesto</a>: un rango antes de pedir nada</li><li><a href="/herramientas/diagnostico-inicial/">Diagnóstico inicial</a>: informe preliminar imprimible</li></ul></div>''',
                 'dark', 'Comprueba antes de creer', 'Herramientas abiertas') + cta()
 
-    ld = [{'@type': 'Organization', '@id': '{BASE}/#org', 'name': EMP['nombre'], 'url': '{BASE}/', 'logo': '{BASE}/assets/img/favicon-512.png', 'description': EMP['descripcion'], 'slogan': EMP['lema'], 'areaServed': 'ES'},
-          {'@type': 'WebSite', 'name': EMP['nombre'], 'url': '{BASE}/', 'inLanguage': 'es-ES'}]
+    ld = [organizacion_ld(ctx['cfg']), persona_ld(), {'@type': 'WebSite', 'name': EMP['nombre'], 'url': '{BASE}/', 'inLanguage': 'es-ES', 'publisher': {'@id': '{BASE}/#org'}}]
     return [Page('/', 'Automatización e IA para pymes en España | Nodavecta',
                  'Automatizamos las tareas repetitivas de tu pyme: facturas, correos, presupuestos e informes, con controles y decisiones en manos de tu equipo.',
                  body, ld=ld, scripts=['inicio'], clase='home')]

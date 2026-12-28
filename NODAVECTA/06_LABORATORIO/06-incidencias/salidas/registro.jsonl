@@ -1,13 +1,13 @@
-{"ts": "2026-12-28T18:16:18.526+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
-{"ts": "2026-12-28T18:16:18.526+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "AVISO", "paso": "excepcion", "mensaje": "entrada-8: aviso sin id, fecha o texto válidos", "datos": {"id": "entrada-8"}}
-{"ts": "2026-12-28T18:16:18.527+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "AVISO", "paso": "escalado", "mensaje": "INC-107 escalada a responsable", "datos": {"limite": "2026-12-21T12:00:00"}}
-{"ts": "2026-12-28T18:16:18.527+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-107: Facturación P3"}
-{"ts": "2026-12-28T18:16:18.527+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-105: Logística P4"}
-{"ts": "2026-12-28T18:16:18.528+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-102: Informática P4"}
-{"ts": "2026-12-28T18:16:18.528+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "AVISO", "paso": "escalado", "mensaje": "INC-103 escalada a responsable", "datos": {"limite": "2026-12-21T14:00:00"}}
-{"ts": "2026-12-28T18:16:18.528+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-103: Instalaciones P1"}
-{"ts": "2026-12-28T18:16:18.528+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "AVISO", "paso": "escalado", "mensaje": "INC-104 escalada a responsable", "datos": {"limite": "2026-12-22T11:15:00"}}
-{"ts": "2026-12-28T18:16:18.528+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-104: Instalaciones P2"}
-{"ts": "2026-12-28T18:16:18.528+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-101: Informática P1"}
-{"ts": "2026-12-28T18:16:18.528+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "AVISO", "paso": "excepcion", "mensaje": "INC-106: no se puede asignar equipo", "datos": {"id": "INC-106"}}
-{"ts": "2026-12-28T18:16:18.529+00:00", "run": "3fd3c895", "demo": "06-incidencias", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 3 ms · 2 pendientes de revisión", "datos": {"ok": true}}
+{"ts": "2026-12-28T19:41:55.233+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
+{"ts": "2026-12-28T19:41:55.234+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "AVISO", "paso": "excepcion", "mensaje": "entrada-8: aviso sin id, fecha o texto válidos", "datos": {"id": "entrada-8"}}
+{"ts": "2026-12-28T19:41:55.236+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "AVISO", "paso": "escalado", "mensaje": "INC-107 escalada a responsable", "datos": {"limite": "2026-12-21T12:00:00"}}
+{"ts": "2026-12-28T19:41:55.236+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-107: Facturación P3"}
+{"ts": "2026-12-28T19:41:55.236+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-105: Logística P4"}
+{"ts": "2026-12-28T19:41:55.237+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-102: Informática P4"}
+{"ts": "2026-12-28T19:41:55.237+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "AVISO", "paso": "escalado", "mensaje": "INC-103 escalada a responsable", "datos": {"limite": "2026-12-21T14:00:00"}}
+{"ts": "2026-12-28T19:41:55.237+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-103: Instalaciones P1"}
+{"ts": "2026-12-28T19:41:55.237+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "AVISO", "paso": "escalado", "mensaje": "INC-104 escalada a responsable", "datos": {"limite": "2026-12-22T11:15:00"}}
+{"ts": "2026-12-28T19:41:55.237+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-104: Instalaciones P2"}
+{"ts": "2026-12-28T19:41:55.237+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "INFO", "paso": "clasificacion", "mensaje": "INC-101: Informática P1"}
+{"ts": "2026-12-28T19:41:55.238+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "AVISO", "paso": "excepcion", "mensaje": "INC-106: no se puede asignar equipo", "datos": {"id": "INC-106"}}
+{"ts": "2026-12-28T19:41:55.239+00:00", "run": "95d6d78f", "demo": "06-incidencias", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 5 ms · 2 pendientes de revisión", "datos": {"ok": true}}

@@ -7,6 +7,7 @@ cluster: priorizacion-y-retorno
 keyword: coste de tareas manuales
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: calcular-roi-automatizacion,ahorro-tiempo-vs-ahorro-real,que-automatizar-primero
 ---
 Una tarea manual cuesta el tiempo que consume multiplicado por el coste real de la hora, más lo que cuestan sus errores, las interrupciones que provoca y el riesgo de que solo una persona sepa hacerla. Las dos primeras partidas se pueden calcular. Las otras se pueden describir y, a veces, medir. Sumarlo con honestidad evita tanto ignorar el problema como exagerarlo.
@@ -105,7 +106,33 @@ Acorta el registro: una marca por ejecución y el tiempo medido en cinco casos. 
 
 Sí, sus tareas repetitivas suelen ser las de coste por hora más alto y las que menos se miran, como revisar y reenviar facturas o perseguir aprobaciones.
 
-## Límites
+## Cómo calcular el coste por hora
+
+Si no tienes el dato de la gestoría, puedes aproximarlo con tus propias cifras. Ejemplo ficticio: salario bruto anual de 24.000 € y cotizaciones de empresa de 7.500 € (pide las reales; varían según contrato y situación). Total, 31.500 €. Si la persona trabaja de forma efectiva 1.650 horas al año, descontando vacaciones, festivos y ausencias, el coste por hora es 31.500 / 1.650 = **19,09 €**. Con 1.750 horas serían 18 €. La diferencia entre ambos es pequeña comparada con el error de cronometrar mal los minutos, así que no gastes una semana afinando el coste por hora.
+
+## Coste de una tarea con estacionalidad
+
+Algunas tareas solo pesan unas semanas. Si la preparación de un cierre trimestral consume 30 horas cuatro veces al año, son 120 horas, no 30 × 12. Al revés, una campaña de diciembre no se extrapola a todo el año. Escribe el periodo de medición junto a la cifra: «120 h al año, medidas en el cierre de septiembre».
+
+## Qué hacer con la tabla
+
+Ordena por coste anual y añade una columna con la causa probable de cada coste. Las causas se repiten y cada una pide un remedio distinto:
+
+| Causa | Síntoma | Remedio habitual |
+|---|---|---|
+| Se copia un dato a mano | Dos pantallas abiertas | Integración o importación |
+| Se busca información | «¿Dónde estaba aquello?» | Estructura y nombres |
+| Se espera a alguien | Correos de recordatorio | Plazo y aviso automático |
+| Se rehace un trabajo | Versiones y correcciones | Validación en origen |
+| Depende de una persona | Se para si falta | Documentar y repartir |
+
+Con esta columna, algunas tareas caras se arreglan sin ningún proyecto. Buscar documentos, por ejemplo, puede resolverse con una tarde de acuerdo sobre carpetas.
+
+## Una comprobación de cordura
+
+Antes de presentar el total, súmalo y compáralo con la jornada. Si la tabla dice que una persona dedica 140 horas al mes a tareas repetitivas y trabaja unas 140, o se ha contado dos veces o hay tiempos inflados. Lo mismo si el coste total supera el sueldo de quienes hacen las tareas. Esta revisión de un minuto evita que alguien tumbe todo el análisis por una cifra imposible.
+
+## Para qué no sirve esta cifra
 
 Este cálculo sirve para priorizar, no para justificar despidos ni para prometer resultados. Las tareas irregulares (cierre trimestral, campañas) piden medir el periodo entero. Y una cifra baja no implica que no importe: una tarea de dos horas al mes con consecuencias legales puede exigir atención antes que una de veinte.
 

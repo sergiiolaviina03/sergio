@@ -7,9 +7,10 @@ cluster: tecnologias
 keyword: idempotencia reintentos automatizacion
 intencion: informarse
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: webhooks-explicados, rpa-vs-api, make-vs-n8n-vs-power-automate
 ---
-Una operación es idempotente si hacerla una vez o cinco deja el sistema igual. Importa porque las redes fallan: su flujo envía «crea este pedido», no recibe respuesta y no sabe si se creó. Si reintenta a ciegas, puede duplicarlo; si no reintenta, puede perderlo. La solución es que repetir sea seguro.
+Una operación es idempotente si hacerla una vez o cinco deja el sistema igual. Importa porque las redes fallan: tu flujo envía «crea este pedido», no recibe respuesta y no sabe si se creó. Si reintenta a ciegas, puede duplicarlo; si no reintenta, puede perderlo. La solución es que repetir sea seguro.
 
 ## El problema en una imagen
 
@@ -38,25 +39,25 @@ En HTTP, GET, HEAD, OPTIONS, PUT y DELETE se definen como idempotentes; POST y P
 
 Buscar antes de crear tiene una grieta: dos ejecuciones simultáneas pueden no encontrar nada y crear dos veces. Si puede haber concurrencia, necesita una restricción única o procesar en serie.
 
-Como ejemplo real, Stripe admite la cabecera Idempotency-Key en peticiones POST; en su API v1 guarda el resultado de la primera petición, incluidos los errores 500, y puede eliminar las claves pasadas al menos 24 horas. Cada proveedor tiene sus reglas: léalas.
+Como ejemplo real, Stripe admite la cabecera Idempotency-Key en peticiones POST; en su API v1 guarda el resultado de la primera petición, incluidos los errores 500, y puede eliminar las claves pasadas al menos 24 horas. Cada proveedor tiene sus reglas: léelas.
 
 ## Cómo elegir la clave
 
 - Debe salir del hecho de negocio: tienda y número de pedido, proveedor y número de factura.
-- No use la fecha de ejecución ni un número aleatorio nuevo en cada intento.
-- No meta datos personales en la clave.
+- No uses la fecha de ejecución ni un número aleatorio nuevo en cada intento.
+- No metas datos personales en la clave.
 
 ## Cómo reintentar
 
-- Reintente errores temporales: tiempo agotado, 429, 502, 503.
-- No reintente errores de datos (400, 422): fallarán igual. Van a revisión.
-- Espere cada vez más: por ejemplo 1, 5, 15 y 60 minutos, con una pequeña variación aleatoria para no golpear todos a la vez.
-- Respete la cabecera Retry-After si el servidor la envía.
-- Fije un máximo y, al agotarlo, envíe el caso a una cola visible con dueño.
+- Reintenta errores temporales: tiempo agotado, 429, 502, 503.
+- No reintentes errores de datos (400, 422): fallarán igual. Van a revisión.
+- Espera cada vez más: por ejemplo 1, 5, 15 y 60 minutos, con una pequeña variación aleatoria para no golpear todos a la vez.
+- Respeta la cabecera Retry-After si el servidor la envía.
+- Fija un máximo y, al agotarlo, envía el caso a una cola visible con dueño.
 
 ## Entradas duplicadas
 
-El duplicado también llega desde fuera. Stripe advierte de que un mismo evento puede entregarse más de una vez y sin orden garantizado; GitHub mantiene el mismo identificador de entrega al reenviar. Guarde esos identificadores y descarte los ya vistos. Detalle en [webhooks explicados](/recursos/webhooks-explicados/).
+El duplicado también llega desde fuera. Stripe advierte de que un mismo evento puede entregarse más de una vez y sin orden garantizado; GitHub mantiene el mismo identificador de entrega al reenviar. Guarda esos identificadores y descarte los ya vistos. Detalle en [webhooks explicados](/recursos/webhooks-explicados/).
 
 ## Ejemplo ficticio
 
@@ -64,7 +65,7 @@ El ERP responde lento un lunes. El flujo corta a los 30 segundos y reintenta tre
 
 ## Acciones que no se pueden deshacer
 
-Correos, SMS, pagos y envíos. Para ellas, marque «en envío» antes de actuar y «enviado» después. Si el proceso muere entre ambos, no lo repita solo: que alguien lo compruebe.
+Correos, SMS, pagos y envíos. Para ellas, marca «en envío» antes de actuar y «enviado» después. Si el proceso muere entre ambos, no lo repitas solo: que alguien lo compruebe.
 
 ## Lista de comprobación
 
@@ -80,11 +81,11 @@ La última casilla es la que casi nunca se marca y la que más revela. La demost
 
 Una cola de errores no es un cajón. Cada entrada necesita qué se intentaba, con qué identificador, qué respondió el otro sistema, cuántas veces se probó y un botón o procedimiento para reprocesar. Sin eso, quien recibe el aviso tiene que reconstruir el caso a mano y acaba repitiendo la operación a ciegas.
 
-Defina un responsable y un plazo de atención. Y vigile la antigüedad del caso más viejo: es el indicador que mejor revela que nadie está mirando.
+Define un responsable y un plazo de atención. Y vigila la antigüedad del caso más viejo: es el indicador que mejor revela que nadie está mirando.
 
 ## Conciliación: la red bajo la red
 
-Aunque todo lo anterior esté bien, compare a diario origen y destino. Cuente pedidos confirmados en la tienda y creados en el ERP, facturas emitidas y registradas, y liste diferencias en ambos sentidos: lo que falta y lo que sobra. Es una consulta barata y detecta errores que ningún reintento puede ver, como un flujo desactivado sin querer o un cambio en el formato del origen.
+Aunque todo lo anterior esté bien, compara a diario origen y destino. Cuenta pedidos confirmados en la tienda y creados en el ERP, facturas emitidas y registradas, y lista las diferencias en ambos sentidos: lo que falta y lo que sobra. Es una consulta barata y detecta errores que ningún reintento puede ver, como un flujo desactivado sin querer o un cambio en el formato del origen.
 
 ## Qué probar antes de dar por bueno un flujo
 
@@ -99,12 +100,36 @@ Apunte el resultado de cada prueba y quién la hizo. Es la evidencia de que el f
 
 No hace falta hablar de métodos HTTP. Basta con acordar tres frases por flujo: qué no puede pasar dos veces, qué no puede perderse y en cuánto tiempo debe enterarse alguien de un fallo. De ahí salen las decisiones técnicas.
 
-## Límites
+## Ejemplo de reintentos con tiempos
+
+Un flujo ficticio reintenta a 1, 5, 15 y 60 minutos. Suma acumulada: 1, 6, 21 y 81 minutos desde el primer fallo. Si el sistema de destino estuvo caído 30 minutos, el caso se resuelve en el cuarto intento, a los 81 minutos. Si cayó 3 horas, se agotan los intentos y va a la cola. Con esas cifras puedes decir al negocio cuánto tarda en recuperarse solo un corte corto y a partir de cuándo hace falta una persona.
+
+## Qué hacer con la respuesta ambigua
+
+El caso más delicado no es el error claro, sino no saber si se hizo. La secuencia segura es: consultar por la referencia del negocio; si existe, dar por hecho el paso y guardar el identificador; si no existe, reintentar con la misma clave; si la consulta también falla, esperar y no crear. Nunca generar una clave nueva porque «la anterior no funcionó»: eso crea el duplicado que se quería evitar.
+
+## Cómo probar la concurrencia
+
+Lanza el mismo evento dos veces con menos de un segundo de diferencia. Si aparecen dos registros, buscar antes de crear no basta y necesitas una restricción en destino o una cola que procese de uno en uno. Repite con diez envíos a la vez. Es una prueba de cinco minutos que descubre un fallo que solo aparece en días de mucho volumen.
+
+## Caducidad de las claves
+
+Las claves no duran siempre. Si un proveedor las elimina pasado un tiempo, como hace Stripe en su API v1 a partir de las 24 horas, un reintento tardío puede tratarse como una operación nueva. Guarda en tu propio sistema qué se procesó, durante el plazo que necesites para reprocesar, que puede ser de semanas si hay devoluciones o auditorías.
+
+## Ficha de un flujo
+
+Anota para cada flujo: clave de negocio, errores que se reintentan, máximo de intentos, destino de los agotados, responsable, forma de reprocesar y conciliación que lo vigila. Con esas siete líneas, quien atienda la incidencia no tendrá que abrir el flujo para saber qué hacer. Si vienen de avisos externos, completa con [la recepción de webhooks](/recursos/webhooks-explicados/).
+
+## Qué registrar de cada intento
+
+Anota la clave, la hora, el número de intento y la respuesta, sin guardar datos personales innecesarios. Con ese registro se distingue en minutos un duplicado real de un reintento controlado.
+
+## Cuando no se puede garantizar
 
 No todos los sistemas permiten garantizar una sola ejecución. A veces solo se puede reducir la probabilidad y detectar rápido el duplicado con una conciliación periódica.
 
 > [!CTA]
-> ¿Su flujo ya ha duplicado algo? Revisamos claves, reintentos y alertas. [Contacto](/contacto/).
+> ¿Tu flujo ya ha duplicado algo? Revisamos claves, reintentos y alertas. [Contacto](/contacto/).
 
 ## Fuentes
 

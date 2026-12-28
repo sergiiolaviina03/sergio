@@ -7,6 +7,7 @@ cluster: datos-y-documentos
 keyword: automatizar Excel
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: excel-power-query,automatizar-informes,rpa-vs-api
 ---
 Para automatizar Excel, empieza por convertir los datos en tablas, usa Power Query para importar y limpiar, fórmulas para calcular y solo después macros u Office Scripts para repetir acciones. Si varias personas editan a la vez, hay un histórico que importa o el fichero hace de base de datos, probablemente el paso correcto es salir de Excel.
@@ -73,7 +74,7 @@ Si la acción la dispara una persona en su Excel de escritorio, una macro puede 
 
 Antes de darlo por terminado, pide a otra persona que actualice el informe siguiendo solo las instrucciones escritas. Si no lo logra, no está terminado.
 
-## Preguntas habituales
+## Dudas antes de elegir método
 
 ### ¿Power Query o una macro?
 
@@ -95,6 +96,31 @@ Antes de que alguien decida con él:
 - [ ] Se ha probado con un fichero vacío y con uno mal formado.
 - [ ] Existe copia y se sabe restaurarla.
 - [ ] Las instrucciones de actualización están en la primera pestaña.
+
+## Ejemplo de control de totales
+
+Supón cuatro sedes con 120, 95, 0 y 140 filas esta semana, frente a 118, 97, 101 y 138 la anterior (datos ficticios). El total baja de 454 a 355. Un control sencillo detecta el problema: si una sede cae más del 50 % o da cero, el informe muestra un aviso y no se envía. La regla se escribe con dos columnas, filas por origen y filas esperadas, y una fórmula que compara. No hace falta código.
+
+## Decisiones que conviene escribir
+
+- ¿Quién puede añadir una columna a la plantilla y cómo avisa?
+- ¿Qué pasa si un fichero llega el martes y el informe salió el lunes?
+- ¿Se sobrescriben los datos de la semana anterior o se guarda histórico?
+- ¿Cómo se corrige un dato mal registrado: en el origen o en la consolidación?
+
+La última es la más importante: si se corrige en el informe, la semana siguiente volverá el error. Corrige siempre en el origen.
+
+## Macros con cabeza
+
+Si necesitas una macro, pide que cumpla cuatro cosas: nombres claros, un comentario que diga qué hace, comprobación de que las hojas y columnas existen antes de actuar y un mensaje comprensible cuando falla. No la ejecutes sobre la única copia del fichero. Y conserva el archivo original sin macros, para poder volver atrás.
+
+## Cuando hay varias personas
+
+El coautor en la nube reduce el problema de las copias, pero no sustituye un sistema con permisos. Si tres personas editan la misma hoja y una ordena mientras otra escribe, pueden aparecer datos cruzados. Separa una hoja de entrada por persona y una de consolidación protegida, o mueve el registro a un formulario que añade filas. Si aun así hay choques, es señal de que toca una base de datos.
+
+## Plan de salida progresivo
+
+Salir de Excel no tiene que ser un proyecto grande. Primero mueve a un formulario la entrada que más errores produce. Después deja Excel como informe, leyendo de ese registro. Solo si el volumen o los permisos lo exigen, sustituye el almacenamiento. Cada paso se puede medir y deshacer, y el equipo no pierde la herramienta que conoce de un día para otro. Para los ficheros que entran por lotes, la [guía de Power Query](/recursos/excel-power-query/) es el siguiente paso natural.
 
 ## Límites de Excel
 

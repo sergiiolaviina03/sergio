@@ -3,16 +3,36 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Climatización, ascensores, electricidad, fontanería y servicios técnicos con contratos periódicos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Del aviso a la factura sin reescribir nada.",
+   "notas": "Climatización, ascensores, electricidad, fontanería y servicios técnicos con contratos periódicos. Abrir preguntando qué situación te suena más. Propuesta de valor: Del aviso a la factura sin reescribir nada.",
    "kicker": "Automatización por sector",
    "titulo": "Empresas de mantenimiento e instalaciones",
    "sub": "El técnico cierra el parte y la oficina ya puede facturarlo."
   },
   {
+   "tipo": "hub",
+   "notas": "Preguntar cuántos canales hay y quién los vigila fuera de horario. Es un escenario típico, no un cliente real.",
+   "kicker": "Empresas de mantenimiento e instalaciones · escenario típico",
+   "titulo": "Cualquier aviso, un registro único",
+   "centro": "Parte con prioridad y plazo",
+   "fuentes": [
+    "Teléfono",
+    "Correo",
+    "Chat",
+    "Formulario web",
+    "Aviso preventivo"
+   ],
+   "salidas": [
+    "Técnico asignado",
+    "Parte firmado",
+    "Factura sin olvidos"
+   ],
+   "pie": "Los repetidos se agrupan y los vencidos quedan a la vista."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Avisos que llegan por todas partes; Partes en papel; Contratos que vencen sin gestión; Preventivos aplazados. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Avisos que llegan por todas partes; Partes en papel; Contratos que vencen sin gestión; Preventivos aplazados. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Avisos que se pierden entre canales",
    "puntos": [
     {
      "t": "Avisos por todas partes",
@@ -30,26 +50,8 @@
      "t": "Preventivos aplazados",
      "d": "Más averías urgentes y más caras"
     }
-   ]
-  },
-  {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Registro único con prioridad; Parte móvil firmado; Renovaciones anticipadas; Plan de revisiones por equipo.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "El aviso entra por teléfono, correo o chat",
-    "El parte llega a la oficina días después",
-    "La renovación se descubre tarde",
-    "La revisión se aplaza sin registro"
    ],
-   "despues": [
-    "Registro único con prioridad",
-    "Parte móvil firmado",
-    "Renovación avisada con antelación",
-    "Plan de revisiones por equipo"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "forma": "columnas"
   },
   {
    "tipo": "flujo",
@@ -85,35 +87,6 @@
    "pie": "Decide una persona: El agente fija la prioridad final y es dueño de la respuesta."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Priorización y escalado por plazos de servicio",
-     "Lo urgente compite con lo trivial y el incumplimiento se descubre cuando el cliente protesta.",
-     "El responsable de servicio decide reasignaciones y excepciones de plazo."
-    ],
-    [
-     "Partes de trabajo digitales desde el móvil",
-     "Los partes en papel llegan tarde, ilegibles y la factura se retrasa.",
-     "El técnico redacta y oficina valida lo facturable."
-    ],
-    [
-     "Asignación y aviso de órdenes de servicio",
-     "Se llama a varios técnicos para saber quién puede ir.",
-     "El coordinador asigna y puede ignorar la propuesta."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 06-incidencias: Clasifica cada incidencia, calcula la fecha límite en horario laborable, agrupa repetidas y marca las vencidas. En la ejecución: 8 avisos · 3 vencidas · 3 escalados nuevos. Decir en voz alta: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija. Clasificación por palabras clave; los casos sin señal van a una persona. No envía avisos: los prepara. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 06 · datos ficticios",
@@ -126,8 +99,44 @@
    "pie": "Datos ficticios. Límite: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Priorización y escalado por plazos de servicio: decide una persona: El responsable de servicio decide reasignaciones y excepciones de plazo. Partes de trabajo digitales desde el móvil: decide una persona: El técnico redacta y oficina valida lo facturable. Asignación y aviso de órdenes de servicio: decide una persona: El coordinador asigna y puede ignorar la propuesta. Mantenimiento preventivo programado: decide una persona: El técnico certifica el trabajo y el encargado reprograma.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Registro único de incidencias desde cualquier canal",
+     "x": 0.7954545454545454,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Priorización y escalado por plazos de servicio",
+     "x": 0.7954545454545454,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Partes de trabajo digitales desde el móvil",
+     "x": 0.6818181818181818,
+     "y": 0.9090909090909091
+    },
+    {
+     "t": "Asignación y aviso de órdenes de servicio",
+     "x": 0.5681818181818181,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Mantenimiento preventivo programado",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +149,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.100",
-     "t": "€ de implantación, desde; terceros 10 a 60 €/mes"
+     "n": "2.100 €",
+     "t": "de implantación, desde; terceros 10 a 60 €/mes"
     }
    ],
    "pie": "Recuperar horas y materiales no facturados suele pesar más que el ahorro administrativo; basta auditar un mes de partes para estimarlo. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
@@ -168,7 +177,7 @@
      "Modo sin conexión imprescindible"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

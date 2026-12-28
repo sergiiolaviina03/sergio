@@ -3,16 +3,16 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Empresas de flota, autónomos agrupados y agencias de transporte. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Facturar antes y planificar con los datos delante.",
+   "notas": "Empresas de flota, autónomos agrupados y agencias de transporte. Abrir preguntando qué situación te suena más. Propuesta de valor: Facturar antes y planificar con los datos delante.",
    "kicker": "Automatización por sector",
    "titulo": "Transporte de mercancías y viajeros",
    "sub": "La entrega de hoy, facturable hoy, con su firma."
   },
   {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Albaranes firmados que tardan; Planificación a mano; Pedidos de clientes en texto libre; Carnés y revisiones que caducan. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Albaranes firmados que tardan; Planificación a mano; Pedidos de clientes en texto libre; Carnés y revisiones que caducan. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Del encargo a la factura, con retraso",
    "puntos": [
     {
      "t": "Albaranes que tardan",
@@ -30,13 +30,14 @@
      "t": "Caducidades",
      "d": "Un vehículo o un conductor no puede salir"
     }
-   ]
+   ],
+   "forma": "filas"
   },
   {
    "tipo": "antes_despues",
    "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Prueba de entrega en móvil; Propuesta de rutas; Extracción de encargos; Avisos de vencimientos.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
+   "kicker": "Hoy y con flujo",
+   "titulo": "Cuatro cambios concretos",
    "antes": [
     "El albarán firmado llega con el camión",
     "Las rutas se montan de memoria",
@@ -50,6 +51,40 @@
     "Avisos de vencimientos"
    ],
    "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "linea",
+   "notas": "Preguntar cuántos días pasan de media entre entregar y facturar. Es un escenario típico, no un cliente real.",
+   "kicker": "Transporte de mercancías y viajeros · escenario típico",
+   "titulo": "Un porte, de principio a fin",
+   "hitos": [
+    {
+     "m": "Encargo",
+     "t": "Extraído del correo y revisado",
+     "h": true
+    },
+    {
+     "m": "Ruta",
+     "t": "Propuesta que decide tráfico",
+     "h": true
+    },
+    {
+     "m": "Entrega",
+     "t": "Firma y foto en el móvil",
+     "h": false
+    },
+    {
+     "m": "Mismo día",
+     "t": "Albarán validado en oficina",
+     "h": false
+    },
+    {
+     "m": "Factura",
+     "t": "Borrador listo para emitir",
+     "h": true
+    }
+   ],
+   "pie": "Cuanto antes llegue la prueba de entrega, antes se puede facturar."
   },
   {
    "tipo": "flujo",
@@ -85,35 +120,6 @@
    "pie": "Decide una persona: Tráfico resuelve rechazos y reclamaciones."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Planificación asistida de rutas y visitas",
-     "Las rutas se arman de memoria, con kilómetros de más y franjas incumplidas.",
-     "El jefe de tráfico decide la ruta final."
-    ],
-    [
-     "Extracción de pedidos recibidos por correo",
-     "Los clientes piden en texto libre o con hojas adjuntas y alguien lo transcribe.",
-     "Ventas confirma cantidades atípicas y referencias no casadas antes de grabar."
-    ],
-    [
-     "Vencimientos de formación, certificados y reconocimientos",
-     "Un carné o curso obligatorio caduca y se detecta en una inspección.",
-     "El responsable decide la asignación; la herramienta solo advierte."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 11-formularios: Valida cada envío, filtra robots, exige consentimiento, evita duplicados y prepara el acuse de recibo. En la ejecución: 2 altas válidas · 1 robots filtrados · 1 repetidos sin efecto. Decir en voz alta: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones. Comprueba el formato de NIF e IBAN, no que existan. El texto de consentimiento debe revisarlo un jurista. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 11 · datos ficticios",
@@ -126,8 +132,44 @@
    "pie": "Datos ficticios. Límite: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Planificación asistida de rutas y visitas: decide una persona: El jefe de tráfico decide la ruta final. Extracción de pedidos recibidos por correo: decide una persona: Ventas confirma cantidades atípicas y referencias no casadas antes de grabar. Vencimientos de formación, certificados y reconocimientos: decide una persona: El responsable decide la asignación; la herramienta solo advierte. Mantenimiento preventivo programado: decide una persona: El técnico certifica el trabajo y el encargado reprograma.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Seguimiento de envíos y prueba de entrega",
+     "x": 0.5681818181818181,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Planificación asistida de rutas y visitas",
+     "x": 0.3409090909090909,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Extracción de pedidos recibidos por correo",
+     "x": 0.5681818181818181,
+     "y": 0.818181818181818
+    },
+    {
+     "t": "Vencimientos de formación, certificados y reconocimientos",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Mantenimiento preventivo programado",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +182,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.400",
-     "t": "€ de implantación, desde; terceros 15 a 80 €/mes"
+     "n": "2.400 €",
+     "t": "de implantación, desde; terceros 15 a 80 €/mes"
     }
    ],
    "pie": "Adelantar una semana la facturación mejora la caja sin vender más; el efecto se calcula con la facturación mensual y el plazo actual. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
@@ -168,7 +210,7 @@
      "Documentos de control de transporte con requisitos propios"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

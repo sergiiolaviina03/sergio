@@ -105,6 +105,12 @@ def main():
     sm = re.findall(r'<loc>https?://[^/]+([^<]*)</loc>', (PUB / 'sitemap.xml').read_text())
     for u in sm:
         if not (PUB / u.lstrip('/') / 'index.html').is_file(): errores.append(f'sitemap: {u} no existe')
+    # caso que compensa, calculado a mano: 1.200×6 min = 120 h; 1.200×(0,5+10 %×6) min = 22 h; 1.260 − (290+90) = 880 €/mes; (550+5.200)/880 = 6,5 meses; 880×12 − 5.750 = 4.810 €
+    casos = (PUB / 'casos/index.html').read_text(encoding='utf-8')
+    errores += [f'casos: falta «{x}»' for x in ('120 → 22 h', '880 €', '5.750 €', '6,5 meses', '4.810 €', 'Simulado · caso ficticio') if x not in casos]
+    resp = json.loads((ROOT / '_sistema/datos/negocio.json').read_text(encoding='utf-8'))['empresa']['responsable']
+    errores += [f'{r}: no aparece la persona responsable' for r in ('index.html', 'nosotros/index.html', 'contacto/index.html') if resp not in (PUB / r).read_text(encoding='utf-8')]
+    errores += [f'{r}: metadato cortado con puntos suspensivos' for r, p in paginas.items() if '…' in p.title + p.meta.get('desc', '')]
     print(f'{len(paginas)} páginas, {enlaces} enlaces internos, {len(urls_contrato())} URLs del contrato, {len(sm)} en sitemap, {len(errores)} errores')
     for x in errores[:60]: print('  -', x)
     sys.exit(1 if errores else 0)

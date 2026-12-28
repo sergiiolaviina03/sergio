@@ -9,7 +9,7 @@ aviso: Los ejemplos y datos son SIMULADOS. Nodavecta está en fase de lanzamient
 ---
 ## Qué es integrar
 
-Es que un dato se escriba una vez y llegue donde haga falta, con una fuente que manda. Antes de conectar, responda por cada dato: ¿quién es su dueño?, ¿en qué sentido viaja?, ¿qué pasa si ambos lados lo cambian?
+Es que un dato se escriba una vez y llegue donde haga falta, con una fuente que manda. Antes de conectar, responde por cada dato: ¿quién es su dueño?, ¿en qué sentido viaja?, ¿qué pasa si ambos lados lo cambian?
 
 | Dato (ejemplo) | Manda | Recibe | Conflicto |
 |---|---|---|---|
@@ -60,7 +60,7 @@ La demostración de inventario calcula existencias desde movimientos y propone p
 
 ## Plataformas de automatización
 
-Make, n8n, Power Automate y Zapier resuelven buena parte de las integraciones con pantalla visual. No diseñan por usted los reintentos ni el control de duplicados. La comparación detallada está en la [comparativa de tecnologías](https://nodavecta.es/recursos/make-vs-n8n-vs-power-automate/).
+Make, n8n, Power Automate y Zapier resuelven buena parte de las integraciones con pantalla visual. No diseñan por ti los reintentos ni el control de duplicados. La comparación detallada está en la [comparativa de tecnologías](https://nodavecta.es/recursos/make-vs-n8n-vs-power-automate/).
 
 ## Seguridad mínima
 
@@ -75,4 +75,4 @@ Make, n8n, Power Automate y Zapier resuelven buena parte de las integraciones co
 Integrar una tienda en línea con el programa de gestión: entre 5.300 y 12.800 € y 20 a 100 € al mes de terceros. Sincronizar contactos entre CRM, correo y facturación: entre 1.900 y 3.800 € y 15 a 50 € al mes. Son rangos del catálogo, no presupuestos.
 
 > [!CTA]
-> Mándenos la lista de programas que usa y qué copia a mano entre ellos. [Presupuesto](https://nodavecta.es/presupuesto/).
+> Mándanos la lista de programas que usas y qué copias a mano entre ellos. [Presupuesto](https://nodavecta.es/presupuesto/).

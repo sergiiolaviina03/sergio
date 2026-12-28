@@ -87,7 +87,7 @@ def paginas(ctx):
             body += seccion(tarjetas_enlace([(a['nombre'], f'/soluciones/{a["slug"]}/', corta(a['problema'], 100), f'Índice NODA {indice_noda(a["indice"])}') for a in rel]), '', 'Soluciones relacionadas')
         sig = slugs[(n + 1) % len(slugs)]
         body += seccion(f'<p><a href="/demos/">Todas las demostraciones</a> · Siguiente: <a href="/demos/{sig}/">{e(demos[sig]["nombre"])}</a></p>') + cta()
-        out.append(Page(url, corta(f'Demo: {dm["nombre"]} | Nodavecta', 60), corta(f'Demostración con datos ficticios: {dm.get("que_hace") or dm["nombre"]}', 155), body,
+        out.append(Page(url, titulo(f'Demo: {dm["nombre"]}'), resumen(f'Demostración con datos ficticios: {dm.get("que_hace") or dm["nombre"]}'), body,
                         [('Demos', '/demos/'), (dm['nombre'], url)], scripts=['demos-logica', 'demos'] if tipo else []))
     li = ''.join(f'<li><a href="/demos/{s}/"><span class="c-meta">{s[:2]} · {"interactiva aquí" if s in INTERACTIVAS else "laboratorio"}</span><strong>{e(v["nombre"])}</strong><span>{e(corta(v.get("problema", ""), 120))}</span>{ARROW}</a></li>' for s, v in demos.items())
     body = cabecera_pagina('Demostraciones', 'No te lo contamos: míralo fallar y recuperarse.', f'{len(demos)} demostraciones con datos ficticios, incluidas las excepciones. Tres se pueden probar en el navegador con tus propios cambios.',

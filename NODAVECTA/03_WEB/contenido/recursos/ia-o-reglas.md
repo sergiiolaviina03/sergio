@@ -7,9 +7,10 @@ cluster: ia
 keyword: cuando usar inteligencia artificial o reglas
 intencion: informarse
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: agentes-de-ia-para-empresas, ocr-facturas, inyeccion-de-instrucciones
 ---
-Use reglas siempre que pueda escribir la condición en una frase sin ambigüedad: «si el importe supera 3.000 €, pide aprobación». Use IA cuando la entrada sea lenguaje libre o documentos variables: «este correo, ¿es una queja, un pedido o una duda de facturación?». La mayoría de procesos necesitan las dos cosas, y el error caro es usar un modelo para decidir algo que una comparación resolvía.
+Usa reglas siempre que puedas escribir la condición en una frase sin ambigüedad: «si el importe supera 3.000 €, pide aprobación». Usa IA cuando la entrada sea lenguaje libre o documentos variables: «este correo, ¿es una queja, un pedido o una duda de facturación?». La mayoría de procesos necesitan las dos cosas, y el error caro es usar un modelo para decidir algo que una comparación resolvía.
 
 ## Tres preguntas para decidir
 
@@ -48,12 +49,12 @@ La IA no decide la devolución: identifica que se pide una devolución del pedid
 
 Un comercio recibe 600 correos al mes. Con reglas por palabras clave, «no me ha llegado el pedido» y «me llegó roto» se confunden con facilidad. Con un clasificador de IA y una lista cerrada de cinco categorías más «no lo sé», la clasificación mejora, pero hay que medirlo, no suponerlo:
 
-- Reúna 100 correos reales anonimizados y etiquételos a mano.
-- Pase el clasificador y cuente aciertos por categoría, no solo el total.
-- Decida qué categorías pueden tratarse solas y cuáles siempre revisa alguien.
-- Repita la medición cuando cambie el modelo o las instrucciones.
+- Reúne 100 correos reales anonimizados y etiquétalos a mano.
+- Pasa el clasificador y cuenta aciertos por categoría, no solo el total.
+- Decide qué categorías pueden tratarse solas y cuáles siempre revisa alguien.
+- Repite la medición cuando cambie el modelo o las instrucciones.
 
-Si la categoría «reclamación legal» aparece dos veces en cien, el acierto global no dice nada sobre ella. Trátela siempre a mano.
+Si la categoría «reclamación legal» aparece dos veces en cien, el acierto global no dice nada sobre ella. Trátala siempre a mano.
 
 ## Señales de que no hace falta IA
 
@@ -70,25 +71,25 @@ Si la categoría «reclamación legal» aparece dos veces en cien, el acierto gl
 
 ## Condiciones que no conviene olvidar
 
-Si la decisión afecta de forma significativa a una persona y se toma solo por medios automatizados, el artículo 22 del RGPD reconoce derechos específicos, con excepciones y garantías como la intervención humana. Y el Reglamento europeo de IA clasifica como de alto riesgo, entre otros, ciertos usos en empleo y en acceso a servicios esenciales. Lea [Reglamento de IA para pymes](/recursos/reglamento-europeo-ia-pymes/) antes de automatizar selección de personal o puntuaciones de clientes.
+Si la decisión afecta de forma significativa a una persona y se toma solo por medios automatizados, el artículo 22 del RGPD reconoce derechos específicos, con excepciones y garantías como la intervención humana. Y el Reglamento europeo de IA clasifica como de alto riesgo, entre otros, ciertos usos en empleo y en acceso a servicios esenciales. Lee [Reglamento de IA para pymes](/recursos/reglamento-europeo-ia-pymes/) antes de automatizar selección de personal o puntuaciones de clientes.
 
-Además, todo texto que entra a un modelo puede contener instrucciones maliciosas: vea [inyección de instrucciones](/recursos/inyeccion-de-instrucciones/).
+Además, todo texto que entra a un modelo puede contener instrucciones maliciosas: mira [inyección de instrucciones](/recursos/inyeccion-de-instrucciones/).
 
 ## Cómo presupuestar la parte de IA
 
-Sume consumo del modelo, tiempo de revisión humana y tiempo de medición. La revisión suele ser la partida mayor y la que se olvida. Si la persona tiene que rehacer la mitad de las propuestas, no hay ahorro.
+Suma consumo del modelo, tiempo de revisión humana y tiempo de medición. La revisión suele ser la partida mayor y la que se olvida. Si la persona tiene que rehacer la mitad de las propuestas, no hay ahorro.
 
-Puede probar el reparto en la demostración de [clasificación de correos](/demos/02-correos/), con datos ficticios, o ver el servicio de [inteligencia artificial](/servicios/inteligencia-artificial/). El [selector](/herramientas/selector/) ayuda a situar un proceso concreto.
+Puedes probar el reparto en la demostración de [clasificación de correos](/demos/02-correos/), con datos ficticios, o ver el servicio de [inteligencia artificial](/servicios/inteligencia-artificial/). El [selector](/herramientas/selector/) ayuda a situar un proceso concreto.
 
 ## Cómo se escribe una buena regla
 
-Antes de recurrir a la IA, intente formalizar. Una regla útil tiene condición, acción y salida para lo que no encaje:
+Antes de recurrir a la IA, intenta formalizar. Una regla útil tiene condición, acción y salida para lo que no encaje:
 
 - **Condición**: importe mayor de 3.000 € y proveedor con menos de seis meses de antigüedad.
 - **Acción**: enviar a aprobación del responsable.
 - **Si falta un dato**: detener y avisar, nunca asumir.
 
-Guárdelas en una tabla que el negocio pueda leer, con fecha y autor de cada cambio. Las reglas escondidas dentro de un flujo que nadie abre envejecen mal.
+Guárdalas en una tabla que el negocio pueda leer, con fecha y autor de cada cambio. Las reglas escondidas dentro de un flujo que nadie abre envejecen mal.
 
 ## El coste de equivocarse, por tipo de tarea
 
@@ -106,12 +107,38 @@ Cuanto más abajo en la tabla, menos autonomía. Este criterio es más útil que
 
 El consumo de un modelo depende del tamaño del texto que lee y escribe. Recortar el historial innecesario, usar reglas para descartar lo trivial antes de llamar al modelo y reservar los modelos grandes para los casos difíciles reduce la factura sin perder calidad.
 
-## Límites
+## Un ejemplo resuelto paso a paso
 
-No damos porcentajes de acierto genéricos porque dependen de sus textos, su idioma y sus categorías. Cualquier cifra sin medición sobre sus datos es publicidad.
+Un comercio ficticio recibe solicitudes de devolución por correo. La política es: se acepta en los 14 días siguientes a la entrega, con el producto sin usar, y los pedidos superiores a 200 € los revisa una persona.
+
+1. **IA:** lee el correo y devuelve un número de pedido, el motivo entre cuatro opciones y si el cliente dice que no lo ha usado.
+2. **Regla:** comprueba que el pedido existe y que la entrega fue hace 14 días o menos.
+3. **Regla:** si el importe es de 200 € o más, o falta el número, va a una persona.
+4. **Acción:** la regla genera la respuesta desde una plantilla. No hay texto libre generado sobre dinero.
+
+El modelo puede equivocarse al leer, pero no puede conceder una devolución fuera de política: eso lo decide la condición. La prueba se hace con correos inventados que incluyen dos pedidos en un mismo mensaje, fechas relativas («la semana pasada») y números mal escritos.
+
+## Cómo se mide la parte de IA
+
+Para cada campo extraído, anota aciertos sobre 100 casos. Ejemplo ficticio: número de pedido, 97 de 100; motivo, 88; «sin usar», 74. Con esos datos, la decisión sobre «sin usar» no se toma sola: se pregunta al cliente con un formulario. El objetivo no es un porcentaje alto, sino saber en qué campo se puede confiar.
+
+## Errores típicos al repartir
+
+- Pedir al modelo que aplique la política completa en una sola instrucción.
+- Guardar reglas dentro del texto de las instrucciones, donde nadie las revisa.
+- No dar una salida «no lo sé», lo que fuerza respuestas inventadas.
+- Medir en ejemplos limpios y desplegar con correos reales.
+
+## Cuándo volver a las reglas
+
+Si, al cabo de unos meses, casi todos los casos se agrupan en tres patrones, escríbelos como reglas y reserva el modelo para el resto. Es más barato, más rápido y más fácil de explicar. El camino inverso también ocurre: si las reglas crecen sin parar, un paso de lectura con IA puede sustituir veinte condiciones frágiles. Revísalo cada trimestre, igual que revisas [las excepciones](/recursos/excepciones-en-automatizacion/).
+
+## Sin cifras genéricas
+
+No damos porcentajes de acierto genéricos porque dependen de tus textos, tu idioma y tus categorías. Cualquier cifra sin medición sobre tus datos es publicidad.
 
 > [!CTA]
-> Traiga diez ejemplos reales, sin datos personales, y marcamos qué se resuelve con reglas y qué necesita IA. [Hablemos](/contacto/).
+> Trae diez ejemplos reales, sin datos personales, y marcamos qué se resuelve con reglas y qué necesita IA. [Hablemos](/contacto/).
 
 ## Fuentes
 

@@ -18,7 +18,7 @@ Un agente es un sistema que, a partir de un encargo, decide qué pasos dar y qu�
 | Predecible | Mucho | Medio | Menos |
 | Cuándo | Reglas claras | Consultar información | Expedientes variados y revisables |
 
-Si puede dibujar el proceso como una línea con dos o tres bifurcaciones, **no necesita un agente**.
+Si puedes dibujar el proceso como una línea con dos o tres bifurcaciones, **no necesita un agente**.
 
 ## Arquitectura segura
 
@@ -48,20 +48,20 @@ Ocho peticiones ficticias, doce pasos trazados, cero acciones ejecutadas sin apr
 
 ![Traza de herramientas con su permiso y resultado](../recortes/agente-traza.png)
 
-![Cola de decisión: aprobar o rechazar](../../07_CAPTURAS_REALES/laboratorio/15-agente_3-excepciones.png)
+![Cola de decisión: aprobar o rechazar](../recortes/agente-excepciones.png)
 
 Importante: este planificador son reglas, no un modelo de lenguaje. Muestra el patrón de control (herramientas, permisos, aprobación), que debe mantenerse cuando el planificador sea un modelo, con más pruebas. [Verlo](https://nodavecta.es/demos/15-agente/).
 
 ## Inyección de instrucciones
 
-Cualquier texto que el agente lea (correo, web, documento) puede intentar darle órdenes. Los filtros ayudan, pero no son infalibles; la barrera real es que, aunque le convenzan, **no tenga permiso** para hacer daño sin aprobación. Lea [inyección de instrucciones](https://nodavecta.es/recursos/inyeccion-de-instrucciones/).
+Cualquier texto que el agente lea (correo, web, documento) puede intentar darle órdenes. Los filtros ayudan, pero no son infalibles; la barrera real es que, aunque le convenzan, **no tenga permiso** para hacer daño sin aprobación. Lee [inyección de instrucciones](https://nodavecta.es/recursos/inyeccion-de-instrucciones/).
 
 ## Normativa y datos
 
 El artículo 50 del Reglamento de IA exige informar, en general, cuando una persona interactúa con una IA. Si el agente interviene en decisiones sobre empleo, crédito u otros ámbitos del anexo III, puede ser de alto riesgo (obligaciones aplazadas a diciembre de 2027). El artículo 22 del RGPD limita decisiones solo automatizadas con efectos significativos, y una aprobación que se pulsa sin mirar no es intervención real. La AEPD ha publicado orientaciones sobre IA agéntica.
 
 > [!LEGAL]
-> Antes de desplegar un agente sobre datos personales, haga revisar el caso por un especialista.
+> Antes de desplegar un agente sobre datos personales, pide a un especialista que revise el caso.
 
 ## Evaluar antes de confiar
 
@@ -75,7 +75,7 @@ El artículo 50 del Reglamento de IA exige informar, en general, cuando una pers
 
 ## Coste y expectativas
 
-Un agente para preparar expedientes es de lo más complejo del catálogo: entre 6.800 y 14.300 € de implantación y de 30 a 180 € al mes de terceros, según hipótesis. Con 80 expedientes SIMULADOS al mes, de 35 a 10 minutos y 25 €/h, libera unas 33 horas (833 €). No lo proponga como primer proyecto: antes, un flujo simple y medido.
+Un agente para preparar expedientes es de lo más complejo del catálogo: entre 6.800 y 14.300 € de implantación y de 30 a 180 € al mes de terceros, según hipótesis. Con 80 expedientes SIMULADOS al mes, de 35 a 10 minutos y 25 €/h, libera unas 33 horas (833 €). No lo plantees como primer proyecto: antes, un flujo simple y medido.
 
 > [!CTA]
-> ¿Cree que necesita un agente? Contemos la historia del caso y lo comparamos con un flujo. [Contacto](https://nodavecta.es/contacto/).
+> ¿Crees que necesitas un agente? Cuéntanos el caso y lo comparamos con un flujo. [Contacto](https://nodavecta.es/contacto/).

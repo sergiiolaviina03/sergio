@@ -50,10 +50,7 @@ def ficha(a, ctx):
                            btn('Pedir presupuesto', f'/presupuesto/?solucion={a["id"]}') + btn('Preguntar', '/contacto/', 'linea'), lat) + \
         seccion(intro + comp) + seccion(flujo, 'blanco') + seccion(tec, '', 'Qué entra, qué sale y qué puede fallar') + seccion(tabla, 'blanco') + seccion(mas) + \
         seccion('<ul class="cards">' + ''.join(fila_auto(x, deps) for x in rel) + f'</ul><p><a href="/departamentos/{a["departamento"]}/">Más de {e(deps[a["departamento"]]["nombre"].lower())}</a></p>', '', 'También en este departamento') + cta()
-    title = f'{a["nombre"]} | Nodavecta'
-    if len(title) > 60:
-        title = corta(a['nombre'], 60)
-    return Page(url, title, corta(f'{a["nombre"]}: {a["problema"]}', 155), body,
+    return Page(url, titulo(a['nombre']), resumen(f'{a["nombre"]}: {a["problema"]}'), body,
                 [('Soluciones', '/soluciones/'), (a['nombre'], url)],
                 [{'@type': 'Service', 'name': a['nombre'], 'description': corta(a['problema'], 300), 'areaServed': 'ES', 'provider': {'@type': 'Organization', 'name': 'Nodavecta', 'url': '{BASE}/'}}])
 
@@ -88,8 +85,8 @@ def paginas(ctx):
 <div class="campo"><label for="f-cpx">Complejidad</label><select id="f-cpx" name="cpx"><option value="">Todas</option>{opt(CPX.items())}</select></div></form>
 <div class="split"><p class="cuenta" id="cuenta" aria-live="polite">{len(autos)} de {len(autos)} automatizaciones, ordenadas por Índice NODA</p><div class="campo"><label for="f-ord">Orden</label><select id="f-ord"><option value="idx">Mayor Índice NODA</option><option value="nom">Nombre</option></select></div></div>
 <ul class="cards catalogo" id="catalogo">{lis}</ul><p id="vacio" hidden>Nada coincide. Prueba con otra palabra o <a href="/contacto/">cuéntanos la tarea</a>.</p>'''
-    body = cabecera_pagina('Catálogo de soluciones', f'{len(autos)} procesos que se pueden quitar de encima.', 'Cada ficha dice qué entra, qué sale, dónde se atasca, quién decide y cuánto puede costar. Las cifras son hipótesis de ejemplo para que las cambies por las tuyas. Con ellas, ' + frase_recuperacion(autos) + '.') + \
-        seccion(filtros_html) + cta('¿Tu tarea no está en la lista?', 'El catálogo son puntos de partida. Cuéntanos la tuya y te decimos si encaja.')
+    body = cabecera_pagina('Catálogo de soluciones', f'{len(autos)} procesos que se pueden quitar de encima.', 'Cada ficha dice qué entra, qué sale, dónde se atasca, quién decide y cuánto puede costar. Las cifras son hipótesis para que las cambies por las tuyas, y no todas salen a cuenta.', btn('Ver cuándo compensa', '/casos/', 'linea')) + \
+        seccion(filtros_html + f'<div class="callout aviso"><b>Antes de elegir: el retorno</b><p>Con las hipótesis de ejemplo, {frase_recuperacion(autos)}.</p></div>') + cta('¿Tu tarea no está en la lista?', 'El catálogo son puntos de partida. Cuéntanos la tuya y te decimos si encaja.')
     out.append(Page('/soluciones/', 'Catálogo de automatizaciones para pymes | Nodavecta', f'{len(autos)} automatizaciones descritas con flujo, excepciones, riesgos, coste orientativo e Índice NODA. Filtra por departamento y sector.', body, [('Soluciones', '/soluciones/')], scripts=['catalogo']))
 
     # departamentos
@@ -102,7 +99,7 @@ def paginas(ctx):
                                f'<div class="panel h"><h2 class="h4">Nuestro criterio</h2><p>{p2}</p></div>') + \
             seccion(f'<p class="sh-intro">{e(d["resumen"])}</p><ul class="cards">' + ''.join(fila_auto(a, deps) for a in lst) + '</ul>', '', f'{len(lst)} automatizaciones') + \
             (seccion(f'<div class="split"><div><h2>Por dónde empezaríamos</h2><p>Las tres con mayor Índice NODA suman, con sus hipótesis de ejemplo, unas <strong>{num(horas)} horas al mes</strong> de trabajo manual. Es una estimación sobre supuestos, no una promesa.</p></div>{flujo_html(lst[0]["flujo"], True)}</div>', 'blanco') if lst else '') + cta()
-        out.append(Page(url, corta(f'Automatizar {d["nombre"].lower()} en tu pyme | Nodavecta', 60), corta(f'{d["nombre"]}: {p1}', 155), body, [('Departamentos', '/departamentos/'), (d['nombre'], url)]))
+        out.append(Page(url, titulo(f'Automatizar {d["nombre"].lower()} en tu pyme'), resumen(f'{d["nombre"]}: {p1}'), body, [('Departamentos', '/departamentos/'), (d['nombre'], url)]))
     filas = '<ul class="filas">' + ''.join(f'<li><a href="/departamentos/{d["id"]}/"><strong>{e(d["nombre"])}</strong><span>{e(d["resumen"])}</span>{ARROW}</a></li>' for d in cat['departamentos']) + '</ul>'
     out.append(Page('/departamentos/', 'Automatización por departamento | Nodavecta', 'Administración, correo, atención, ventas, marketing, RR. HH., operaciones, datos, IA e integraciones: qué automatizar en cada área.',
                     cabecera_pagina('Departamentos', '¿En qué mesa se acumula el trabajo?', 'Diez áreas, cada una con sus tareas repetidas y sus límites.') + seccion(filas) + cta(), [('Departamentos', '/departamentos/')]))
@@ -122,7 +119,7 @@ def paginas(ctx):
             seccion(f'<div class="split"><div><h2>La cuenta</h2><p>{e(s["argumento_economico"])}</p><p><a href="/herramientas/calculadora-roi/">Calcula el retorno con tus datos</a>.</p></div><div><h2>Límites</h2>{lista(map(e, s["limitaciones"]), "ticks no")}</div></div>') + \
             (seccion(f'<ul class="ticks">{demos_html}</ul>', 'blanco', 'Demostraciones relacionadas') if ds else '') + cta(e(s['mensaje_comercial']))
         t = f'Automatización para {s["nombre"].lower()} | Nodavecta'
-        out.append(Page(url, t if len(t) <= 60 else corta(f'Automatización: {s["nombre"]}', 60), corta(f'{s["nombre"]}: {s["resumen"]}', 155), body, [('Sectores', '/sectores/'), (s['nombre'], url)]))
+        out.append(Page(url, t if len(t) <= 60 else titulo(f'Automatización: {s["nombre"]}'), resumen(f'{s["nombre"]}: {s["resumen"]}'), body, [('Sectores', '/sectores/'), (s['nombre'], url)]))
     filas = '<ul class="filas">' + ''.join(f'<li><a href="/sectores/{s["slug"]}/"><strong>{e(s["nombre"])}</strong><span>{e(corta(s["resumen"], 140))}</span>{ARROW}</a></li>' for s in secs.values()) + '</ul>'
     out.append(Page('/sectores/', 'Automatización por sector para pymes | Nodavecta', 'Qué se puede automatizar en gestorías, clínicas, inmobiliarias, ecommerce, logística, hostelería, industria y otros sectores.',
                     cabecera_pagina('Sectores', 'Cada oficio repite cosas distintas.', f'{len(secs)} sectores con sus problemas típicos, lo que se puede mejorar y lo que conviene no tocar. Son puntos de partida, no experiencia con clientes del sector.') + seccion(filas) + cta(), [('Sectores', '/sectores/')]))

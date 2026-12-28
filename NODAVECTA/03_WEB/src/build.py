@@ -172,7 +172,7 @@ def construir(cfg, salida, borrador=False):
     vistos = {p.title for p in pags if p.url.startswith('/recursos/')}
     for p in pags:
         if p.url.startswith('/sectores/') and p.title in vistos:
-            p.title = corta(p.crumbs[-1][0] + ': qué automatizar', 60)
+            p.title = titulo(p.crumbs[-1][0] + ': qué automatizar')
     urls = [p.url for p in pags]
     if len(set(urls)) != len(urls):
         raise SystemExit('ERROR: URL repetidas: ' + ', '.join(sorted({u for u in urls if urls.count(u) > 1})))

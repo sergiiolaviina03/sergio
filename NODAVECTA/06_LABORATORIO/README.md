@@ -3,7 +3,7 @@
 Quince demostraciones que se ejecutan de verdad en local, con Python 3, sin claves ni conexión. **Todos los datos son ficticios.**
 
 ```bash
-pip install openpyxl pdfplumber reportlab python-docx
+pip install -r requirements.txt
 python3 app.py              # web en http://127.0.0.1:8765 (solo este equipo)
 python3 run_all.py          # ejecuta las 15 desde cero
 python3 -m unittest         # pruebas
@@ -36,10 +36,13 @@ python3 generar_docs.py     # regenera README y resumen.json
 - La web es un banco de pruebas local de un solo usuario, sin autenticación: no publicarla en internet.
 
 ## Seguridad aplicada
-Escucha solo en 127.0.0.1; comprueba la cabecera Host; token antifalsificación en formularios; todo texto escapado y política CSP sin scripts; límites de 2 MB por fichero y 4 MB por petición; lista blanca de extensiones y nombres saneados; CSV y Excel neutralizados contra inyección de fórmulas; límite de tamaño descomprimido en XLSX y DOCX.
+Escucha solo en 127.0.0.1; comprueba la cabecera Host; token antifalsificación en formularios; todo texto escapado y política CSP sin scripts; límites de 2 MB por fichero y 4 MB por petición; lista blanca de extensiones y nombres saneados; CSV y Excel neutralizados contra inyección de fórmulas; límite de tamaño descomprimido en XLSX y DOCX; filas y columnas acotadas; los PDF se leen en un proceso aparte con tiempo y memoria limitados. `tests/test_hostil.py` reproduce los ataques. No hay revisión externa.
 
 ## n8n
 En `n8n/` hay tres flujos (correo, formulario con webhook y aprobación de gastos). Verificados con n8n 1.123.112 el 2026-12-28: 7/7 comprobaciones correctas (importación, ejecución de los dos manuales y llamadas al webhook). Detalle en `n8n/verificacion.json`; se repite con `python3 n8n/verificar.py /ruta/al/binario/n8n`. Replican la lógica esencial, no la demo completa, y no incluyen conexiones a sistemas del cliente. No hay flujos verificados para Make, Power Automate ni Zapier.
+
+## Make y Power Automate
+[Guía de montaje en Make](make/README.md) y [en Power Automate](power-automate/README.md). Son instrucciones paso a paso, **no ficheros importables**, y no se han ejecutado en esas plataformas.
 
 ## Capturas y vídeos
 En `../07_CAPTURAS_REALES/laboratorio/`, generados con `node herramientas/capturar.js http://127.0.0.1:8765` y la web en marcha.

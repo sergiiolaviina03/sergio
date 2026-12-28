@@ -33,6 +33,37 @@ def corta(s, n):
     return s[:n - 1].rsplit(' ', 1)[0].rstrip(' ,;:.') + '…'
 
 
+def resumen(s, n=155):
+    """Texto de metadatos sin cortar frases a medias: frases enteras o, si no caben, hasta la última coma."""
+    s = ' '.join(str(s).split())
+    if len(s) <= n:
+        return s
+    trozo = s[:n - 1]
+    punto = max(trozo.rfind('. '), trozo.rfind('? '))
+    if punto >= 70:
+        return trozo[:punto + 1]
+    coma = max(trozo.rfind(', '), trozo.rfind('; '))
+    if coma >= 70:
+        return trozo[:coma] + '.'
+    return trozo_sin_cola(trozo) + '.'
+
+
+def trozo_sin_cola(t):
+    """Corta por palabra y quita preposiciones o artículos colgando."""
+    p = t.rsplit(' ', 1)[0].split()
+    while p and p[-1].lower().strip(',;:') in ('a', 'al', 'ante', 'con', 'de', 'del', 'el', 'en', 'la', 'las', 'los', 'o', 'para', 'por', 'que', 'se', 'sin', 'sobre', 'su', 'un', 'una', 'y'):
+        p.pop()
+    return ' '.join(p).rstrip(' ,;:.')
+
+
+def titulo(s, n=60):
+    """Título de página: con la marca si cabe; nunca con puntos suspensivos."""
+    for t in (f'{s} | Nodavecta', s):
+        if len(t) <= n:
+            return t
+    return trozo_sin_cola(s[:n + 1])
+
+
 def pid(s):
     s = unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
@@ -89,6 +120,46 @@ def frase_recuperacion(autos):
             'Todo ello contando como beneficio toda la capacidad liberada, que no es lo mismo que dinero en caja')
 
 
+# ---------- persona responsable y contacto ----------
+RESP, CARGO = EMP['responsable'], EMP['cargo']
+INICIALES = ''.join(x[0] for x in RESP.split()[:2])
+PERSONA_ID = '{BASE}/nosotros/#responsable'
+
+
+def persona_ld():
+    """Persona y organización para JSON-LD. Solo datos comprobables: nombre y cargo."""
+    return {'@type': 'Person', '@id': PERSONA_ID, 'name': RESP, 'jobTitle': CARGO, 'url': '{BASE}/nosotros/', 'worksFor': {'@id': '{BASE}/#org'}}
+
+
+def organizacion_ld(cfg=None):
+    o = {'@type': 'Organization', '@id': '{BASE}/#org', 'name': EMP['nombre'], 'url': '{BASE}/', 'logo': '{BASE}/assets/img/favicon-512.png',
+         'description': EMP['descripcion'], 'slogan': EMP['lema'], 'areaServed': 'ES', 'member': {'@id': PERSONA_ID}}
+    if cfg and configurado(cfg, 'email'):
+        o['email'] = cfg['email']
+    if cfg and configurado(cfg, 'telefono'):
+        o['telephone'] = cfg['telefono']
+    return o
+
+
+def configurado(cfg, k):
+    return bool(cfg.get(k)) and not str(cfg[k]).startswith('[')
+
+
+def contacto_directo(cfg):
+    """Correo y teléfono solo cuando existen; hasta entonces no se muestra ningún marcador."""
+    out = []
+    if configurado(cfg, 'email'):
+        out.append(f'<a href="mailto:{e(cfg["email"])}">{e(cfg["email"])}</a>')
+    if configurado(cfg, 'telefono'):
+        out.append(f'<a href="tel:{e(cfg["telefono"].replace(" ", ""))}">{e(cfg["telefono"])}</a>')
+    return ' · '.join(out)
+
+
+def ficha_persona(texto, acciones='', nivel='h2'):
+    return (f'<div class="persona"><span class="persona-nodo" aria-hidden="true">{INICIALES}</span><div><{nivel} class="persona-nombre">{e(RESP)}</{nivel}>'
+            f'<p class="persona-cargo">{e(CARGO)}</p>{texto}{f"<div class=\"actions\">{acciones}</div>" if acciones else ""}</div></div>')
+
+
 # ---------- páginas ----------
 @dataclass
 class Page:
@@ -101,6 +172,7 @@ class Page:
     scripts: list = field(default_factory=list)
     clase: str = ''
     sitemap: bool = True
+    noindex: bool = False
     og_type: str = 'website'
 
 
@@ -223,6 +295,10 @@ def render(p, cfg):
     nav = ''.join(f'<li><a href="{u}"{" aria-current=\"page\"" if p.url == u else (" data-activo" if p.url.startswith(u) else "")}>{n}</a></li>' for n, u in NAV)
     foot = ''.join(f'<div class="ft-col"><h2>{t}</h2><ul>' + ''.join(f'<li><a href="{u}">{n}</a></li>' for n, u in ls) + '</ul></div>' for t, ls in FOOT)
     scripts = ''.join(f'<script defer src="/assets/js/{s}.js"></script>' for s in ['nucleo'] + p.scripts)
+    robots = '\n<meta name="robots" content="noindex">' if p.noindex else ''
+    with open(ROOT / '02_IDENTIDAD_CORPORATIVA/redes/social-og.png', 'rb') as img:
+        cab = img.read(24)
+    OG = (int.from_bytes(cab[16:20], 'big'), int.from_bytes(cab[20:24], 'big'))
     doc = f'''<!DOCTYPE html>
 <html lang="es" class="no-js">
 <head>
@@ -230,7 +306,7 @@ def render(p, cfg):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(p.title)}</title>
 <meta name="description" content="{e(p.desc)}">
-<link rel="canonical" href="{canon}">
+<link rel="canonical" href="{canon}">{robots}
 <meta property="og:type" content="{p.og_type}">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Nodavecta">
@@ -238,6 +314,9 @@ def render(p, cfg):
 <meta property="og:description" content="{e(p.desc)}">
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{base}/assets/img/social-og.png">
+<meta property="og:image:width" content="{OG[0]}">
+<meta property="og:image:height" content="{OG[1]}">
+<meta property="og:image:alt" content="Nodavecta: {e(EMP["lema"])}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E1726">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
@@ -254,6 +333,7 @@ def render(p, cfg):
 <header class="top">
 <div class="wrap top-row">
 <a class="logo" href="/" aria-label="Nodavecta, inicio">{mark_svg()}<span>nodavecta</span></a>
+<a class="btn btn-pri btn-s cta-m" href="/diagnostico/"><span>Diagnóstico</span></a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span></span><span class="sr">Menú</span></button>
 <nav id="menu" class="menu" aria-label="Principal"><ul>{nav}<li class="only-m"><a href="/metodologia/">Método</a></li><li class="only-m"><a href="/contacto/">Contacto</a></li></ul>
 <a class="btn btn-pri btn-s" href="/diagnostico/"><span>Pedir diagnóstico</span></a></nav>
@@ -268,6 +348,7 @@ def render(p, cfg):
 <div class="ft-grid">
 <div class="ft-brand"><a class="logo" href="/" aria-label="Nodavecta, inicio">{mark_svg()}<span>nodavecta</span></a>
 <p>{e(EMP["lema"])}</p>
+<p class="ft-resp">{e(CARGO)}: <a href="/nosotros/">{e(RESP)}</a>{("<br>" + contacto_directo(cfg)) if contacto_directo(cfg) else ""}</p>
 <p class="ft-key"><span class="k k-a"></span>Azul: lo que fluye solo<br><span class="k k-h"></span>Naranja: lo que decide una persona</p>
 <p class="ft-estado">{e(cfg["estado"])}</p></div>
 {foot}

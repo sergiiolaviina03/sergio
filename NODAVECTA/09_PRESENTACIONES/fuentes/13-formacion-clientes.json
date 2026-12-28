@@ -5,7 +5,7 @@
    "tipo": "portada",
    "notas": "Presentarse y aclarar el objetivo: que mañana puedan resolver la cola sin ayuda.",
    "kicker": "Formación práctica",
-   "titulo": "Trabajar con vuestro flujo",
+   "titulo": "Trabajar con tu flujo",
    "sub": "Sesión de 3 horas, hasta 10 personas."
   },
   {
@@ -17,7 +17,7 @@
     [
      "Bloque",
      "Minutos",
-     "Al terminar sabréis"
+     "Al terminar sabrás"
     ],
     [
      "Qué hace y qué no",
@@ -50,8 +50,8 @@
   {
    "tipo": "flujo",
    "notas": "Acordar en la sala el responsable y su suplente.",
-   "kicker": "Vuestro día",
-   "titulo": "Cómo convive el flujo con vosotros",
+   "kicker": "Tu día",
+   "titulo": "Cómo convive el flujo contigo",
    "pasos": [
     {
      "tipo": "inicio",
@@ -63,24 +63,24 @@
     },
     {
      "tipo": "humano",
-     "texto": "Miráis la cola"
+     "texto": "Miras la cola"
     },
     {
      "tipo": "humano",
-     "texto": "Aprobáis, rechazáis o corregís"
+     "texto": "Apruebas, rechazas o corriges"
     },
     {
      "tipo": "fin",
      "texto": "Queda registrado"
     }
    ],
-   "pie": "La cola se revisa a diario; fijad quién y a qué hora."
+   "pie": "La cola se revisa a diario; fija quién y a qué hora."
   },
   {
    "tipo": "imagen",
    "notas": "Ejecutar la demo 01 y que cada persona resuelva un caso.",
    "kicker": "Práctica 1",
-   "titulo": "Vuestra cola de decisiones",
+   "titulo": "Tu cola de decisiones",
    "imagen": "../img/01-facturas-exc.png",
    "puntos": [
     "Primero leer el motivo",
@@ -96,19 +96,19 @@
    "puntos": [
     {
      "t": "Aprobar",
-     "d": "El dato es correcto y lo habéis comprobado con el original."
+     "d": "El dato es correcto y lo has comprobado con el original."
     },
     {
      "t": "Rechazar",
-     "d": "No debe entrar. Dejad una nota con el porqué."
+     "d": "No debe entrar. Deja una nota con el porqué."
     },
     {
      "t": "Corregir",
-     "d": "Arreglad la entrada y volved a ejecutar."
+     "d": "Arregla la entrada y vuelve a ejecutar."
     },
     {
      "t": "Ante la duda",
-     "d": "No aprobéis. Preguntad al responsable."
+     "d": "No apruebes. Pregunta al responsable."
     }
    ]
   },
@@ -132,7 +132,7 @@
    "filas": [
     [
      "Señal",
-     "Qué hacéis"
+     "Qué haces"
     ],
     [
      "No llegan casos",
@@ -184,7 +184,7 @@
   {
    "tipo": "antes_despues",
    "notas": "Recoger las preocupaciones abiertamente.",
-   "kicker": "Vuestro trabajo",
+   "kicker": "Tu trabajo",
    "titulo": "Lo que cambia para el equipo",
    "antes": [
     "Teclear y copiar",
@@ -196,12 +196,12 @@
     "Decidir con el motivo delante",
     "Proponer reglas nuevas"
    ],
-   "pie": "Las reglas mejoran con vuestras observaciones."
+   "pie": "Las reglas mejoran con tus observaciones."
   },
   {
    "tipo": "cierre",
    "notas": "Cerrar con acta de formación y el manual entregado.",
-   "titulo": "Ahora, vosotros",
+   "titulo": "Ahora te toca",
    "sub": "Ejercicio: resolver la cola sin ayuda.",
    "pasos": [
     "Cada persona resuelve dos casos",

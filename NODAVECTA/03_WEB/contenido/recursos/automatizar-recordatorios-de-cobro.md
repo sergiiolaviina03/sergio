@@ -7,6 +7,7 @@ cluster: finanzas
 keyword: automatizar recordatorios de cobro
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: automatizar-facturas,excepciones-en-automatizacion,automatizar-correo
 ---
 Un buen sistema de recordatorios avisa antes del vencimiento, insiste con tono creciente después, **se detiene en cuanto consta el pago** y deja fuera a quien tiene una disputa abierta. Se puede montar con tu programa de facturación y la conciliación bancaria. Lo delicado son las excepciones, no los envíos.
@@ -36,7 +37,7 @@ fin: Escalar a persona a los 15 días
 
 ## Un texto que funciona
 
-«Hola, [nombre]: la factura [número] de [importe] venció el [fecha] y no vemos el pago. Si ya lo habéis hecho, envíanos el justificante y disculpa. Si hay algún problema con la factura, dínoslo y lo revisamos. Datos de pago: [IBAN].»
+«Hola, [nombre]: la factura [número] de [importe] venció el [fecha] y no vemos el pago. Si ya has hecho el pago, envíanos el justificante y disculpa. Si hay algún problema con la factura, dínoslo y lo revisamos. Datos de pago: [IBAN].»
 
 Incluye siempre una vía para discutir la factura. Muchos impagos esconden un error de entrega o de precio.
 
@@ -80,7 +81,7 @@ Registrar la promesa de pago es lo que separa un recordatorio útil de uno que i
 
 Ejecuta el proceso un mes generando los mensajes sin enviarlos y revísalos uno a uno. Comprueba que ningún cliente con disputa aparece, que los importes coinciden y que los nombres son correctos. Cuando lo actives, hazlo primero con los avisos previos al vencimiento, que son los de menor riesgo, y añade los siguientes tramos cuando el primero funcione. Deja un interruptor para detener todos los envíos a la vez si la conciliación falla.
 
-## Preguntas habituales
+## Decisiones que te tocará tomar
 
 ### ¿Cobrar siempre los 40 euros?
 
@@ -103,7 +104,38 @@ Con administración delante:
 - [ ] Los textos han sido leídos por alguien que trata con los clientes.
 - [ ] Cada envío queda registrado en la ficha.
 
-## Límites
+## Pago parcial y otros casos límite
+
+Los problemas no vienen de la factura sencilla. Decide antes qué ocurre en estos casos:
+
+- **Pago parcial:** se descuenta lo cobrado y el aviso menciona solo el resto, con la referencia de la factura.
+- **Varias facturas vencidas del mismo cliente:** un solo mensaje con la lista, no cinco correos el mismo día.
+- **Abono pendiente de aplicar:** resta antes de reclamar; si no, reclamarás un importe que ya no existe.
+- **Cliente que responde «ya está pagado» sin justificante:** pausa de unos días y comprobación en el banco.
+- **Factura con fecha de vencimiento mal registrada:** corrige el origen, no el mensaje.
+
+Cada caso se prueba con datos ficticios antes de activar el envío.
+
+## Cuánto pesa la mora, con números
+
+Ejemplo hipotético de una empresa con 20.000 € vencidos de media y un retraso medio de 30 días. Si la financiación de ese dinero cuesta un 8 % anual (supuesto), son 20.000 × 0,08 × 30 / 365 = **131,51 €** al mes. No es mucho comparado con el riesgo de que una factura no se cobre nunca: el motivo para avisar pronto es detectar antes la disputa o la insolvencia, no el interés. Si además el recordatorio consigue reducir el retraso medio a 20 días, el dinero vencido baja en proporción solo si las ventas y las condiciones se mantienen.
+
+## Qué medir en las primeras semanas
+
+| Indicador | Cómo se calcula |
+|---|---|
+| Vencido a más de 30 días | Suma de importes pendientes con esa antigüedad |
+| Respuestas al aviso | Mensajes contestados entre enviados |
+| Avisos a facturas ya cobradas | Debe ser cero |
+| Disputas detectadas | Facturas pausadas por desacuerdo |
+
+El tercero es el que más confianza destruye. Si ocurre una vez, detén los envíos, revisa la conciliación y escribe al cliente a mano.
+
+## Quién firma el mensaje
+
+Un correo de «sistema» se ignora más que uno con nombre y teléfono de una persona de administración. Que la automatización prepare y envíe, pero que la respuesta llegue a alguien. Y cuando el cliente pregunta, la persona debe ver en un solo sitio qué avisos ha recibido, cuándo y con qué texto. Para las facturas que alimentan el proceso, mira [cómo automatizar su entrada](/recursos/automatizar-facturas/).
+
+## Dónde acaba la automatización
 
 No sustituye a la reclamación judicial ni decide a quién dejar de servir. Para particulares hay normas de consumo y protección de datos específicas. La automatización tampoco debe compartir la situación de impago con terceros sin base legal.
 

@@ -1,6 +1,6 @@
 """Demo 11 · Recepción de formularios (cargas tipo webhook): validación, antispam, consentimiento e idempotencia."""
 import json, re
-from comun.base import (EntradaInvalida, norm, nif_valido, iban_valido, email_valido, leer_texto, escribir_csv, sha, tabla, cifra, MAX_FILAS)
+from comun.base import (EntradaInvalida, norm, nif_valido, iban_valido, email_valido, leer_texto, escribir_csv, sha, sin_surrogados, tabla, cifra, MAX_FILAS)
 
 META = {
     'slug': '11-formularios', 'nombre': 'Formularios validados antes de entrar al sistema',
@@ -39,10 +39,10 @@ def motor(ctx):
     filas, spam, rep, nuevas = [], 0, 0, 0
     for i, linea in enumerate(lineas, 1):
         try:
-            d = json.loads(linea)
+            d = sin_surrogados(json.loads(linea))
             if not isinstance(d, dict):
                 raise ValueError
-        except ValueError:
+        except (ValueError, RecursionError):
             ctx.error(f'línea {i}', 'JSON mal formado'); filas.append([i, '—', '—', 'Error', 'JSON mal formado']); continue
         ident = str(d.get('id_envio') or f'línea {i}')[:60]
         nombre = str(d.get('nombre') or '')[:60]
@@ -63,7 +63,7 @@ def motor(ctx):
         altas[huella] = {'id_envio': ident, 'nombre': d['nombre'], 'email': d['email'].lower(), 'nif': d['nif'].upper(), 'cp': str(d['cp']), 'mensaje': str(d.get('mensaje') or '')[:200]}
         (ctx.salida / 'acuses').mkdir(exist_ok=True)
         (ctx.salida / 'acuses' / f'{sha(ident)[:8]}.txt').write_text(
-            f"EJEMPLO FICTICIO · borrador no enviado\nPara: {d['email']}\nAsunto: Hemos recibido su solicitud\n\nHola, {d['nombre']}:\nSu solicitud {ident} ha quedado registrada.\n", encoding='utf-8')
+            f"EJEMPLO FICTICIO · borrador no enviado\nPara: {d['email']}\nAsunto: Hemos recibido tu solicitud\n\nHola, {d['nombre']}:\nTu solicitud {ident} ha quedado registrada.\n", encoding='utf-8')
         nuevas += 1; ctx.log('alta', f'{ident}: aceptado'); filas.append([i, ident, nombre, 'Aceptado', 'acuse preparado'])
     cols = ['id_envio', 'nombre', 'email', 'nif', 'cp', 'mensaje']
     escribir_csv(ctx.salida / 'altas.csv', cols, [[a[c] for c in cols] for a in altas.values()])

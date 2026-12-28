@@ -5,8 +5,8 @@
    "tipo": "portada",
    "notas": "Tranquilizar: no se trata de quitar Excel.",
    "kicker": "Excel",
-   "titulo": "Seguid usando Excel. Sin copiar y pegar.",
-   "sub": "Consolidar, limpiar y generar informes a partir de vuestros libros."
+   "titulo": "Sigue usando Excel. Sin copiar y pegar.",
+   "sub": "Consolidar, limpiar y generar informes a partir de tus libros."
   },
   {
    "tipo": "frase",
@@ -77,13 +77,13 @@
   },
   {
    "tipo": "imagen",
-   "notas": "Pregunta: «¿qué hacéis hoy con una devolución?».",
+   "notas": "Pregunta: «¿qué haces hoy con una devolución?».",
    "kicker": "Demo 04",
    "titulo": "Lo que no se adivina",
    "imagen": "../img/04-informes-excel-exc.png",
    "puntos": [
-    "Fecha imposible",
-    "Importe «gratis» y negativo"
+    "Fila idéntica repetida",
+    "Importe negativo: ¿es una devolución?"
    ],
    "pie": "Captura real (recortada) con datos ficticios."
   },
@@ -93,7 +93,10 @@
    "kicker": "Demo 05",
    "titulo": "Clientes repetidos",
    "imagen": "../img/05-duplicados-res.png",
-   "puntos": [],
+   "puntos": [
+    "Une solo lo seguro",
+    "La pareja dudosa queda para decidir"
+   ],
    "pie": "Captura real (recortada) con datos ficticios. 11 registros, 9 clientes distintos. Une solo lo seguro; el original no se modifica."
   },
   {
@@ -159,12 +162,12 @@
      "El responsable decide sobre rechazos y altas."
     ]
    ],
-   "pie": "El orden sale de puntuar vuestros procesos, no de esta lista."
+   "pie": "El orden sale de puntuar tus procesos, no de esta lista."
   },
   {
    "tipo": "cierre",
    "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
-   "titulo": "Traednos un libro",
+   "titulo": "Tráenos un libro",
    "sub": "Con datos tapados basta.",
    "pasos": [
     "20 minutos sin coste: nos cuentas una tarea que pese",

@@ -7,6 +7,7 @@ cluster: ventas-y-clientes
 keyword: automatizar atención al cliente
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: automatizar-correo,rag-sobre-documentacion,reglamento-europeo-ia-pymes
 ---
 Automatiza lo que es repetitivo, verificable y de bajo riesgo: estado de un pedido, horarios, cambios de cita, recogida de datos para una incidencia. Todo lo demás debe llegar pronto a una persona, con el contexto ya reunido. El indicador no es cuántas conversaciones evitas, sino cuántos problemas quedan resueltos.
@@ -40,7 +41,7 @@ La salida hacia una persona debe estar visible desde el primer mensaje y no esco
 
 Desde el 2 de agosto de 2026 se aplica el artículo 50.1 del Reglamento europeo de IA: los sistemas destinados a interactuar directamente con personas deben informarles de que hablan con una IA, salvo que sea evidente por el contexto. El paquete de simplificación (Ómnibus) aplazó obligaciones de alto riesgo, pero no esta. Aviso sugerido: «Soy un asistente automático de [empresa]. Puedo consultar tu pedido; para otra cosa te paso con una persona».
 
-Además, la Ley 10/2025 de servicios de atención a la clientela fija obligaciones para determinadas empresas, sobre todo de servicios básicos de interés general y de cierta dimensión, con un plazo de adaptación que termina el 28 de diciembre de 2026. Entre otras, exige poder obtener atención personalizada y no usar el contestador automático como único medio. Comprueba con un profesional si tu empresa entra en su ámbito.
+Además, la Ley 10/2025 de servicios de atención a la clientela obliga a las empresas de servicios básicos (agua, energía, transporte, correo, comunicaciones electrónicas, financieros) y a las que venden a consumidores con al menos 250 trabajadores, más de 50 millones de euros de facturación o un balance superior a 43 millones. Dan doce meses para adaptarse, plazo que vence a finales de diciembre de 2026. Entre otras cosas, prohíbe el contestador automático como medio exclusivo, exige poder pasar a una persona y fija para las llamadas y la atención personalizada un tiempo de respuesta inferior a tres minutos en el 95 % de los casos, en promedio. La mayoría de las pymes queda fuera, salvo que presten uno de esos servicios básicos. Confírmalo con un profesional.
 
 ## Ejemplo (hipotético)
 
@@ -74,7 +75,7 @@ Consultar el estado de un pedido con solo el número permite que un tercero vea 
 
 Empieza con dos tipos de consulta, en un único canal, con revisión diaria durante las dos primeras semanas. Fija criterios de parada antes de lanzar: por ejemplo, una respuesta falsa sobre precios o plazos, o la tasa de reapertura por encima de la línea base. Si se cumple, se apaga y se corrige. Tener ese criterio escrito evita discutirlo en mitad de una crisis.
 
-## Preguntas habituales
+## Canal, horario y daño
 
 ### ¿Teléfono, web o mensajería?
 
@@ -97,7 +98,31 @@ Repasa esta lista con quien atiende hoy:
 - [ ] Cada respuesta frecuente tiene un responsable de mantenerla.
 - [ ] Hay un interruptor para desactivarlo y el equipo sabe usarlo.
 
-## Límites
+## Las frases que marcan cuándo derivar
+
+No basta con un botón. Escribe las señales que envían el caso a una persona sin más preguntas: el cliente pide hablar con alguien, repite la misma duda dos veces, menciona un problema de salud, seguridad o dinero, amenaza con darse de baja o usa insultos. La lista se revisa con las conversaciones reales. Cuando se derive, el asistente debe decir qué pasará y en qué plazo, no solo «un momento».
+
+## Guion de una buena derivación
+
+Ejemplo ficticio:
+
+- Asistente: «Para cambiar la dirección de un pedido ya enviado necesito pasarte con una persona. Te paso el número de pedido y lo que me has contado, para que no tengas que repetirlo. Responden de lunes a viernes de 9 a 18 h; si escribes ahora, te contestan mañana antes de las 11».
+
+Incluye motivo, contexto transferido, horario y compromiso. Si no puedes cumplir el compromiso, no lo pongas.
+
+## Calcular el coste de una respuesta errónea
+
+El cálculo de ahorro de tiempo debe restar los errores. Con el ejemplo de 180 consultas resueltas sin persona, si un 3 % (supuesto) recibe una respuesta incorrecta son unas 5 al mes. Si arreglar cada una cuesta 15 minutos y una disculpa, son 75 minutos, que se restan de las 13 horas liberadas. Más importante que ese tiempo es la confianza: una sola respuesta falsa sobre una devolución puede pesar más que muchas correctas. Por eso las respuestas sobre dinero y plazos deben salir de datos verificados y no de texto generado libremente.
+
+## Accesibilidad y alternativas
+
+No todos los clientes pueden o quieren usar un chat. Mantén un teléfono o un correo visibles, letra legible y opciones que funcionen con teclado y lectores de pantalla si ofreces un chat web. Pide solo los datos necesarios para la consulta: para informar de un horario no hace falta el nombre.
+
+## Quién mantiene las respuestas
+
+Cada respuesta frecuente necesita dueño y fecha de revisión. Cuando cambian precios, horarios o políticas, el cambio se hace en la fuente antes de anunciarlo. Un asistente que repite una tarifa antigua crea más trabajo que el que ahorra. Para consultas sobre documentos largos, la [búsqueda sobre documentación](/recursos/rag-sobre-documentacion/) exige el mismo cuidado con las versiones.
+
+## Qué no debe hacer el asistente
 
 Los asistentes de IA pueden afirmar cosas falsas con seguridad. No deben modificar pedidos, devolver dinero ni acceder a datos de otro cliente sin verificación de identidad. Con poco volumen, una buena plantilla y un horario claro suelen bastar.
 

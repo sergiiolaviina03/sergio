@@ -3,16 +3,16 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Fabricantes pequeños y medianos, mecanizado, alimentación y transformación. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Información de planta que llega a la oficina el mismo día.",
+   "notas": "Fabricantes pequeños y medianos, mecanizado, alimentación y transformación. Abrir preguntando qué situación te suena más. Propuesta de valor: Información de planta que llega a la oficina el mismo día.",
    "kicker": "Automatización por sector",
    "titulo": "Industria y talleres de fabricación",
    "sub": "La avería previsible y el procedimiento vigente, a un clic."
   },
   {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Calidad en carpetas; Averías que paran la línea sin aviso; Precios de materia prima sin contrastar; Trazabilidad manual. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Calidad en carpetas; Averías que paran la línea sin aviso; Precios de materia prima sin contrastar; Trazabilidad manual. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Lo que para una línea",
    "puntos": [
     {
      "t": "Calidad en carpetas",
@@ -30,13 +30,14 @@
      "t": "Trazabilidad manual",
      "d": "Horas para reconstruir un lote"
     }
-   ]
+   ],
+   "forma": "filas"
   },
   {
    "tipo": "antes_despues",
    "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: No conformidades con responsable; Preventivo por horas de máquina; Contraste de pedido, albarán y factura; Lotes registrados.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
+   "kicker": "Hoy y con flujo",
+   "titulo": "Cuatro cambios concretos",
    "antes": [
     "La no conformidad queda en una carpeta",
     "La avería se conoce cuando para la línea",
@@ -50,6 +51,40 @@
     "Lote registrado al entrar"
    ],
    "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "ciclo",
+   "notas": "Preguntar cuánto tardan hoy en reconstruir la historia de un lote. Es un escenario típico, no un cliente real.",
+   "kicker": "Industria y talleres de fabricación · escenario típico",
+   "titulo": "De la no conformidad a la prevención",
+   "centro": "Registro que no se pierde",
+   "nodos": [
+    {
+     "t": "Se detecta",
+     "h": false
+    },
+    {
+     "t": "Se registra el lote",
+     "h": false
+    },
+    {
+     "t": "Calidad analiza",
+     "h": true
+    },
+    {
+     "t": "Acción y responsable",
+     "h": true
+    },
+    {
+     "t": "Preventivo programado",
+     "h": false
+    },
+    {
+     "t": "Se comprueba",
+     "h": true
+    }
+   ],
+   "pie": "El flujo registra y avisa; la disposición del material la decide calidad."
   },
   {
    "tipo": "flujo",
@@ -85,35 +120,6 @@
    "pie": "Decide una persona: Calidad analiza cada desviación, fija la acción correctora y da el cierre."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Mantenimiento preventivo programado",
-     "Las revisiones se aplazan sin querer y acaban en avería o incumplimiento.",
-     "El técnico certifica el trabajo y el encargado reprograma."
-    ],
-    [
-     "Trazabilidad de lotes y caducidades",
-     "Ante una retirada de producto no se sabe qué lotes entraron ni dónde acabaron.",
-     "El responsable de calidad decide retiradas y firma registros."
-    ],
-    [
-     "Cruce de albaranes, pedidos y facturas de compra",
-     "Se pagan facturas con precios o cantidades distintos de lo pedido y recibido.",
-     "Compras decide si reclama al proveedor o acepta el cambio de precio."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 14-aprobaciones: Aplica las reglas de cada solicitud, aprueba solo lo menor, pide decisión a quien corresponde y deja un registro que delata manipulaciones. En la ejecución: 6 solicitudes · 1 aprobadas · 3 pendientes de una persona. Decir en voz alta: Sin autenticación: en la demo quien pulsa «Aprobar» figura como responsable. En producción la identidad viene del inicio de sesión. La cadena de hashes detecta cambios en el registro, no los impide. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 14 · datos ficticios",
@@ -126,8 +132,44 @@
    "pie": "Datos ficticios. Límite: Sin autenticación: en la demo quien pulsa «Aprobar» figura como responsable. En producción la identidad viene del inicio de sesión."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Mantenimiento preventivo programado: decide una persona: El técnico certifica el trabajo y el encargado reprograma. Trazabilidad de lotes y caducidades: decide una persona: El responsable de calidad decide retiradas y firma registros. Cruce de albaranes, pedidos y facturas de compra: decide una persona: Compras decide si reclama al proveedor o acepta el cambio de precio. Control de stock con alertas de reposición: decide una persona: Compras aprueba cada pedido y corrige por contexto.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Control documental de calidad y no conformidades",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Mantenimiento preventivo programado",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Trazabilidad de lotes y caducidades",
+     "x": 0.3409090909090909,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Cruce de albaranes, pedidos y facturas de compra",
+     "x": 0.3409090909090909,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Control de stock con alertas de reposición",
+     "x": 0.45454545454545453,
+     "y": 0.6363636363636362
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +182,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.400",
-     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+     "n": "2.400 €",
+     "t": "de implantación, desde; terceros 0 a 30 €/mes"
     }
    ],
    "pie": "Una parada evitada puede valer más que el proyecto, pero es un evento incierto: conviene justificar por horas y registros, y tratar lo demás como extra. Cifras propias, no de clientes; coste hora supuesto: 24 €. Sin IVA."
@@ -168,7 +210,7 @@
      "Formación por turnos"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

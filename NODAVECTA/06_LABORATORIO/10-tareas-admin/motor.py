@@ -1,8 +1,7 @@
 """Demo 10 · Archivo de documentos: identifica tipo, fecha y entidad, renombra copias y controla vencimientos."""
 import re, shutil
 from datetime import date, timedelta
-import pdfplumber
-from comun.base import (EntradaInvalida, norm, fecha, leer_texto, leer_bytes, sha, escribir_csv, tabla, cifra)
+from comun.base import (EntradaInvalida, norm, fecha, leer_texto, leer_bytes, sha, texto_pdf, escribir_csv, tabla, cifra)
 
 META = {
     'slug': '10-tareas-admin', 'nombre': 'Archivo y vencimientos administrativos',
@@ -17,13 +16,8 @@ TIPOS = {'contrato': r'\bcontrato\b', 'poliza': r'\bpoliza\b', 'factura': r'\bfa
 
 def leer(ruta):
     if ruta.suffix.lower() == '.txt':
-        return leer_texto(ruta)
-    leer_bytes(ruta)
-    try:
-        with pdfplumber.open(ruta) as pdf:
-            return '\n'.join(p.extract_text() or '' for p in pdf.pages[:10])
-    except Exception:
-        raise EntradaInvalida('PDF dañado')
+        return leer_texto(ruta)[:100_000]
+    return texto_pdf(ruta, 10)
 
 def analizar(texto):
     lineas = [l.strip() for l in re.sub(r'\(?EJEMPLO FICTICIO\)?( · datos sintéticos generados para la demostración)?', '', texto).splitlines() if l.strip()]

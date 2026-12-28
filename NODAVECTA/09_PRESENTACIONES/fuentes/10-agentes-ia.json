@@ -5,7 +5,7 @@
    "tipo": "portada",
    "notas": "Público con curiosidad por «agentes». Ajustar expectativas pronto.",
    "kicker": "Agentes de IA",
-   "titulo": "Un agente propone. Vosotros autorizáis.",
+   "titulo": "Un agente propone. Tú autorizas.",
    "sub": "Herramientas acotadas, permisos mínimos y traza de cada paso."
   },
   {
@@ -171,7 +171,7 @@
   {
    "tipo": "cierre",
    "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
-   "titulo": "Empezad en modo lectura",
+   "titulo": "Empieza en modo lectura",
    "sub": "La escritura llega cuando haya confianza medida.",
    "pasos": [
     "20 minutos sin coste: nos cuentas una tarea que pese",

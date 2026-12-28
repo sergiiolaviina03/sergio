@@ -7,6 +7,7 @@ cluster: ventas-y-clientes
 keyword: automatizar CRM
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: automatizar-presupuestos,automatizar-correo,automatizar-informes
 ---
 Un CRM automatizado consigue que ningún contacto se quede sin siguiente acción, que no haya fichas duplicadas y que el equipo no teclee dos veces. Empieza por capturar bien los contactos y por una regla: **toda oportunidad abierta tiene un responsable y una fecha**. Lo demás viene después.
@@ -80,7 +81,7 @@ Nadie rellena por obligación lo que no le devuelve nada. Cada automatismo debe 
 
 Primer mes, alta automática y asignación. Segundo, tareas y avisos. Tercero, informe de conversión con datos ya consistentes. Si intentas todo a la vez, no sabrás qué funciona ni qué estorba.
 
-## Preguntas habituales
+## Elegir CRM, puntuar y gestionar bajas
 
 ### ¿Qué CRM elegir?
 
@@ -106,7 +107,49 @@ Una reunión corta basta si se mira siempre lo mismo:
 
 Si una semana la lista no muestra nada, comprueba también que las altas siguen entrando: un formulario roto produce el mismo silencio que un equipo al día.
 
-## Límites
+## Reglas de fusión de duplicados
+
+Escribe qué campos mandan cuando dos fichas son la misma empresa o persona. Una propuesta:
+
+| Campo | Se conserva |
+|---|---|
+| Correo y teléfono | El verificado más reciente |
+| Historial de actividades | Todos, sin borrar |
+| Responsable | El de la oportunidad abierta |
+| Consentimiento | El más restrictivo (si hay baja, baja) |
+| Origen | El primero, para no alterar estadísticas |
+
+La fila de consentimiento es la delicada: al unir fichas, una baja nunca debe perderse.
+
+## Sin siguiente acción no hay oportunidad
+
+Ejemplo ficticio: 45 oportunidades abiertas. 12 no tienen fecha siguiente y 7 la tienen vencida hace más de dos semanas. Son 19 de 45, el 42 %, que dependen de que alguien se acuerde. Antes de comprar una herramienta nueva, resuelve esos 19 en una reunión: cerrar con motivo o poner fecha. Si al mes siguiente vuelve a haber un porcentaje parecido, el problema es de hábitos y la automatización útil es el aviso diario de oportunidades sin fecha, enviado a quien las tiene.
+
+## Casos que rompen la captura
+
+- El mismo formulario enviado dos veces con un minuto de diferencia.
+- Una persona que escribe desde un correo personal y otro de empresa.
+- Spam que llena las fichas de datos falsos: filtra antes de crear.
+- Un contacto que es a la vez proveedor y cliente.
+- Un nombre con mayúsculas, tildes o espacios distintos.
+
+Pruébalos con datos inventados y comprueba qué ficha queda.
+
+## Qué no medir
+
+Evita premiar el número de llamadas o de correos registrados: se optimiza lo que se cuenta, y aparecen actividades vacías. Mide resultado y calidad de seguimiento. Un comercial con pocas actividades y muchas ventas no está haciendo nada mal; uno con muchas actividades y ninguna fecha siguiente, sí.
+
+## Exportar antes de necesitarlo
+
+Haz una prueba de exportación completa (contactos, oportunidades, actividades y notas) el primer mes. Guarda el resultado. Si el proveedor cambia de condiciones, sabrás qué puedes llevarte y en qué formato. Lo que no se puede exportar no es tuyo en la práctica. Si trabajas con presupuestos, conecta el final de este proceso con [la automatización de presupuestos](/recursos/automatizar-presupuestos/).
+
+## Señales de que el CRM ayuda
+
+A los tres meses, mira si bajaron las oportunidades sin fecha y el tiempo de primera respuesta. Pregunta también al equipo qué tareas dejaron de hacer a mano. Si la respuesta es ninguna, el sistema está pidiendo datos sin devolver nada y conviene simplificarlo antes de añadir reglas. La [calculadora de ROI](/herramientas/calculadora-roi/) sirve para decidir si ampliar.
+
+En agencias con contactos de portales inmobiliarios, el reparto y los duplicados tienen matices propios que recoge la guía para [inmobiliarias](/recursos/automatizacion-para-inmobiliarias/).
+
+## Cuándo basta una hoja
 
 Con menos de una docena de oportunidades al mes, una hoja bien mantenida puede bastar. La predicción de ventas con pocos datos no es fiable.
 

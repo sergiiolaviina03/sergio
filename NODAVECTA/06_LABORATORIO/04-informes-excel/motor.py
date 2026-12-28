@@ -21,6 +21,8 @@ SINONIMOS = {
     'vendedor': ('vendedor', 'comercial', 'empleado', 'atendido por'),
 }
 
+MAX_COLUMNAS = 50
+
 def detectar_cabecera(filas):
     for i, f in enumerate(filas[:15]):
         mapa = {}
@@ -39,9 +41,10 @@ def leer_libro(ruta):
         wb = load_workbook(ruta, read_only=True, data_only=True)
     except Exception:
         raise EntradaInvalida('no se puede abrir como libro de Excel')
-    for ws in wb.worksheets:
+    for ws in wb.worksheets[:10]:
         filas = []
-        for f in ws.iter_rows(values_only=True):
+        # límites explícitos: una sola celda en la columna XFD obligaría a rellenar 16.384 por fila
+        for f in ws.iter_rows(values_only=True, max_row=MAX_FILAS + 1, max_col=MAX_COLUMNAS):
             filas.append(f)
             if len(filas) > MAX_FILAS:
                 raise EntradaInvalida(f'más de {MAX_FILAS} filas')

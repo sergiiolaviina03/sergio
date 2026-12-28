@@ -3,16 +3,50 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Restaurantes, bares, catering y obradores con márgenes ajustados y personal en turnos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Saber el margen de cada plato y cerrar el día sin calculadora.",
+   "notas": "Restaurantes, bares, catering y obradores con márgenes ajustados y personal en turnos. Abrir preguntando qué situación te suena más. Propuesta de valor: Saber el margen de cada plato y cerrar el día sin calculadora.",
    "kicker": "Automatización por sector",
    "titulo": "Restaurantes y hostelería",
    "sub": "Antes de subir la carta, ver qué platos se han quedado sin margen."
   },
   {
+   "tipo": "linea",
+   "notas": "Preguntar por el último precio de proveedor que subió y cuándo se enteraron. Es un escenario típico, no un cliente real.",
+   "kicker": "Restaurantes y hostelería · escenario típico",
+   "titulo": "Un día de compras y servicio",
+   "hitos": [
+    {
+     "m": "Mañana",
+     "t": "Albarán contrastado con el pedido",
+     "h": false
+    },
+    {
+     "m": "Antes del servicio",
+     "t": "Disponibilidad única de reservas",
+     "h": false
+    },
+    {
+     "m": "Servicio",
+     "t": "El equipo atiende la sala",
+     "h": true
+    },
+    {
+     "m": "Cierre",
+     "t": "Caja cuadrada por medio de pago",
+     "h": false
+    },
+    {
+     "m": "Semana",
+     "t": "Jefatura decide precios y carta",
+     "h": true
+    }
+   ],
+   "pie": "El escandallo se actualiza con cada compra; el precio de la carta lo decides tú."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Subidas de precio de compra que se notan tarde; Albaranes sin cotejar; Caja que no cuadra con plataformas; Reservas repartidas entre teléfono y apps. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Subidas de precio de compra que se notan tarde; Albaranes sin cotejar; Caja que no cuadra con plataformas; Reservas repartidas entre teléfono y apps. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Márgenes que se van sin ruido",
    "puntos": [
     {
      "t": "Precios que suben",
@@ -30,26 +64,8 @@
      "t": "Reservas repartidas",
      "d": "Mesas dobladas o huecos sin ocupar"
     }
-   ]
-  },
-  {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Escandallos vivos; Cruce de albarán, pedido y factura; Cierre por medio de pago; Disponibilidad única de reservas.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "La subida del proveedor se ve a fin de mes",
-    "El albarán se firma sin mirar el pedido",
-    "Plataformas y caja no suman lo mismo",
-    "Teléfono y aplicaciones por separado"
    ],
-   "despues": [
-    "Escandallo actualizado con cada compra",
-    "Cruce de albarán, pedido y factura",
-    "Cierre por medio de pago",
-    "Disponibilidad única"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "forma": "rejilla"
   },
   {
    "tipo": "flujo",
@@ -85,35 +101,6 @@
    "pie": "Decide una persona: Gerencia decide precios y recetas."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Cruce de albaranes, pedidos y facturas de compra",
-     "Se pagan facturas con precios o cantidades distintos de lo pedido y recibido.",
-     "Compras decide si reclama al proveedor o acepta el cambio de precio."
-    ],
-    [
-     "Cuadre de caja y cobros por canal",
-     "Efectivo, tarjeta y plataformas no cuadran con las ventas y se revisa de noche.",
-     "El encargado justifica y firma el cierre."
-    ],
-    [
-     "Reservas y sincronización de disponibilidad",
-     "Reservas de varios canales provocan sobreventa o huecos fantasma.",
-     "Recepción reubica y compensa cuando haya conflicto."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 13-inventario: Calcula existencias desde los movimientos, estima el consumo, detecta roturas previstas y prepara pedidos para aprobar. En la ejecución: 7 referencias · 4 roturas previstas · 3 pedidos propuestos. Decir en voz alta: Consumo medio de los últimos 30 días; no modela estacionalidad. Los pedidos se generan como borrador: no se envían. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 13 · datos ficticios",
@@ -126,8 +113,44 @@
    "pie": "Datos ficticios. Límite: Consumo medio de los últimos 30 días; no modela estacionalidad."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Cruce de albaranes, pedidos y facturas de compra: decide una persona: Compras decide si reclama al proveedor o acepta el cambio de precio. Cuadre de caja y cobros por canal: decide una persona: El encargado justifica y firma el cierre. Reservas y sincronización de disponibilidad: decide una persona: Recepción reubica y compensa cuando haya conflicto. Trazabilidad de lotes y caducidades: decide una persona: El responsable de calidad decide retiradas y firma registros.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Escandallos y coste de platos o productos",
+     "x": 0.5681818181818181,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Cruce de albaranes, pedidos y facturas de compra",
+     "x": 0.3409090909090909,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Cuadre de caja y cobros por canal",
+     "x": 0.9090909090909091,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Reservas y sincronización de disponibilidad",
+     "x": 0.5681818181818181,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Trazabilidad de lotes y caducidades",
+     "x": 0.3409090909090909,
+     "y": 0.45454545454545453
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +163,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "1.900",
-     "t": "€ de implantación, desde; terceros 0 a 20 €/mes"
+     "n": "1.900 €",
+     "t": "de implantación, desde; terceros 0 a 20 €/mes"
     }
    ],
    "pie": "Un punto de coste de materia prima sobre 400.000 € de ventas son 4.000 € al año; detectar desviaciones es la palanca, pero el resultado depende de actuar sobre ellas. Cifras propias, no de clientes; coste hora supuesto: 22 €. Sin IVA."
@@ -168,7 +191,7 @@
      "Registro de jornada y turnos según convenio"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

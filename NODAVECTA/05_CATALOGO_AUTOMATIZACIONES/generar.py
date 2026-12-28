@@ -192,7 +192,7 @@ def md_catalogo():
 
 def md_sectores():
     por = {a['id']:a for a in A}
-    o = [cabeza('Dossier de sectores', f'{len(SEC)} sectores: problemas, propuesta, argumento y límites', 'Dossier comercial'),
+    o = [cabeza('Dossier de sectores', f'{len(SEC)} sectores: problemas, propuesta, argumento y límites', 'Dossier comercial').replace('---\n', '---\ndenso: si\n', 1),
       '# Cómo usar este dossier',
       'Sirve para preparar una primera conversación, no para dar por hecho lo que le pasa a una empresa concreta. Los problemas descritos son hipótesis habituales que hay que confirmar. No contiene datos de mercado ni casos de clientes.',
       f"Referencia de entrada: diagnóstico {num(PREC['diagnostico'])} € y piloto desde {num(PREC['piloto'])} € (sin IVA, orientativo).",

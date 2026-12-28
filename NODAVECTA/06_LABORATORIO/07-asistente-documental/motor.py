@@ -1,9 +1,8 @@
 """Demo 07 · Asistente documental extractivo: BM25 local, respuesta con citas y abstención.
 NO usa un modelo de lenguaje: devuelve frases literales de los documentos."""
 import re
-import pdfplumber
 from docx import Document
-from comun.base import (EntradaInvalida, comprobar_zip, leer_texto, escribir_csv, sha, tabla, cifra, MAX_FICHERO)
+from comun.base import (EntradaInvalida, comprobar_zip, leer_texto, escribir_csv, sha, texto_pdf, tabla, cifra, MAX_FICHERO)
 from comun.bm25 import BM25, tokens
 from comun.seguridad_ia import sospechas
 
@@ -19,19 +18,19 @@ META = {
                      'La detección de instrucciones inyectadas es por patrones y no es infalible.'],
 }
 UMBRAL_PUNTOS, UMBRAL_COBERTURA = 1.2, 0.5
+MAX_CARACTERES = 200_000   # por documento
 
 def leer_documento(ruta):
     ext = ruta.suffix.lower()
     if ext in ('.md', '.txt'):
-        return leer_texto(ruta)
+        return leer_texto(ruta)[:MAX_CARACTERES]
+    if ext == '.pdf':
+        return texto_pdf(ruta, 40)
     if ruta.stat().st_size > MAX_FICHERO:
         raise EntradaInvalida('fichero mayor de 2 MB')
     try:
-        if ext == '.pdf':
-            with pdfplumber.open(ruta) as pdf:
-                return '\n'.join(p.extract_text() or '' for p in pdf.pages[:40])
         comprobar_zip(ruta)
-        return '\n'.join(('## ' if p.style.name.startswith('Heading') else '') + p.text for p in Document(str(ruta)).paragraphs)
+        return '\n'.join(('## ' if p.style.name.startswith('Heading') else '') + p.text for p in Document(str(ruta)).paragraphs)[:MAX_CARACTERES]
     except EntradaInvalida:
         raise
     except Exception:

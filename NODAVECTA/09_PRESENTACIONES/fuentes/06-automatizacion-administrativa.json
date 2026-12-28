@@ -62,7 +62,10 @@
    "kicker": "Demo 10",
    "titulo": "Archivo y vencimientos",
    "imagen": "../img/10-tareas-admin-res.png",
-   "puntos": [],
+   "puntos": [
+    "Nombre nuevo con fecha, tipo y entidad",
+    "Lo que no se identifica va a revisión"
+   ],
    "pie": "Captura real (recortada) con datos ficticios. 8 documentos, 5 archivados, 3 vencidos o por vencer, 2 a revisión. No hay OCR."
   },
   {
@@ -116,7 +119,7 @@
      "La aprobación es siempre de una persona autorizada; el flujo solo la enruta y la documenta."
     ]
    ],
-   "pie": "El orden sale de puntuar vuestros procesos, no de esta lista."
+   "pie": "El orden sale de puntuar tus procesos, no de esta lista."
   },
   {
    "tipo": "tabla",

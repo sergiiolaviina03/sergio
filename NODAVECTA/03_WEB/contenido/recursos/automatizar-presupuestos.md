@@ -7,6 +7,7 @@ cluster: ventas-y-clientes
 keyword: automatizar presupuestos
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: automatizar-crm-ventas,mapear-un-proceso,automatizar-informes
 ---
 Para automatizar presupuestos necesitas antes un catálogo de precios limpio y reglas escritas sobre descuentos y condiciones. Con eso, un formulario recoge los datos, el sistema calcula y genera el documento, una persona aprueba lo que se sale de rango y el seguimiento queda programado. Sin catálogo, solo automatizas la tipografía.
@@ -92,7 +93,7 @@ Programa una tarea a los 5 días y otra a los 15. El mensaje debe aportar algo: 
 
 Empieza por un tipo de trabajo frecuente y estandarizado. Genera durante dos semanas presupuestos en paralelo con los manuales y compara importes línea a línea. Cualquier diferencia revela un precio desactualizado o una regla que vivía en la cabeza de alguien. Solo cuando coincidan, retira el método antiguo para ese tipo de trabajo, y pasa al siguiente.
 
-## Preguntas habituales
+## Dudas sobre precios, IA y firma
 
 ### ¿Puede la IA calcular el precio?
 
@@ -122,7 +123,38 @@ Verifica con un comercial y con administración:
 - [ ] El documento se ve bien en el móvil del cliente.
 - [ ] Queda copia enviada asociada a la ficha del cliente.
 
-## Límites
+## Casos que la regla no cubre
+
+Antes de dar el flujo por terminado, prueba estos:
+
+| Caso | Riesgo | Respuesta |
+|---|---|---|
+| Cantidad cero o negativa | Total absurdo | Bloquear en el formulario |
+| Partida descatalogada | Precio antiguo | Avisar y exigir sustituta |
+| Dos tarifas con fechas solapadas | Precio imprevisible | Regla de prioridad escrita |
+| Descuento por línea y global | Descuento doble | Fijar cuál se aplica primero |
+| IVA distinto en la misma oferta | Total mal calculado | Cálculo por línea |
+| Cliente con condiciones especiales | Precio incorrecto | Ficha de condiciones con vigencia |
+
+El descuento doble es el más frecuente y el menos visible. Si aplicas un 10 % por línea y un 5 % global, el efecto conjunto es 1 − 0,90 × 0,95 = 14,5 %, no 15 %; con un margen ajustado esa diferencia importa.
+
+## Cómo comprobar el margen mínimo
+
+El precio mínimo de una oferta que respete un margen M sobre venta es coste / (1 − M). Con el coste del ejemplo, 457 €, y un margen del 30 %, el mínimo es 457 / 0,70 = **652,86 €**. Si el comercial intenta vender por debajo, el sistema no calcula más: pide aprobación y muestra cuánto falta. Es más útil que mostrar un porcentaje, porque dice qué número hay que cambiar.
+
+## La versión que se acepta
+
+Cuando hay negociación aparecen versiones. Numera cada una y guarda qué cambió. Al aceptar, el sistema marca la versión aceptada y bloquea las anteriores. El pedido, la factura y el cobro deben salir de esa versión, no de la última editada. Si hay discrepancia al facturar, se revisa la versión aceptada y la conversación asociada.
+
+## Qué entregar al cliente
+
+El documento debe poder leerse en un móvil: total visible arriba, qué incluye y qué no en lenguaje llano, plazo de validez y cómo aceptar. Los clientes que no entienden qué compran preguntan más o no contestan. Prueba el documento con una persona ajena al sector: si no puede decir en un minuto cuánto cuesta y qué recibe, revisa la plantilla.
+
+## Seguimiento con motivo de pérdida
+
+Usa una lista cerrada de motivos y un campo libre opcional. Al cabo de tres meses, cuenta. Si de 20 ofertas perdidas (ejemplo) 11 son «sin respuesta», el problema es el seguimiento o la claridad, no el precio. Cambia una cosa cada vez y mide otros tres meses: así sabes qué la provocó.
+
+## Cuándo la regla no alcanza
 
 Los sectores con precios que varían a diario (materias primas, combustible) necesitan actualización frecuente o revisión manual. Y si vendes servicios muy a medida, la automatización útil es la plantilla y el seguimiento, no el cálculo.
 

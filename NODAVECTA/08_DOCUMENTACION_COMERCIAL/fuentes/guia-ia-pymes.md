@@ -17,7 +17,7 @@ Cuando una empresa dice «queremos meter IA», suele referirse a tres cosas dist
 | Modelos que leen o clasifican | Extraen datos o categorías de texto e imágenes | Leer una factura de diseño variable | Se equivoca con seguridad aparente |
 | Modelos de lenguaje generativos | Redactan, resumen, responden | Borrador de respuesta a un cliente | Puede inventar datos verosímiles |
 
-La regla de oro: **use reglas donde haya reglas** y reserve la IA para lo desordenado. Más en [IA o reglas](https://nodavecta.es/recursos/ia-o-reglas/).
+La regla de oro: **usa reglas donde haya reglas** y reserva la IA para lo desordenado. Más en [IA o reglas](https://nodavecta.es/recursos/ia-o-reglas/).
 
 ## Cómo repartir el trabajo
 
@@ -61,20 +61,20 @@ El precio de la API del modelo suele ser la parte pequeña. Lo que pesa:
 |---|---|
 | Ordenar datos y documentos | Sin ello la calidad no llega |
 | Construir validaciones y revisión | Es lo que evita el daño |
-| Evaluar con casos reales | Sin un conjunto de prueba no sabe si mejora o empeora |
+| Evaluar con casos reales | Sin un conjunto de prueba no sabes si mejora o empeora |
 | Mantener | Los modelos cambian y se retiran |
 
 En nuestro catálogo, los proyectos con IA más ambiciosos se estiman entre varios miles y más de 14.000 € de implantación. Un asistente sobre documentación, por ejemplo, entre 5.300 y 12.000 €, más 25 a 150 € al mes de terceros. Son hipótesis, no presupuestos.
 
 ## Riesgos que hay que tratar desde el primer día
 
-**Instrucciones escondidas.** Un correo o un PDF puede contener órdenes dirigidas al modelo. La defensa real no es un filtro de palabras sino limitar permisos y exigir aprobación. Lea [inyección de instrucciones](https://nodavecta.es/recursos/inyeccion-de-instrucciones/).
+**Instrucciones escondidas.** Un correo o un PDF puede contener órdenes dirigidas al modelo. La defensa real no es un filtro de palabras sino limitar permisos y exigir aprobación. Lee [inyección de instrucciones](https://nodavecta.es/recursos/inyeccion-de-instrucciones/).
 
-**Datos personales.** No pegue datos de clientes o empleados en herramientas gratuitas sin contrato. Revise encargado, ubicación y conservación: [RGPD en automatizaciones](https://nodavecta.es/recursos/rgpd-en-automatizaciones/).
+**Datos personales.** No pegues datos de clientes o empleados en herramientas gratuitas sin contrato. Revisa encargado, ubicación y conservación: [RGPD en automatizaciones](https://nodavecta.es/recursos/rgpd-en-automatizaciones/).
 
-**Invención.** Exija fuente citada o revisión antes de enviar.
+**Invención.** Exige fuente citada o revisión antes de enviar.
 
-**Dependencia.** Documente la lógica fuera de la herramienta.
+**Dependencia.** Documenta la lógica fuera de la herramienta.
 
 ## Lo que exige la norma a 28 de diciembre de 2026
 
@@ -85,7 +85,7 @@ En nuestro catálogo, los proyectos con IA más ambiciosos se estiman entre vari
 | 2 de diciembre de 2027 | Alto riesgo del anexo III (empleo, educación y otros), tras el aplazamiento de 2026 |
 | 2 de agosto de 2028 | IA integrada en productos regulados |
 
-En la práctica: haga un **inventario de una hoja** (herramienta, para qué, quién, qué datos, proveedor), forme a quien la usa y anote quién asistió, y presente cualquier asistente como IA desde el primer mensaje.
+En la práctica: haz un **inventario de una hoja** (herramienta, para qué, quién, qué datos, proveedor), forma a quien la usa y anota quién asistió, y presenta cualquier asistente como IA desde el primer mensaje.
 
 > [!LEGAL]
 > Resumen divulgativo a la fecha indicada. La clasificación de un sistema y las obligaciones concretas requieren análisis jurídico.
@@ -102,4 +102,4 @@ En la práctica: haga un **inventario de una hoja** (herramienta, para qué, qui
 Criterio de éxito: se escribe **antes** de probar. Por ejemplo, «categoría correcta en al menos 9 de cada 10 y ningún envío sin revisar».
 
 > [!CTA]
-> ¿Quiere saber si su caso necesita IA o basta con reglas? [Conversación inicial](https://nodavecta.es/contacto/) sin coste, o pruebe el [selector](https://nodavecta.es/herramientas/selector/).
+> ¿Quieres saber si tu caso necesita IA o basta con reglas? [Conversación inicial](https://nodavecta.es/contacto/) sin coste, o prueba el [selector](https://nodavecta.es/herramientas/selector/).

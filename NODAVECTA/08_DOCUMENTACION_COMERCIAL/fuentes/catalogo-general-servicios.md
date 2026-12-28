@@ -11,12 +11,12 @@ aviso: Precios orientativos sin IVA, propuestos para validar en mercado. Ejemplo
 
 Aquí están los **servicios** que se contratan. Las soluciones concretas (118 automatizaciones con su flujo y sus excepciones) están en el catálogo detallado y en la [web](https://nodavecta.es/soluciones/).
 
-| Si usted | Empiece por | Desembolso inicial |
+| Si tú | Empieza por | Desembolso inicial |
 |---|---|---|
-| No sabe por dónde empezar | Conversación y Diagnóstico NODA | 0 € y 550 € |
-| Tiene varios departamentos con fricción | Auditoría de procesos | desde 1.700 € |
-| Ya tiene identificada la tarea | Piloto | desde 1.900 € |
-| Quiere conectar varios sistemas | Proyecto | desde 5.200 € |
+| No sabes por dónde empezar | Conversación y Diagnóstico NODA | 0 € y 550 € |
+| Tienes varios departamentos con fricción | Auditoría de procesos | desde 1.700 € |
+| Ya tienes identificada la tarea | Piloto | desde 1.900 € |
+| Quieres conectar varios sistemas | Proyecto | desde 5.200 € |
 
 ```flujo
 inicio: Conversación inicial de 20 minutos
@@ -42,7 +42,7 @@ Veinte minutos para entender la tarea o la preocupación. Salida: una opinión s
 | Informe, matriz y hoja de ruta | |
 | Sesión de devolución de 45 minutos | |
 
-**Recibe:** una lista ordenada de qué automatizar, qué simplificar y qué dejar como está. **Condición:** se descuenta el 50 % si contrata un piloto en 60 días.
+**Recibes:** una lista ordenada de qué automatizar, qué simplificar y qué dejar como está. **Condición:** se descuenta el 50 % si contratas un piloto en 60 días.
 
 ### Auditoría de procesos · desde 1.700 €
 
@@ -94,7 +94,7 @@ La formación incluye normas de uso de IA, útiles para las medidas de alfabetiz
 
 Ningún plan incluye guardia 24/7. Detalles en el documento de mantenimiento.
 
-## Qué necesitamos de usted
+## Qué necesitamos de ti
 
 | Antes de empezar | Durante | Al entregar |
 |---|---|---|
@@ -103,7 +103,7 @@ Ningún plan incluye guardia 24/7. Detalles en el documento de mantenimiento.
 
 ## Condiciones que aplican a todo
 
-- Precios sin IVA. Licencias y consumos de terceros los paga y contrata el cliente, a su nombre.
+- Precios sin IVA. Licencias y consumos de terceros los pagas y contratas tú, a tu nombre.
 - Criterios de aceptación escritos antes de construir.
 - Defecto es que no hace lo acordado; cambio es pedir algo distinto y se presupuesta aparte.
 - Protección de datos: encargo de tratamiento cuando proceda.
@@ -112,4 +112,4 @@ Ningún plan incluye guardia 24/7. Detalles en el documento de mantenimiento.
 > Este catálogo describe la oferta; no es un contrato. Las condiciones contractuales deben revisarse antes de usarse.
 
 > [!CTA]
-> Pida un presupuesto con su tarea, volumen y sistemas: [formulario](https://nodavecta.es/presupuesto/) o [conversación inicial](https://nodavecta.es/contacto/). [EMAIL DE CONTACTO]
+> Pide un presupuesto con tu tarea, volumen y sistemas: [formulario](https://nodavecta.es/presupuesto/) o [conversación inicial](https://nodavecta.es/contacto/). [EMAIL DE CONTACTO] · Sergio Laviña Pérez, al frente de Nodavecta.

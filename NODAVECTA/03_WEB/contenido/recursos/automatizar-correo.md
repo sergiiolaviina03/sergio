@@ -7,6 +7,7 @@ cluster: ventas-y-clientes
 keyword: automatizar correo electrónico empresa
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: automatizar-atencion-cliente,inyeccion-de-instrucciones,rgpd-en-automatizaciones
 ---
 Automatizar correo no significa responder solo. Lo útil es clasificar lo que entra, asignarlo a quien toca, extraer datos a tus sistemas, preparar borradores y avisar de lo que lleva demasiado tiempo sin respuesta. El envío sin revisión solo para acuses de recibo y mensajes de estado, donde equivocarse cuesta poco.
@@ -80,7 +81,7 @@ Define un plazo por categoría (por ejemplo, incidencias en 4 horas laborables, 
 
 Mantén el acceso al buzón original: si algo falla, el equipo debe poder trabajar como antes en cinco minutos.
 
-## Preguntas habituales
+## Proveedores, borradores y adjuntos
 
 ### ¿Funciona con Gmail y Outlook?
 
@@ -103,7 +104,37 @@ Comprueba estos puntos con el equipo:
 - [ ] El componente que lee correos no puede enviar ni borrar sin aprobación.
 - [ ] Se sabe cómo volver al método anterior.
 
-## Límites
+## Cómo medir el acierto antes de confiar
+
+Toma 200 mensajes reales anonimizados y etiquétalos a mano. Pasa el clasificador y construye una tabla de aciertos por categoría. No mires solo el porcentaje global. Ejemplo ficticio: acierta 176 de 200 (88 %), pero en quejas solo 6 de 12 (50 %). El 88 % suena bien y el fallo está donde más duele. Decide por categoría: las que aciertan casi siempre pueden enrutarse solas; las que no, pasan por una persona.
+
+## Reglas de seguridad que no dependen del modelo
+
+- Ningún envío a una dirección que solo aparece en el cuerpo del mensaje.
+- Adjuntos ejecutables, a cuarentena sin abrir.
+- Cambios de cuenta bancaria, marcados y verificados por teléfono conocido.
+- Máximo de un acuse automático por hilo y día.
+- Lista de remitentes para los que nunca se responde solo (autoridades, abogados, quejas en curso).
+
+Son condiciones que un programa comprueba igual cada vez, a diferencia de lo que decida un modelo.
+
+## Casos límite
+
+Los correos largos con respuestas anteriores incluidas confunden la clasificación: recorta las citas antes de analizar, pero conserva el original. Un mismo mensaje puede pedir dos cosas, por ejemplo una factura y un cambio de dirección; crea dos tareas vinculadas. Los mensajes en otro idioma necesitan su propia prueba, y los remitentes desconocidos que piden información sensible van a la cola manual aunque parezcan legítimos.
+
+## Qué se conserva y cuánto tiempo
+
+La automatización suele crear copias: la del buzón, la de la plataforma, la del registro de ejecuciones y la de la tarea. Anota cada una y su plazo de borrado. Reduce al mínimo lo que se guarda en los registros de ejecución, que son lo que más gente puede ver. Si alguien pide que se borren sus datos, debes saber dónde están todos.
+
+## Implantación con un responsable
+
+Antes de activar, nombra quién revisa la cola de dudosos y en qué plazo. Sin esa persona, los mensajes difíciles envejecen en silencio, que es justo lo que se quería evitar. Revisa una vez por semana los errores de clasificación y apúntalos con su causa: remitente nuevo, asunto ambiguo, adjunto escaneado. Los tres motivos más repetidos se corrigen primero.
+
+## Cuánto vale la pena invertir
+
+Con el ejemplo de 22,4 horas liberadas al mes y un coste ficticio de 22 €/h, el techo son 493 € mensuales, y solo si esas horas se usan. Resta el consumo del servicio y la revisión. Si el resultado es pequeño, quédate con reglas y plantillas: cuestan poco y no hay modelo que vigilar.
+
+## Dónde falla la clasificación
 
 La clasificación falla con hilos largos, adjuntos escaneados o ironía. Algunos proveedores limitan envíos y peticiones. Y si el problema es que nadie tiene tiempo para contestar, clasificar más rápido no basta.
 

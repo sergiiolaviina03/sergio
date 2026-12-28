@@ -7,6 +7,7 @@ cluster: metodo
 keyword: errores al automatizar
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: excepciones-en-automatizacion,mantenimiento-de-automatizaciones,que-automatizar-primero
 ---
 El error más caro es automatizar un proceso que nadie ha definido. Le siguen no probar con casos reales, no vigilar que sigue funcionando y depender de una sola persona que entiende el montaje. Casi todos se evitan antes de escribir una línea, con un mapa, unos criterios de aceptación y un dueño.
@@ -106,7 +107,34 @@ Si ya hay flujos en marcha, haz esta pasada:
 - [ ] Mira qué cuentas usa y si siguen siendo de la empresa.
 - [ ] Apaga o documenta los que nadie reconozca.
 
-## Límites
+## Cómo probar un fallo a propósito
+
+La mayoría de los problemas se descubren el día que fallan. Puedes adelantarlos con cuatro pruebas sencillas antes de publicar, anotando lo que ocurre en cada una:
+
+1. **Corta el destino** (o usa credenciales erróneas en pruebas) y mira quién recibe el aviso y en cuánto tiempo.
+2. **Envía el mismo caso dos veces** y comprueba que no hay dos registros.
+3. **Entrega un dato mal formado**: fecha imposible, importe con texto, campo vacío.
+4. **Apágalo a mitad de un lote** y reprocesa: no deberían quedar huecos ni duplicados.
+
+Si alguna prueba no se puede ejecutar porque no hay entorno de pruebas, eso ya es un hallazgo.
+
+## El coste de no conciliar
+
+Volvamos al ejemplo de los pedidos. Con 4 fallos diarios no detectados y 10 días hábiles, 40 pedidos sin preparar. Si cada uno cuesta, por ejemplo, 15 € entre reenvío, descuento y llamada (cifra supuesta), son 600 €, sin contar la confianza perdida. La conciliación diaria, en cambio, pide quizá cinco minutos: unos 100 minutos al mes con 20 días laborables. La comparación rara vez falla, siempre que alguien mire el resultado.
+
+## Señales tempranas en la primera semana
+
+Durante los primeros días, revisa cada mañana tres cifras: casos que entraron, casos que terminaron y casos en revisión. Compáralas con lo que esperabas. Un número de excepciones muy superior al de las pruebas indica que la muestra no era representativa; uno muy inferior puede indicar que las reglas son demasiado laxas y dejan pasar errores. Ambas cosas se corrigen mejor el día tres que el mes tres.
+
+## Qué documentar aunque nadie lo pida
+
+Basta una página por flujo: para qué sirve, qué lo inicia, qué sistemas toca, qué datos personales pasan, dónde se ven los errores, cómo se para y quién decide. Si no cabe en una página, probablemente el flujo haga demasiadas cosas. La documentación larga que nadie actualiza es casi tan mala como no tener ninguna.
+
+## Errores de equipo
+
+Hay fallos que no son técnicos: nadie avisó a quien hacía la tarea de que cambiaría, la formación fue una demostración de diez minutos o el responsable se fue sin suplente. Antes de entregar, pide a la persona que usará el flujo que explique cómo sabe que algo ha ido mal y qué haría. Si no puede, falta un paso de la implantación, no del código.
+
+## Riesgos que esta lista no cubre
 
 Esta lista no cubre riesgos sectoriales (sanidad, finanzas, datos de menores) que exigen análisis específico. Tampoco sustituye una revisión de seguridad.
 

@@ -176,5 +176,5 @@ D: 10,20
 HY: 260,5,1,18
 IND: Mensajes por cita / Ausencias / Citas creadas fuera de horario
 AMP: Recordatorio previo / Lista de espera para huecos anulados
-E: EJEMPLO FICTICIO: «¿tenéis el viernes por la tarde para la revisión?» recibe dos huecos y la cita se crea al responder «el de las 17:30».
+E: EJEMPLO FICTICIO: «¿hay hueco el viernes por la tarde para la revisión?» recibe dos huecos y la cita se crea al responder «el de las 17:30».
 N: 5,3,3,3,3,3

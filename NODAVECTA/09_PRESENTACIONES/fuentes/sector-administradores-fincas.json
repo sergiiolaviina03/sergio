@@ -3,16 +3,37 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Despachos que gestionan comunidades de propietarios, con incidencias, juntas y cuotas. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Vecinos informados y acuerdos que se cumplen.",
+   "notas": "Despachos que gestionan comunidades de propietarios, con incidencias, juntas y cuotas. Abrir preguntando qué situación te suena más. Propuesta de valor: Vecinos informados y acuerdos que se cumplen.",
    "kicker": "Automatización por sector",
    "titulo": "Administradores de fincas",
    "sub": "Una avería, un expediente, un responsable, aunque llamen seis vecinos."
   },
   {
+   "tipo": "hub",
+   "notas": "Preguntar cuál fue la última junta y cuánto tardó el acta en salir. Es un escenario típico, no un cliente real.",
+   "kicker": "Administradores de fincas · escenario típico",
+   "titulo": "Una avería, un expediente",
+   "centro": "Expediente de la comunidad",
+   "fuentes": [
+    "Llamadas de vecinos",
+    "Correo",
+    "Formulario",
+    "Junta de propietarios",
+    "Proveedores",
+    "Banco"
+   ],
+   "salidas": [
+    "Aviso agrupado",
+    "Acuerdos en tareas",
+    "Remesa revisada"
+   ],
+   "pie": "Se agrupa lo repetido; nada se envía sin que lo revises."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Incidencias repetidas por varios vecinos; Juntas que consumen semanas; Remesas y morosidad; Ofertas de proveedores difíciles de comparar. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Incidencias repetidas por varios vecinos; Juntas que consumen semanas; Remesas y morosidad; Ofertas de proveedores difíciles de comparar. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "La misma avería, seis llamadas",
    "puntos": [
     {
      "t": "Avisos repetidos",
@@ -30,26 +51,32 @@
      "t": "Ofertas difíciles",
      "d": "La comunidad decide sin poder comparar"
     }
-   ]
+   ],
+   "forma": "rejilla"
   },
   {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Registro único de averías; Convocatorias y acuerdos como tareas; Remesa validada; Comparativa de presupuestos.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "Seis vecinos llaman por la misma avería",
-    "El acta y las tareas se hacen a mano",
-    "La remesa se revisa recibo a recibo",
-    "Comparar ofertas lleva una tarde"
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Ley de Propiedad Horizontal: plazos, mayorías y formas de notificación que valida el administrador"
+    ],
+    [
+     "Datos de morosos solo en los supuestos permitidos"
+    ],
+    [
+     "Videovigilancia y accesos fuera del alcance sin análisis específico"
+    ],
+    [
+     "Deber de confidencialidad hacia cada comunidad"
+    ]
    ],
-   "despues": [
-    "Una avería, un expediente",
-    "Acuerdos convertidos en tareas",
-    "Remesa validada antes de enviar",
-    "Comparativa en la misma tabla"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "flujo",
@@ -85,35 +112,6 @@
    "pie": "Decide una persona: El agente fija la prioridad final y es dueño de la respuesta."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Convocatorias, actas y acuerdos de comunidades",
-     "Preparar juntas, certificar envíos y seguir acuerdos consume semanas al año.",
-     "El administrador redacta acuerdos definitivos y firma junto al presidente."
-    ],
-    [
-     "Generación de remesas SEPA con control previo",
-     "Preparar el fichero de domiciliaciones a mano provoca cargos a bajas, IBAN erróneos y devoluciones.",
-     "Gerencia aprueba los totales y sube el fichero al banco con sus credenciales; el sistema no las guarda."
-    ],
-    [
-     "Emisión periódica de facturas de cuotas",
-     "Cada primero de mes se generan a mano las mismas cuotas y siempre se escapa un alta o una baja.",
-     "Una persona revisa el resumen de variaciones y lanza la emisión."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 06-incidencias: Clasifica cada incidencia, calcula la fecha límite en horario laborable, agrupa repetidas y marca las vencidas. En la ejecución: 8 avisos · 3 vencidas · 3 escalados nuevos. Decir en voz alta: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija. Clasificación por palabras clave; los casos sin señal van a una persona. No envía avisos: los prepara. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 06 · datos ficticios",
@@ -126,8 +124,44 @@
    "pie": "Datos ficticios. Límite: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Convocatorias, actas y acuerdos de comunidades: decide una persona: El administrador redacta acuerdos definitivos y firma junto al presidente. Generación de remesas SEPA con control previo: decide una persona: Gerencia aprueba los totales y sube el fichero al banco con sus credenciales; el sistema no las guarda. Emisión periódica de facturas de cuotas: decide una persona: Una persona revisa el resumen de variaciones y lanza la emisión. Comparación de presupuestos de proveedores: decide una persona: La adjudicación la decide el comprador o la comunidad.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Registro único de incidencias desde cualquier canal",
+     "x": 0.7954545454545454,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Convocatorias, actas y acuerdos de comunidades",
+     "x": 0.45454545454545453,
+     "y": 0.27272727272727276
+    },
+    {
+     "t": "Generación de remesas SEPA con control previo",
+     "x": 0.7954545454545454,
+     "y": 0.18181818181818177
+    },
+    {
+     "t": "Emisión periódica de facturas de cuotas",
+     "x": 0.7954545454545454,
+     "y": 0.27272727272727276
+    },
+    {
+     "t": "Comparación de presupuestos de proveedores",
+     "x": 0.5681818181818181,
+     "y": 0.5454545454545455
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,35 +174,11 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.100",
-     "t": "€ de implantación, desde; terceros 10 a 60 €/mes"
+     "n": "2.100 €",
+     "t": "de implantación, desde; terceros 10 a 60 €/mes"
     }
    ],
    "pie": "Con decenas de comunidades, las horas por junta y por avería son la partida principal; hay que medir ambas en un mes representativo. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
-  },
-  {
-   "tipo": "tabla",
-   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
-   "kicker": "Lo que hay que respetar",
-   "titulo": "Condiciones que fijamos por escrito",
-   "filas": [
-    [
-     "Antes de tocar datos reales"
-    ],
-    [
-     "Ley de Propiedad Horizontal: plazos, mayorías y formas de notificación que valida el administrador"
-    ],
-    [
-     "Datos de morosos solo en los supuestos permitidos"
-    ],
-    [
-     "Videovigilancia y accesos fuera del alcance sin análisis específico"
-    ],
-    [
-     "Deber de confidencialidad hacia cada comunidad"
-    ]
-   ],
-   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
   },
   {
    "tipo": "cierre",

@@ -713,7 +713,7 @@
     "12-informe-direccion",
     "14-aprobaciones"
    ],
-   "mensaje_comercial": "El informe se monta solo; las conclusiones siguen siendo vuestras.",
+   "mensaje_comercial": "El informe se monta solo; las conclusiones siguen siendo tuyas.",
    "argumento_economico": "25 informes a 2,5 horas son más de 60 horas al mes; aun dejando 30 minutos de análisis, la diferencia es relevante.",
    "limitaciones": [
     "Accesos a cuentas de clientes con permisos mínimos y revocables",

@@ -3,16 +3,60 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Operadores de almacén, preparación de pedidos y última milla. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Que cada bulto tenga un dato fiable desde el muelle hasta la firma.",
+   "notas": "Operadores de almacén, preparación de pedidos y última milla. Abrir preguntando qué situación te suena más. Propuesta de valor: Que cada bulto tenga un dato fiable desde el muelle hasta la firma.",
    "kicker": "Automatización por sector",
    "titulo": "Logística y almacenaje",
    "sub": "La diferencia se anota en el muelle, no en la reclamación del mes siguiente."
   },
   {
+   "tipo": "carriles",
+   "notas": "Preguntar cuándo descubrieron la última falta: el mismo día o semanas después. Es un escenario típico, no un cliente real.",
+   "kicker": "Logística y almacenaje · escenario típico",
+   "titulo": "Una recepción con diferencias",
+   "carriles": [
+    "Muelle",
+    "Flujo",
+    "Oficina"
+   ],
+   "pasos": [
+    {
+     "c": 0,
+     "t": "Lee el bulto",
+     "h": false
+    },
+    {
+     "c": 1,
+     "t": "Compara con el pedido",
+     "h": false
+    },
+    {
+     "c": 1,
+     "t": "Marca la falta",
+     "h": false
+    },
+    {
+     "c": 2,
+     "t": "Decide reclamar",
+     "h": true
+    },
+    {
+     "c": 1,
+     "t": "Vigila el plazo",
+     "h": false
+    },
+    {
+     "c": 2,
+     "t": "Cierra y factura",
+     "h": true
+    }
+   ],
+   "pie": "La incidencia se registra una vez, con foto, plazo y responsable."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Recepciones sin contraste; Consultas de estado; Ficheros de clientes en formatos distintos; Incidencias sin trazabilidad. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Recepciones sin contraste; Consultas de estado; Ficheros de clientes en formatos distintos; Incidencias sin trazabilidad. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Cuando nadie puede demostrar qué pasó",
    "puntos": [
     {
      "t": "Recepción sin contraste",
@@ -30,26 +74,8 @@
      "t": "Incidencias sin rastro",
      "d": "No se puede demostrar qué pasó"
     }
-   ]
-  },
-  {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Contraste en muelle de lo recibido; Importación validada; Prueba de entrega digital; Escalado de incidencias.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "El bulto entra sin comparar con el pedido",
-    "El cliente llama para saber dónde está",
-    "Cada cliente envía su fichero a su manera",
-    "La incidencia se cuenta de palabra"
    ],
-   "despues": [
-    "Contraste en muelle al recibir",
-    "Estado consultable",
-    "Importación validada",
-    "Registro con plazo y escalado"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "forma": "columnas"
   },
   {
    "tipo": "flujo",
@@ -85,35 +111,6 @@
    "pie": "Decide una persona: El mozo o responsable acepta, rechaza o acepta con reserva."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Importación validada de ficheros de terceros",
-     "Cada proveedor o compañía manda su fichero y las importaciones fallan o meten basura.",
-     "El responsable decide sobre rechazos y altas."
-    ],
-    [
-     "Seguimiento de envíos y prueba de entrega",
-     "Para facturar hay que reunir albaranes firmados que llegan tarde o se pierden.",
-     "Tráfico resuelve rechazos y reclamaciones."
-    ],
-    [
-     "Priorización y escalado por plazos de servicio",
-     "Lo urgente compite con lo trivial y el incumplimiento se descubre cuando el cliente protesta.",
-     "El responsable de servicio decide reasignaciones y excepciones de plazo."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 06-incidencias: Clasifica cada incidencia, calcula la fecha límite en horario laborable, agrupa repetidas y marca las vencidas. En la ejecución: 8 avisos · 3 vencidas · 3 escalados nuevos. Decir en voz alta: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija. Clasificación por palabras clave; los casos sin señal van a una persona. No envía avisos: los prepara. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 06 · datos ficticios",
@@ -126,8 +123,44 @@
    "pie": "Datos ficticios. Límite: Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Importación validada de ficheros de terceros: decide una persona: El responsable decide sobre rechazos y altas. Seguimiento de envíos y prueba de entrega: decide una persona: Tráfico resuelve rechazos y reclamaciones. Priorización y escalado por plazos de servicio: decide una persona: El responsable de servicio decide reasignaciones y excepciones de plazo. Consulta automática del estado de pedidos y envíos: decide una persona: Atención al cliente actúa en retrasos y extravíos.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Recepción de mercancía con comprobación contra pedido",
+     "x": 0.5681818181818181,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Importación validada de ficheros de terceros",
+     "x": 0.6818181818181818,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Seguimiento de envíos y prueba de entrega",
+     "x": 0.5681818181818181,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Priorización y escalado por plazos de servicio",
+     "x": 0.7954545454545454,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Consulta automática del estado de pedidos y envíos",
+     "x": 0.9090909090909091,
+     "y": 0.6363636363636362
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +173,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "3.200",
-     "t": "€ de implantación, desde; terceros 5 a 45 €/mes"
+     "n": "3.200 €",
+     "t": "de implantación, desde; terceros 5 a 45 €/mes"
     }
    ],
    "pie": "El valor está en errores evitados y facturación más temprana; hay que medir diferencias de recepción y días de albarán a factura. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
@@ -168,7 +201,7 @@
      "Sin vigilancia individual de rendimiento"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

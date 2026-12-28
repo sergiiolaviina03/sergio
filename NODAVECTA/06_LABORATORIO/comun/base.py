@@ -1,7 +1,7 @@
 """Contexto de ejecución común: registro JSONL, cola de excepciones con decisiones humanas,
 estado persistente (idempotencia), escritura segura de CSV/XLSX y ejecución de motores.
 Solo biblioteca estándar + openpyxl."""
-import csv, hashlib, importlib.util, json, os, re, shutil, sys, time, traceback, unicodedata, uuid, zipfile
+import csv, hashlib, importlib.util, json, os, re, shutil, subprocess, sys, threading, time, traceback, unicodedata, uuid, zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -9,6 +9,9 @@ LAB = Path(__file__).resolve().parents[1]
 MAX_FICHERO = 2 * 1024 * 1024        # 2 MB por fichero de entrada
 MAX_DESCOMPRIMIDO = 20 * 1024 * 1024 # límite para XLSX/DOCX (bombas ZIP)
 MAX_FILAS = 5000
+MAX_ENTRADAS_ZIP = 2000
+SEGUNDOS_PDF = 15
+_CARGA = threading.RLock()
 FICTICIO = 'EJEMPLO FICTICIO'
 
 class EntradaInvalida(Exception):
@@ -16,7 +19,17 @@ class EntradaInvalida(Exception):
 
 # ---------- utilidades ----------
 def sha(data):
-    return hashlib.sha256(data if isinstance(data, bytes) else str(data).encode('utf-8')).hexdigest()
+    return hashlib.sha256(data if isinstance(data, bytes) else str(data).encode('utf-8', 'surrogatepass')).hexdigest()
+
+def sin_surrogados(x):
+    """Un JSON puede traer «\\ud800» suelto, que no se puede escribir en disco: se sustituye."""
+    if isinstance(x, str):
+        return re.sub(r'[\ud800-\udfff]', '?', x)
+    if isinstance(x, list):
+        return [sin_surrogados(v) for v in x]
+    if isinstance(x, dict):
+        return {sin_surrogados(k): sin_surrogados(v) for k, v in x.items()}
+    return x
 
 def norm(texto):
     """Minúsculas, sin acentos ni espacios repetidos."""
@@ -115,14 +128,14 @@ def celda_segura(v):
     """Neutraliza la inyección de fórmulas en CSV/XLSX (OWASP): antepone un apóstrofo."""
     if not isinstance(v, str):
         return v
-    v = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', v)
-    if v[:1] in ('=', '+', '-', '@', '\t', '\r') and not re.fullmatch(r'-?\d+([.,]\d+)?', v):
+    v = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f\ud800-\udfff\ufffe\uffff]', '', v)
+    if v[:1] in ('=', '+', '-', '@', '\t', '\r', '\n', '＝', '＋', '－', '＠') and not re.fullmatch(r'-?\d+([.,]\d+)?', v):
         return "'" + v
     return v
 
 def escribir_csv(ruta, columnas, filas):
     ruta = Path(ruta); ruta.parent.mkdir(parents=True, exist_ok=True)
-    with open(ruta, 'w', newline='', encoding='utf-8-sig') as f:
+    with open(ruta, 'w', newline='', encoding='utf-8-sig', errors='replace') as f:
         w = csv.writer(f, delimiter=';')
         w.writerow([celda_segura(c) for c in columnas])
         w.writerows([[str(c).replace('.', ',') if isinstance(c, float) else celda_segura(c) for c in fila] for fila in filas])
@@ -135,10 +148,14 @@ def leer_csv(ruta):
         raise EntradaInvalida('el fichero está vacío')
     primera = texto.splitlines()[0]
     sep = ';' if primera.count(';') >= primera.count(',') else ','
-    filas = list(csv.DictReader(texto.splitlines(keepends=True), delimiter=sep))
+    try:
+        filas = list(csv.DictReader(texto.splitlines(keepends=True), delimiter=sep, restval=''))
+    except csv.Error as x:
+        raise EntradaInvalida(f'CSV mal formado: {x}')
     if len(filas) > MAX_FILAS:
         raise EntradaInvalida(f'demasiadas filas (máximo {MAX_FILAS})')
-    return [{(k or '_extra').strip().lower(): (v.strip() if isinstance(v, str) else v) for k, v in f.items()} for f in filas]
+    # celdas que faltan quedan vacías y las sobrantes (clave None) se descartan
+    return [{k.strip().lower(): v.strip() for k, v in f.items() if k is not None} for f in filas]
 
 def leer_texto(ruta):
     datos = leer_bytes(ruta)
@@ -163,15 +180,31 @@ def comprobar_zip(ruta):
     leer_bytes(ruta)
     try:
         with zipfile.ZipFile(ruta) as z:
-            if sum(i.file_size for i in z.infolist()) > MAX_DESCOMPRIMIDO:
+            if len(z.infolist()) > MAX_ENTRADAS_ZIP or sum(i.file_size for i in z.infolist()) > MAX_DESCOMPRIMIDO:
                 raise EntradaInvalida('contenido descomprimido excesivo')
     except zipfile.BadZipFile:
         raise EntradaInvalida('fichero ofimático dañado (no es un ZIP válido)')
 
+def texto_pdf(ruta, paginas=10):
+    """Texto de un PDF, extraído en un proceso aparte con tiempo y memoria acotados."""
+    leer_bytes(ruta)
+    try:
+        r = subprocess.run([sys.executable, str(LAB / 'comun/pdf_texto.py'), str(Path(ruta).resolve()), str(paginas)],
+                           capture_output=True, timeout=SEGUNDOS_PDF)
+    except subprocess.TimeoutExpired:
+        raise EntradaInvalida('el PDF tarda demasiado en procesarse (posible fichero malicioso)')
+    if r.returncode == 3:
+        raise EntradaInvalida('contenido descomprimido excesivo')
+    if r.returncode == 5:
+        raise EntradaInvalida(f'más de {paginas} páginas')
+    if r.returncode != 0:
+        raise EntradaInvalida('el PDF está dañado o no es un PDF')
+    return r.stdout.decode('utf-8', 'replace')
+
 def guardar_json(ruta, obj):
     ruta = Path(ruta); ruta.parent.mkdir(parents=True, exist_ok=True)
     tmp = ruta.with_name(ruta.name + '.tmp')
-    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1, default=str), encoding='utf-8')
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1, default=str), encoding='utf-8', errors='replace')
     os.replace(tmp, ruta)
 
 def cargar_json(ruta, defecto):
@@ -219,7 +252,7 @@ class Ctx:
         if datos:
             ev['datos'] = datos
         self.eventos.append(ev)
-        with open(self.salida / 'registro.jsonl', 'a', encoding='utf-8') as f:
+        with open(self.salida / 'registro.jsonl', 'a', encoding='utf-8', errors='replace') as f:
             f.write(json.dumps(ev, ensure_ascii=False, default=str) + '\n')
 
     def excepcion(self, id_, motivo, detalle='', aprobable=True, **datos):
@@ -265,14 +298,19 @@ def demos():
 
 def cargar_motor(slug):
     nombre = 'motor_' + slug.replace('-', '_')
-    if nombre in sys.modules:
-        return sys.modules[nombre]
-    if str(LAB) not in sys.path:
-        sys.path.insert(0, str(LAB))
-    spec = importlib.util.spec_from_file_location(nombre, LAB / slug / 'motor.py')
-    mod = importlib.util.module_from_spec(spec); sys.modules[nombre] = mod
-    spec.loader.exec_module(mod)
-    return mod
+    with _CARGA:   # sin cerrojo, otro hilo podría ver el módulo a medio cargar
+        if nombre in sys.modules:
+            return sys.modules[nombre]
+        if str(LAB) not in sys.path:
+            sys.path.insert(0, str(LAB))
+        spec = importlib.util.spec_from_file_location(nombre, LAB / slug / 'motor.py')
+        mod = importlib.util.module_from_spec(spec); sys.modules[nombre] = mod
+        try:
+            spec.loader.exec_module(mod)
+        except BaseException:
+            del sys.modules[nombre]
+            raise
+        return mod
 
 def ejecutar(slug, entrada=None, salida=None):
     """Ejecuta un motor y devuelve el resultado; persiste resultado.json y excepciones.json."""
@@ -287,7 +325,7 @@ def ejecutar(slug, entrada=None, salida=None):
         ok, res = False, {'mensaje': f'No se ha podido procesar la entrada: {e}'}
         ctx.error('entrada', str(e), e)
     except Exception as e:  # fallo no previsto: se registra y se informa sin ocultarlo
-        ok, res = False, {'mensaje': f'Error no previsto ({type(e).__name__}). Revise la entrada; el detalle está en el registro.'}
+        ok, res = False, {'mensaje': f'Error no previsto ({type(e).__name__}). Revisa la entrada; el detalle está en el registro.'}
         ctx.error('entrada', f'error no previsto: {type(e).__name__}: {e}', e)
         ctx.log('traza', traceback.format_exc()[-1500:], 'ERROR')
     guardar_json(ctx.salida / 'estado.json', ctx.estado)

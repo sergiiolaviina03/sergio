@@ -3,6 +3,7 @@ titulo: Mercado y competencia de la automatización para pymes
 subtitulo: Investigación de escritorio, contraste de precios y recomendación
 tipo: Informe
 version: 1.0
+docx_nivel: 1
 fecha: 2026-12-28
 clasificacion: Interno
 aviso: Precios y normas cambian; verificar antes de citar a un cliente.
@@ -149,35 +150,36 @@ Valoración propia de 1 a 5: es juicio, no medición.
 
 En asesorías, un estudio de Wolters Kluwer indica que el 52 % usa IA generativa a diario y señala como principal freno la exactitud y la verificación de resultados (41 %) [F38]. El argumento no es «usa IA», sino integrar, controlar errores y preparar la factura electrónica. La construcción es la que menos IA usa [F1], lo que puede ser oportunidad o desinterés. Clínicas exige análisis de protección de datos antes de cualquier piloto.
 
-## 9. Modelos de precio y contraste con los precios anteriores (ya sustituidos)
+## 9. Precios vigentes frente a las referencias publicadas
 
-> [!AVISO] Actualización posterior a este contraste: el modelo de costes (14_FINANZAS) mostró pérdidas con piloto a 1.200 € y proyecto a 3.500 €. Los precios vigentes son diagnóstico 550 €, auditoría 1.700 €, piloto desde 1.900 € y proyecto desde 5.200 €.
-> Piloto y proyecto quedan **por encima** de las referencias publicadas que recoge la tabla. La tabla y la recomendación se conservan como contraste: hay que validar los precios vigentes en las primeras conversaciones y, si el mercado los rechaza, reducir alcance antes que vender a pérdida.
+> [!AVISO] Comparación en la misma base: sin IVA
+> Los precios de Nodavecta son **sin IVA**. becai [F20] publica con IVA incluido: aquí sus cifras se dividen entre 1,21 y se redondean (entre paréntesis, la cifra publicada). Las demás fuentes que no indican el impuesto se marcan «IVA no consta» y no deben compararse al céntimo.
+> Los precios vigentes salen del modelo de costes (14_FINANZAS), que mostraba pérdidas con un piloto a 1.200 € y un proyecto a 3.500 €. No están validados con ningún cliente.
 
 Modelos vistos: paquete cerrado, «desde» tras diagnóstico, auditoría descontable, cuota de mantenimiento y tarifa por hora.
 
-| Servicio | Precio | Horas | €/h implícito | Referencia de mercado | Valoración |
+| Servicio | Precio sin IVA | Horas | €/h implícito | Referencia publicada | Lectura |
 |---|---|---|---|---|---|
-| Conversación | 0 € | 0,75 | 0 | Diagnóstico gratuito [F18] | Mantener, con límite |
-| Diagnóstico NODA | 450 € | 6 | 75 | 390 € auditoría básica [F20]; 500 € presencial [F21] | Mantener |
-| Auditoría | desde 1.400 € | 20 | 70 | 790–1.500 € empresa completa [F20] | Mantener; parte alta, justificar con medición |
-| Piloto | desde 1.200 € | 18 | 67 | 250–900 € básico [F16]; 990–1.500 € de entrada [F19] [F18] | Mantener |
-| Proyecto | desde 3.500 € | 52 | 67 | 3.000–5.000 € sistema completo [F17]; 3.490 € paquete superior [F20] | Mantener; riesgo de horas |
-| Cuidado Base | 120 €/mes | 1,5 | 80 | 49 y 79 €/mes [F21] [F20]; 50–150 € [F17] | Explicar qué se entrega |
-| Cuidado Activo | 290 €/mes | 4 | 72,5 | 179 €/mes plan medio [F20] | Vender con informe y plazo |
-| Evolución continua | 590 €/mes | 9 | 65,6 | 399 €/mes plan alto [F20], horas no comparables | Para clientes ya activos |
-| Formación 3 h | 450 € | 3 | 150 | 300–700 € taller de 2–3 h [F20] | Mantener |
-| Hora suelta | 65 € | 1 | 65 | 25–80 € freelance [F15]; 150 € consultoría [F20] | Mantener al lanzar |
+| Conversación | 0 € | 0,75 | 0 | Diagnóstico gratuito [F18] | En línea |
+| Diagnóstico NODA | 550 € | 6 | 92 | 322 € (390 con IVA) auditoría básica [F20]; 500 € presencial, IVA no consta [F21] | Por encima |
+| Auditoría | desde 1.700 € | 20 | 85 | 653–1.240 € (790–1.500 con IVA) [F20] | Por encima: justificar con medición |
+| Piloto | desde 1.900 € | 18 | 106 | 250–900 € básico, IVA no consta [F16]; 990 € más IVA de entrada [F19] | Claramente por encima |
+| Proyecto | desde 5.200 € | 52 | 100 | 3.000–5.000 €, IVA no consta [F17]; 2.884 € (3.490 con IVA) [F20] | Por encima |
+| Cuidado Base | 120 €/mes | 1,5 | 80 | 49 €, IVA no consta [F21]; 65 € (79 con IVA) [F20]; 50–150 € [F17] | En la parte alta |
+| Cuidado Activo | 290 €/mes | 4 | 72,5 | 148 € (179 con IVA) [F20] | Por encima |
+| Evolución continua | 590 €/mes | 9 | 66 | 330 € (399 con IVA) [F20], horas no comparables | Solo clientes activos |
+| Formación 3 h | 450 € | 3 | 150 | 248–579 € (300–700 con IVA) [F20] | En rango |
+| Hora suelta | 65 € | 1 | 65 | 25–80 € autónomo, IVA no consta [F15]; 124 € (150 con IVA) [F20] | En rango |
 
 El €/h implícito es precio entre horas previstas. No incluye captación, preventa ni garantía, así que el ingreso real por hora será menor.
 
 ### Recomendación
 
-1. Contrastar los precios vigentes en 10 a 15 conversaciones reales antes de fijarlos.
+1. Contrastar los precios vigentes en 10 a 15 conversaciones reales antes de darlos por buenos.
 2. Publicar siempre «sin IVA; licencias y consumos aparte».
-3. Registrar horas reales desde el primer proyecto. Si el de 3.500 € supera 52 h, subir el «desde» o recortar alcance: 4 sistemas, entorno de pruebas, documentación y 60 días de defectos es mucho para ese precio.
+3. Registrar las horas reales desde el primer proyecto. Si un proyecto de 5.200 € supera las 52 h, subir el «desde» o recortar alcance.
 4. Cuidado Base: las 1,5 h incluyen la revisión mensual; pactar qué ocurre al superarlas. Si se rechaza por precio, estudiar una vigilancia solo con alertas en torno a 60–80 €/mes (**propuesta, no añadida a los datos**).
-5. Revisar la tarifa hacia 70–75 € tras tres a cinco proyectos con horas medidas.
+5. Si el mercado rechaza los precios, reducir alcance antes que vender a pérdida.
 6. Mantener el descuento del 50 % del diagnóstico.
 
 ## 10. Ingresos recurrentes
@@ -197,8 +199,8 @@ Hipótesis para preparar conversaciones; no son respuestas recogidas a clientes.
 | «No sé qué automatizar» | Diagnóstico con Índice NODA | Informe de ejemplo rotulado |
 | «Mi programa ya lo hace» | Lo comprobamos primero y, si es así, se configura | Comparador |
 | «Me da miedo la IA con mis datos» | Reglas donde bastan, decisión humana y contrato de encargo | Página de seguridad |
-| «No tenéis referencias» | Cierto: empezamos. Piloto acotado y aceptación por escrito | Demostraciones y entregables |
-| «¿Y si desaparecéis?» | Cuentas a tu nombre, documentación y exportación de flujos | Plan de reversión |
+| «No tienes referencias» | Cierto: estamos empezando. Piloto acotado y aceptación por escrito | Demostraciones y entregables |
+| «¿Y si desapareces?» | Cuentas a tu nombre, documentación y exportación de flujos | Plan de reversión |
 | «¿Hay subvención?» | Hoy no vemos convocatoria abierta de Kit Digital | Fuente oficial al día |
 
 ## 12. Próximos pasos

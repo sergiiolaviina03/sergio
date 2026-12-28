@@ -7,6 +7,7 @@ cluster: priorizacion-y-retorno
 keyword: qué automatizar primero
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: mapear-un-proceso,calcular-roi-automatizacion,errores-al-automatizar
 ---
 Empieza por una tarea que se repita muchas veces, siga reglas que tu equipo sabe explicar, use datos que ya estén en formato digital y cuyo fallo se pueda corregir sin daño grave. No empieces por la que más molesta ni por la más vistosa. La primera automatización tiene que demostrar que el método funciona en tu casa, y para eso conviene que sea acotada y medible.
@@ -67,9 +68,9 @@ El veto importa: si el riesgo es 5 o la disponibilidad de datos es 1, no se prop
 
 Si fallan dos o más, sigue buscando.
 
-## Errores reales que vemos en este momento
+## Errores frecuentes al elegir
 
-**Elegir un proceso que va a cambiar.** Si en tres meses cambiáis de programa de facturación, lo construido sobre el antiguo se tira.
+**Elegir un proceso que va a cambiar.** Si en tres meses cambias de programa de facturación, lo construido sobre el antiguo se tira.
 
 **Medir solo tiempo.** Una tarea de dos minutos que provoca reclamaciones cuando falla puede valer más que una de una hora mensual.
 
@@ -86,6 +87,43 @@ Un proceso por debajo de 50 no se archiva: se anota qué le falta. Si puntúa ba
 ### ¿Y si dos procesos empatan?
 
 Elige el que tenga un responsable con tiempo para probarlo y el que antes dé una respuesta: un flujo que se ejecuta a diario se valida en dos semanas; uno mensual necesita varios meses para acumular casos.
+
+## Cómo se asigna cada nota sin discutir
+
+La puntuación solo sirve si dos personas llegan a números parecidos. Antes de puntuar, escribe junto a cada criterio qué significa un 1, un 3 y un 5 en tu empresa. Estas anclas son un ejemplo que puedes copiar y ajustar:
+
+| Criterio | 1 | 3 | 5 |
+|---|---|---|---|
+| Frecuencia | Una vez al año | Semanal | Varias veces al día |
+| Tiempo por vez | Menos de 2 min | Entre 10 y 20 min | Más de 1 h |
+| Volumen al mes | Menos de 20 | Entre 100 y 300 | Más de 1.000 |
+| Errores | Casi nunca | Uno al mes con arreglo | Semanales o caros |
+| Datos | Papel o sin acceso | Excel o PDF con texto | Sistema con API |
+| Riesgo si falla | Molestia interna | Retraso a un cliente | Daño legal, económico o a personas |
+
+Puntúa primero cada persona por su cuenta y compara después. Si en un criterio hay dos puntos de diferencia, no hagas la media: averigua qué sabe una que la otra desconoce. Suele aparecer una excepción que cambia el diseño.
+
+## Cuando el veto cambia la decisión
+
+Supón (hipotético) una tercera tarea, C: enviar a la gestoría los partes de baja del personal. Frecuencia 3, tiempo 2, volumen 2, errores 3, estabilidad 5, datos 4, retorno 3, complejidad 1 y riesgo 5. La suma es 5 + 2,5 + 2,5 + 5 + 15 + 7,5 + 7,5 + 10 + 0 = **55**. Queda en la banda «con condiciones», pero aunque subiera a 80 el riesgo 5 impediría proponer un piloto sin análisis específico: hay datos de salud y un envío equivocado no se deshace. La salida razonable es automatizar solo el aviso interno de que hay un parte pendiente, sin adjuntar el documento.
+
+## Si la nota cambia al mover un punto
+
+Antes de decidir entre dos candidatos cercanos, haz una prueba de sensibilidad. Baja un punto el retorno y la estabilidad del ganador, que son los criterios que más suelen estar inflados por optimismo. En la tarea A del ejemplo, pasar el retorno de 4 a 3 y la estabilidad de 5 a 4 resta 3,75 + 3,75 = 7,5 puntos y la deja en 68,75, por debajo del umbral de 70. Eso no la descarta, pero te obliga a confirmar las dos cosas con datos antes de gastar: el retorno midiendo minutos y la estabilidad preguntando qué ha cambiado en el proceso este año.
+
+## Plantilla de decisión en una página
+
+Copia estos campos en una hoja y rellena uno por candidato:
+
+- **Tarea en una frase**, con su disparador y su resultado.
+- **Puntuación** y fecha, con quién puntuó.
+- **Veto:** sí o no, y por qué.
+- **Línea base:** veces al mes, minutos por vez y errores del último mes.
+- **Primera acción:** quitar un paso, usar una función que ya pagas, plantilla, o piloto.
+- **Criterio de parada:** qué resultado te haría abandonar.
+- **Revisión:** fecha concreta.
+
+La columna de primera acción evita el error más común: dar por hecho que toda puntuación alta pide software. A veces la tarea que mejor puntúa se resuelve activando las facturas recurrentes de tu programa, y entonces el piloto puede ser otro.
 
 ## Límites de este método
 

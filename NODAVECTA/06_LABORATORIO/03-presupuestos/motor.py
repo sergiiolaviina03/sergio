@@ -17,6 +17,7 @@ META = {
 MARGEN_MINIMO = 0.30
 IMPORTE_APROBACION = 3000.0
 IVA = 0.21
+MAX_TARIFA, MAX_LINEAS = 1000, 100
 
 def cargar_tarifa(ruta):
     filas = leer_csv(ruta)
@@ -28,6 +29,8 @@ def cargar_tarifa(ruta):
             raise EntradaInvalida(f'tarifa.csv, línea {i}: {e}')
     if not t:
         raise EntradaInvalida('la tarifa está vacía')
+    if len(t) > MAX_TARIFA:
+        raise EntradaInvalida(f'tarifa demasiado grande (máximo {MAX_TARIFA} artículos)')
     return t
 
 def localizar(texto, tarifa):
@@ -65,6 +68,8 @@ def motor(ctx):
     for f in solicitudes:
         try:
             cab, lineas = parsear(leer_texto(f))
+            if len(lineas) > MAX_LINEAS or any(len(d) > 200 for _, d in lineas):
+                raise EntradaInvalida(f'solicitud desmesurada (máximo {MAX_LINEAS} líneas de 200 caracteres)')
         except (EntradaInvalida, ValueError) as e:
             ctx.error(f.name, str(e), e); continue
         faltan = [k for k in ('cliente', 'email') if not cab.get(k)]

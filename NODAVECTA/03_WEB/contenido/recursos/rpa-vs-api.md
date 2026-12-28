@@ -7,14 +7,15 @@ cluster: tecnologias
 keyword: rpa vs api
 intencion: comparar
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: webhooks-explicados, make-vs-n8n-vs-power-automate, idempotencia-y-reintentos
 ---
-Si el sistema ofrece una API que hace lo que necesita, úsela. El RPA (un robot que maneja la pantalla como lo haría una persona) es para cuando no hay API, importación de ficheros ni acceso permitido a los datos, y el ahorro justifica mantener algo que se rompe cuando cambia un botón.
+Si el sistema ofrece una API que hace lo que necesitas, úsala. El RPA (un robot que maneja la pantalla como lo haría una persona) es para cuando no hay API, importación de ficheros ni acceso permitido a los datos, y el ahorro justifica mantener algo que se rompe cuando cambia un botón.
 
 ## Qué es cada cosa, sin jerga
 
 - **API**: una puerta pensada para programas. Se pide o se envía un dato con un formato definido y se recibe una respuesta con código de éxito o error.
-- **Webhook**: el aviso inverso, el sistema llama a su flujo cuando ocurre algo. Lo explicamos en [webhooks](/recursos/webhooks-explicados/).
+- **Webhook**: el aviso inverso, el sistema llama a tu flujo cuando ocurre algo. Lo explicamos en [webhooks](/recursos/webhooks-explicados/).
 - **RPA**: software que hace clics, escribe en campos y lee la pantalla. Power Automate, por ejemplo, lo llama flujos de escritorio y sirve para aplicaciones antiguas, web, escritorio y Excel.
 - **Fichero**: exportar e importar CSV, Excel o XML. Poco vistoso, muy fiable cuando el formato es estable.
 
@@ -65,9 +66,9 @@ En muchos casos gana la primera. La segunda se justifica con volumen alto, panta
 
 ## Riesgos propios de la API
 
-No todo es perfecto. Hay límites de peticiones, campos que la API no expone, versiones que se retiran y permisos más amplios de lo necesario. Pida al proveedor la documentación, un entorno de pruebas y las condiciones de acceso antes de presupuestar. Y diseñe los reintentos para no duplicar: vea [idempotencia](/recursos/idempotencia-y-reintentos/).
+No todo es perfecto. Hay límites de peticiones, campos que la API no expone, versiones que se retiran y permisos más amplios de lo necesario. Pide al proveedor la documentación, un entorno de pruebas y las condiciones de acceso antes de presupuestar. Y diseña los reintentos para no duplicar: ve a [idempotencia](/recursos/idempotencia-y-reintentos/).
 
-## Preguntas para su proveedor de software
+## Preguntas para tu proveedor de software
 
 - ¿Hay API documentada? ¿Lectura y escritura? ¿Tiene coste?
 - ¿Existe entorno de pruebas?
@@ -83,9 +84,9 @@ En [integraciones y API](/servicios/integraciones-api/) empezamos por comprobar 
 
 ## Cuánto cuesta un robot de verdad
 
-La licencia es la parte visible. Sume el equipo o máquina virtual donde corre, el tiempo de construcción con sus excepciones, y sobre todo el mantenimiento: cada actualización del programa o del navegador puede exigir retoques. Presupueste horas mensuales desde el primer día, y decida quién atiende cuando el robot se detiene un viernes.
+La licencia es la parte visible. Suma el equipo o máquina virtual donde corre, el tiempo de construcción con sus excepciones, y sobre todo el mantenimiento: cada actualización del programa o del navegador puede exigir retoques. Presupuesta horas mensuales desde el primer día, y decide quién atiende cuando el robot se detiene un viernes.
 
-Haga la cuenta con un supuesto explícito. Si la tarea consume 8 horas al mes y el mantenimiento del robot se lleva 3, el ahorro neto es de 5 horas menos la licencia y la inversión inicial. Con esos números, muchas veces no sale. La calculadora de ROI permite probar escenarios.
+Haz la cuenta con un supuesto explícito. Si la tarea consume 8 horas al mes y el mantenimiento del robot se lleva 3, el ahorro neto es de 5 horas menos la licencia y la inversión inicial. Con esos números, muchas veces no sale. La [calculadora de ROI](/herramientas/calculadora-roi/) permite probar escenarios.
 
 ## Señales de que un robot va a dar problemas
 
@@ -94,14 +95,37 @@ Haga la cuenta con un supuesto explícito. Si la tarea consume 8 horas al mes y 
 - El proceso exige juicio: elegir entre registros parecidos.
 - No hay forma de comprobar por otra vía que el dato quedó bien.
 
-Con dos o más de estas, replantee el proceso antes de construir. Un campo obligatorio en origen o un cambio de proveedor puede costar menos que un robot frágil.
+Con dos o más de estas, replantea el proceso antes de construir. Un campo obligatorio en origen o un cambio de proveedor puede costar menos que un robot frágil.
+
+## Ejemplo de cuenta a un año
+
+Tarea ficticia: copiar 200 altas al mes a un programa sin API, 4 minutos cada una, 800 minutos al mes, **13,3 horas**. Con importación por fichero: 2 horas al mes de revisión y 600 € de construcción. Con robot: 1 hora de revisión, 3 de mantenimiento, 2.000 € de construcción y una licencia de 130 € al mes si es desatendido (precio consultado en Microsoft, sin IVA). A 22 €/h, el coste anual manual es 13,3 × 12 × 22 = 3.520 €. Fichero: 2 × 12 × 22 = 528 € más 600 = 1.128 €. Robot: 4 × 12 × 22 = 1.056 + 1.560 de licencia + 2.000 = **4.616 €**. El primer año el robot cuesta más que hacerlo a mano. Los números son inventados, pero el orden de las partidas no suele cambiar: la licencia y el mantenimiento pesan más que la construcción en tareas pequeñas.
+
+## Qué probar antes de fiarte de cualquiera de los tres
+
+| Prueba | API | RPA | Fichero |
+| --- | --- | --- | --- |
+| Registro que ya existe | Respuesta clara | Pantalla de aviso inesperada | Fila rechazada o duplicada |
+| Campo obligatorio vacío | Código de error | Ventana emergente | Fila rechazada |
+| Sistema caído | Reintento controlado | Robot detenido | Fichero en espera |
+| Cambio de versión | Aviso previo si el proveedor avisa | Fallo al pulsar | Columnas descuadradas |
+
+Ejecuta cada caso y anota qué ve la persona que tiene que arreglarlo.
+
+## Fichero sin sorpresas
+
+Si eliges importar ficheros, fija codificación, separador, formato de fecha y de decimales, y guarda una copia de cada fichero enviado con su resultado. Valida antes de importar: número de columnas, identificadores repetidos y totales. Un fichero mal formado que se importa a medias es más difícil de deshacer que un error de API.
+
+## El plan para el día que falla
+
+Cada vía necesita saber cómo se trabaja sin ella. Escribe quién hace la carga a mano, con qué prioridad y cómo se evita duplicar lo que ya entró. Para eso necesitas identificadores de negocio, como se explica en [idempotencia y reintentos](/recursos/idempotencia-y-reintentos/). Sin identificadores, reprocesar tras un fallo es adivinar.
 
 ## Límites
 
 Este criterio es general. Hay aplicaciones con API pobres donde el robot es más estable, y entornos virtualizados donde el RPA solo puede guiarse por imagen, con menor fiabilidad. Sin ver el sistema no se puede afirmar qué es viable.
 
 > [!CTA]
-> Díganos qué programa no se deja conectar y revisamos las vías antes de proponer un robot. [Solicite un diagnóstico](/diagnostico/).
+> Cuéntanos qué programa no se deja conectar y revisamos las vías antes de proponer un robot. [Solicita un diagnóstico](/diagnostico/).
 
 ## Fuentes
 

@@ -1,4 +1,5 @@
 ---
+denso: si
 titulo: Dossier de sectores
 subtitulo: 25 sectores: problemas, propuesta, argumento y límites
 tipo: Dossier comercial
@@ -939,7 +940,7 @@ Agencias pequeñas y medianas con varios clientes, cuotas y bolsas de horas.
 
 Menos horas no facturables y clientes que reciben informes iguales de claros cada mes.
 
-**Mensaje comercial:** El informe se monta solo; las conclusiones siguen siendo vuestras.
+**Mensaje comercial:** El informe se monta solo; las conclusiones siguen siendo tuyas.
 
 ### Automatizaciones recomendadas
 

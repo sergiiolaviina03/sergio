@@ -7,6 +7,7 @@ cluster: datos-y-documentos
 keyword: automatizar gestión documental
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: automatizar-facturas,rag-sobre-documentacion,rgpd-en-automatizaciones
 ---
 Para automatizar la gestión documental, fija primero dónde vive cada tipo de documento, cómo se llama, quién puede verlo y cuándo se borra. Después se automatiza la captura, el nombrado, el archivo y los avisos de caducidad. La búsqueda con IA llega al final; sobre un desorden solo encuentra desorden más deprisa.
@@ -82,7 +83,7 @@ Hay documentos que vencen: certificados, seguros, contratos con prórroga autom�
 
 Forma a la gente en veinte minutos con ejemplos reales: si guardar bien cuesta más que guardar mal, volverán las carpetas sueltas.
 
-## Preguntas habituales
+## Nube, papel y responsable
 
 ### ¿Vale con las carpetas de la nube que ya tengo?
 
@@ -110,7 +111,39 @@ Antes de dar la estructura por buena, haz esta prueba con dos personas que no ha
 
 Repite la prueba a los tres meses, porque las estructuras se degradan cuando entran tipos de documento que nadie previó.
 
-## Límites
+## Nombres que no se discuten
+
+Fija un patrón y muéstralo con ejemplos correctos e incorrectos:
+
+| Correcto | Incorrecto | Problema |
+|---|---|---|
+| 2027-03-14_ProveedorX_F123.pdf | factura marzo.pdf | No se sabe de quién |
+| 2027-01_ClienteY_Contrato_v2.pdf | Contrato_final_bueno.pdf | No se sabe cuál es |
+| PR-03_Devoluciones_v4.docx | proced devol (copia).docx | Versiones sueltas |
+
+Los tres ejemplos correctos son ficticios. El patrón importa menos que su cumplimiento: si la herramienta propone el nombre a partir de los datos leídos, el acuerdo se mantiene solo.
+
+## Qué se hace con un documento que no encaja
+
+Decide antes el destino de lo raro: una carpeta «Pendiente de clasificar» con un responsable y un plazo. Sin plazo se convierte en el nuevo desorden. Si un mismo tipo de documento aparece allí a menudo, se añade una categoría. Una persona revisa la carpeta cada viernes: con 20 documentos a un minuto son 20 minutos, mucho menos que buscar durante meses.
+
+## Acceso y bajas
+
+La tabla de permisos debe responder a «quién ve esto y por qué». Revisa cada trimestre los accesos directos a documentos sensibles y los enlaces compartidos fuera de la empresa. Cuando alguien se va, retira accesos el mismo día, traspasa sus documentos a un responsable y revisa las carpetas personales, que es donde suele quedar lo único.
+
+## Restaurar de verdad
+
+Probar la copia significa recuperar un fichero concreto de hace un mes y abrirlo. Anota cuánto tardaste. Si la única persona que sabe hacerlo está de vacaciones, el plan no existe. Escribe los pasos y que los siga otra persona.
+
+## Costes que aparecen después
+
+Además de la herramienta, cuenta el almacenamiento, el escaneo del archivo antiguo, las horas de clasificar y la formación. Ejemplo hipotético: escanear 3.000 hojas a 20 hojas por minuto son 150 minutos de escáner, pero preparar, nombrar y revisar 600 documentos a 2 minutos son 20 horas. El tiempo humano suele ser la partida grande, y es la que conviene decidir por bloques en lugar de hacerlo todo. Para facturas, el [flujo de entrada de facturas](/recursos/automatizar-facturas/) ya nombra y archiva.
+
+## Cuándo merece la pena automatizar el archivo
+
+Si entran menos de 30 documentos al mes, un patrón de nombres y una revisión semanal probablemente basten. Si entran cientos, si varias personas archivan o si se buscan documentos a diario, la automatización ahorra de verdad. Mide durante una semana cuántas búsquedas fallan: es el número que justifica, o no, el proyecto.
+
+## Documentos difíciles y salida
 
 Los documentos manuscritos, fotos malas y formularios heterogéneos requieren revisión. La firma electrónica y el valor probatorio tienen requisitos propios. La herramienta de gestión documental que elijas debe permitirte exportar todo si cambias de proveedor.
 

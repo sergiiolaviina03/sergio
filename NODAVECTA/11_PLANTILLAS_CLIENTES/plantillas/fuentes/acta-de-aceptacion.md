@@ -11,7 +11,7 @@ aviso: PLANTILLA. Sustituir todos los campos entre corchetes y borrar las notas 
 |---|---|
 | Cliente | [CLIENTE] |
 | Interlocutor | [INTERLOCUTOR Y CARGO] |
-| Responsable en Nodavecta | [RESPONSABLE EN NODAVECTA] |
+| Responsable en Nodavecta | Sergio Laviña Pérez |
 | Referencia | [REFERENCIA] |
 
 ## Objeto
@@ -43,4 +43,4 @@ La garantía de corrección de defectos es de [DÍAS DE GARANTÍA]: hasta el [FI
 
 | Cliente | Nodavecta |
 |---|---|
-| [FIRMA CLIENTE] | [FIRMA NODAVECTA] |
+| [FIRMA CLIENTE] | Sergio Laviña Pérez (firma) |

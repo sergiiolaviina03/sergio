@@ -3,16 +3,16 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Mediadores que gestionan pólizas, recibos, siniestros y renovaciones con varias compañías. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Mediadores dedicados al cliente, no a los portales.",
+   "notas": "Mediadores que gestionan pólizas, recibos, siniestros y renovaciones con varias compañías. Abrir preguntando qué situación te suena más. Propuesta de valor: Mediadores dedicados al cliente, no a los portales.",
    "kicker": "Automatización por sector",
    "titulo": "Corredurías y agencias de seguros",
    "sub": "El recibo devuelto y la póliza que vence aparecen antes de que llame el cliente."
   },
   {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Portales de compañías sin integración; Renovaciones tardías; Siniestros con documentación dispersa; Liquidaciones por cuadrar. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Portales de compañías sin integración; Renovaciones tardías; Siniestros con documentación dispersa; Liquidaciones por cuadrar. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Horas entre portales",
    "puntos": [
     {
      "t": "Portales sin integración",
@@ -30,13 +30,14 @@
      "t": "Liquidaciones",
      "d": "Diferencias que se detectan tarde"
     }
-   ]
+   ],
+   "forma": "rejilla"
   },
   {
    "tipo": "antes_despues",
    "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Descarga y conciliación programadas; Aviso de vencimientos; Agente que prepara expedientes; Resumen de llamadas validado.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
+   "kicker": "Hoy y con flujo",
+   "titulo": "Cuatro cambios concretos",
    "antes": [
     "Se entra portal a portal a descargar",
     "La póliza vence sin llamada previa",
@@ -50,6 +51,50 @@
     "Cruce con diferencias señaladas"
    ],
    "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Secreto profesional y datos de salud en ramos de vida y salud"
+    ],
+    [
+     "La selección de riesgo, coberturas y resolución de siniestros no se deciden automáticamente"
+    ],
+    [
+     "La tarificación con IA en vida y salud es de alto riesgo en el Reglamento europeo"
+    ],
+    [
+     "Normativa de distribución de seguros y supervisión del asesoramiento"
+    ]
+   ],
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revísalo con tu asesor."
+  },
+  {
+   "tipo": "hub",
+   "notas": "Revisar condiciones de uso de cada portal antes de automatizar una descarga. Es un escenario típico, no un cliente real.",
+   "kicker": "Corredurías y agencias de seguros · escenario típico",
+   "titulo": "El expediente del asegurado, en un sitio",
+   "centro": "Ficha de póliza y siniestro",
+   "fuentes": [
+    "Portales de compañías",
+    "Correo",
+    "Llamadas",
+    "Liquidaciones",
+    "Documentos del asegurado"
+   ],
+   "salidas": [
+    "Aviso de renovación",
+    "Expediente preparado",
+    "Diferencias marcadas"
+   ],
+   "pie": "La descarga automática solo donde la compañía lo autorice."
   },
   {
    "tipo": "flujo",
@@ -85,49 +130,56 @@
    "pie": "Decide una persona: Una persona resuelve autenticaciones y renueva contraseñas."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Avisos de renovación y venta recurrente",
-     "Las renovaciones se preparan tarde y los clientes se van sin que nadie lo note.",
-     "El gestor decide condiciones y habla con el cliente."
-    ],
-    [
-     "Agente acotado para preparar expedientes",
-     "Reunir datos de cinco sitios para abrir un expediente ocupa la mayor parte del trabajo previo.",
-     "Una persona revisa la traza y ejecuta o aprueba cualquier envío o cambio."
-    ],
-    [
-     "Robot para una aplicación sin API (RPA)",
-     "Un programa antiguo o un portal externo obliga a repetir clics y teclear los mismos datos.",
-     "Una persona resuelve excepciones y decide cuándo relanzar."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 15-agente: Entiende la petición por reglas, consulta herramientas de lectura, propone las acciones de escritura y solo las ejecuta si una persona las aprueba. No usa un LLM. En la ejecución: 8 peticiones · 12 pasos trazados · 0 acciones ejecutadas. Decir en voz alta: El planificador son reglas: solo entiende las intenciones programadas. No razona ni improvisa. Las acciones escriben en ficheros locales de la demo. La detección de inyección por patrones es un apoyo; la barrera real son los permisos y la aprobación. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 15 · datos ficticios",
    "titulo": "Agente con herramientas y supervisión",
    "imagen": "../img/15-agente-res.png",
    "puntos": [
-    "El agente consulta y propone; escribir solo con vuestra aprobación.",
+    "El agente consulta y propone; escribir solo con tu aprobación.",
     "5 esperan a una persona"
    ],
    "pie": "Datos ficticios. Límite: El planificador son reglas: solo entiende las intenciones programadas. No razona ni improvisa."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Avisos de renovación y venta recurrente: decide una persona: El gestor decide condiciones y habla con el cliente. Agente acotado para preparar expedientes: decide una persona: Una persona revisa la traza y ejecuta o aprueba cualquier envío o cambio. Robot para una aplicación sin API (RPA): decide una persona: Una persona resuelve excepciones y decide cuándo relanzar. Transcripción y resumen de llamadas en la ficha: decide una persona: El agente aprueba el resumen antes de que forme parte del expediente.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Recogida programada de ficheros y descargas de portales autorizados",
+     "x": 0.5681818181818181,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Avisos de renovación y venta recurrente",
+     "x": 0.9090909090909091,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Agente acotado para preparar expedientes",
+     "x": 0.11363636363636363,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Robot para una aplicación sin API (RPA)",
+     "x": 0.45454545454545453,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Transcripción y resumen de llamadas en la ficha",
+     "x": 0.22727272727272727,
+     "y": 0.6363636363636362
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,35 +192,11 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.200",
-     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+     "n": "2.200 €",
+     "t": "de implantación, desde; terceros 0 a 30 €/mes"
     }
    ],
    "pie": "Con 150 descargas y cruces mensuales el ahorro es claro; la mejora de renovaciones es el valor mayor y el más incierto. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
-  },
-  {
-   "tipo": "tabla",
-   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
-   "kicker": "Lo que hay que respetar",
-   "titulo": "Condiciones que fijamos por escrito",
-   "filas": [
-    [
-     "Antes de tocar datos reales"
-    ],
-    [
-     "Secreto profesional y datos de salud en ramos de vida y salud"
-    ],
-    [
-     "La selección de riesgo, coberturas y resolución de siniestros no se deciden automáticamente"
-    ],
-    [
-     "La tarificación con IA en vida y salud es de alto riesgo en el Reglamento europeo"
-    ],
-    [
-     "Normativa de distribución de seguros y supervisión del asesoramiento"
-    ]
-   ],
-   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
   },
   {
    "tipo": "cierre",

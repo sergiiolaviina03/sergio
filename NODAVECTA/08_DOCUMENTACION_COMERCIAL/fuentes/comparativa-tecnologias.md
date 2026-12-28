@@ -9,17 +9,17 @@ aviso: Precios de páginas oficiales consultados el 28-12-2026; cambian con frec
 ---
 ## Respuesta corta
 
-| Si | Mire primero |
+| Si | Mira primero |
 |---|---|
-| Su empresa vive en Microsoft 365 | Power Automate |
+| Tu empresa vive en Microsoft 365 | Power Automate |
 | Une aplicaciones en la nube con ramas y listas | Make |
 | Flujo lineal de dos o tres pasos, ya | Zapier |
-| Tiene perfil técnico o datos que no deben salir | n8n autoalojado |
+| Tienes perfil técnico o datos que no deben salir | n8n autoalojado |
 | El programa solo se maneja por pantalla | RPA |
 | Volumen alto, lógica propia o integración exigente | Código a medida |
 | Texto o documentos desordenados | IA, con revisión |
 
-Lo decide dónde están sus datos, cuánto se ejecuta y quién lo cuidará dentro de un año.
+Lo decide dónde están tus datos, cuánto se ejecuta y quién lo cuidará dentro de un año.
 
 ## Cómo cobra cada plataforma
 
@@ -34,7 +34,7 @@ En dólares, sin impuestos ni consumos de IA.
 
 ## El mismo proceso, distinta factura
 
-SIMULADO: un formulario recibe 400 solicitudes al mes (100 basura); hay que filtrar, crear la ficha, avisar y anotar. En Zapier, disparador y filtro no consumen: unas 900 tareas, por encima de las 750 del escalón. En Make cuentan también los módulos previos al filtro (entre 900 y 1.300 operaciones según diseño), dentro de planes habituales. En n8n son 400 ejecuciones. Con muchos filtros las diferencias se estrechan: haga la cuenta con su volumen.
+SIMULADO: un formulario recibe 400 solicitudes al mes (100 basura); hay que filtrar, crear la ficha, avisar y anotar. En Zapier, disparador y filtro no consumen: unas 900 tareas, por encima de las 750 del escalón. En Make cuentan también los módulos previos al filtro (entre 900 y 1.300 operaciones según diseño), dentro de planes habituales. En n8n son 400 ejecuciones. Con muchos filtros las diferencias se estrechan: haz la cuenta con tu volumen.
 
 ## Valoración cualitativa
 
@@ -56,9 +56,9 @@ No es software libre en el sentido habitual: usa la Sustainable Use License. Per
 
 ```flujo
 inicio: ¿Qué sistema hay que tocar?
-ok: ¿El programa ya hace lo que busca?
-paso: ¿Hay conector o API? Intégrelo
-ok: ¿Exporta o importa ficheros? Programe el intercambio
+ok: ¿El programa ya hace lo que buscas?
+paso: ¿Hay conector o API? Intégralo
+ok: ¿Exporta o importa ficheros? Programa el intercambio
 humano: Solo pantalla: valorar RPA y su fragilidad
 fin: Documentar, vigilar y tener plan manual
 ```
@@ -80,14 +80,14 @@ Qué pasa cuando el destino no responde, cómo no crear dos veces lo mismo, qui�
 
 ## Prueba de dos semanas
 
-1. Escriba resultado esperado y diez casos raros.
-2. Construya en la candidata y anote horas.
-3. Provoque fallos y mire qué ve una persona no técnica.
-4. Calcule consumo con el volumen real y con el doble.
-5. Pida a otra persona que explique el flujo. Es el mejor predictor del coste a un año, porque migrar entre plataformas es reconstruir.
+1. Escribe el resultado esperado y diez casos raros.
+2. Construye en la candidata y anota las horas.
+3. Provoca fallos y mira qué ve una persona no técnica.
+4. Calcula el consumo con el volumen real y con el doble.
+5. Pide a otra persona que explique el flujo. Es el mejor predictor del coste a un año, porque migrar entre plataformas es reconstruir.
 
 > [!CTA]
-> Use el [comparador](https://nodavecta.es/herramientas/comparador/) o traiga un proceso real: [conversación inicial](https://nodavecta.es/contacto/).
+> Usa el [comparador](https://nodavecta.es/herramientas/comparador/) o trae un proceso real: [conversación inicial](https://nodavecta.es/contacto/).
 
 ## Fuentes
 

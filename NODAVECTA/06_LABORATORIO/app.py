@@ -40,7 +40,9 @@ def espacio(slug):
 
 def nombre_seguro(n, extensiones):
     n = Path(str(n).replace('\\', '/')).name
-    n = re.sub(r'[^\w.\- ()]', '_', n)[:80].lstrip('. ')
+    n = re.sub(r'[^\w.\- ()]', '_', n).lstrip('. ')
+    raiz, ext = Path(n).stem, Path(n).suffix
+    n = raiz.encode()[:120].decode('utf-8', 'ignore') + ext[:10]   # los sistemas de ficheros limitan en bytes
     if not n or Path(n).suffix.lower() not in extensiones:
         raise ValueError(f'tipo de fichero no admitido; esta demo acepta {", ".join(extensiones)}')
     return n
@@ -150,6 +152,7 @@ def vista_demo(slug, aviso=''):
 class Manejador(BaseHTTPRequestHandler):
     server_version = 'LaboratorioNodavecta'
     sys_version = ''
+    timeout = 30   # corta conexiones que no terminan de enviar
 
     def log_message(self, fmt, *args):
         sys.stderr.write('[app] ' + (fmt % args) + '\n')
@@ -160,7 +163,7 @@ class Manejador(BaseHTTPRequestHandler):
         self.send_response(codigo)
         cab = {'Content-Type': tipo, 'Content-Length': str(len(cuerpo)), 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'same-origin',
                'Content-Security-Policy': "default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
-               'Cache-Control': 'no-store', **(extra or {})}
+               'Cache-Control': 'no-store', 'X-Frame-Options': 'DENY', 'Cross-Origin-Resource-Policy': 'same-origin', **(extra or {})}
         for k, v in cab.items():
             self.send_header(k, v)
         self.end_headers()
@@ -175,8 +178,12 @@ class Manejador(BaseHTTPRequestHandler):
         return self.headers.get('Host') in (f'127.0.0.1:{puerto}', f'localhost:{puerto}')  # evita DNS rebinding
 
     def fichero(self, base, rel):
-        p = (base / rel).resolve()
-        if not p.is_relative_to(base.resolve()) or not p.is_file():
+        try:
+            p = (base / rel).resolve()
+            valido = p.is_relative_to(base.resolve()) and p.is_file()
+        except (ValueError, OSError):   # byte nulo, nombre demasiado largo…
+            valido = False
+        if not valido:
             return self.error_(404, 'No encontrado')
         tipos = {'.pdf': 'application/pdf', '.svg': 'image/svg+xml', '.otf': 'font/otf', '.ttf': 'font/ttf', '.png': 'image/png'}
         tipo = tipos.get(p.suffix.lower())
@@ -189,7 +196,24 @@ class Manejador(BaseHTTPRequestHandler):
                 extra = {'Content-Disposition': f"attachment; filename*=UTF-8''{quote(p.name)}"}
         self.enviar(200, p.read_bytes(), tipo, extra)
 
+    def protegido(self, accion):
+        """Ningún fallo imprevisto deja la conexión colgada ni enseña la traza."""
+        try:
+            accion()
+        except (BrokenPipeError, ConnectionResetError, TimeoutError):
+            self.close_connection = True
+        except Exception as ex:
+            sys.stderr.write(f'[app] ERROR {type(ex).__name__}: {ex}\n')
+            self.close_connection = True
+            self.error_(500, 'Algo ha fallado. Mira la consola.')
+
     def do_GET(self):
+        self.protegido(self.get)
+
+    def do_POST(self):
+        self.protegido(self.post)
+
+    def get(self):
         if not self.host_valido():
             return self.error_(400, 'Cabecera Host no permitida')
         ruta = unquote(urlsplit(self.path).path)
@@ -209,10 +233,12 @@ class Manejador(BaseHTTPRequestHandler):
                     return self.enviar(200, vista_demo(partes[1]))
             if partes[0] in ('entrada', 'salida') and len(partes) == 3:
                 sub = 'entrada' if partes[0] == 'entrada' else 'salidas'
-                return self.fichero(espacio(partes[1]) / sub, partes[2])
+                with CERROJOS.setdefault(partes[1], threading.Lock()):
+                    return self.fichero(espacio(partes[1]) / sub, partes[2])
         self.error_(404, 'No encontrado')
 
-    do_HEAD = do_GET
+    def do_HEAD(self):
+        self.do_GET()
 
     def leer_formulario(self):
         """Devuelve (campos {nombre:[valores]}, ficheros [(nombre, bytes)])."""
@@ -241,7 +267,7 @@ class Manejador(BaseHTTPRequestHandler):
             campos = parse_qs(cuerpo.decode('utf-8', 'replace'), keep_blank_values=True)
         return campos, ficheros
 
-    def do_POST(self):
+    def post(self):
         if not self.host_valido():
             return self.error_(400, 'Cabecera Host no permitida')
         origen = self.headers.get('Origin')
@@ -258,7 +284,7 @@ class Manejador(BaseHTTPRequestHandler):
             return self.error_(413, 'La petición supera el límite de 4 MB.')
         except ValueError as ex:
             return self.error_(400, str(ex))
-        if not secrets.compare_digest(campos.get('token', [''])[0], TOKEN):
+        if not secrets.compare_digest(campos.get('token', [''])[0].encode('utf-8', 'replace'), TOKEN.encode()):
             return self.error_(403, 'Formulario caducado: recarga la página.')
         with CERROJOS.setdefault(slug, threading.Lock()):
             base = espacio(slug); ent, sal = base / 'entrada', base / 'salidas'

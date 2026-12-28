@@ -3,16 +3,16 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Venta de vehículos nuevos y de ocasión con taller y posventa. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Cada contacto con dueño y cada coche publicado correctamente.",
+   "notas": "Venta de vehículos nuevos y de ocasión con taller y posventa. Abrir preguntando qué situación te suena más. Propuesta de valor: Cada contacto con dueño y cada coche publicado correctamente.",
    "kicker": "Automatización por sector",
    "titulo": "Concesionarios y compraventa de vehículos",
    "sub": "Quien preguntó por un familiar diésel se entera el día que entra."
   },
   {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Contactos de portales sin seguimiento; Demandas olvidadas; Comisiones discutidas; Renovaciones de garantía y revisiones. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Contactos de portales sin seguimiento; Demandas olvidadas; Comisiones discutidas; Renovaciones de garantía y revisiones. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Contactos que pagas y no llamas",
    "puntos": [
     {
      "t": "Contactos sin seguir",
@@ -30,13 +30,14 @@
      "t": "Posventa sin aviso",
      "d": "El cliente solo vuelve si se acuerda"
     }
-   ]
+   ],
+   "forma": "filas"
   },
   {
    "tipo": "antes_despues",
    "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Captura y asignación de contactos; Cruce de demanda y stock; Liquidación trazable; Avisos de posventa.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
+   "kicker": "Hoy y con flujo",
+   "titulo": "Cuatro cambios concretos",
    "antes": [
     "El contacto del portal se queda en un correo",
     "Quien buscaba ese coche ya no está apuntado",
@@ -50,6 +51,35 @@
     "Aviso programado de posventa"
    ],
    "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "embudo",
+   "notas": "Preguntar cuántos contactos de portal del mes pasado no tienen ninguna llamada anotada. Es un escenario típico, no un cliente real.",
+   "kicker": "Concesionarios y compraventa de vehículos · escenario típico",
+   "titulo": "Del anuncio a la posventa",
+   "niveles": [
+    {
+     "t": "Contacto",
+     "d": "Queda en un correo sin dueño"
+    },
+    {
+     "t": "Cualificado",
+     "d": "Duplicado con otro comercial"
+    },
+    {
+     "t": "Visita y prueba",
+     "d": "Sin ficha previa del cliente"
+    },
+    {
+     "t": "Venta",
+     "d": "Comisión discutida"
+    },
+    {
+     "t": "Posventa",
+     "d": "La revisión pasa de fecha"
+    }
+   ],
+   "pie": "Escalones típicos, sin cifras: las tuyas salen del programa de gestión y del correo."
   },
   {
    "tipo": "flujo",
@@ -85,35 +115,6 @@
    "pie": "Decide una persona: El comercial cualifica y llama."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Cruce de demandas y ofertas de inmuebles o vehículos",
-     "Entra un producto que encaja con alguien que preguntó hace semanas y nadie lo relaciona.",
-     "El agente decide cada envío."
-    ],
-    [
-     "Fichas de cliente antes de la visita",
-     "El comercial visita sin saber que hay facturas vencidas o una incidencia abierta.",
-     "El comercial interpreta y decide qué tratar."
-    ],
-    [
-     "Liquidación de comisiones comerciales",
-     "El cálculo de comisiones en hojas heredadas genera discusiones y correcciones cada mes.",
-     "Dirección comercial aprueba la liquidación y resuelve reclamaciones; no se altera ningún pago sin firma."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 08-crm: Importa los contactos, los une por email, puntúa, asigna etapa y crea la siguiente tarea con fecha. En la ejecución: 4 contactos · 3 cualificados · 4 tareas con fecha. Decir en voz alta: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API. Puntuación de ejemplo con reglas fijas, no predictiva. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 08 · datos ficticios",
@@ -126,8 +127,44 @@
    "pie": "Datos ficticios. Límite: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Cruce de demandas y ofertas de inmuebles o vehículos: decide una persona: El agente decide cada envío. Fichas de cliente antes de la visita: decide una persona: El comercial interpreta y decide qué tratar. Liquidación de comisiones comerciales: decide una persona: Dirección comercial aprueba la liquidación y resuelve reclamaciones; no se altera ningún pago sin firma. Avisos de renovación y venta recurrente: decide una persona: El gestor decide condiciones y habla con el cliente.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Captura de contactos web al CRM sin duplicados",
+     "x": 1.0,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Cruce de demandas y ofertas de inmuebles o vehículos",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Fichas de cliente antes de la visita",
+     "x": 0.6818181818181818,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Liquidación de comisiones comerciales",
+     "x": 0.5681818181818181,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Avisos de renovación y venta recurrente",
+     "x": 0.9090909090909091,
+     "y": 0.45454545454545453
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +177,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "1.900",
-     "t": "€ de implantación, desde; terceros 9 a 35 €/mes"
+     "n": "1.900 €",
+     "t": "de implantación, desde; terceros 9 a 35 €/mes"
     }
    ],
    "pie": "El margen de una venta adicional al trimestre puede superar el coste del piloto; es un escenario y depende del equipo comercial. Cifras propias, no de clientes; coste hora supuesto: 20 €. Sin IVA."
@@ -168,7 +205,7 @@
      "La tasación la decide una persona"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

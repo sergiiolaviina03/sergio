@@ -6,7 +6,7 @@
    "notas": "Pedir permiso para tomar notas. No grabar sin informar y acordarlo.",
    "kicker": "Primera reunión",
    "titulo": "Antes de proponer nada, escuchar",
-   "sub": "90 minutos para entender cómo trabajáis."
+   "sub": "90 minutos para entender cómo trabajas."
   },
   {
    "tipo": "tabla",
@@ -17,7 +17,7 @@
     [
      "Minutos",
      "Qué hacemos",
-     "Qué aportáis"
+     "Qué aportas"
     ],
     [
      "5",
@@ -26,7 +26,7 @@
     ],
     [
      "20",
-     "Vuestro negocio",
+     "Tu negocio",
      "Cómo entra un pedido o expediente"
     ],
     [
@@ -55,7 +55,7 @@
    "puntos": [
     {
      "t": "Qué la dispara",
-     "d": "¿Cómo empieza la tarea y cómo sabéis que ha terminado?"
+     "d": "¿Cómo empieza la tarea y cómo sabes que ha terminado?"
     },
     {
      "t": "Quién la hace",
@@ -67,7 +67,7 @@
     },
     {
      "t": "Qué no delegar",
-     "d": "¿Qué decisión nunca dejaríais a un programa?"
+     "d": "¿Qué decisión nunca dejarías a un programa?"
     }
    ]
   },
@@ -107,7 +107,7 @@
     },
     {
      "t": "Acceso",
-     "d": "¿Exportación o API? ¿Qué plan tenéis contratado?"
+     "d": "¿Exportación o API? ¿Qué plan tienes contratado?"
     },
     {
      "t": "Datos personales",
@@ -123,11 +123,11 @@
    "tipo": "tabla",
    "notas": "Cerrar fechas en la misma reunión.",
    "kicker": "Intercambio",
-   "titulo": "Lo que pedimos y lo que os dejamos",
+   "titulo": "Lo que pedimos y lo que te dejamos",
    "filas": [
     [
-     "Nos dais",
-     "Os dejamos"
+     "Nos das",
+     "Te dejamos"
     ],
     [
      "90 minutos con quien hace la tarea",
@@ -176,10 +176,10 @@
    "tipo": "cierre",
    "notas": "Pedir un solo compromiso: fecha para la conversación o la medición. Enviar el resumen por escrito el mismo día.",
    "titulo": "Manos a la obra",
-   "sub": "Empezamos por vuestro último caso real.",
+   "sub": "Empezamos por tu último caso real.",
    "pasos": [
     "Resumen por escrito hoy",
-    "Nos enviáis ejemplos con datos tapados",
+    "Nos envías ejemplos con datos tapados",
     "Sesión de devolución de 45 minutos"
    ]
   }

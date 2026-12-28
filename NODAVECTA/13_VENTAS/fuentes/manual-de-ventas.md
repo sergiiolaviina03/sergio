@@ -10,7 +10,7 @@ aviso: Guiones de partida, no contrastados todavía con clientes. Los ejemplos d
 ## 1. Reglas de la casa
 
 1. Se vende un resultado comprobable, no tecnología.
-2. No se inventan clientes, cifras ni plazos. «No lo sé, lo compruebo y le contesto el jueves» es una respuesta válida.
+2. No se inventan clientes, cifras ni plazos. «No lo sé, lo compruebo y te contesto el jueves» es una respuesta válida.
 3. Se dice «no automatizar» cuando toca.
 4. Ningún precio cerrado sin haber visto el proceso y sus excepciones.
 5. No se envía ni se publica nada a nombre del cliente sin su aprobación.
@@ -47,13 +47,13 @@ Con 2 o más rojos: no preparar propuesta; dejar un recurso útil y, solo si lo 
 
 | Minuto | Objetivo | Guion |
 |---|---|---|
-| 0–2 | Marco | «Son 20 minutos. Quiero entender una tarea que le pese y decirle con franqueza si tiene sentido seguir. ¿Le parece?» |
-| 2–12 | Problema | «Cuénteme la última vez que pasó, paso a paso». Escuchar. No proponer soluciones |
+| 0–2 | Marco | «Soy Sergio Laviña, de Nodavecta. Son 20 minutos: quiero entender una tarea que te pese y decirte con franqueza si tiene sentido seguir. ¿Te parece?» |
+| 2–12 | Problema | «Cuéntame la última vez que pasó, paso a paso». Escuchar. No proponer soluciones |
 | 12–15 | Impacto | «¿Cuántas veces al mes? ¿Cuánto tarda? ¿Qué ocurre cuando sale mal?» |
 | 15–17 | Encaje | «¿Quién más tendría que estar de acuerdo?» |
 | 17–20 | Siguiente paso | Una sola propuesta: diagnóstico, ficha de proceso, o «no es para automatizar» |
 
-Cierre: «Le envío hoy un resumen de lo que he entendido. Si algo está mal, corríjalo». Si hay siguiente paso, fijar fecha antes de colgar.
+Cierre: «Te envío hoy un resumen de lo que he entendido. Si algo está mal, corrígelo». Si hay siguiente paso, fijar fecha antes de colgar.
 
 Antes: 10 minutos mirando su web y su sector. Después: registrar en el sistema y enviar el resumen.
 
@@ -69,8 +69,8 @@ Antes: 10 minutos mirando su web y su sector. Después: registrar en el sistema 
 
 **Proceso**
 
-1. ¿Qué dispara la tarea y cómo sabe que ha terminado?
-2. Enséñeme el último caso real, de principio a fin.
+1. ¿Qué dispara la tarea y cómo sabes que ha terminado?
+2. Enséñame el último caso real, de principio a fin.
 3. ¿Quién la hace? ¿Qué pasa cuando no está?
 4. ¿Qué pasos existen solo «por si acaso»?
 
@@ -84,20 +84,20 @@ Antes: 10 minutos mirando su web y su sector. Después: registrar en el sistema 
 
 8. ¿Cuál fue el último error y cuánto costó arreglarlo?
 9. De cada 10 casos, ¿cuántos se salen de lo normal y por qué?
-10. ¿Qué decisión nunca dejaría a un programa?
+10. ¿Qué decisión nunca dejarías a un programa?
 
 **Datos y sistemas**
 
 11. ¿Qué programas intervienen y quién los administra?
-12. ¿Se puede exportar o hay API? ¿Qué plan tienen contratado?
+12. ¿Se puede exportar o hay API? ¿Qué plan tienes contratado?
 13. ¿Hay datos personales, y de qué tipo (salud, menores, financieros)?
 
 **Decisión**
 
 14. Si dentro de tres meses esto va bien, ¿qué habrá cambiado?
-15. ¿Qué han probado ya y por qué se abandonó?
+15. ¿Qué has probado ya y por qué se abandonó?
 16. ¿Quién decide, con qué presupuesto aproximado y para cuándo?
-17. ¿Qué le haría decir que no?
+17. ¿Qué te haría decir que no?
 
 > [!NOTA] Reducir hipótesis
 > Si no hay dato de tiempo o volumen, proponer medirlo dos semanas con una hoja sencilla antes de calcular ningún retorno.
@@ -115,12 +115,12 @@ Antes: 10 minutos mirando su web y su sector. Después: registrar en el sistema 
 
 | Min | Pantalla | Qué hacer y decir |
 |---|---|---|
-| 0–1 | Portada | «Datos inventados. Los programas sí se ejecutan. Fíjese en lo que no hacen solos» |
+| 0–1 | Portada | «Datos inventados. Los programas sí se ejecutan. Fíjate en lo que no hacen solos» |
 | 1–5 | 01 Facturas | Ejecutar. De 9 PDF, 4 se registran y 5 van a revisión. Enseñar el descuadre, el NIF erróneo, el posible duplicado y el escaneado sin texto |
 | 5–7 | 01, cola | Aprobar o rechazar un caso y enseñar el registro: «decide una persona y queda escrito» |
 | 7–10 | La demo de su sector | Ver tabla siguiente |
 | 10–12 | 14 Aprobaciones | Solo se aprueba sin intervención lo de hasta 50 €; el resto tiene responsable; la cadena de registro delata cambios |
-| 12–15 | Preguntas | «¿Qué caso suyo rompería esto?» y anotarlo como excepción |
+| 12–15 | Preguntas | «¿Qué caso tuyo rompería esto?» y anotarlo como excepción |
 
 ### Demo según sector
 
@@ -145,29 +145,29 @@ Fórmula: escuchar entera, preguntar qué hay detrás, responder con un hecho y 
 
 | N.º | Objeción | Pregunta | Respuesta |
 |---|---|---|---|
-| 1 | «Es caro» | ¿Comparado con qué? | Calculemos con sus tiempos. Muchas tareas tardan un año o más en recuperarse; si ni el plazo ni el control que gana le sirven, no se hace |
-| 2 | «No tengo presupuesto» | ¿Es de este trimestre o no habrá? | Se puede empezar por el diagnóstico o esperar; le dejo la calculadora |
+| 1 | «Es caro» | ¿Comparado con qué? | Calculemos con tus tiempos. Muchas tareas tardan un año o más en recuperarse; si ni el plazo ni el control que ganas te sirven, no se hace |
+| 2 | «No tengo presupuesto» | ¿Es de este trimestre o no habrá? | Se puede empezar por el diagnóstico o esperar; te dejo la calculadora |
 | 3 | «Lo hago yo con Zapier o Make» | ¿Qué pasa si falla un viernes? | Para un flujo simple, adelante. Se paga por excepciones, pruebas y mantenimiento |
-| 4 | «Mi sobrino sabe de esto» | ¿Quién lo mantendrá en un año? | Puede ser suficiente. Pida al menos documentación y cuentas a nombre de la empresa |
-| 5 | «He visto que lo hacen por 300 €» | ¿Qué incluye? | Para un flujo básico puede valer. Compare pruebas, excepciones, garantía y manual |
+| 4 | «Mi sobrino sabe de esto» | ¿Quién lo mantendrá en un año? | Puede ser suficiente. Pide al menos documentación y cuentas a nombre de la empresa |
+| 5 | «He visto que lo hacen por 300 €» | ¿Qué incluye? | Para un flujo básico puede valer. Compara pruebas, excepciones, garantía y manual |
 | 6 | «Mi programa ya lo hace» | ¿Cuál y qué módulo? | Lo comprobamos primero; si es así, se configura y no se desarrolla |
-| 7 | «No sé qué automatizar» | ¿Qué tarea le da más pereza? | Para eso está el diagnóstico: hasta 5 procesos puntuados |
-| 8 | «No tenéis referencias» | ¿Qué le daría seguridad? | Cierto, empezamos. Demo ejecutable, piloto acotado y aceptación por escrito |
-| 9 | «Sois muy pequeños; ¿y si desaparecéis?» | ¿Qué sistema no podría parar? | Cuentas a su nombre, documentación, exportación de flujos y plan de reversión |
-| 10 | «La IA se equivoca» | ¿En qué decisión le preocupa? | Sí. Por eso reglas donde bastan, validaciones y revisión humana |
-| 11 | «Me preocupan los datos» | ¿Qué datos? | Mínimos necesarios, contrato de encargo de tratamiento, cuentas suyas y lista de proveedores |
-| 12 | «Vais a quitar puestos de trabajo» | ¿Qué haría esa persona con esas horas? | Automatizamos la tarea repetida; la decisión sobre el equipo es suya. Conviene explicarlo al equipo |
+| 7 | «No sé qué automatizar» | ¿Qué tarea te da más pereza? | Para eso está el diagnóstico: hasta 5 procesos puntuados |
+| 8 | «No tienes referencias» | ¿Qué te daría seguridad? | Cierto, estamos empezando. Demo ejecutable, piloto acotado y aceptación por escrito |
+| 9 | «Eres muy pequeño; ¿y si desapareces?» | ¿Qué sistema no podría parar? | Cuentas a tu nombre, documentación, exportación de flujos y plan de reversión |
+| 10 | «La IA se equivoca» | ¿En qué decisión te preocupa? | Sí. Por eso reglas donde bastan, validaciones y revisión humana |
+| 11 | «Me preocupan los datos» | ¿Qué datos? | Mínimos necesarios, contrato de encargo de tratamiento, cuentas tuyas y lista de proveedores |
+| 12 | «Vais a quitar puestos de trabajo» | ¿Qué haría esa persona con esas horas? | Automatizamos la tarea repetida; la decisión sobre el equipo es tuya. Conviene explicarlo al equipo |
 | 13 | «El equipo no lo va a usar» | ¿Qué pasó la última vez? | Quien hace la tarea participa en el diseño y en las pruebas |
-| 14 | «No tenemos tiempo para esto» | ¿Cuánto les quita hoy la tarea? | Pedimos 90 minutos y ejemplos; el resto lo asumimos |
-| 15 | «Cada caso nuestro es distinto» | ¿Podemos ver los 10 últimos? | Si de verdad lo es, se lo diremos. A menudo hay una parte común |
+| 14 | «No tenemos tiempo para esto» | ¿Cuánto te quita hoy la tarea? | Pedimos 90 minutos y ejemplos; el resto lo asumimos |
+| 15 | «Cada caso nuestro es distinto» | ¿Podemos ver los 10 últimos? | Si de verdad lo es, te lo diremos. A menudo hay una parte común |
 | 16 | «Quiero garantía de ahorro» | ¿Qué medirían? | Medimos antes y después; no garantizamos una cifra que depende del uso |
-| 17 | «¿Hay subvención o Kit Digital?» | ¿Condiciona la decisión? | A diciembre de 2026 no vimos convocatoria abierta. Compruebe la fuente oficial; no contamos con ella |
-| 18 | «Envíeme información» | ¿Sobre qué proceso, para que sea útil? | La envío porque la pide; ¿le llamo el martes para resolver dudas? |
-| 19 | «Me lo pienso» | ¿Qué le falta para decidir? | Acordemos una fecha; si es no, también me sirve saberlo |
-| 20 | «Tengo que consultarlo» | ¿Con quién y qué preguntará? | Le preparo una página para esa persona o la vemos juntos |
-| 21 | «Esperaremos a la factura electrónica» | ¿Su volumen supera los 8 M€? | Si no, el plazo es octubre de 2028; prepararse no obliga a correr ni a esperar |
+| 17 | «¿Hay subvención o Kit Digital?» | ¿Condiciona la decisión? | A diciembre de 2026 no vimos convocatoria abierta. Comprueba la fuente oficial; no contamos con ella |
+| 18 | «Envíeme información» | ¿Sobre qué proceso, para que sea útil? | Te la envío porque me la pides; ¿te llamo el martes para resolver dudas? |
+| 19 | «Me lo pienso» | ¿Qué te falta para decidir? | Acordemos una fecha; si es no, también me sirve saberlo |
+| 20 | «Tengo que consultarlo» | ¿Con quién y qué preguntará? | Te preparo una página para esa persona o la vemos juntos |
+| 21 | «Esperaremos a la factura electrónica» | ¿Tu volumen supera los 8 M€? | Si no, el plazo es octubre de 2028; prepararse no obliga a correr ni a esperar |
 | 22 | «Probamos otra automatización y fue mal» | ¿Qué falló exactamente? | Revisemos eso antes. Si la causa es el proceso, primero se simplifica |
-| 23 | «No quiero cuota mensual» | ¿Quién revisará los errores? | No es obligatoria. Le entregamos manual y el plazo de corrección incluido |
+| 23 | «No quiero cuota mensual» | ¿Quién revisará los errores? | No es obligatoria. Te entregamos manual y el plazo de corrección incluido |
 | 24 | «¿Puede hacerlo más rápido?» | ¿Qué ocurre si no está esa fecha? | Se puede recortar alcance; no las pruebas |
 
 ## 7. Seguimiento
@@ -197,7 +197,7 @@ Acordar en la reunión cuándo y por dónde se hará el seguimiento. Si pide que
 
 | Piden | Respuesta | Contrapartida posible |
 |---|---|---|
-| 15 % de descuento | «Puedo ajustar alcance» | Menos integraciones o formación |
+| 15 % de descuento | «Puedo ajustar el alcance» | Menos integraciones o formación |
 | Pagar todo al final | «Necesito una señal para reservar horas» | Hitos más pequeños |
 | Garantía de un año | «Eso es mantenimiento» | Cuidado Base |
 | Incluir migración de datos | «No está en el piloto» | Presupuesto aparte |
@@ -213,7 +213,7 @@ Acordar en la reunión cuándo y por dónde se hará el seguimiento. Si pide que
 ## 9. Cierre
 
 1. Resumir: «El problema es X, se mide así, haremos Y, no haremos Z, cuesta N más IVA y se acepta cuando...».
-2. Preguntar sin rodeos: «¿Quiere que lo hagamos?» o «¿Reservo el inicio para la semana del...?».
+2. Preguntar sin rodeos: «¿Quieres que lo hagamos?» o «¿Reservo el inicio para la semana del...?».
 3. Callar y esperar.
 4. Si hay duda, identificar cuál. Si es no, pedir el motivo y agradecer.
 

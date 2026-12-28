@@ -3,16 +3,60 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Consultorías, estudios técnicos, informática y otros negocios que venden conocimiento y horas. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Reutilizar lo que ya se sabe y seguir cada oportunidad.",
+   "notas": "Consultorías, estudios técnicos, informática y otros negocios que venden conocimiento y horas. Abrir preguntando qué situación te suena más. Propuesta de valor: Reutilizar lo que ya se sabe y seguir cada oportunidad.",
    "kicker": "Automatización por sector",
    "titulo": "Consultoras y servicios profesionales",
    "sub": "La siguiente propuesta no empieza en blanco."
   },
   {
+   "tipo": "carriles",
+   "notas": "Preguntar qué pasa con una propuesta cuando quien la sabe hacer está fuera. Es un escenario típico, no un cliente real.",
+   "kicker": "Consultoras y servicios profesionales · escenario típico",
+   "titulo": "De la reunión a la propuesta",
+   "carriles": [
+    "Cliente",
+    "Flujo",
+    "Consultoría"
+   ],
+   "pasos": [
+    {
+     "c": 0,
+     "t": "Reunión",
+     "h": false
+    },
+    {
+     "c": 1,
+     "t": "Borrador de acta",
+     "h": false
+    },
+    {
+     "c": 2,
+     "t": "Confirma acuerdos",
+     "h": true
+    },
+    {
+     "c": 1,
+     "t": "Propuesta desde tarifa",
+     "h": false
+    },
+    {
+     "c": 2,
+     "t": "Revisa y envía",
+     "h": true
+    },
+    {
+     "c": 0,
+     "t": "Acepta por escrito",
+     "h": true
+    }
+   ],
+   "pie": "Lo que no cuadra con tarifa o margen se para antes de salir."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Propuestas lentas; Conocimiento en la cabeza de pocos; Reuniones sin acta; Horas sin imputar. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Propuestas lentas; Conocimiento en la cabeza de pocos; Reuniones sin acta; Horas sin imputar. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "El saber está en pocas cabezas",
    "puntos": [
     {
      "t": "Propuestas lentas",
@@ -30,26 +74,8 @@
      "t": "Horas sin imputar",
      "d": "No se sabe qué proyecto gana dinero"
     }
-   ]
-  },
-  {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Presupuesto y biblioteca de propuestas; Base de conocimiento; Actas con tareas; Rentabilidad por proyecto.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "La propuesta se rehace desde la última",
-    "Preguntar siempre a la misma persona",
-    "Los acuerdos se recuerdan distinto",
-    "Las horas se apuntan de memoria"
    ],
-   "despues": [
-    "Presupuesto desde tarifa y biblioteca",
-    "Base de conocimiento con citas",
-    "Acta con tareas y responsable",
-    "Rentabilidad por proyecto"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "forma": "filas"
   },
   {
    "tipo": "flujo",
@@ -85,35 +111,6 @@
    "pie": "Decide una persona: El comercial revisa alcance y precio antes de enviar."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Actas y próximos pasos de reuniones comerciales",
-     "Tras la reunión, los acuerdos quedan en notas sueltas y el seguimiento se enfría.",
-     "El comercial filtra y aprueba antes de guardar o enviar."
-    ],
-    [
-     "Asistente sobre documentación interna con citas (RAG)",
-     "La información existe en manuales y contratos, pero encontrarla cuesta más que preguntar a un compañero.",
-     "El usuario contrasta la cita; las decisiones no se delegan al asistente."
-    ],
-    [
-     "Base de conocimiento alimentada por casos resueltos",
-     "La solución de un problema vive en la cabeza de quien lo resolvió.",
-     "Un experto aprueba cada artículo."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 03-presupuestos: Lee la solicitud, localiza cada concepto en la tarifa, calcula descuentos, IVA y margen y genera el PDF. Si algo no cuadra, lo para. En la ejecución: 5 solicitudes · 1 presupuestos emitidos · 4 a revisión humana. Decir en voz alta: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación. Tarifa y reglas de descuento de ejemplo. No envía el presupuesto. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 03 · datos ficticios",
@@ -126,8 +123,44 @@
    "pie": "Datos ficticios. Límite: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Actas y próximos pasos de reuniones comerciales: decide una persona: El comercial filtra y aprueba antes de guardar o enviar. Asistente sobre documentación interna con citas (RAG): decide una persona: El usuario contrasta la cita; las decisiones no se delegan al asistente. Base de conocimiento alimentada por casos resueltos: decide una persona: Un experto aprueba cada artículo. Panel de rentabilidad por cliente o proyecto: decide una persona: Dirección interpreta antes de actuar con el cliente.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Generación de presupuestos desde tarifa y plantilla",
+     "x": 0.5681818181818181,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Actas y próximos pasos de reuniones comerciales",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Asistente sobre documentación interna con citas (RAG)",
+     "x": 0.3409090909090909,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Base de conocimiento alimentada por casos resueltos",
+     "x": 0.5681818181818181,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Panel de rentabilidad por cliente o proyecto",
+     "x": 0.6818181818181818,
+     "y": 0.5454545454545455
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +173,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.400",
-     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+     "n": "2.400 €",
+     "t": "de implantación, desde; terceros 0 a 30 €/mes"
     }
    ],
    "pie": "Cada propuesta acelerada libera horas de perfiles caros; el beneficio existe si esas horas se venden o mejoran la tasa de aceptación. Cifras propias, no de clientes; coste hora supuesto: 24 €. Sin IVA."
@@ -168,7 +201,7 @@
      "Contratos con clientes que limiten el uso de terceros"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

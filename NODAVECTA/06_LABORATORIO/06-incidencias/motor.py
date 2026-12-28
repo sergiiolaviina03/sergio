@@ -1,7 +1,7 @@
 """Demo 06 · Incidencias: prioridad por impacto y urgencia, equipo, plazo en horas laborables y escalado."""
 import json, re
 from datetime import datetime, timedelta, date, time
-from comun.base import (EntradaInvalida, norm, sha, leer_texto, escribir_csv, tabla, cifra)
+from comun.base import (EntradaInvalida, norm, sha, leer_texto, escribir_csv, sin_surrogados, tabla, cifra)
 
 META = {
     'slug': '06-incidencias', 'nombre': 'Registro y escalado de incidencias',
@@ -44,11 +44,11 @@ def clasificar(texto):
 
 def motor(ctx):
     try:
-        doc = json.loads(leer_texto(ctx.entrada / 'incidencias.json'))
+        doc = sin_surrogados(json.loads(leer_texto(ctx.entrada / 'incidencias.json')))
         ahora = datetime.fromisoformat(doc['ahora']).replace(tzinfo=None)
         items = doc['incidencias']
         assert isinstance(items, list) and len(items) <= 1000
-    except (ValueError, KeyError, TypeError, AssertionError):
+    except (ValueError, KeyError, TypeError, AssertionError, RecursionError):
         raise EntradaInvalida('incidencias.json no tiene el formato {"ahora": ISO, "incidencias": [...]}')
     filas, avisos, abiertos = [], [], {}
     registro = ctx.estado.setdefault('escaladas', {})

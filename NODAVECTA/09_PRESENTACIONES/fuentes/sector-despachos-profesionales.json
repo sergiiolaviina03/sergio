@@ -3,16 +3,16 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Bufetes, notarías colaboradoras, arquitectos e ingenierías que trabajan por expediente y facturan su tiempo. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Expedientes completos y plazos visibles sin delegar el criterio profesional.",
+   "notas": "Bufetes, notarías colaboradoras, arquitectos e ingenierías que trabajan por expediente y facturan su tiempo. Abrir preguntando qué situación te suena más. Propuesta de valor: Expedientes completos y plazos visibles sin delegar el criterio profesional.",
    "kicker": "Automatización por sector",
    "titulo": "Despachos de abogados y otros despachos",
    "sub": "Cada documento en su asunto y cada plazo con nombre y apellidos."
   },
   {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Correos y adjuntos fuera del expediente; Plazos anotados a mano; Contratos revisados con prisa; Tiempo trabajado que no llega a facturarse. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Correos y adjuntos fuera del expediente; Plazos anotados a mano; Contratos revisados con prisa; Tiempo trabajado que no llega a facturarse. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Por dónde se escapa el expediente",
    "puntos": [
     {
      "t": "Correo fuera de expediente",
@@ -30,13 +30,14 @@
      "t": "Horas sin facturar",
      "d": "Trabajo hecho que nunca se cobra"
     }
-   ]
+   ],
+   "forma": "columnas"
   },
   {
    "tipo": "antes_despues",
    "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Vinculación de correo a expediente; Registro y escalado de plazos; Contraste de contratos con lista propia; Margen por asunto.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
+   "kicker": "Hoy y con flujo",
+   "titulo": "Cuatro cambios concretos",
    "antes": [
     "El adjunto se queda en un buzón personal",
     "El plazo se apunta en una agenda",
@@ -46,10 +47,78 @@
    "despues": [
     "Cada correo, propuesto a su asunto",
     "Plazo registrado, con dos avisos",
-    "Contraste con vuestra propia lista",
+    "Contraste con tu propia lista",
     "Margen visible por asunto"
    ],
    "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Secreto profesional: hay que decidir qué documentos pueden salir a servicios externos y cuáles no"
+    ],
+    [
+     "Conflictos de interés y muros de información entre asuntos"
+    ],
+    [
+     "La valoración jurídica y el cómputo de plazos son del profesional"
+    ],
+    [
+     "Proveedores de IA sin entrenamiento con los datos y con ubicación conocida"
+    ]
+   ],
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revísalo con tu asesor."
+  },
+  {
+   "tipo": "carriles",
+   "notas": "Preguntar dónde vive hoy un adjunto que llega al buzón personal de alguien. Es un escenario típico, no un cliente real.",
+   "kicker": "Despachos de abogados y otros despachos · escenario típico",
+   "titulo": "Del correo recibido a la hora facturada",
+   "carriles": [
+    "Cliente",
+    "Despacho",
+    "Flujo"
+   ],
+   "pasos": [
+    {
+     "c": 0,
+     "t": "Envía correo y adjunto",
+     "h": false
+    },
+    {
+     "c": 2,
+     "t": "Propone el asunto",
+     "h": false
+    },
+    {
+     "c": 1,
+     "t": "Confirma el archivo",
+     "h": true
+    },
+    {
+     "c": 2,
+     "t": "Registra plazo y avisos",
+     "h": false
+    },
+    {
+     "c": 1,
+     "t": "Valora y responde",
+     "h": true
+    },
+    {
+     "c": 2,
+     "t": "Anota tiempo propuesto",
+     "h": false
+    }
+   ],
+   "pie": "El criterio jurídico y el cómputo del plazo son del profesional."
   },
   {
    "tipo": "flujo",
@@ -81,35 +150,6 @@
    "pie": "Decide una persona: El responsable del expediente confirma asignaciones dudosas y qué es confidencial."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Registro de notificaciones y plazos administrativos",
-     "Los avisos de sedes electrónicas y juzgados llegan por varios canales y un plazo perdido es grave.",
-     "El profesional calcula o confirma cada plazo; la herramienta solo recuerda y escala."
-    ],
-    [
-     "Revisión asistida de contratos contra una lista propia",
-     "Se firma sin advertir cláusulas de renovación, penalización o responsabilidad.",
-     "La valoración jurídica y la negociación son del profesional."
-    ],
-    [
-     "Asistente sobre documentación interna con citas (RAG)",
-     "La información existe en manuales y contratos, pero encontrarla cuesta más que preguntar a un compañero.",
-     "El usuario contrasta la cita; las decisiones no se delegan al asistente."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 07-asistente-documental: Busca en los documentos, responde con frases literales citando documento y apartado y se abstiene si no hay evidencia. No usa un LLM. En la ejecución: 8 fragmentos indexados · 6 respuestas con cita · 3 abstenciones o rechazos. Decir en voz alta: No usa un modelo de lenguaje: no redacta ni resume, cita frases literales. La búsqueda es léxica (BM25): sinónimos no presentes en el texto pueden provocar abstención. Los umbrales de evidencia están ajustados a este corpus; hay que calibrarlos con preguntas reales del cliente. La detección de instrucciones inyectadas es por patrones y no es infalible. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 07 · datos ficticios",
@@ -121,8 +161,44 @@
    "pie": "Datos ficticios. Límite: No usa un modelo de lenguaje: no redacta ni resume, cita frases literales."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Registro de notificaciones y plazos administrativos: decide una persona: El profesional calcula o confirma cada plazo; la herramienta solo recuerda y escala. Revisión asistida de contratos contra una lista propia: decide una persona: La valoración jurídica y la negociación son del profesional. Asistente sobre documentación interna con citas (RAG): decide una persona: El usuario contrasta la cita; las decisiones no se delegan al asistente. Panel de rentabilidad por cliente o proyecto: decide una persona: Dirección interpreta antes de actuar con el cliente.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Archivo de correos y adjuntos en el expediente",
+     "x": 0.45454545454545453,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Registro de notificaciones y plazos administrativos",
+     "x": 0.22727272727272727,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Revisión asistida de contratos contra una lista propia",
+     "x": 0.22727272727272727,
+     "y": 0.36363636363636354
+    },
+    {
+     "t": "Asistente sobre documentación interna con citas (RAG)",
+     "x": 0.3409090909090909,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Panel de rentabilidad por cliente o proyecto",
+     "x": 0.6818181818181818,
+     "y": 0.5454545454545455
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -135,35 +211,11 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.500",
-     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+     "n": "2.500 €",
+     "t": "de implantación, desde; terceros 0 a 30 €/mes"
     }
    ],
    "pie": "Recuperar 2 horas facturables por profesional y mes, en un despacho de cuatro personas, puede cubrir el coste de un piloto en menos de un año; depende de cuánto de ese tiempo se facture de verdad. Cifras propias, no de clientes; coste hora supuesto: 24 €. Sin IVA."
-  },
-  {
-   "tipo": "tabla",
-   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
-   "kicker": "Lo que hay que respetar",
-   "titulo": "Condiciones que fijamos por escrito",
-   "filas": [
-    [
-     "Antes de tocar datos reales"
-    ],
-    [
-     "Secreto profesional: hay que decidir qué documentos pueden salir a servicios externos y cuáles no"
-    ],
-    [
-     "Conflictos de interés y muros de información entre asuntos"
-    ],
-    [
-     "La valoración jurídica y el cómputo de plazos son del profesional"
-    ],
-    [
-     "Proveedores de IA sin entrenamiento con los datos y con ubicación conocida"
-    ]
-   ],
-   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
   },
   {
    "tipo": "cierre",

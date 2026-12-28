@@ -1,9 +1,8 @@
 """Demo 01 · Lectura de facturas PDF con texto, validación y registro contable.
-Lee de verdad los PDF con pdfplumber. No hace OCR: un PDF escaneado va a revisión."""
+Lee de verdad los PDF con pdfplumber (en un proceso aparte, ver comun/pdf_texto.py). No hace OCR: un PDF escaneado va a revisión."""
 import re
-import pdfplumber
 from comun.base import (EntradaInvalida, MAX_FICHERO, numero, fecha, nif_valido, norm, sha, euros,
-                        escribir_csv, libro_excel, tabla, cifra)
+                        escribir_csv, libro_excel, texto_pdf, tabla, cifra)
 
 META = {
     'slug': '01-facturas', 'nombre': 'Lectura y registro de facturas',
@@ -19,17 +18,7 @@ MAX_PAGINAS = 10
 IVAS = (0, 4, 10, 21)
 
 def extraer_texto(ruta):
-    if ruta.stat().st_size > MAX_FICHERO:
-        raise EntradaInvalida('fichero mayor de 2 MB')
-    try:
-        with pdfplumber.open(ruta) as pdf:
-            if len(pdf.pages) > MAX_PAGINAS:
-                raise EntradaInvalida(f'más de {MAX_PAGINAS} páginas')
-            return '\n'.join(pg.extract_text() or '' for pg in pdf.pages)
-    except EntradaInvalida:
-        raise
-    except Exception:
-        raise EntradaInvalida('el PDF está dañado o no es un PDF')
+    return texto_pdf(ruta, MAX_PAGINAS)
 
 def _busca(patron, texto):
     m = re.search(patron, texto, re.I | re.M)

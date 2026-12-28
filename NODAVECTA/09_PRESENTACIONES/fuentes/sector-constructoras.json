@@ -3,16 +3,60 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Obra nueva, rehabilitación y reformas con subcontratas y compras por obra. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Que el margen de la obra se vea durante la obra y no al liquidarla.",
+   "notas": "Obra nueva, rehabilitación y reformas con subcontratas y compras por obra. Abrir preguntando qué situación te suena más. Propuesta de valor: Que el margen de la obra se vea durante la obra y no al liquidarla.",
    "kicker": "Automatización por sector",
    "titulo": "Constructoras y empresas de reformas",
    "sub": "El extra se aprueba antes de taparlo, y queda la foto."
   },
   {
+   "tipo": "carriles",
+   "notas": "Preguntar por el último trabajo hecho que no se cobró. Es un escenario típico, no un cliente real.",
+   "kicker": "Constructoras y empresas de reformas · escenario típico",
+   "titulo": "El extra, del tajo a la factura",
+   "carriles": [
+    "Obra",
+    "Flujo",
+    "Dirección"
+   ],
+   "pasos": [
+    {
+     "c": 0,
+     "t": "Parte con foto",
+     "h": false
+    },
+    {
+     "c": 1,
+     "t": "Lo marca como extra",
+     "h": false
+    },
+    {
+     "c": 2,
+     "t": "Aprueba el precio",
+     "h": true
+    },
+    {
+     "c": 1,
+     "t": "Imputa material",
+     "h": false
+    },
+    {
+     "c": 0,
+     "t": "Cliente firma",
+     "h": true
+    },
+    {
+     "c": 1,
+     "t": "Pasa a certificación",
+     "h": false
+    }
+   ],
+   "pie": "Sin aprobación registrada, el extra no se factura: el flujo lo hace visible."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Presupuestos lentos; Ampliaciones de obra pactadas de palabra; Facturas de material sin cuadrar; Documentación de subcontratas caducada. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Presupuestos lentos; Ampliaciones de obra pactadas de palabra; Facturas de material sin cuadrar; Documentación de subcontratas caducada. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "El margen se decide en la obra",
    "puntos": [
     {
      "t": "Presupuestos lentos",
@@ -30,26 +74,8 @@
      "t": "Papeles caducados",
      "d": "Riesgo de paralizar o de sanción"
     }
-   ]
-  },
-  {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Presupuesto desde partidas; Parte diario con fotos; Contraste de compras por obra; Control de vencimientos.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "Cada presupuesto se maqueta desde cero",
-    "El extra se pacta en obra y se olvida",
-    "La factura de material no se asigna a obra",
-    "La documentación de la subcontrata caduca"
    ],
-   "despues": [
-    "Presupuesto desde partidas propias",
-    "Parte diario con foto y aprobación",
-    "Compras contrastadas por obra",
-    "Vencimientos con aviso previo"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "forma": "rejilla"
   },
   {
    "tipo": "flujo",
@@ -85,35 +111,6 @@
    "pie": "Decide una persona: El comercial revisa alcance y precio antes de enviar."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Seguimiento de obra con parte diario y fotos",
-     "La oficina conoce el avance y los imprevistos con días de retraso.",
-     "El jefe de obra valida y decide los extras con el cliente."
-    ],
-    [
-     "Cruce de albaranes, pedidos y facturas de compra",
-     "Se pagan facturas con precios o cantidades distintos de lo pedido y recibido.",
-     "Compras decide si reclama al proveedor o acepta el cambio de precio."
-    ],
-    [
-     "Comparación de presupuestos de proveedores",
-     "Las ofertas tienen partidas y unidades distintas y comparar lleva horas.",
-     "La adjudicación la decide el comprador o la comunidad."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 03-presupuestos: Lee la solicitud, localiza cada concepto en la tarifa, calcula descuentos, IVA y margen y genera el PDF. Si algo no cuadra, lo para. En la ejecución: 5 solicitudes · 1 presupuestos emitidos · 4 a revisión humana. Decir en voz alta: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación. Tarifa y reglas de descuento de ejemplo. No envía el presupuesto. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 03 · datos ficticios",
@@ -126,8 +123,44 @@
    "pie": "Datos ficticios. Límite: Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Seguimiento de obra con parte diario y fotos: decide una persona: El jefe de obra valida y decide los extras con el cliente. Cruce de albaranes, pedidos y facturas de compra: decide una persona: Compras decide si reclama al proveedor o acepta el cambio de precio. Comparación de presupuestos de proveedores: decide una persona: La adjudicación la decide el comprador o la comunidad. Vencimientos de formación, certificados y reconocimientos: decide una persona: El responsable decide la asignación; la herramienta solo advierte.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Generación de presupuestos desde tarifa y plantilla",
+     "x": 0.5681818181818181,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Seguimiento de obra con parte diario y fotos",
+     "x": 0.5681818181818181,
+     "y": 0.818181818181818
+    },
+    {
+     "t": "Cruce de albaranes, pedidos y facturas de compra",
+     "x": 0.3409090909090909,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Comparación de presupuestos de proveedores",
+     "x": 0.5681818181818181,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Vencimientos de formación, certificados y reconocimientos",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +173,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.400",
-     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+     "n": "2.400 €",
+     "t": "de implantación, desde; terceros 0 a 30 €/mes"
     }
    ],
    "pie": "Cobrar un solo extra bien documentado puede cubrir el piloto; no es un ingreso garantizado y conviene revisar cuántos se perdieron el año anterior. Cifras propias, no de clientes; coste hora supuesto: 24 €. Sin IVA."
@@ -168,7 +201,7 @@
      "Uso en exteriores con conectividad limitada"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

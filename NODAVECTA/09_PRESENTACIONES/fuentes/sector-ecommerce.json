@@ -3,16 +3,36 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Tiendas en línea propias o en marketplaces, de catálogo pequeño o medio. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Crecer en pedidos sin crecer al mismo ritmo en trabajo administrativo.",
+   "notas": "Tiendas en línea propias o en marketplaces, de catálogo pequeño o medio. Abrir preguntando qué situación te suena más. Propuesta de valor: Crecer en pedidos sin crecer al mismo ritmo en trabajo administrativo.",
    "kicker": "Automatización por sector",
    "titulo": "Comercio electrónico",
    "sub": "Cada venta descuenta stock una sola vez y el cliente sabe dónde está su paquete."
   },
   {
+   "tipo": "hub",
+   "notas": "Preguntar cuál de los canales manda hoy sobre el stock. Si la respuesta es «depende», ahí está el problema. Es un escenario típico, no un cliente real.",
+   "kicker": "Comercio electrónico · escenario típico",
+   "titulo": "Un solo stock para todos los canales",
+   "centro": "Gestión: stock y pedidos",
+   "fuentes": [
+    "Tienda en línea",
+    "Marketplaces",
+    "Tienda física",
+    "Proveedores",
+    "Devoluciones"
+   ],
+   "salidas": [
+    "Stock publicado",
+    "Estado del envío",
+    "Pedido en borrador"
+   ],
+   "pie": "Cada venta descuenta una vez; cada canal lee la misma cifra."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Stock distinto en cada canal; Consultas sobre envíos; Devoluciones manuales; Fichas que actualizar una a una. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Stock distinto en cada canal; Consultas sobre envíos; Devoluciones manuales; Fichas que actualizar una a una. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Cuatro síntomas de datos duplicados",
    "puntos": [
     {
      "t": "Stock desigual",
@@ -30,26 +50,8 @@
      "t": "Fichas una a una",
      "d": "Cambiar un precio lleva horas"
     }
-   ]
-  },
-  {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Sincronización tienda-gestión; Estado de pedido autoservicio; Devoluciones con reglas; Catálogo desde una fuente única.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "Cada canal dice un stock distinto",
-    "El cliente escribe para preguntar su envío",
-    "Cada devolución se gestiona desde cero",
-    "La ficha se edita canal por canal"
    ],
-   "despues": [
-    "La venta descuenta stock una sola vez",
-    "Estado del pedido sin esperas",
-    "Devolución con reglas y excepciones",
-    "Catálogo desde una fuente única"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "forma": "filas"
   },
   {
    "tipo": "flujo",
@@ -81,35 +83,6 @@
    "pie": "Decide una persona: Un responsable resuelve la cola y aprueba cambios de correspondencias."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Consulta automática del estado de pedidos y envíos",
-     "La pregunta «¿dónde está mi pedido?» satura el teléfono en campañas.",
-     "Atención al cliente actúa en retrasos y extravíos."
-    ],
-    [
-     "Gestión de devoluciones y cambios",
-     "Cada devolución requiere varios correos, comprobaciones y un reembolso que se demora.",
-     "Almacén valida el producto y una persona autoriza el reembolso fuera de regla."
-    ],
-    [
-     "Actualización de catálogo en web y marketplaces",
-     "Precios y disponibilidad difieren entre la web, el marketplace y la tienda.",
-     "El responsable de producto aprueba cambios sensibles."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 13-inventario: Calcula existencias desde los movimientos, estima el consumo, detecta roturas previstas y prepara pedidos para aprobar. En la ejecución: 7 referencias · 4 roturas previstas · 3 pedidos propuestos. Decir en voz alta: Consumo medio de los últimos 30 días; no modela estacionalidad. Los pedidos se generan como borrador: no se envían. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 13 · datos ficticios",
@@ -122,8 +95,44 @@
    "pie": "Datos ficticios. Límite: Consumo medio de los últimos 30 días; no modela estacionalidad."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Consulta automática del estado de pedidos y envíos: decide una persona: Atención al cliente actúa en retrasos y extravíos. Gestión de devoluciones y cambios: decide una persona: Almacén valida el producto y una persona autoriza el reembolso fuera de regla. Actualización de catálogo en web y marketplaces: decide una persona: El responsable de producto aprueba cambios sensibles. Traspaso de pedidos y facturas al ERP: decide una persona: Administración resuelve los rechazos y decide el alta de clientes o artículos nuevos.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Integración entre tienda en línea y programa de gestión",
+     "x": 0.45454545454545453,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Consulta automática del estado de pedidos y envíos",
+     "x": 0.9090909090909091,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Gestión de devoluciones y cambios",
+     "x": 0.6818181818181818,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Actualización de catálogo en web y marketplaces",
+     "x": 0.3409090909090909,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Traspaso de pedidos y facturas al ERP",
+     "x": 0.45454545454545453,
+     "y": 0.7272727272727273
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -136,8 +145,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "5.300",
-     "t": "€ de implantación, desde; terceros 20 a 100 €/mes"
+     "n": "5.300 €",
+     "t": "de implantación, desde; terceros 20 a 100 €/mes"
     }
    ],
    "pie": "A 900 pedidos al mes, cada minuto ahorrado por pedido son 15 horas; las campañas multiplican el efecto y también el riesgo de un fallo. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
@@ -164,7 +173,7 @@
      "Límites de las API de cada plataforma"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

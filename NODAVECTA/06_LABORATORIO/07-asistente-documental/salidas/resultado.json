@@ -67,7 +67,7 @@
      "1.4 / 26%"
     ],
     [
-     "¿Hacéis envíos a Japón?",
+     "¿Haces envíos a Japón?",
      "No lo sé con la documentación disponible.",
      "—",
      "0.0 / 0%"
@@ -82,8 +82,8 @@
   }
  ],
  "ok": true,
- "run": "41989c11",
- "ms": 54,
+ "run": "00a26ed1",
+ "ms": 339,
  "pendientes": 3,
  "errores": 0
 }

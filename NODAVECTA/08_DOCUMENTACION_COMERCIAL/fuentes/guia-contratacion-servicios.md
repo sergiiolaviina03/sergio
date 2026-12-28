@@ -9,9 +9,9 @@ aviso: Los ejemplos y datos son SIMULADOS. Nodavecta está en fase de lanzamient
 ---
 ## La idea central
 
-Contrate a quien pida ver el proceso antes de ofrecer la herramienta, le diga qué no va a automatizar y le deje cuentas y documentación a su nombre. Compare por entregables y condiciones de salida, no por precio por hora.
+Contrata a quien pida ver el proceso antes de ofrecer la herramienta, te diga qué no va a automatizar y deje cuentas y documentación a tu nombre. Compara por entregables y condiciones de salida, no por precio por hora.
 
-## Prepare una página antes de pedir ofertas
+## Prepara una página antes de pedir ofertas
 
 | Dato | Ejemplo SIMULADO |
 |---|---|
@@ -28,10 +28,10 @@ Contrate a quien pida ver el proceso antes de ofrecer la herramienta, le diga qu
 inicio: Conversación de 20 minutos sin coste
 paso: Diagnóstico o ficha del proceso
 paso: Propuesta con alcance y criterios de aceptación
-humano: Usted decide y firma
+humano: Tú decides y firmas
 paso: Construcción en entorno de pruebas
 ok: Pruebas y acta de aceptación
-fin: Corrección de defectos y, si quiere, mantenimiento
+fin: Corrección de defectos y, si quieres, mantenimiento
 ```
 
 | Modalidad | Precio | Corrección de defectos |
@@ -42,7 +42,7 @@ fin: Corrección de defectos y, si quiere, mantenimiento
 | Proyecto | desde 5.200 € | 60 días |
 | Bolsa de 10 horas | 600 € | Según encargo |
 
-Sin IVA. Licencias aparte y a su nombre.
+Sin IVA. Licencias aparte y a tu nombre.
 
 ## Diez preguntas que separan
 
@@ -70,7 +70,7 @@ Sin IVA. Licencias aparte y a su nombre.
 
 La barata al inicio cuesta 960 € más a dos años y deja el control fuera.
 
-## Pondere antes de leer las ofertas
+## Pondera antes de leer las ofertas
 
 | Criterio | Peso |
 |---|---|
@@ -80,7 +80,7 @@ La barata al inicio cuesta 960 € más a dos años y deja el control fuera.
 | Salida y propiedad | 20 |
 | Plazos y disponibilidad | 10 |
 
-Puntúe de 1 a 5 y sume peso × nota / 5.
+Puntúa de 1 a 5 y suma peso × nota / 5.
 
 ## Lo que debe figurar en el contrato
 
@@ -97,15 +97,15 @@ Puntúe de 1 a 5 y sume peso × nota / 5.
 
 ## Señales de alarma
 
-Porcentajes de ahorro sin ver sus datos; clientes que no puede verificar; IA para todo; credenciales en el correo del proveedor; ausencia de mantenimiento o «gratis»; permanencias largas sin salida.
+Porcentajes de ahorro sin ver tus datos; clientes que no puedes verificar; IA para todo; credenciales en el correo del proveedor; ausencia de mantenimiento o «gratis»; permanencias largas sin salida.
 
-## Lo que usted tiene que aportar
+## Lo que tienes que aportar tú
 
-Un responsable interno con horas reservadas, ejemplos anonimizados, quién aprueba y accesos de prueba. Si hoy no puede, posponga el proyecto.
+Un responsable interno con horas reservadas, ejemplos anonimizados, quién aprueba y accesos de prueba. Si hoy no puedes, pospón el proyecto.
 
 ## Cuándo no contratar a nadie
 
-Si su programa ya lo hace, si ocurre pocas veces al mes o si el proceso cambia cada semana.
+Si tu programa ya lo hace, si ocurre pocas veces al mes o si el proceso cambia cada semana.
 
 > [!CTA]
-> Envíenos su página por [presupuesto](https://nodavecta.es/presupuesto/): contestaremos también las diez preguntas. [EMAIL DE CONTACTO]
+> Envíanos tu página por [presupuesto](https://nodavecta.es/presupuesto/): contestaremos también las diez preguntas. [EMAIL DE CONTACTO]

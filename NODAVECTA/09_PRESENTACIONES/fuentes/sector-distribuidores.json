@@ -3,16 +3,50 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Comercio al por mayor con pedidos recurrentes, tarifas por cliente y almacén propio. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: El pedido entra una vez y bien.",
+   "notas": "Comercio al por mayor con pedidos recurrentes, tarifas por cliente y almacén propio. Abrir preguntando qué situación te suena más. Propuesta de valor: El pedido entra una vez y bien.",
    "kicker": "Automatización por sector",
    "titulo": "Distribuidores y mayoristas",
    "sub": "De la hoja del cliente al programa sin teclear, con las dudas a la vista."
   },
   {
+   "tipo": "ciclo",
+   "notas": "Preguntar cuál fue la última devolución por referencia o cantidad equivocada. Es un escenario típico, no un cliente real.",
+   "kicker": "Distribuidores y mayoristas · escenario típico",
+   "titulo": "El pedido da la vuelta completa",
+   "centro": "Existencias fiables",
+   "nodos": [
+    {
+     "t": "Pedido por correo",
+     "h": false
+    },
+    {
+     "t": "Extraído y dudas",
+     "h": false
+    },
+    {
+     "t": "Comercial confirma",
+     "h": true
+    },
+    {
+     "t": "Preparación y envío",
+     "h": false
+    },
+    {
+     "t": "Stock actualizado",
+     "h": false
+    },
+    {
+     "t": "Compra aprobada",
+     "h": true
+    }
+   ],
+   "pie": "La tarifa vigente es la única fuente para precios."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Pedidos por correo y teléfono transcritos; Tarifas de proveedor en PDF; Faltas en recepción; Comerciales sin información de cobros. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Pedidos por correo y teléfono transcritos; Tarifas de proveedor en PDF; Faltas en recepción; Comerciales sin información de cobros. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Errores que llegan al cliente",
    "puntos": [
     {
      "t": "Pedidos transcritos",
@@ -30,26 +64,8 @@
      "t": "Visitas a ciegas",
      "d": "Se ofrece a quien tiene recibos pendientes"
     }
-   ]
-  },
-  {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Extracción de pedidos; Importación validada de tarifas; Recepción contra pedido; Ficha previa a la visita.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "El pedido del correo se vuelve a teclear",
-    "La tarifa nueva se copia línea a línea",
-    "La falta aparece al servir",
-    "El comercial visita sin saber lo pendiente"
    ],
-   "despues": [
-    "Pedido extraído y dudas marcadas",
-    "Importación validada",
-    "Recepción contra pedido",
-    "Ficha previa a la visita"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "forma": "columnas"
   },
   {
    "tipo": "flujo",
@@ -85,35 +101,6 @@
    "pie": "Decide una persona: Ventas confirma cantidades atípicas y referencias no casadas antes de grabar."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Importación validada de ficheros de terceros",
-     "Cada proveedor o compañía manda su fichero y las importaciones fallan o meten basura.",
-     "El responsable decide sobre rechazos y altas."
-    ],
-    [
-     "Conversión de PDF tabulares a datos",
-     "Tarifas, listados y mediciones llegan en PDF y se transcriben.",
-     "Una persona revisa marcas y valida antes de usar precios."
-    ],
-    [
-     "Recepción de mercancía con comprobación contra pedido",
-     "Se firma sin contar y las faltas se descubren semanas después.",
-     "El mozo o responsable acepta, rechaza o acepta con reserva."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 13-inventario: Calcula existencias desde los movimientos, estima el consumo, detecta roturas previstas y prepara pedidos para aprobar. En la ejecución: 7 referencias · 4 roturas previstas · 3 pedidos propuestos. Decir en voz alta: Consumo medio de los últimos 30 días; no modela estacionalidad. Los pedidos se generan como borrador: no se envían. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 13 · datos ficticios",
@@ -126,8 +113,44 @@
    "pie": "Datos ficticios. Límite: Consumo medio de los últimos 30 días; no modela estacionalidad."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Importación validada de ficheros de terceros: decide una persona: El responsable decide sobre rechazos y altas. Conversión de PDF tabulares a datos: decide una persona: Una persona revisa marcas y valida antes de usar precios. Recepción de mercancía con comprobación contra pedido: decide una persona: El mozo o responsable acepta, rechaza o acepta con reserva. Control de stock con alertas de reposición: decide una persona: Compras aprueba cada pedido y corrige por contexto.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Extracción de pedidos recibidos por correo",
+     "x": 0.5681818181818181,
+     "y": 0.818181818181818
+    },
+    {
+     "t": "Importación validada de ficheros de terceros",
+     "x": 0.6818181818181818,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Conversión de PDF tabulares a datos",
+     "x": 0.6818181818181818,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Recepción de mercancía con comprobación contra pedido",
+     "x": 0.5681818181818181,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Control de stock con alertas de reposición",
+     "x": 0.45454545454545453,
+     "y": 0.6363636363636362
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +163,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "4.000",
-     "t": "€ de implantación, desde; terceros 15 a 70 €/mes"
+     "n": "4.000 €",
+     "t": "de implantación, desde; terceros 15 a 70 €/mes"
     }
    ],
    "pie": "500 pedidos al mes con 4 minutos y medio de ahorro son unas 37 horas; las devoluciones evitadas se suman aparte. Cifras propias, no de clientes; coste hora supuesto: 19 €. Sin IVA."
@@ -168,7 +191,7 @@
      "Pedidos atípicos siempre confirmados"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

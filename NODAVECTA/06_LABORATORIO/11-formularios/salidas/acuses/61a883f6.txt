@@ -1,6 +1,6 @@
 EJEMPLO FICTICIO · borrador no enviado
 Para: mario@example.com
-Asunto: Hemos recibido su solicitud
+Asunto: Hemos recibido tu solicitud
 
 Hola, Mario Muestra:
-Su solicitud W-2 ha quedado registrada.
+Tu solicitud W-2 ha quedado registrada.

@@ -11,7 +11,7 @@ aviso: PLANTILLA. Sustituir todos los campos entre corchetes y borrar las notas 
 |---|---|
 | Cliente | [CLIENTE] |
 | Interlocutor | [INTERLOCUTOR Y CARGO] |
-| Responsable en Nodavecta | [RESPONSABLE EN NODAVECTA] |
+| Responsable en Nodavecta | Sergio Laviña Pérez |
 | Referencia | [REFERENCIA] |
 
 ## Entregables

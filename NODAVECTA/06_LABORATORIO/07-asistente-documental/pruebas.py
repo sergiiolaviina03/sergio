@@ -15,7 +15,7 @@ class Asistente(CasoDemo):
 
     def test_se_abstiene(self):
         r = self.respuestas()
-        for q in ('¿Cuál es el salario del personal de almacén?', '¿Hacéis envíos a Japón?'):
+        for q in ('¿Cuál es el salario del personal de almacén?', '¿Haces envíos a Japón?'):
             self.assertIn('No lo sé', r[q]['respuesta (texto literal)'])
             self.assertEqual(r[q]['cita'], '—')
 

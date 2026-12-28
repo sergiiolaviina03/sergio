@@ -1,4 +1,4 @@
-import csv, http.client, io, re, sqlite3, sys, tempfile, threading, unittest, datetime as dt
+import csv, http.client, io, os, re, sqlite3, sys, tempfile, threading, unittest, datetime as dt
 from pathlib import Path
 from urllib.parse import urlencode
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -103,7 +103,7 @@ class Nucleo(Base):
         self.assertTrue(all('FICTICIO' in x['nombre'] for x in N.filas(con, 'SELECT nombre FROM clientes')))
         con.close()
 
-class Web(Base):
+class Cliente(Base):
     def setUp(self):
         super().setUp()
         self.srv = app.App(self.bd, 0); self.port = self.srv.server_address[1]
@@ -122,6 +122,7 @@ class Web(Base):
         if csrf: datos = dict(datos, csrf=self.csrf)
         return self.pet('POST', url, urlencode(datos), {'Cookie': self.cookie, 'Content-Type': 'application/x-www-form-urlencoded', **h})
 
+class Web(Cliente):
     def test_solo_local(self): self.assertEqual(self.srv.server_address[0], '127.0.0.1')
     def test_alta_y_escape(self):
         r, _ = self.post('/e/clientes/nuevo', {'nombre': '<script>x</script>"'})
@@ -147,5 +148,54 @@ class Web(Base):
                   f'--{lim}\r\nContent-Disposition: form-data; name="archivo"; filename="c.csv"\r\nContent-Type: text/csv\r\n\r\nnombre;estado\r\nImportada ñ;activo\r\n\r\n--{lim}--\r\n').encode()
         r, b = self.pet('POST', '/e/clientes/importar', cuerpo, {'Cookie': self.cookie, 'Content-Type': f'multipart/form-data; boundary={lim}'})
         self.assertEqual(r.status, 200, b); self.assertEqual(N.filas(self.con, 'SELECT nombre FROM clientes')[0]['nombre'], 'Importada ñ')
+
+class Hostil(Cliente):
+    """Fallos reales encontrados al atacar la aplicación."""
+    def multipart(self, url, campos, nombre, contenido):
+        lim = 'XX'
+        b = b''.join(f'--{lim}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode() for k, v in dict(campos, csrf=self.csrf).items())
+        b += f'--{lim}\r\nContent-Disposition: form-data; name="archivo"; filename="{nombre}"\r\n\r\n'.encode() + contenido + f'\r\n--{lim}--\r\n'.encode()
+        return self.pet('POST', url, b, {'Cookie': self.cookie, 'Content-Type': f'multipart/form-data; boundary={lim}'})
+
+    def test_urls_y_parametros_raros(self):
+        for u, esperado in (('/informe/pdf?mes=%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96-01', 400), ('//[', 404), ('/e/clientes/999999999999999999999', 500), ('/e/clientes/%C2%B2', 500)):
+            self.assertIn(self.get(u)[0].status, (esperado, 400, 404), u)
+
+    def test_csv_hostil(self):
+        for mal in (b'nombre;estado\n"' + b'a' * 200_000 + b'";activo\n', b'nombre\x00;estado\n', b'\xff\xfe', b'nombre\n' + b'a\n' * (N.MAX_IMPORTAR + 1)):
+            with self.assertRaises(N.Error): N.importar_csv(self.con, 'clientes', mal)
+        self.con.commit()
+        self.assertEqual(N.filas(self.con, 'SELECT * FROM clientes'), [])
+
+    def test_restaurar_rechaza_datos_que_romperian_la_app(self):
+        c = self.cliente(); q = N.crear_presupuesto(self.con, c, '2027-01-10'); N.anadir_linea(self.con, q, 'a', 1, 1); self.con.commit()
+        for i, sql in enumerate(("UPDATE lineas SET cantidad='<script>'", "UPDATE presupuestos SET estado='inventado'", "UPDATE presupuestos SET fecha='ayer'",
+                                 "UPDATE presupuestos SET instantanea='[]'", "UPDATE clientes SET estado='otro'", "UPDATE clientes SET nombre=x'00ff'")):
+            m = self.dir/f'm{i}.db'; N.copia(self.bd, m); o = sqlite3.connect(m); o.execute(sql); o.commit(); o.close()
+            with self.assertRaises(N.Error, msg=sql): N.restaurar(self.bd, m.read_bytes(), self.dir/'b')
+        self.assertEqual(self.get('/presupuestos')[0].status, 200)
+
+    def test_restaurar_desde_la_web_y_permisos(self):
+        self.cliente('Antes'); self.con.commit()
+        copia = self.post('/datos/copia', {})
+        self.assertEqual(copia[0].status, 200)
+        data = N.copia(self.bd, self.dir/'c.db').read_bytes()
+        r, b = self.multipart('/datos/restaurar', {'confirmo': 'si'}, 'c.db', data)
+        self.assertEqual(r.status, 200, b)
+        if os.name == 'posix':
+            for f in [self.bd, *(self.dir/'backups').glob('*.db')]: self.assertEqual(f.stat().st_mode & 0o077, 0, f)
+
+    def test_no_se_anaden_lineas_tras_enviar_en_paralelo(self):
+        c = self.cliente(); q = N.crear_presupuesto(self.con, c, '2027-01-10'); N.anadir_linea(self.con, q, 'a', 1, 1); self.con.commit()
+        linea = lambda: self.post(f'/presupuestos/{q}/linea', {'concepto': 'y', 'cantidad': '1', 'precio': '9'})
+        hilos = [threading.Thread(target=linea) for _ in range(12)]
+        hilos.insert(6, threading.Thread(target=lambda: self.post(f'/presupuestos/{q}/estado', {'estado': 'enviado'})))
+        for h in hilos: h.start()
+        for h in hilos: h.join()
+        estados = N.presupuesto(self.con, q)
+        self.assertEqual(estados['estado'], 'enviado')
+        n = len(estados['lineas'])
+        linea()
+        self.assertEqual(len(N.presupuesto(self.con, q)['lineas']), n)
 
 if __name__ == '__main__': unittest.main()

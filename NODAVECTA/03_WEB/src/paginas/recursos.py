@@ -81,6 +81,20 @@ def fecha_es(f):
     return f'{int(d)} de {meses[int(m) - 1]} de {y}'
 
 
+def autor_html(m):
+    a = m.get('autor', '')
+    if not a:
+        return 'Publicado por Nodavecta<br>'
+    return f'Por <a href="/nosotros/">{e(a)}</a><br>' if a == RESP else f'Por {e(a)}<br>'
+
+
+def autor_ld(m):
+    a = m.get('autor', '')
+    if not a:
+        return {'@type': 'Organization', 'name': 'Nodavecta', 'url': '{BASE}/'}
+    return {'@type': 'Person', '@id': PERSONA_ID, 'name': a, 'url': '{BASE}/nosotros/'} if a == RESP else {'@type': 'Person', 'name': a}
+
+
 def paginas(ctx):
     arts = ctx['articulos']
     out = []
@@ -90,17 +104,16 @@ def paginas(ctx):
         cat = CATS.get(m['categoria'], 'Artículo')
         rel = [r.strip() for r in m.get('relacionados', '').split(',') if r.strip() in arts]
         palabras = sum(len(json.dumps(d, ensure_ascii=False, default=str).split()) for _, d in blocks)
-        toc_html = '<nav class="toc" aria-label="En este artículo"><h2>En este artículo</h2><ol>' + ''.join(f'<li><a href="#{i}">{e(t)}</a></li>' for i, t in toc) + '</ol></nav>' if len(toc) > 2 else ''
+        toc_html = '<nav class="toc" aria-label="En este artículo"><details open><summary>En este artículo</summary><ol>' + ''.join(f'<li><a href="#{i}">{e(t)}</a></li>' for i, t in toc) + '</ol></details></nav>' if len(toc) > 2 else ''
         body = f'<article>{cabecera_pagina(cat + " · " + str(max(1, round(palabras / 220))) + " min de lectura", e(m["titulo"]), e(m["descripcion"]))}' + \
-            seccion(f'<div class="art"><div class="art-side">{toc_html}<p class="art-meta">Publicado el {fecha_es(m["fecha"])}<br>Equipo de Nodavecta</p></div><div class="prose">{cuerpo}</div></div>') + '</article>'
+            seccion(f'<div class="art"><div class="art-side">{toc_html}<p class="art-meta">{autor_html(m)}Publicado el {fecha_es(m["fecha"])}</p></div><div class="prose">{cuerpo}</div></div>') + '</article>'
         if rel:
             body += seccion(tarjetas_enlace([(arts[r][0]['titulo'], f'/recursos/{r}/', arts[r][0]['descripcion'], CATS.get(arts[r][0]['categoria'], '')) for r in rel]), 'blanco', 'Sigue leyendo')
         body += cta()
         ld = [{'@type': 'Article', 'headline': m['titulo'], 'description': m['descripcion'], 'datePublished': m['fecha'], 'dateModified': m['fecha'], 'inLanguage': 'es-ES',
-               'author': {'@type': 'Organization', 'name': 'Nodavecta'}, 'publisher': {'@type': 'Organization', 'name': 'Nodavecta', 'logo': {'@type': 'ImageObject', 'url': '{BASE}/assets/img/favicon-512.png'}},
+               'author': autor_ld(m), 'publisher': {'@type': 'Organization', 'name': 'Nodavecta', 'logo': {'@type': 'ImageObject', 'url': '{BASE}/assets/img/favicon-512.png'}},
                'image': '{BASE}/assets/img/social-og.png', 'mainEntityOfPage': '{BASE}' + url}]
-        t = m['titulo'] + ' | Nodavecta'
-        out.append(Page(url, t if len(t) <= 60 else m['titulo'], m['descripcion'], body, [('Recursos', '/recursos/'), (m['titulo'], url)], ld, og_type='article'))
+        out.append(Page(url, titulo(m['titulo']), m['descripcion'], body, [('Recursos', '/recursos/'), (m['titulo'], url)], ld, og_type='article'))
     body = cabecera_pagina('Recursos', 'Para entenderlo antes de encargarlo.', f'{len(arts)} guías, tutoriales y comparativas escritas para decidir, no para rellenar.')
     for k, nombre in [('guia', 'Guías'), ('tutorial', 'Tutoriales'), ('comparativa', 'Comparativas'), ('seguridad', 'Seguridad y normativa'), ('negocio', 'Negocio'), ('sector', 'Por sector')]:
         items = [(m['titulo'], f'/recursos/{s}/', m['descripcion'], nombre) for s, (m, _) in arts.items() if m['categoria'] == k]

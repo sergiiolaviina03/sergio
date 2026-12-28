@@ -7,9 +7,10 @@ cluster: seguridad
 keyword: rgpd automatizacion
 intencion: informarse
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: reglamento-europeo-ia-pymes, inyeccion-de-instrucciones, automatizacion-para-clinicas
 ---
-Automatizar no cambia sus obligaciones de protección de datos, pero sí multiplica su efecto: un flujo mal pensado copia datos personales a cinco servicios, los guarda en registros de ejecución y envía mensajes a quien no debía, mil veces al día. Antes de conectar nada, conviene responder a estas preguntas y dejarlo por escrito.
+Automatizar no cambia tus obligaciones de protección de datos, pero sí multiplica su efecto: un flujo mal pensado copia datos personales a cinco servicios, los guarda en registros de ejecución y envía mensajes a quien no debía, mil veces al día. Antes de conectar nada, conviene responder a estas preguntas y dejarlo por escrito.
 
 ## La lista de comprobación
 
@@ -21,12 +22,12 @@ Automatizar no cambia sus obligaciones de protección de datos, pero sí multipl
 - [ ] **Ubicación y transferencias** fuera del Espacio Económico Europeo.
 - [ ] **Conservación**: cuánto duran en el destino y en los registros de la plataforma.
 - [ ] **Registro de actividades** (artículo 30) actualizado.
-- [ ] **Derechos**: ¿sabe dónde están todas las copias para acceder, rectificar o suprimir?
+- [ ] **Derechos**: ¿sabes dónde están todas las copias para acceder, rectificar o suprimir?
 - [ ] **Seguridad**: cuentas individuales, doble factor, claves fuera del flujo, permisos mínimos.
 - [ ] **Evaluación de impacto** (artículo 35) si el tratamiento probablemente entraña un alto riesgo.
 - [ ] **Brechas**: quién decide y en qué plazo.
 
-Sobre el registro: la exención del artículo 30.5 para organizaciones de menos de 250 personas tiene condiciones que muchas pymes no cumplen, por ejemplo cuando el tratamiento no es ocasional. No la dé por hecha.
+Sobre el registro: la exención del artículo 30.5 para organizaciones de menos de 250 personas tiene condiciones que muchas pymes no cumplen, por ejemplo cuando el tratamiento no es ocasional. No la des por hecha.
 
 ## Qué debe decir el contrato de encargo
 
@@ -34,7 +35,7 @@ El artículo 28.3 exige, entre otros puntos: objeto, duración, naturaleza y fin
 
 ## Transferencias a Estados Unidos
 
-A finales de 2026, el Marco de Privacidad de Datos UE-EE. UU. sigue vigente. El Tribunal General desestimó en septiembre de 2025 el recurso de anulación (asunto Latombe), pero hay un recurso de casación pendiente (C-703/25 P) y debate sobre la independencia de la autoridad estadounidense que lo supervisa. Recomendación práctica: compruebe que su proveedor está adherido o usa cláusulas contractuales tipo, y sepa qué haría si el marco cayera.
+A finales de 2026, el Marco de Privacidad de Datos UE-EE. UU. sigue vigente. El Tribunal General desestimó en septiembre de 2025 el recurso de anulación (asunto Latombe), pero hay un recurso de casación pendiente (C-703/25 P) y debate sobre la independencia de la autoridad estadounidense que lo supervisa. Recomendación práctica: comprueba que tu proveedor está adherido o usa cláusulas contractuales tipo, y ten claro qué harías si el marco cayera.
 
 ## Decisiones automatizadas
 
@@ -64,14 +65,14 @@ La versión anterior reenviaba todo por correo, lo copiaba a una hoja compartida
 - Cuentas de automatización a nombre de un empleado que se va.
 - Enviar documentos a un servicio de IA gratuito sin contrato.
 
-La AEPD ha publicado orientaciones específicas sobre [IA agéntica](/recursos/agentes-de-ia-para-empresas/) si su automatización toma decisiones. Lea también [Reglamento de IA](/recursos/reglamento-europeo-ia-pymes/) y nuestra política de [seguridad](/seguridad/).
+La AEPD ha publicado orientaciones específicas sobre [IA agéntica](/recursos/agentes-de-ia-para-empresas/) si tu automatización toma decisiones. Lee también [Reglamento de IA](/recursos/reglamento-europeo-ia-pymes/) y nuestra política de [seguridad](/seguridad/).
 
 > [!LEGAL]
-> Este artículo es divulgativo. La base jurídica, la evaluación de impacto y los contratos deben revisarlos un asesor o delegado de protección de datos que conozca su caso.
+> Este artículo es divulgativo. La base jurídica, la evaluación de impacto y los contratos deben revisarlos un asesor o delegado de protección de datos que conozca tu caso.
 
 ## El mapa de datos en media hora
 
-Antes de construir, dibuje una tabla con una fila por cada sistema que toca el flujo:
+Antes de construir, dibuja una tabla con una fila por cada sistema que toca el flujo:
 
 | Sistema | Datos | Rol | Dónde se almacenan | Cuánto |
 | --- | --- | --- | --- | --- |
@@ -80,22 +81,58 @@ Antes de construir, dibuje una tabla con una fila por cada sistema que toca el f
 | CRM | Ficha y notas | Encargado | Según proveedor | Mientras haya relación |
 | Correo interno | Avisos | Según servicio | Buzones | Política de correo |
 
-La fila de la plataforma de automatización es la que más se olvida: muchas guardan el contenido de cada ejecución para depurar. Reduzca su plazo, oculte campos sensibles si la herramienta lo permite y restrinja quién puede verlo.
+La fila de la plataforma de automatización es la que más se olvida: muchas guardan el contenido de cada ejecución para depurar. Reduce su plazo, oculta campos sensibles si la herramienta lo permite y restringe quién puede verlo.
 
 ## Cuándo parar y preguntar
 
-Antes de seguir, consulte a su delegado o asesor si el flujo trata salud, biometría o datos de menores, si puntúa o clasifica personas, si combina fuentes para perfilar o si vigila a empleados. Diseñar primero y preguntar después sale caro, porque lo habitual es tener que rehacer el flujo.
+Antes de seguir, consulta a tu delegado o asesor si el flujo trata salud, biometría o datos de menores, si puntúa o clasifica personas, si combina fuentes para perfilar o si vigila a empleados. Diseñar primero y preguntar después sale caro, porque lo habitual es tener que rehacer el flujo.
 
 ## Revisión periódica
 
-Una vez al año, o cuando cambie un proveedor, repase la lista: flujos que ya no se usan, accesos de personas que se fueron, datos que siguen en registros antiguos. Apagar un flujo obsoleto es la medida de protección de datos más barata que existe.
+Una vez al año, o cuando cambie un proveedor, repasa la lista: flujos que ya no se usan, accesos de personas que se fueron, datos que siguen en registros antiguos. Apagar un flujo obsoleto es la medida de protección de datos más barata que existe.
 
-## Límites
+## Ejemplo de ficha de tratamiento para un flujo
+
+Caso ficticio: recordatorios de cita en un centro de estética.
+
+| Apartado | Contenido |
+|---|---|
+| Finalidad | Confirmar y recordar la cita |
+| Base jurídica | Ejecución del servicio reservado |
+| Datos | Nombre, teléfono, fecha y hora |
+| No se usan | Tipo de tratamiento en el mensaje, historial |
+| Encargados | Agenda y servicio de envío, con contrato |
+| Conservación | Registros de envío con plazo corto definido |
+| Derechos | Baja de avisos desde el propio mensaje |
+
+La base jurídica es un ejemplo, no una recomendación general: cada finalidad se analiza. Reutilizar esos teléfonos para promociones sería otra finalidad, con sus propias condiciones.
+
+## Qué hacer ante una brecha
+
+Deja escrito quién decide y con qué datos: qué se vio expuesto, a cuántas personas afecta, qué riesgo tiene para ellas y qué se ha hecho para contenerlo. El plazo de 72 horas empieza cuando se tiene constancia, así que conviene ensayar el aviso interno. Un flujo mal configurado que envía datos a un destinatario equivocado es un caso típico: apaga el flujo, conserva el registro y avisa a quien decide.
+
+## Errores de diseño frecuentes
+
+- Usar datos reales en pruebas cuando bastan ficticios.
+- Enviar el documento completo a un servicio cuando solo hacían falta dos campos.
+- No borrar el dato de la plataforma intermedia.
+- Permitir que todo el equipo vea los registros de ejecución.
+- Dar la misma clave a varios flujos, de modo que revocarla rompe todos.
+
+## Minimizar también lo que ve cada persona
+
+No basta con minimizar lo que viaja. Si un aviso interno puede llevar un enlace a la ficha en lugar de los datos, el control de acceso de la ficha hace el trabajo. Así, quien no debe ver el detalle no lo recibe por un buzón compartido, y la supresión se hace en un solo sitio.
+
+## Qué pedir al proveedor de la automatización
+
+Pide por escrito dónde se procesan los datos, qué subencargados hay, cuánto se guardan los registros, cómo se borran y cómo se notifica un incidente. Si no hay respuesta, no conectes datos personales. Para el caso de asistentes y agentes, suma los riesgos de [inyección de instrucciones](/recursos/inyeccion-de-instrucciones/).
+
+## Normativa que queda aparte
 
 No cubre normativa sectorial (sanidad, finanzas, laboral) ni criterios concretos de cada autoridad autonómica.
 
 > [!CTA]
-> Al diseñar un flujo incluimos el mapa de datos y de copias. Vea la [auditoría de procesos](/servicios/auditoria-de-procesos/) o [escríbanos](/contacto/).
+> Al diseñar un flujo incluimos el mapa de datos y de copias. Mira la [auditoría de procesos](/servicios/auditoria-de-procesos/) o [escríbenos](/contacto/).
 
 ## Fuentes
 

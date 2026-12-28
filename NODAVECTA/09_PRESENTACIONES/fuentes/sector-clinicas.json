@@ -3,16 +3,50 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Consultas médicas, fisioterapia, psicología y diagnóstico, con agenda intensa y datos especialmente protegidos. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Recepción atiende a quien tiene delante; la agenda se confirma sola dentro de límites claros.",
+   "notas": "Consultas médicas, fisioterapia, psicología y diagnóstico, con agenda intensa y datos especialmente protegidos. Abrir preguntando qué situación te suena más. Propuesta de valor: Recepción atiende a quien tiene delante; la agenda se confirma sola dentro de límites claros.",
    "kicker": "Automatización por sector",
    "titulo": "Clínicas y centros sanitarios",
    "sub": "Menos huecos vacíos y menos llamadas, sin que el motivo de ninguna visita salga de la historia clínica."
   },
   {
+   "tipo": "linea",
+   "notas": "Los datos de salud son categoría especial: antes de tocar nada, análisis de protección de datos. Es un escenario típico, no un cliente real.",
+   "kicker": "Clínicas y centros sanitarios · escenario típico",
+   "titulo": "Una cita, de la reserva a la reseña",
+   "hitos": [
+    {
+     "m": "Reserva",
+     "t": "Formulario validado y consentimiento",
+     "h": false
+    },
+    {
+     "m": "48 h antes",
+     "t": "Recordatorio sin datos clínicos",
+     "h": false
+    },
+    {
+     "m": "24 h antes",
+     "t": "Si hay baja, lista de espera",
+     "h": false
+    },
+    {
+     "m": "En consulta",
+     "t": "Atiende el personal sanitario",
+     "h": true
+    },
+    {
+     "m": "Después",
+     "t": "Borrador de respuesta a revisar",
+     "h": true
+    }
+   ],
+   "pie": "Los momentos son un ejemplo: los plazos los fija la clínica."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Teléfono saturado para citas; Ausencias sin aviso; Formularios en papel transcritos; Reseñas sin responder. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Teléfono saturado para citas; Ausencias sin aviso; Formularios en papel transcritos; Reseñas sin responder. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Lo que colapsa la recepción",
    "puntos": [
     {
      "t": "Teléfono saturado",
@@ -30,26 +64,32 @@
      "t": "Reseñas sin respuesta",
      "d": "Dudas sin contestar a la vista de todos"
     }
-   ]
+   ],
+   "forma": "columnas"
   },
   {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Recordatorios sin datos clínicos; Cita a partir de la solicitud; Formularios digitales verificados; Registro de caducidades y certificados.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "Recepción confirma citas por teléfono",
-    "El hueco se descubre a la hora de la cita",
-    "El formulario en papel se vuelve a teclear",
-    "Las reseñas se miran cuando hay tiempo"
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Datos de salud: categoría especial que exige base jurídica, medidas reforzadas y normalmente evaluación de impacto"
+    ],
+    [
+     "Secreto profesional de todo el personal"
+    ],
+    [
+     "Ninguna decisión clínica ni triaje automático; las urgencias van a una persona"
+    ],
+    [
+     "No enviar historiales a servicios de IA genéricos ni diagnósticos por mensajería"
+    ]
    ],
-   "despues": [
-    "Recordatorio sin datos clínicos",
-    "Respuesta previa y lista de espera",
-    "Formulario digital validado al entrar",
-    "Aviso y borrador para revisar"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "flujo",
@@ -81,35 +121,6 @@
    "pie": "Decide una persona: Recepción decide a quién llamar y cómo cubrir el hueco."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Gestión de citas y reservas solicitadas por correo",
-     "Cuadrar una cita exige varios mensajes de ida y vuelta.",
-     "Recepción atiende urgencias, cambios complejos y cualquier dato sensible."
-    ],
-    [
-     "Extracción de datos de formularios manuscritos",
-     "Hojas rellenadas a mano se transcriben semanas después.",
-     "Toda cifra o dato crítico dudoso lo confirma una persona."
-    ],
-    [
-     "Vencimientos de formación, certificados y reconocimientos",
-     "Un carné o curso obligatorio caduca y se detecta en una inspección.",
-     "El responsable decide la asignación; la herramienta solo advierte."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 11-formularios: Valida cada envío, filtra robots, exige consentimiento, evita duplicados y prepara el acuse de recibo. En la ejecución: 2 altas válidas · 1 robots filtrados · 1 repetidos sin efecto. Decir en voz alta: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones. Comprueba el formato de NIF e IBAN, no que existan. El texto de consentimiento debe revisarlo un jurista. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 11 · datos ficticios",
@@ -122,8 +133,44 @@
    "pie": "Datos ficticios. Límite: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Gestión de citas y reservas solicitadas por correo: decide una persona: Recepción atiende urgencias, cambios complejos y cualquier dato sensible. Extracción de datos de formularios manuscritos: decide una persona: Toda cifra o dato crítico dudoso lo confirma una persona. Vencimientos de formación, certificados y reconocimientos: decide una persona: El responsable decide la asignación; la herramienta solo advierte. Gestión de reclamaciones formales con expediente: decide una persona: El responsable decide el fondo y firma; no hay respuestas automáticas a reclamaciones.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Recordatorio y confirmación de citas",
+     "x": 1.0,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Gestión de citas y reservas solicitadas por correo",
+     "x": 0.45454545454545453,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Extracción de datos de formularios manuscritos",
+     "x": 0.3409090909090909,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Vencimientos de formación, certificados y reconocimientos",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Gestión de reclamaciones formales con expediente",
+     "x": 0.45454545454545453,
+     "y": 0.36363636363636354
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -136,35 +183,11 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "1.900",
-     "t": "€ de implantación, desde; terceros 10 a 60 €/mes"
+     "n": "1.900 €",
+     "t": "de implantación, desde; terceros 10 a 60 €/mes"
     }
    ],
    "pie": "Con 400 citas al mes, reducir las ausencias unos pocos puntos puede recuperar varias consultas semanales; hay que medir la tasa actual antes de estimar. Cifras propias, no de clientes; coste hora supuesto: 18 €. Sin IVA."
-  },
-  {
-   "tipo": "tabla",
-   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
-   "kicker": "Lo que hay que respetar",
-   "titulo": "Condiciones que fijamos por escrito",
-   "filas": [
-    [
-     "Antes de tocar datos reales"
-    ],
-    [
-     "Datos de salud: categoría especial que exige base jurídica, medidas reforzadas y normalmente evaluación de impacto"
-    ],
-    [
-     "Secreto profesional de todo el personal"
-    ],
-    [
-     "Ninguna decisión clínica ni triaje automático; las urgencias van a una persona"
-    ],
-    [
-     "No enviar historiales a servicios de IA genéricos ni diagnósticos por mensajería"
-    ]
-   ],
-   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
   },
   {
    "tipo": "cierre",

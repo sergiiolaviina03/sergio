@@ -7,6 +7,7 @@ cluster: metodo
 keyword: excepciones en automatización
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: mapear-un-proceso,mantenimiento-de-automatizaciones,errores-al-automatizar
 ---
 Una excepción es cualquier caso que no puede seguir el camino normal sin que alguien decida algo o sin que falte un dato. Una automatización buena no pretende resolverlas todas: las **detecta, las aparta, avisa a la persona adecuada y guarda el contexto**. Una mala las ignora o las procesa como si fueran normales, y el daño aparece semanas después.
@@ -89,7 +90,42 @@ Sí, si la cola es larga y todos los casos parecen iguales. Alterna tareas, limi
 
 El dueño del proceso, no quien mantiene el flujo. Se registra el cambio con fecha y motivo, se prueba con los casos guardados y solo entonces se activa. Así una regla nueva no rompe lo que antes funcionaba.
 
-## Límites
+## Ficha de excepción para copiar
+
+Cada tipo de excepción frecuente merece cinco líneas escritas. Ejemplo para una factura sin coincidencia de IBAN:
+
+- **Motivo visible:** «La cuenta de la factura no es la de la ficha del proveedor».
+- **Quién la resuelve:** administración; suplente, dirección.
+- **Plazo:** antes del siguiente envío de pagos.
+- **Qué se comprueba:** llamada a un teléfono ya registrado, nunca al que figura en el correo.
+- **Salidas posibles:** actualizar la ficha con constancia, rechazar o escalar como posible fraude.
+
+Con estas fichas, una persona nueva puede atender la cola el primer día, que es cuando se nota si el diseño se entiende.
+
+## Casos límite que conviene probar
+
+Construye un pequeño juego de pruebas y repítelo cada vez que cambies algo:
+
+| Caso | Qué debería pasar |
+|---|---|
+| Entrada vacía | Se rechaza con motivo, no se procesa como cero |
+| Mismo caso dos veces | Se detecta el duplicado |
+| Campo con formato raro | Va a revisión con el original |
+| Sistema de destino caído | Reintento limitado y aviso |
+| Caso correcto pero fuera de horario | Se procesa y nadie tiene que hacer nada |
+| No llega nada durante un día | Salta el aviso de silencio |
+
+El último es el que casi nunca se prueba: desactiva la entrada a propósito y comprueba que alguien se entera.
+
+## Cómo mejorar la tasa sin añadir reglas
+
+Cada mes, toma las excepciones resueltas y pregunta de cada motivo si se puede evitar en origen. Un NIF mal escrito se corrige con validación en el formulario; un proveedor con formato distinto se resuelve pidiéndole otro; un descuento fuera de rango recurrente puede indicar que la regla está anticuada. Si la tasa baja del 12 % al 8 % sobre 500 documentos, son 20 revisiones menos, 80 minutos al mes con los 4 minutos por caso del ejemplo. Poco por sí solo, pero evita el laberinto de condiciones particulares.
+
+## Qué enseñar a quien revisa
+
+Di claramente qué se espera: confirmar, corregir o rechazar, nunca «arreglar como sea». Si la persona tiene que inventar un dato para que el caso pase, está ocultando un fallo del proceso. Permite que marque «no puedo resolverlo» con un motivo y que alguien lo recoja. Las excepciones sin salida son las que acaban en un correo personal y desaparecen del registro.
+
+## Lo que quedará fuera
 
 Ninguna lista de excepciones es completa: cambian los proveedores, los formatos y las reglas. Por eso el [mantenimiento](/servicios/mantenimiento/) no es opcional. Puedes ver colas de revisión en la demo de [incidencias](/demos/06-incidencias/) y en la de [aprobaciones](/demos/14-aprobaciones/), ambas con datos ficticios.
 

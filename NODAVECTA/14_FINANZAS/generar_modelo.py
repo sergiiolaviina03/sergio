@@ -8,6 +8,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.chart import LineChart, BarChart, Reference
 from openpyxl.formatting.rule import CellIsRule, FormulaRule
+from openpyxl.worksheet.datavalidation import DataValidation
 
 AQUI = Path(__file__).resolve().parent
 NEG = json.loads((AQUI.parent/'_sistema/datos/negocio.json').read_text(encoding='utf-8'))
@@ -39,7 +40,17 @@ def put(ws, ref, v, fmt=None, font=None, fill=None):
     if fmt: c.number_format = fmt
     if fill: c.fill = fill
     return c
-def inp(ws, ref, v, fmt=None): return put(ws, ref, v, fmt, BLUE, FILL_IN)
+_DV = {}
+def validar(ws, ref, lo, hi):
+    """Validación numérica de una celda de entrada (una regla por hoja y rango)."""
+    if (ws.title, lo, hi) not in _DV:
+        d = DataValidation(type='decimal', operator='between', formula1=str(lo), formula2=str(hi), allow_blank=False,
+                           showErrorMessage=True, errorTitle='Valor no válido', error=f'Escribe un número entre {lo} y {hi}.')
+        ws.add_data_validation(d); _DV[(ws.title, lo, hi)] = d
+    _DV[(ws.title, lo, hi)].add(ref)
+def inp(ws, ref, v, fmt=None, lim=None):
+    validar(ws, ref, *(lim or ((0, 1) if fmt == PCT else (0, 1000000))))
+    return put(ws, ref, v, fmt, BLUE, FILL_IN)
 def head(ws, row, vals, col=1):
     for i, v in enumerate(vals):
         c = ws.cell(row, col+i, v); c.font = H; c.fill = FILL_H
@@ -48,24 +59,27 @@ def title(ws, text, sub):
     put(ws, 'A1', text, font=T); put(ws, 'A2', sub, font=NOTE)
 
 # ---------------------------------------------------------------- Léeme
-ws = sheet('Léeme', [28, 100], first=True)
+ws = sheet('Léeme', [38, 100], first=True)
 title(ws, 'Nodavecta · Modelo financiero', 'Estimaciones para decidir. NO son ingresos garantizados ni datos de mercado: no hay clientes ni histórico.')
 for i, (a, b) in enumerate([
-    ('Qué editar', 'Solo las celdas con texto AZUL y fondo amarillo (hojas Supuestos y Proyecto). El resto son fórmulas.'),
-    ('Ejemplo de entrada', 'Supuestos, «Horas de trabajo al mes» = 140. Hoja Proyecto: un piloto al precio vigente con 24 h reales (EJEMPLO FICTICIO).'),
-    ('Supuestos', 'Precios (negocio.json), capacidad, costes, ventas previstas por escenario, cobros e impuestos.'),
+    ('Qué puedes editar', 'Solo las celdas con texto AZUL y fondo amarillo (Supuestos, Proyecto, Paquetes, Autónomos y Sensibilidad). Todas tienen validación de rango. El resto son fórmulas.'),
+    ('Por dónde empezar', '1) Dashboard: resultado y veredicto. 2) Sensibilidad: qué pasa si te equivocas. 3) Supuestos: cambia las hipótesis por tus datos reales.'),
+    ('Quién trabaja', 'Sergio Laviña Pérez, una sola persona. Lo que no cabe en tus horas solo existe si contratas colaboradores (Supuestos, bloque 7), con su coste.'),
+    ('Veredicto de viabilidad', 'VIABLE = los colaboradores necesarios no superan el máximo previsto, las horas de venta caben en tus horas no facturables y la caja no baja de cero.'),
+    ('Supuestos', 'Precios (negocio.json), capacidad, costes, ventas previstas, cobros, impuestos y colaboradores.'),
     ('Paquetes', 'Margen por paquete y precio mínimo sostenible.'),
-    ('Proyecto', 'Rentabilidad de un proyecto concreto (presupuesto frente a horas reales).'),
-    ('Conservador / Intermedio / Ambicioso', '36 meses cada uno. Misma estructura de fórmulas.'),
+    ('Proyecto', 'Rentabilidad de un proyecto concreto (presupuesto frente a horas reales). Precargado con un EJEMPLO FICTICIO.'),
+    ('Conservador / Intermedio / Ambicioso', '36 meses cada uno, misma estructura de fórmulas.'),
     ('Precios_anteriores', 'Comparación: escenario intermedio con los precios anteriores (450 / 1.400 / 1.200 / 3.500 €).'),
-    ('Precios vigentes', 'Desde el 28/12/2026: 550 / 1.700 / 1.900 / 5.200 €. Salen de costes, no de datos de mercado; pendientes de validar con clientes.'),
+    ('Sensibilidad', 'El escenario intermedio recalculado cambiando una hipótesis cada vez, y márgenes por precio y desviación. Los cálculos están en las hojas ocultas S01 a S10.'),
     ('Equilibrio', 'Punto de equilibrio en ventas y horas.'),
-    ('Dashboard', 'Resumen anual, caja, ingresos recurrentes y capacidad.'),
     ('IVA', 'Todo sin IVA. Se supone que el IVA repercutido y soportado se liquida aparte (modelo 303).'),
     ('IRPF', 'Provisión plana sobre el resultado mensual positivo: simplificación. No sustituye a la gestoría ni calcula la tarifa progresiva.'),
-    ('Regenerar', 'python3 14_FINANZAS/generar_modelo.py (sobrescribe los cambios manuales).'),
+    ('Regenerar y comprobar', 'python3 14_FINANZAS/generar_modelo.py (sobrescribe los cambios manuales) y python3 14_FINANZAS/verificar_modelo.py.'),
 ], start=4):
-    put(ws, f'A{i}', a, font=B); put(ws, f'B{i}', b).alignment = Alignment(wrap_text=True, vertical='top')
+    put(ws, f'A{i}', a, font=B).alignment = Alignment(vertical='top')
+    put(ws, f'B{i}', b).alignment = Alignment(wrap_text=True, vertical='top')
+    ws.row_dimensions[i].height = 15 * (1 + len(b) // 105)
 
 # ---------------------------------------------------------------- Autónomos
 au = sheet('Autónomos', [10, 22, 18, 18, 18])
@@ -89,22 +103,22 @@ put(au, 'A31', 'A partir del mes 13 se supone cuota por tramo (base mínima). La
 au.column_dimensions['A'].width = 40
 
 # ---------------------------------------------------------------- Supuestos
-s = sheet('Supuestos', [44, 16, 16, 16, 16, 16, 16, 16, 16, 60])
+s = sheet('Supuestos', [52, 15, 15, 15, 15, 15, 15, 15, 15, 15, 75])
 title(s, 'Supuestos editables', 'Azul/amarillo = editable. ESTIMACIÓN = hipótesis propia sin dato de mercado: sustituir por datos reales en cuanto existan.')
 R = {}
 def block(r, text):
     put(s, f'A{r}', text, font=Font(name=F, bold=True, size=12, color=COBALTO))
-def row(r, key, label, val, fmt, note=''):
-    put(s, f'A{r}', label); inp(s, f'B{r}', val, fmt); put(s, f'J{r}', note, font=NOTE); R[key] = f'Supuestos!$B${r}'
+def row(r, key, label, val, fmt, note='', lim=None):
+    put(s, f'A{r}', label); inp(s, f'B{r}', val, fmt, lim); put(s, f'K{r}', note, font=NOTE); R[key] = f'Supuestos!$B${r}'
 
 block(4, '1. Capacidad y tiempos (una persona)')
-row(5, 'horas', 'Horas de trabajo al mes', 140, INT, 'ESTIMACIÓN: ~7,5 h/día, descontadas vacaciones y festivos.')
-row(6, 'fact', '% de horas dedicadas a entrega (facturable)', .60, PCT, 'ESTIMACIÓN: el resto es venta, administración y formación propia.')
+row(5, 'horas', 'Horas de trabajo al mes', 140, INT, 'ESTIMACIÓN: ~7,5 h/día, descontadas vacaciones y festivos.', (1, 250))
+row(6, 'fact', '% de horas dedicadas a entrega (facturable)', .60, PCT, 'ESTIMACIÓN: el resto es venta, administración y formación propia.', (0.1, 1))
 put(s, 'A7', 'Capacidad de entrega (h/mes)', font=B); put(s, 'B7', '=B5*B6', NUM, B); R['cap'] = 'Supuestos!$B$7'
-row(8, 'desv', 'Desviación de horas sobre lo previsto', .25, PCT, 'ESTIMACIÓN: sin histórico, se asume que todo cuesta un 25 % más.')
+row(8, 'desv', 'Desviación de horas sobre lo previsto', .25, PCT, 'ESTIMACIÓN: sin histórico, se asume que todo cuesta un 25 % más.', (0, 3))
 row(9, 'colab', 'Coste por hora de colaborador externo (€)', 38, EUR, 'ESTIMACIÓN: pedir presupuestos antes de contar con ello.')
-row(10, 'coord', 'Tiempo del titular en coordinar (% de horas subcontratadas)', .15, PCT, 'ESTIMACIÓN.')
-row(11, 'colabh', 'Horas al mes que aporta cada colaborador', 80, INT, 'ESTIMACIÓN (media jornada).')
+row(10, 'coord', 'Tu tiempo de coordinación (% de horas subcontratadas)', .15, PCT, 'ESTIMACIÓN.', (0, 0.6))
+row(11, 'colabh', 'Horas al mes que aporta cada colaborador', 80, INT, 'ESTIMACIÓN (media jornada).', (1, 168))
 row(12, 'rate', 'Tarifa hora de referencia (€)', P['tarifa_hora_referencia'], EUR, 'negocio.json')
 
 block(14, '2. Costes fijos mensuales (€, sin IVA)')
@@ -117,12 +131,12 @@ for i, (l, v, n) in enumerate(fixed, start=15):
 put(s, 'A23', 'Total costes fijos sin cuota de autónomo', font=B); put(s, 'B23', '=SUM(B15:B22)', EUR, B); R['fijos'] = 'Supuestos!$B$23'
 
 block(25, '3. Caja, cobros e impuestos')
-row(26, 'capital', 'Capital inicial aportado (€)', 6000, EUR, 'ESTIMACIÓN: decisión del titular.')
+row(26, 'capital', 'Capital inicial aportado (€)', 6000, EUR, 'ESTIMACIÓN: decisión tuya.')
 row(27, 'inicial', 'Gastos de puesta en marcha, mes 1 (€)', 1800, EUR, 'ESTIMACIÓN: revisión legal de plantillas, marca, equipo menor. Sin verificar.')
 row(28, 'cobro', '% de cada proyecto cobrado en el mes de venta', .50, PCT, 'Condición propuesta: 50 % al aceptar, 50 % al entregar.')
 row(29, 'mora', 'Impagos (% de la facturación)', .03, PCT, 'ESTIMACIÓN.')
 row(30, 'irpf', 'Provisión de IRPF sobre resultado positivo', .20, PCT, 'Simplificación; la gestoría debe revisarlo.')
-row(31, 'retiro', 'Retiro mensual del titular desde el mes 7 (€)', 1500, EUR, 'Objetivo personal; no es un gasto deducible.')
+row(31, 'retiro', 'Tu retiro mensual desde el mes 7 (€)', 1500, EUR, 'Objetivo personal; no es un gasto deducible.')
 row(32, 'gdj', 'Deducción por gastos genéricos en rendimiento computable', .07, PCT, 'RDL 13/2022: 7 % para persona física.')
 
 block(34, '4. Precios, horas y coste variable por unidad')
@@ -138,7 +152,7 @@ for i, (k, l, pr, hh, pre, gar, var, prop) in enumerate(prods, start=36):
     put(s, f'A{i}', l); inp(s, f'B{i}', pr, EUR)
     inp(s, f'C{i}', hh, NUM)
     inp(s, f'D{i}', pre, NUM); inp(s, f'E{i}', gar, NUM); inp(s, f'F{i}', var, EUR); inp(s, f'G{i}', prop, EUR); PROD[k] = i
-put(s, 'J36', 'Precios vigentes y horas: negocio.json. Precio anterior: solo para comparar. Preventa, garantía y variables: ESTIMACIÓN. Formación: 3 h de sesión + 2 h de preparación.', font=NOTE)
+put(s, 'K36', 'Precios vigentes y horas: negocio.json. Precio anterior: solo para comparar. Preventa, garantía y variables: ESTIMACIÓN. Formación: 3 h de sesión + 2 h de preparación.', font=NOTE)
 
 block(43, '5. Mantenimiento (ingresos recurrentes)')
 head(s, 44, ['Plan', 'Cuota €/mes', 'Horas incluidas', 'Horas de gestión e informe', 'Reparto de clientes', 'Coste variable €/mes', 'Cuota anterior'])
@@ -154,11 +168,10 @@ row(49, 'uso', '% de horas incluidas que se consumen', .80, PCT, 'ESTIMACIÓN.')
 row(50, 'baja', 'Bajas mensuales de mantenimiento (% de clientes)', .03, PCT, 'ESTIMACIÓN: ~31 % anual.')
 
 block(52, '6. Ventas previstas (unidades al año)  — hipótesis, no previsión de mercado')
-head(s, 53, ['Producto', 'Conserv. año 1', 'Conserv. año 2', 'Conserv. año 3', 'Interm. año 1', 'Interm. año 2', 'Interm. año 3', 'Ambic. año 1', 'Ambic. año 2'])
-s.cell(53, 10, 'Ambic. año 3').font = H; s.cell(53, 10).fill = FILL_H
-ventas = {'diagnostico': [8, 12, 14, 12, 18, 20, 20, 36, 44], 'auditoria': [1, 2, 3, 2, 4, 5, 4, 10, 12],
-          'piloto': [3, 6, 7, 6, 9, 10, 10, 20, 24], 'proyecto': [1, 2, 2, 2, 3, 4, 4, 10, 14],
-          'formacion': [1, 2, 3, 2, 4, 5, 4, 10, 12], 'bolsa': [1, 2, 2, 2, 3, 4, 3, 8, 10]}
+head(s, 53, ['Producto', 'Conserv. año 1', 'Conserv. año 2', 'Conserv. año 3', 'Interm. año 1', 'Interm. año 2', 'Interm. año 3', 'Ambic. año 1', 'Ambic. año 2', 'Ambic. año 3'])
+ventas = {'diagnostico': [8, 12, 14, 12, 18, 20, 14, 24, 28], 'auditoria': [1, 2, 3, 2, 4, 5, 2, 5, 7],
+          'piloto': [3, 6, 7, 6, 9, 10, 7, 12, 14], 'proyecto': [1, 2, 2, 2, 3, 4, 2, 5, 7],
+          'formacion': [1, 2, 3, 2, 4, 5, 3, 5, 6], 'bolsa': [1, 2, 2, 2, 3, 4, 2, 4, 5]}
 VR = {}
 for i, (k, vals) in enumerate(ventas.items(), start=54):
     put(s, f'A{i}', s[f'A{PROD[k]}'].value); VR[k] = i
@@ -167,7 +180,7 @@ for i, (k, vals) in enumerate(ventas.items(), start=54):
 ESC = {'Conservador': 'BCD', 'Intermedio': 'EFG', 'Ambicioso': 'HIJ'}
 put(s, 'A60', 'Parámetros por escenario'); head(s, 60, ['Parámetro', 'Conservador', 'Intermedio', 'Ambicioso'])
 for r, (l, vals, fmt) in enumerate([('% de pilotos y proyectos que contratan mantenimiento', [.35, .45, .5], PCT),
-                                    ('Gasto en marketing y captación (€/mes)', [80, 150, 500], EUR),
+                                    ('Gasto en marketing y captación (€/mes)', [80, 150, 400], EUR),
                                     ('Conversaciones gratuitas por cliente nuevo', [6, 5, 4], NUM),
                                     ('% de pilotos que vienen de un diagnóstico (descuento 50 %)', [.6, .6, .6], PCT)], start=61):
     put(s, f'A{r}', l)
@@ -175,8 +188,20 @@ for r, (l, vals, fmt) in enumerate([('% de pilotos y proyectos que contratan man
 put(s, 'A66', 'Rampa del año 1 (peso de cada mes; suma 12)')
 ramp = [0, .25, .5, .75, 1, 1, 1.25, 1.25, 1.5, 1.5, 1.5, 1.5]
 for i, v in enumerate(ramp):
-    r = 67+i; put(s, f'A{r}', f'Mes {i+1}'); inp(s, f'B{r}', v, '0.00')
+    r = 67+i; put(s, f'A{r}', f'Mes {i+1}'); inp(s, f'B{r}', v, '0.00', (0, 3))
 put(s, 'A79', 'Comprobación: suma de la rampa'); put(s, 'B79', '=SUM(B67:B78)', '0.00', B)
+block(81, '7. Colaboradores externos (lo que no cabe en tus horas)')
+head(s, 82, ['Parámetro', 'Conserv. año 1', 'Conserv. año 2', 'Conserv. año 3', 'Interm. año 1', 'Interm. año 2', 'Interm. año 3', 'Ambic. año 1', 'Ambic. año 2', 'Ambic. año 3'])
+put(s, 'A83', 'Máximo de colaboradores a media jornada disponibles')
+for j, v in enumerate([0, 0, 0, 0, 1, 1, 1, 2, 2]):
+    inp(s, f'{"BCDEFGHIJ"[j]}83', v, INT, (0, 4))
+row(84, 'alta', 'Coste de incorporar cada colaborador (€, una vez)', 400, EUR, 'ESTIMACIÓN: contrato, encargo de tratamiento, accesos y primera formación.')
+row(85, 'maxv', '% máximo de tus horas no facturables dedicable a vender', .80, PCT, 'ESTIMACIÓN: el resto es administración.')
+put(s, 'A87', 'Antes de contar con un colaborador: contrato mercantil, encargo de tratamiento y prueba pagada. Vigila el riesgo de falso autónomo o TRADE con tu gestoría. No hay ningún colaborador comprometido.', font=NOTE)
+put(s, 'C48', s['C48'].value, NUM, B)
+put(s, 'F48', s['F48'].value, EUR2, B)
+put(s, 'H48', '=IF(ABS(E48-1)>0.001,"REVISA: el reparto de clientes debe sumar 100 %","")', font=Font(name=F, bold=True, color='C00000'))
+put(s, 'C79', '=IF(ABS(B79-12)>0.001,"REVISA: la rampa debe sumar 12","")', font=Font(name=F, bold=True, color='C00000'))
 s.freeze_panes = 'B4'
 
 # ---------------------------------------------------------------- Paquetes
@@ -226,12 +251,14 @@ COLS = ['Mes', 'Año', 'Rampa', 'Diagnósticos', 'Auditorías', 'Pilotos', 'Proy
         'Altas mant.', 'Clientes mant.', 'Ingresos puntuales', 'Descuentos diagnóstico', 'Ingresos recurrentes', 'Ingresos totales',
         'Horas de entrega necesarias', 'Capacidad titular (h)', 'Horas titular', 'Horas colaborador', 'Coste colaborador',
         'Variables', 'Fijos', 'Marketing', 'Puesta en marcha', 'Resultado antes de cuota', 'Cuota autónomo', 'Resultado antes de titular e IRPF',
-        'Cobros', 'Provisión IRPF', 'Retiro titular', 'Flujo de caja', 'Caja acumulada', 'Clientes nuevos', 'Horas comerciales necesarias']
+        'Cobros', 'Provisión IRPF', 'Retiro titular', 'Flujo de caja', 'Caja acumulada', 'Clientes nuevos', 'Horas comerciales necesarias',
+        'Colaboradores activos', 'Alta de colaboradores']
 from openpyxl.utils import get_column_letter as L
 C = {n: L(i+1) for i, n in enumerate(COLS)}
 FIRST, LAST = 5, 40
-def escenario(name, cols, pidx, anterior=False):
-    """cols: columnas de ventas en Supuestos; pidx: columna de parámetros (B,C,D)."""
+def escenario(name, cols, pidx, anterior=False, shock=None):
+    """cols: columnas de ventas en Supuestos; pidx: columna de parámetros (B,C,D); shock: hipótesis sustituidas (sensibilidad)."""
+    sh = {'ventas': '1', 'precio': '1', 'fijos': '1', 'desv': R['desv'], 'baja': R['baja'], 'colab': R['colab'], 'cobro': R['cobro'], **(shock or {})}
     ws = sheet(name, [7, 6, 7]+[13]*(len(COLS)-3))
     title(ws, f'Escenario {name.replace("_", " ").lower()} · 36 meses', 'Unidades = valor esperado (pueden ser decimales). Estimación, no ingresos garantizados.')
     head(ws, 4, COLS); ws.row_dimensions[4].height = 42
@@ -242,29 +269,29 @@ def escenario(name, cols, pidx, anterior=False):
         w('Mes', m, INT); w('Año', yr, INT)
         w('Rampa', f'=Supuestos!B{66+m}' if m <= 12 else 1, '0.00')
         for col, k in zip(COLS[3:9], ventas):
-            w(col, f'=Supuestos!${cols[yr-1]}${VR[k]}/12*{C["Rampa"]}{r}', '0.00')
+            w(col, f'=Supuestos!${cols[yr-1]}${VR[k]}/12*{C["Rampa"]}{r}*{sh["ventas"]}', '0.00')
         units = [f'{C[c]}{r}' for c in COLS[3:9]]
         d, a, pi, py, fo, bo = units
         w('Altas mant.', f'=({pi}+{py})*Supuestos!${pidx}$61', '0.00')
-        base = 0 if m == 1 else f'{C["Clientes mant."]}{prev}*(1-{R["baja"]})'
+        base = 0 if m == 1 else f'{C["Clientes mant."]}{prev}*(1-{sh["baja"]})'
         w('Clientes mant.', f'={base}+{C["Altas mant."]}{r}', '0.00')
-        w('Ingresos puntuales', '=' + '+'.join(f'{u}*Supuestos!${price}${PROD[k]}' for u, k in zip(units, ventas)))
-        w('Descuentos diagnóstico', f'=MIN({pi}*Supuestos!${pidx}$64,{d})*Supuestos!${price}${PROD["diagnostico"]}*0.5')
+        w('Ingresos puntuales', '=(' + '+'.join(f'{u}*Supuestos!${price}${PROD[k]}' for u, k in zip(units, ventas)) + f')*{sh["precio"]}')
+        w('Descuentos diagnóstico', f'=MIN({pi}*Supuestos!${pidx}$64,{d})*Supuestos!${price}${PROD["diagnostico"]}*0.5*{sh["precio"]}')
         mp = 'G' if anterior else 'B'
-        w('Ingresos recurrentes', f'={C["Clientes mant."]}{r}*Supuestos!${mp}$48')
+        w('Ingresos recurrentes', f'={C["Clientes mant."]}{r}*Supuestos!${mp}$48*{sh["precio"]}')
         w('Ingresos totales', f'={C["Ingresos puntuales"]}{r}-{C["Descuentos diagnóstico"]}{r}+{C["Ingresos recurrentes"]}{r}')
-        h = '+'.join(f'{u}*(Supuestos!$C${PROD[k]}*(1+{R["desv"]})+Supuestos!$E${PROD[k]})' for u, k in zip(units, ventas))
+        h = '+'.join(f'{u}*(Supuestos!$C${PROD[k]}*(1+{sh["desv"]})+Supuestos!$E${PROD[k]})' for u, k in zip(units, ventas))
         w('Horas de entrega necesarias', f'={h}+{C["Clientes mant."]}{r}*(Supuestos!$C$48*{R["uso"]}+Supuestos!$D$48)', NUM)
         w('Capacidad titular (h)', f'={R["cap"]}', NUM)
         need, cap = f'{C["Horas de entrega necesarias"]}{r}', f'{C["Capacidad titular (h)"]}{r}'
         w('Horas colaborador', f'=MAX(0,{need}-{cap})/(1-{R["coord"]})', NUM)
         w('Horas titular', f'=MIN({need},{cap})', NUM)
-        w('Coste colaborador', f'={C["Horas colaborador"]}{r}*{R["colab"]}')
+        w('Coste colaborador', f'={C["Horas colaborador"]}{r}*{sh["colab"]}')
         v = '+'.join(f'{u}*Supuestos!$F${PROD[k]}' for u, k in zip(units, ventas))
         w('Variables', f'={v}+{C["Clientes mant."]}{r}*Supuestos!$F$48')
-        w('Fijos', f'={R["fijos"]}'); w('Marketing', f'=Supuestos!${pidx}$62')
+        w('Fijos', f'={R["fijos"]}*{sh["fijos"]}'); w('Marketing', f'=Supuestos!${pidx}$62')
         w('Puesta en marcha', f'={R["inicial"]}' if m == 1 else 0)
-        w('Resultado antes de cuota', f'={C["Ingresos totales"]}{r}*(1-{R["mora"]})' + ''.join(f'-{C[c]}{r}' for c in ('Coste colaborador', 'Variables', 'Fijos', 'Marketing', 'Puesta en marcha')))
+        w('Resultado antes de cuota', f'={C["Ingresos totales"]}{r}*(1-{R["mora"]})' + ''.join(f'-{C[c]}{r}' for c in ('Coste colaborador', 'Variables', 'Fijos', 'Marketing', 'Puesta en marcha', 'Alta de colaboradores')))
         if yr == 1: q = "='Autónomos'!$B$29"
         else:
             rng = f'${C["Resultado antes de cuota"]}${FIRST}:${C["Resultado antes de cuota"]}${LAST}'
@@ -272,15 +299,19 @@ def escenario(name, cols, pidx, anterior=False):
         w('Cuota autónomo', q)
         w('Resultado antes de titular e IRPF', f'={C["Resultado antes de cuota"]}{r}-{C["Cuota autónomo"]}{r}')
         punt = lambda rr: f'({C["Ingresos puntuales"]}{rr}-{C["Descuentos diagnóstico"]}{rr})'
-        cob = f'{C["Ingresos recurrentes"]}{r}+{punt(r)}*{R["cobro"]}' + ('' if m == 1 else f'+{punt(prev)}*(1-{R["cobro"]})')
+        cob = f'{C["Ingresos recurrentes"]}{r}+{punt(r)}*{sh["cobro"]}' + ('' if m == 1 else f'+{punt(prev)}*(1-{sh["cobro"]})')
         w('Cobros', f'=({cob})*(1-{R["mora"]})')
         w('Provisión IRPF', f'=MAX(0,{C["Resultado antes de titular e IRPF"]}{r})*{R["irpf"]}')
         w('Retiro titular', f'={R["retiro"]}' if m >= 7 else 0)
-        out = ''.join(f'-{C[c]}{r}' for c in ('Coste colaborador', 'Variables', 'Fijos', 'Marketing', 'Puesta en marcha', 'Cuota autónomo', 'Provisión IRPF', 'Retiro titular'))
+        out = ''.join(f'-{C[c]}{r}' for c in ('Coste colaborador', 'Variables', 'Fijos', 'Marketing', 'Puesta en marcha', 'Alta de colaboradores', 'Cuota autónomo', 'Provisión IRPF', 'Retiro titular'))
         w('Flujo de caja', f'={C["Cobros"]}{r}{out}')
         w('Caja acumulada', f'={R["capital"]}+{C["Flujo de caja"]}{r}' if m == 1 else f'={C["Caja acumulada"]}{prev}+{C["Flujo de caja"]}{r}')
         w('Clientes nuevos', f'={d}+{a}+{pi}*(1-Supuestos!${pidx}$64)', '0.00')
         w('Horas comerciales necesarias', f'={C["Clientes nuevos"]}{r}*Supuestos!${pidx}$63*0.75+({a}+{pi}+{py})*3', NUM)
+        w('Colaboradores activos', f'=ROUNDUP(ROUND({C["Horas colaborador"]}{r}/{R["colabh"]},4),0)', INT)
+        ac = C['Colaboradores activos']
+        antes = '0' if m == 1 else f'MAX({ac}$5:{ac}{prev})'
+        w('Alta de colaboradores', f'=MAX(0,{ac}{r}-{antes})*{R["alta"]}')
     ws.freeze_panes = 'D5'
     ws.conditional_formatting.add(f'{C["Caja acumulada"]}5:{C["Caja acumulada"]}40', CellIsRule(operator='lessThan', formula=['0'], font=Font(name=F, color='C00000', bold=True)))
     ws.conditional_formatting.add(f'{C["Horas colaborador"]}5:{C["Horas colaborador"]}40', CellIsRule(operator='greaterThan', formula=['0.05'], fill=PatternFill('solid', bgColor='FFE3D6')))
@@ -291,10 +322,55 @@ escenario('Intermedio', ESC['Intermedio'], 'C')
 escenario('Ambicioso', ESC['Ambicioso'], 'D')
 escenario('Precios_anteriores', ESC['Intermedio'], 'C', anterior=True)
 NAMES = ['Conservador', 'Intermedio', 'Ambicioso', 'Precios_anteriores']
+MAXCOL = {'Conservador': 'BCD', 'Intermedio': 'EFG', 'Ambicioso': 'HIJ', 'Precios_anteriores': 'EFG'}
+def rango(n, col): return f'{n}!${C[col]}$5:${C[col]}$40'
+def por_anio(fn, n, col, yr): return f'{fn}({rango(n, col)},{n}!$B$5:$B$40,{yr})'
+def veredicto(n, yr, cols='EFG'):
+    return (f'IF({por_anio("_xlfn.MAXIFS", n, "Colaboradores activos", yr)}>Supuestos!${cols[yr-1]}$83,"NO: horas",'
+            f'IF({rango(n, "Horas comerciales necesarias").join(["SUMIF(" + n + "!$B$5:$B$40," + str(yr) + ",", ")"])}>({R["horas"]}-{R["cap"]})*12*{R["maxv"]},"NO: ventas",'
+            f'IF({por_anio("_xlfn.MINIFS", n, "Caja acumulada", yr)}<0,"NO: caja","VIABLE")))')
+
+# ---------------------------------------------------------------- Sensibilidad
+# (id, descripción, clave, valor por defecto, formato, límites)
+SHOCKS = [('S01', 'Base (escenario intermedio)', None, None, None, None),
+          ('S02', 'Vendes un 20 % menos', 'ventas', .8, PCT, (0, 3)), ('S03', 'Vendes un 40 % menos', 'ventas', .6, PCT, (0, 3)),
+          ('S04', 'Vendes un 20 % más', 'ventas', 1.2, PCT, (0, 3)), ('S05', 'Tienes que bajar precios un 15 %', 'precio', .85, PCT, (0, 3)),
+          ('S06', 'Las horas se desvían un 50 %', 'desv', .5, PCT, (0, 3)), ('S07', 'Bajas de mantenimiento del 6 % al mes', 'baja', .06, PCT, (0, 1)),
+          ('S08', 'Colaborador a 50 € por hora', 'colab', 50, EUR, (0, 500)), ('S09', 'Todo se cobra al mes siguiente', 'cobro', 0, PCT, (0, 1)),
+          ('S10', 'Costes fijos un 30 % mayores', 'fijos', 1.3, PCT, (0, 3))]
+se_ = sheet('Sensibilidad', [42, 15, 16, 16, 16, 16, 20, 18])
+title(se_, 'Qué pasa si te equivocas', 'Cada fila cambia una sola hipótesis del escenario intermedio (36 meses). El valor de la columna B es editable.')
+head(se_, 4, ['Caso', 'Valor supuesto', 'Caja mínima (€)', 'Caja al cierre año 3 (€)', 'Frente a la base (€)', 'Resultado año 3 (€)', 'Pico de colaboradores', 'Veredicto año 3'])
+se_.row_dimensions[4].height = 32
+for i, (sid, desc, key, val, fmt, lim) in enumerate(SHOCKS, start=5):
+    put(se_, f'A{i}', desc)
+    if key: inp(se_, f'B{i}', val, '0%' if fmt == PCT else fmt, lim)
+    ws_ = escenario(sid, ESC['Intermedio'], 'C', shock={key: f'Sensibilidad!$B${i}'} if key else None)
+    ws_.sheet_state = 'hidden'
+    put(se_, f'C{i}', f'=MIN({rango(sid, "Caja acumulada")})', EUR); put(se_, f'D{i}', f'={sid}!{C["Caja acumulada"]}40', EUR)
+    put(se_, f'E{i}', f'=D{i}-$D$5', EUR); put(se_, f'F{i}', '=' + por_anio('SUMIF', sid, 'Resultado antes de titular e IRPF', 3).replace(f'SUMIF({rango(sid, "Resultado antes de titular e IRPF")},{sid}!$B$5:$B$40,3)', f'SUMIF({sid}!$B$5:$B$40,3,{rango(sid, "Resultado antes de titular e IRPF")})'), EUR)
+    put(se_, f'G{i}', f'=MAX({rango(sid, "Colaboradores activos")})', '0')
+    put(se_, f'H{i}', f'={veredicto(sid, 3)}')
+put(se_, 'A16', '«NO: horas» = necesitarías más colaboradores de los previstos: habría que rechazar o aplazar ventas.', font=NOTE)
+r0 = 18
+for k, nombre in (('piloto', 'Piloto'), ('proyecto', 'Proyecto')):
+    sr = PROD[k]
+    put(se_, f'A{r0}', f'Margen del paquete {nombre.lower()}: precio (columnas) y desviación de horas (filas)', font=Font(name=F, bold=True, size=12, color=COBALTO))
+    put(se_, f'A{r0+1}', 'Desviación de horas ↓ / variación de precio →', font=B)
+    for c, v in zip('BCDEF', (-.2, -.1, 0, .1, .2)): inp(se_, f'{c}{r0+1}', v, '+0%;-0%;0%', (-0.9, 2))
+    for j, d in enumerate((0, .25, .5, .75), start=r0+2):
+        inp(se_, f'A{j}', d, '0%', (0, 3))
+        for c in 'BCDEF':
+            precio = f'Supuestos!$B${sr}*(1+{c}${r0+1})'
+            coste = f'((Supuestos!$C${sr}*(1+$A{j})+Supuestos!$D${sr}+Supuestos!$E${sr})*Paquetes!$B$8+Supuestos!$F${sr})'
+            put(se_, f'{c}{j}', f'=IFERROR(1-{coste}/({precio}),0)', PCT)
+    se_.conditional_formatting.add(f'B{r0+2}:F{r0+5}', CellIsRule(operator='lessThan', formula=['0'], fill=PatternFill('solid', bgColor='FFD0BA')))
+    r0 += 8
+se_.conditional_formatting.add('H5:H14', FormulaRule(formula=['LEFT(H5,2)="NO"'], font=Font(name=F, color='C00000', bold=True)))
 
 # ---------------------------------------------------------------- Equilibrio
 eq = sheet('Equilibrio', [52, 18, 18, 18, 16])
-title(eq, 'Punto de equilibrio mensual', 'Cuánto hay que vender para cubrir fijos, cuota, marketing y retiro del titular (con IRPF).')
+title(eq, 'Punto de equilibrio mensual', 'Cuánto hay que vender para cubrir fijos, cuota, marketing y tu retiro (con IRPF).')
 put(eq, 'A4', 'Necesidad mensual (€)', font=B); put(eq, 'B4', '=Paquetes!B7', EUR, B)
 head(eq, 6, ['Si solo se vendiera…', 'Contribución por unidad (€)', 'Unidades al mes', 'Horas al mes', '¿Cabe en la capacidad?'])
 for i, (k, sr) in enumerate(PROD.items(), start=7):
@@ -314,83 +390,87 @@ for i, n in enumerate(NAMES, start=16):
 put(eq, 'A21', 'Capital necesario = capital inicial que haría que la caja nunca bajara de cero.', font=NOTE)
 
 # ---------------------------------------------------------------- Dashboard
-db = sheet('Dashboard', [40, 15, 15, 15, 3, 15, 15, 15, 15, 15, 15, 15])
-title(db, 'Nodavecta · Cuadro de mando del plan (36 meses)', 'ESTIMACIONES basadas en hipótesis editables. No son ingresos garantizados.')
-head(db, 4, ['Indicador', 'Año 1', 'Año 2', 'Año 3'])
-r = 5
-def annual(n, col, yr, agg='SUMIF'):
-    return f'=SUMIF({n}!$B$5:$B$40,{yr},{n}!{C[col]}$5:{C[col]}$40)'
+db = sheet('Dashboard', [44] + [13]*9)
+title(db, 'Nodavecta · Cuadro de mando del plan a 36 meses', 'ESTIMACIONES sobre hipótesis editables (hoja Supuestos). No son ingresos garantizados. Una sola persona, más los colaboradores previstos.')
+TRES = [('Conservador', 'B'), ('Intermedio', 'E'), ('Ambicioso', 'H')]
+CENTRO = Alignment(horizontal='center', vertical='center')
+put(db, 'A4', 'Escenario', font=H, fill=FILL_H); put(db, 'A5', 'Indicador', font=H, fill=FILL_H)
+def L_(col, k): return L(col_index(col) + k)
+from openpyxl.utils import column_index_from_string as col_index
+for n, c0 in TRES:
+    db.merge_cells(f'{c0}4:{L_(c0, 2)}4'); put(db, f'{c0}4', n, font=H, fill=FILL_H).alignment = CENTRO
+    for k in range(3):
+        put(db, f'{L_(c0, k)}5', f'Año {k+1}', font=H, fill=FILL_H).alignment = CENTRO
+def suma(n, col, yr): return f'SUMIF({n}!$B$5:$B$40,{yr},{rango(n, col)})'
+FILAS = [
+    ('Ingresos estimados (€)', lambda n, y: f'={suma(n, "Ingresos totales", y)}', EUR),
+    ('de ellos recurrentes (€)', lambda n, y: f'={suma(n, "Ingresos recurrentes", y)}', EUR),
+    ('Resultado antes de tu retiro e IRPF (€)', lambda n, y: f'={suma(n, "Resultado antes de titular e IRPF", y)}', EUR),
+    ('Caja al cierre del año (€)', lambda n, y: f'={n}!{C["Caja acumulada"]}{4+12*y}', EUR),
+    ('Caja mínima del año (€)', lambda n, y: f'={por_anio("_xlfn.MINIFS", n, "Caja acumulada", y)}', EUR),
+    ('Demanda de entrega / tu capacidad', lambda n, y: f'={suma(n, "Horas de entrega necesarias", y)}/({R["cap"]}*12)', '0%'),
+    ('Colaboradores a media jornada (pico)', lambda n, y: f'={por_anio("_xlfn.MAXIFS", n, "Colaboradores activos", y)}', '0'),
+    ('Coste de colaboradores (€)', lambda n, y: f'={suma(n, "Coste colaborador", y)}+{suma(n, "Alta de colaboradores", y)}', EUR),
+    ('Horas de venta / tus horas no facturables', lambda n, y: f'={suma(n, "Horas comerciales necesarias", y)}/(({R["horas"]}-{R["cap"]})*12)', '0%'),
+    ('Coste de captar un cliente (€)', lambda n, y: f'=IFERROR(({suma(n, "Marketing", y)}+{suma(n, "Horas comerciales necesarias", y)}*Paquetes!$B$8)/{suma(n, "Clientes nuevos", y)},0)', EUR),
+    ('Veredicto', lambda n, y: '=' + veredicto(n, y, MAXCOL[n]), None)]
 TOT = {}
-for n in NAMES:
-    put(db, f'A{r}', n.replace('_', ' '), font=B, fill=FILL_S)
-    for c in 'BCD': db[f'{c}{r}'].fill = FILL_S
-    r += 1
-    for label, col, fmt in [('Ingresos estimados (€)', 'Ingresos totales', EUR), ('de ellos recurrentes (€)', 'Ingresos recurrentes', EUR),
-                            ('Resultado antes de titular e IRPF (€)', 'Resultado antes de titular e IRPF', EUR), ('Flujo de caja del año (€)', 'Flujo de caja', EUR),
-                            ('Horas de entrega necesarias', 'Horas de entrega necesarias', INT), ('Horas subcontratadas', 'Horas colaborador', INT)]:
-        put(db, f'A{r}', label)
-        for yr, c in enumerate('BCD', start=1): put(db, f'{c}{r}', annual(n, col, yr), fmt)
-        TOT[(n, col)] = r; r += 1
-    put(db, f'A{r}', 'Demanda / capacidad del titular')
-    for yr, c in enumerate('BCD', start=1):
-        put(db, f'{c}{r}', f'={c}{r-2}/({R["cap"]}*12)', PCT)
-    r += 1
-    put(db, f'A{r}', 'Caja al cierre (€)')
-    for yr, c in enumerate('BCD', start=1): put(db, f'{c}{r}', f'={n}!{C["Caja acumulada"]}{4+12*yr}', EUR)
-    r += 1
-    put(db, f'A{r}', 'CAC estimado (€ por cliente nuevo)')
-    for yr, c in enumerate('BCD', start=1):
-        mk, hc, cl = (annual(n, x, yr)[1:] for x in ('Marketing', 'Horas comerciales necesarias', 'Clientes nuevos'))
-        put(db, f'{c}{r}', f'=IFERROR(({mk}+{hc}*Paquetes!$B$8)/{cl},0)', EUR)
-    r += 1
-    put(db, f'A{r}', 'Colaboradores equivalentes (media del año)')
-    for yr, c in enumerate('BCD', start=1): put(db, f'{c}{r}', f'={annual(n, "Horas colaborador", yr)[1:]}/12/{R["colabh"]}', '0.0')
-    r += 1
-    put(db, f'A{r}', 'Horas comerciales / horas no facturables')
-    for yr, c in enumerate('BCD', start=1): put(db, f'{c}{r}', f'={annual(n, "Horas comerciales necesarias", yr)[1:]}/(({R["horas"]}-{R["cap"]})*12)', PCT)
-    db.conditional_formatting.add(f'B{r}:D{r}', CellIsRule(operator='greaterThan', formula=['1'], font=Font(name=F, color='C00000', bold=True)))
-    r += 2
-# datos de gráficos (visibles, a la derecha abajo)
-gr = sheet('Datos_graficos', [8]+[16]*10)
-head(gr, 1, ['Mes', 'Caja conservador', 'Caja intermedio', 'Caja ambicioso', 'Caja precios anteriores', 'Recurrente conservador', 'Recurrente intermedio', 'Recurrente ambicioso', 'Horas necesarias (interm.)', 'Horas necesarias (ambic.)', 'Capacidad titular'])
+for i, (label, f, fmt) in enumerate(FILAS, start=6):
+    put(db, f'A{i}', label, font=B if label == 'Veredicto' else NOR)
+    for n, c0 in TRES:
+        for k in range(3):
+            c = put(db, f'{L_(c0, k)}{i}', f(n, k+1), fmt, B if label == 'Veredicto' else NOR, FILL_S if n == 'Intermedio' else None)
+            c.alignment = Alignment(horizontal='right'); c.border = THIN
+    db[f'A{i}'].border = THIN
+    if i == 6: TOT = {(n, y): f'{L_(c0, y-1)}6' for n, c0 in TRES for y in (1, 2, 3)}
+db.conditional_formatting.add('B16:J16', FormulaRule(formula=['LEFT(B16,2)="NO"'], font=Font(name=F, color='C00000', bold=True), fill=PatternFill('solid', bgColor='FFD0BA')))
+db.conditional_formatting.add('B9:J10', CellIsRule(operator='lessThan', formula=['0'], font=Font(name=F, color='C00000', bold=True)))
+db.freeze_panes = 'B6'
+# datos de gráficos
+gr = sheet('Datos_graficos', [8]+[18]*9)
+head(gr, 1, ['Mes', 'Conservador', 'Intermedio', 'Ambicioso', 'Conservador', 'Intermedio', 'Ambicioso', 'Intermedio', 'Ambicioso', 'Tu capacidad'])
 for m in range(1, 37):
     rr = m+1; src = m+4
     put(gr, f'A{rr}', m, INT)
-    for c, n in zip('BCDE', NAMES): put(gr, f'{c}{rr}', f'={n}!{C["Caja acumulada"]}{src}', EUR)
-    for c, n in zip('FGH', NAMES): put(gr, f'{c}{rr}', f'={n}!{C["Ingresos recurrentes"]}{src}', EUR)
-    put(gr, f'I{rr}', f'=Intermedio!{C["Horas de entrega necesarias"]}{src}', NUM); put(gr, f'J{rr}', f'=Ambicioso!{C["Horas de entrega necesarias"]}{src}', NUM)
-    put(gr, f'K{rr}', f'={R["cap"]}', NUM)
-# tabla anual de ingresos para barras
-head(gr, 40, ['Año', 'Conservador', 'Intermedio', 'Ambicioso', 'Precios anteriores'])
-for yr, c in enumerate('BCD', start=1):
-    put(gr, f'A{40+yr}', f'Año {yr}')
-    for col, n in zip('BCDE', NAMES): put(gr, f'{col}{40+yr}', f'=Dashboard!{c}{TOT[(n, "Ingresos totales")]}', EUR)
+    for c, n in zip('BCD', NAMES): put(gr, f'{c}{rr}', f'={n}!{C["Caja acumulada"]}{src}', EUR)
+    for c, n in zip('EFG', NAMES): put(gr, f'{c}{rr}', f'={n}!{C["Ingresos recurrentes"]}{src}', EUR)
+    put(gr, f'H{rr}', f'=Intermedio!{C["Horas de entrega necesarias"]}{src}', NUM); put(gr, f'I{rr}', f'=Ambicioso!{C["Horas de entrega necesarias"]}{src}', NUM)
+    put(gr, f'J{rr}', f'={R["cap"]}', NUM)
+head(gr, 40, ['Año', 'Conservador', 'Intermedio', 'Ambicioso'])
+for y in (1, 2, 3):
+    put(gr, f'A{40+y}', f'Año {y}')
+    for c, n in zip('BCD', NAMES): put(gr, f'{c}{40+y}', f'=Dashboard!{TOT[(n, y)]}', EUR)
 
-COLORS = ['4A5468', COBALTO, SENAL, '12805C']
+COLORS = ['8A93A6', COBALTO, SENAL]
 def style(ch, t, ytitle):
-    ch.title = t; ch.title.overlay = False; ch.roundedCorners = False; ch.width = 19; ch.height = 7.6
-    ch.y_axis.title = ytitle; ch.y_axis.title.overlay = False; ch.legend.position = 'b'; ch.legend.overlay = False
+    ch.title = t; ch.title.overlay = False; ch.roundedCorners = False; ch.width = 14.2; ch.height = 7.2
+    ch.legend.position = 'b'; ch.legend.overlay = False
     ch.x_axis.delete = False; ch.y_axis.delete = False; ch.x_axis.tickLblPos = 'low'; ch.y_axis.number_format = '#,##0'
-def line(t, yt, c1, c2, colors, anchor):
+def line(t, c1, c2, colors, anchor):
     ch = LineChart()
     for i in range(c1, c2+1): ch.add_data(Reference(gr, min_col=i, min_row=1, max_row=37), titles_from_data=True)
     ch.set_categories(Reference(gr, min_col=1, min_row=2, max_row=37))
     for se, col in zip(ch.series, colors):
-        se.graphicalProperties.line.solidFill = col; se.graphicalProperties.line.width = 22000; se.smooth = False
-    style(ch, t, yt); ch.x_axis.title = 'Mes'; ch.x_axis.title.overlay = False; ch.x_axis.tickLblSkip = 3
+        se.graphicalProperties.line.solidFill = col; se.graphicalProperties.line.width = 28000; se.smooth = False; se.marker.symbol = 'none'
+    style(ch, t, ''); ch.x_axis.tickLblSkip = 6; ch.x_axis.tickMarkSkip = 6
     db.add_chart(ch, anchor)
 bar = BarChart()
-bar.add_data(Reference(gr, min_col=2, max_col=5, min_row=40, max_row=43), titles_from_data=True)
+bar.add_data(Reference(gr, min_col=2, max_col=4, min_row=40, max_row=43), titles_from_data=True)
 bar.set_categories(Reference(gr, min_col=1, min_row=41, max_row=43))
 for se, col in zip(bar.series, COLORS): se.graphicalProperties.solidFill = col
-style(bar, 'Ingresos anuales estimados (€)', '€'); db.add_chart(bar, 'F4')
-line('Caja acumulada (€)', '€', 2, 5, COLORS, 'F20')
-line('Ingresos recurrentes mensuales (€)', '€', 6, 8, COLORS[:3], 'F36')
-line('Horas de entrega al mes: demanda y capacidad', 'h', 9, 11, [COBALTO, SENAL, TINTA], 'F52')
+style(bar, 'Ingresos anuales (€)', ''); db.add_chart(bar, 'A18')
+line('Caja acumulada por mes (€)', 2, 4, COLORS, 'E18')
+line('Ingresos recurrentes al mes (€)', 5, 7, COLORS, 'A33')
+line('Horas de entrega al mes', 8, 10, [COBALTO, SENAL, TINTA], 'E33')
 
-wb.move_sheet('Dashboard', -(len(wb.sheetnames)-2))
+wb.move_sheet('Dashboard', -wb.sheetnames.index('Dashboard')+1)
+wb.active = 1
+for w in wb.worksheets: w.sheet_view.tabSelected = w.title == 'Dashboard'
 for w in wb.worksheets:
     w.page_setup.orientation = 'landscape'; w.page_setup.paperSize = w.PAPERSIZE_A4
     w.sheet_properties.pageSetUpPr.fitToPage = True; w.page_setup.fitToWidth = 1; w.page_setup.fitToHeight = 0
 db.page_setup.fitToHeight = 1
+for w in wb.worksheets:
+    if w['A4'].value == 'Mes':   # hojas de 36 meses: 3 páginas de ancho, repitiendo mes y año
+        w.page_setup.fitToWidth = 3; w.print_title_cols = 'A:B'; w.print_title_rows = '4:4'
 out = AQUI/'modelo-financiero.xlsx'; wb.save(out); print(out)

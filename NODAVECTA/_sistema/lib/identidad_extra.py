@@ -5,6 +5,25 @@ sys.path.insert(0,str(Path(__file__).parent))
 from brand import ROOT, C, OUT, mark, svg, text_path
 import docgen, deckgen
 
+E = json.loads((ROOT/'_sistema/datos/negocio.json').read_text(encoding='utf-8'))['empresa']
+
+def contraste(a, b):
+    """Relación de contraste WCAG 2.x entre dos colores de marca."""
+    def lum(h):
+        v = [int(h[i:i+2], 16)/255 for i in (1, 3, 5)]
+        v = [x/12.92 if x <= .04045 else ((x+.055)/1.055)**2.4 for x in v]
+        return .2126*v[0] + .7152*v[1] + .0722*v[2]
+    hi, lo = sorted((lum(C[a]), lum(C[b])), reverse=True)
+    return (hi+.05)/(lo+.05)
+
+def tabla_contraste():
+    pares = [('tinta','papel'),('grafito','papel'),('cobalto','papel'),('senal_texto','papel'),('validado','blanco'),('validado','papel'),
+             ('blanco','cobalto'),('papel','tinta'),('senal','tinta'),('cobalto_claro','tinta'),('tinta','senal'),
+             ('senal','papel'),('blanco','senal'),('cobalto_claro','papel'),('cobalto','tinta')]
+    def uso(r): return 'Cualquier texto' if r >= 4.5 else ('Solo texto grande (18 pt, o 14 pt negrita) y gráficos' if r >= 3 else 'No usar para texto ni para informar')
+    return '| Primer plano | Fondo | Contraste | Uso |\n|---|---|---|---|\n' + ''.join(
+        f"| {a.replace('_',' ')} | {b.replace('_',' ')} | {contraste(a,b):.2f}:1".replace('.', ',') + f" | {uso(contraste(a,b))} |\n" for a, b in pares)
+
 ICONS = {  # retícula 24, trazo 1.75, nodo de salida naranja = intervención humana
  'factura':'M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6',
  'correo':'M3 6h18v12H3zM3 7l9 7 9-7',
@@ -47,11 +66,13 @@ def papeleria():
     inv=(C['papel'],C['papel'],C['senal'],C['papel'])
     front=svg(w,h,lg(70,235,1.4,inv),bg=C['tinta'],label='Tarjeta anverso')
     t=lambda s,sz,y,c: text_path(s,sz,70,y,c,0)[0]
-    back=svg(w,h,t('[Nombre Apellidos]',46,120,C['tinta'])+t('Consultoría de automatización',26,166,C['cobalto'])+t('[correo@dominio]',24,360,C['tinta'])+t('[+34 000 000 000]',24,400,C['tinta'])+t('nodavecta.es (dominio pendiente)',24,440,C['tinta'])+mark(C['cobalto'],C['cobalto'],C['senal'],tx=680,ty=380,k=1.6),bg=C['papel'],label='Tarjeta reverso')
+    back=svg(w,h,t(E['responsable'],52,128,C['tinta'])+t(E['cargo'],32,182,C['cobalto'])+t('Automatización, integración e IA para pymes',26,232,C['grafito'])
+             +t(E['email'],30,378,C['tinta'])+t(E['telefono'],30,426,C['tinta'])+t(E['dominio_provisional']+' (dominio pendiente)',30,474,C['tinta'])
+             +mark(C['cobalto'],C['cobalto'],C['senal'],tx=680,ty=340,k=1.6),bg=C['papel'],label='Tarjeta reverso')
     (d/'tarjeta-anverso.svg').write_text(front); (d/'tarjeta-reverso.svg').write_text(back)
     # plantillas de publicación
     r=OUT/'redes'
-    for n,l1,l2 in [('post-pregunta','¿Qué tarea','repetís cada día?'),('post-antes-despues','Antes: copiar.','Después: revisar.'),('post-consejo','Simplifica antes','de automatizar.')]:
+    for n,l1,l2 in [('post-pregunta','¿Qué tarea','repites cada día?'),('post-antes-despues','Antes: copiar.','Después: revisar.'),('post-consejo','Simplifica antes','de automatizar.')]:
         a,_=text_path(l1,100,90,470,C['papel']); b,_=text_path(l2,100,90,590,C['cobalto_claro'])
         (r/f'{n}.svg').write_text(svg(1080,1080,a+b+lg(90,880,1.0,inv),bg=C['tinta'],label=n))
     jobs=[{'svg':str(p),'w':w,'h':h,'scale':2,'out':str(p.with_suffix('.png'))} for p in d.glob('tarjeta*.svg')]
@@ -67,7 +88,7 @@ def papeleria():
 <!-- Copiar y pegar en el cliente de correo. Subir el PNG a tu web y ajustar la URL del logo. -->
 <table cellpadding="0" cellspacing="0" style="font-family:Arial,sans-serif;font-size:13px;color:{C['tinta']}"><tr>
 <td style="padding-right:16px;border-right:3px solid {C['cobalto']}"><img src="../logo/png/isotipo-color.png" width="56" height="56" alt="Nodavecta"></td>
-<td style="padding-left:16px"><b style="font-size:15px">[Nombre Apellidos]</b><br>Consultoría de automatización · <b>nodavecta</b><br>[+34 000 000 000] · [correo@dominio]<br><span style="color:{C['grafito']};font-size:11px">[Aviso de confidencialidad y datos del titular — revisar]</span></td></tr></table>''')
+<td style="padding-left:16px"><b style="font-size:15px">{E["responsable"]}</b><br>{E["cargo"]}<br>Automatización, integración e IA para pymes<br>{E["telefono"]} · {E["email"]}<br><span style="color:{C['grafito']};font-size:11px">[Aviso de confidencialidad y datos del titular — revisar]</span></td></tr></table>''')
 
 MANUAL=f'''---
 titulo: Manual de identidad
@@ -96,6 +117,12 @@ Nodavecta ayuda a que el trabajo repetido avance solo y a que las decisiones imp
 - En una frase: automatizamos tareas repetitivas de pymes, con pruebas, registro y revisión humana.
 - Palabras que usamos: proceso, excepción, revisar, medir, devolver horas.
 - Palabras que evitamos: disruptivo, 360, sinergias, «100 % automático», «sin errores».
+
+## Quién da la cara
+La persona visible de la marca es **{E['responsable']}**, con la fórmula «{E['cargo']}». Se usa en portadas y cierres de presentaciones, tarjetas y firma de correo. No se añade trayectoria, titulación ni fotografía que no haya facilitado y verificado; el correo y el teléfono se toman de `_sistema/datos/negocio.json`.
+
+## Tratamiento
+Se habla siempre de tú, también en notas de presentación, formularios y mensajes.
 
 # Logotipo
 ![Versión horizontal principal](../logo/png/horizontal-color.png)
@@ -129,6 +156,17 @@ El isotipo es una N trazada como recorrido: círculo de entrada, tramo automáti
 | Validado | {C['validado']} | 18, 128, 92 | Comprobación superada |
 | Grafito | {C['grafito']} | 74, 84, 104 | Texto secundario |
 
+## Contraste (WCAG 2.2, calculado)
+{tabla_contraste()}
+El naranja señal (#FF6A2B) se usa como texto solo sobre tinta. Sobre claro, los textos y bordes que informan usan señal texto. El verde validado sobre papel no sirve para texto pequeño: úsalo sobre blanco o como borde. En el isotipo, el naranja es parte del logotipo, que WCAG exime.
+
+## Tamaños mínimos
+| Soporte | Texto mínimo |
+|---|---|
+| Presentaciones | 13 pt (cuerpo recomendado 16 a 22 pt) |
+| Capturas proyectadas | 12 pt equivalentes |
+| Tarjeta impresa | 7 pt |
+
 Proporción orientativa: 60 % papel, 25 % tinta, 12 % cobalto, 3 % señal. El color nunca es el único portador de información: se acompaña de etiqueta.
 
 # Tipografía
@@ -146,7 +184,7 @@ Las tres tienen licencia SIL Open Font License. Están en `fuentes/`: instálala
 ![Ilustración: varias entradas convergen en un control](../ilustraciones/convergencia.png)
 ![Ilustración: la excepción sale del recorrido y la resuelve una persona](../ilustraciones/excepcion.png)
 
-Ilustramos recorridos, no metáforas. No usamos robots humanoides, cerebros digitales, manos tocando hologramas ni degradados decorativos.
+Ilustramos recorridos, no metáforas. La persona se dibuja como cuadrado y el paso automático como círculo, para no depender solo del color. No usamos robots humanoides, cerebros digitales, manos tocando hologramas ni degradados decorativos.
 
 ## Componentes
 - **Diagrama de flujo:** entrada en tinta, paso automático con borde cobalto, persona con borde naranja, control verde, salida cobalto.

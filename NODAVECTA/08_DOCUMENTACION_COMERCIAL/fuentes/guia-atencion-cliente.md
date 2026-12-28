@@ -29,9 +29,9 @@ humano: Si no, o si es sensible, atiende una persona
 fin: Cerrar, medir y alimentar la base
 ```
 
-## Avise de que es una máquina
+## Avisa de que es una máquina
 
-Desde el 2 de agosto de 2026 el artículo 50 del Reglamento de IA exige, en general, informar de que se habla con una IA salvo que resulte evidente. Texto de ejemplo: «Soy un asistente automático de [empresa]. Puedo consultar su pedido; para otra cosa le paso con una persona».
+Desde el 2 de agosto de 2026 el artículo 50 del Reglamento de IA exige, en general, informar de que se habla con una IA salvo que resulte evidente. Texto de ejemplo: «Soy un asistente automático de [empresa]. Puedo consultar tu pedido; para otra cosa te paso con una persona».
 
 ## Plazos que vencen solos
 
@@ -51,7 +51,7 @@ Para llegar ahí: documentos revisados, un responsable por documento y una revis
 
 ## WhatsApp y mensajería
 
-La API de WhatsApp Business tiene reglas propias (plantillas, ventanas de conversación y consentimiento) y coste por mensaje o conversación según las tarifas vigentes. Revise las condiciones de su proveedor antes de diseñar el flujo y lea [WhatsApp Business](https://nodavecta.es/recursos/whatsapp-business-automatizacion/).
+La API de WhatsApp Business tiene reglas propias (plantillas, ventanas de conversación y consentimiento) y coste por mensaje o conversación según las tarifas vigentes. Revisa las condiciones de tu proveedor antes de diseñar el flujo y lee [WhatsApp Business](https://nodavecta.es/recursos/whatsapp-business-automatizacion/).
 
 ## Qué medir para no empeorar
 
@@ -67,4 +67,4 @@ La API de WhatsApp Business tiene reglas propias (plantillas, ventanas de conver
 SIMULADO: 250 casos al mes, de 6 a 2 minutos de registro, a 19 €/h: unas 17 horas, 316 €. Implantación orientativa de 2.100 a 4.500 € y 10 a 60 € al mes de terceros. La mejora en plazos y en casos que no se pierden suele pesar más que las horas.
 
 > [!CTA]
-> Dibujemos juntos su recorrido actual y dónde se pierden casos. [Conversación inicial](https://nodavecta.es/contacto/).
+> Dibujemos juntos tu recorrido actual y dónde se pierden casos. [Conversación inicial](https://nodavecta.es/contacto/).

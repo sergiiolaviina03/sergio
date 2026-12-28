@@ -1,6 +1,6 @@
 """Demo 14 · Circuito de aprobaciones con reglas, separación de funciones y auditoría encadenada por hash."""
 import json
-from comun.base import (EntradaInvalida, numero, fecha, euros, leer_csv, leer_texto, escribir_csv, sha, tabla, cifra)
+from comun.base import (EntradaInvalida, numero, fecha, euros, leer_csv, leer_texto, escribir_csv, sha, sin_surrogados, tabla, cifra)
 
 META = {
     'slug': '14-aprobaciones', 'nombre': 'Aprobación de gastos y compras',
@@ -14,10 +14,10 @@ META = {
 
 def cargar_reglas(ruta):
     try:
-        r = json.loads(leer_texto(ruta))
+        r = sin_surrogados(json.loads(leer_texto(ruta)))
         return {'auto': float(r['aprobacion_automatica_hasta']), 'direccion': float(r['requiere_direccion_desde']), 'categorias': r['categorias_permitidas'],
                 'responsables': r['responsables'], 'justificante': float(r['justificante_obligatorio_desde'])}
-    except (ValueError, KeyError, TypeError):
+    except (ValueError, KeyError, TypeError, RecursionError):
         raise EntradaInvalida('reglas.json incompleto o mal formado')
 
 def encadenar(cadena, evento):

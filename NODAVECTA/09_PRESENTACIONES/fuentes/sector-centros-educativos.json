@@ -3,16 +3,16 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Colegios, escuelas infantiles y centros concertados o privados con secretaría, familias y obligaciones administrativas. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Secretaría con menos repetición y familias mejor informadas.",
+   "notas": "Colegios, escuelas infantiles y centros concertados o privados con secretaría, familias y obligaciones administrativas. Abrir preguntando qué situación te suena más. Propuesta de valor: Secretaría con menos repetición y familias mejor informadas.",
    "kicker": "Automatización por sector",
    "titulo": "Centros educativos",
    "sub": "Cada familia recibe lo suyo, y secretaría deja de rehacer el mismo certificado."
   },
   {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Certificados y cartas uno a uno; Comunicados a familias con listas desactualizadas; Matrículas en papel; Preguntas internas de normativa y calendario. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Certificados y cartas uno a uno; Comunicados a familias con listas desactualizadas; Matrículas en papel; Preguntas internas de normativa y calendario. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Lo que repite secretaría cada curso",
    "puntos": [
     {
      "t": "Certificados uno a uno",
@@ -30,13 +30,14 @@
      "t": "Dudas internas",
      "d": "Interrupciones constantes a las mismas personas"
     }
-   ]
+   ],
+   "forma": "filas"
   },
   {
    "tipo": "antes_despues",
    "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Generación verificada de documentos; Avisos por grupo sin exponer direcciones; Formularios de inscripción; Consulta interna con cita de la norma del centro.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
+   "kicker": "Hoy y con flujo",
+   "titulo": "Cuatro cambios concretos",
    "antes": [
     "Cada certificado se rellena y revisa a mano",
     "La lista de familias tiene versiones distintas",
@@ -50,6 +51,92 @@
     "Consulta con cita de la norma"
    ],
    "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "tabla",
+   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
+   "kicker": "Lo que hay que respetar",
+   "titulo": "Condiciones que fijamos por escrito",
+   "filas": [
+    [
+     "Antes de tocar datos reales"
+    ],
+    [
+     "Datos de menores y, a veces, de salud o necesidades educativas: máxima restricción"
+    ],
+    [
+     "Ninguna decisión sobre admisión, evaluación o disciplina de forma automática"
+    ],
+    [
+     "El uso de IA en educación puede ser de alto riesgo según el Reglamento europeo y requiere análisis previo"
+    ],
+    [
+     "Delegado de protección de datos cuando sea obligatorio"
+    ]
+   ],
+   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revísalo con tu asesor."
+  },
+  {
+   "tipo": "calendario",
+   "notas": "Hay datos de menores: confirmar quién es el responsable del tratamiento antes de proponer nada. Es un escenario típico, no un cliente real.",
+   "kicker": "Centros educativos · escenario típico",
+   "titulo": "El trabajo de oficina por curso",
+   "periodos": [
+    "sep",
+    "oct",
+    "nov",
+    "dic",
+    "ene",
+    "feb",
+    "mar",
+    "abr",
+    "may",
+    "jun",
+    "jul"
+   ],
+   "filas": [
+    {
+     "t": "Certificados y documentos",
+     "tramos": [
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "t": "Comunicaciones a familias",
+     "tramos": [
+      [
+       0,
+       10
+      ]
+     ]
+    },
+    {
+     "t": "Matrículas",
+     "tramos": [
+      [
+       8,
+       10
+      ]
+     ]
+    },
+    {
+     "t": "Listas y grupos",
+     "tramos": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "pie": "Fechas orientativas. Con datos de menores, permisos mínimos y revisión previa."
   },
   {
    "tipo": "flujo",
@@ -85,35 +172,6 @@
    "pie": "Decide una persona: Quien firma revisa la muestra y autoriza el lote."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Comunicaciones segmentadas de servicio a clientes",
-     "Avisos de cambios, cortes o plazos se envían con copia oculta desde listas desactualizadas.",
-     "El responsable aprueba cada envío masivo."
-    ],
-    [
-     "Inscripciones y asistencia a eventos o jornadas",
-     "Las inscripciones se gestionan por correo y el día del evento no hay lista fiable.",
-     "El organizador admite excepciones y acredita."
-    ],
-    [
-     "Generación de remesas SEPA con control previo",
-     "Preparar el fichero de domiciliaciones a mano provoca cargos a bajas, IBAN erróneos y devoluciones.",
-     "Gerencia aprueba los totales y sube el fichero al banco con sus credenciales; el sistema no las guarda."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 11-formularios: Valida cada envío, filtra robots, exige consentimiento, evita duplicados y prepara el acuse de recibo. En la ejecución: 2 altas válidas · 1 robots filtrados · 1 repetidos sin efecto. Decir en voz alta: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones. Comprueba el formato de NIF e IBAN, no que existan. El texto de consentimiento debe revisarlo un jurista. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 11 · datos ficticios",
@@ -126,8 +184,44 @@
    "pie": "Datos ficticios. Límite: No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Comunicaciones segmentadas de servicio a clientes: decide una persona: El responsable aprueba cada envío masivo. Inscripciones y asistencia a eventos o jornadas: decide una persona: El organizador admite excepciones y acredita. Generación de remesas SEPA con control previo: decide una persona: Gerencia aprueba los totales y sube el fichero al banco con sus credenciales; el sistema no las guarda. Emisión periódica de facturas de cuotas: decide una persona: Una persona revisa el resumen de variaciones y lanza la emisión.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Generación masiva de documentos personalizados",
+     "x": 0.9090909090909091,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Comunicaciones segmentadas de servicio a clientes",
+     "x": 0.7954545454545454,
+     "y": 0.27272727272727276
+    },
+    {
+     "t": "Inscripciones y asistencia a eventos o jornadas",
+     "x": 0.9090909090909091,
+     "y": 0.18181818181818177
+    },
+    {
+     "t": "Generación de remesas SEPA con control previo",
+     "x": 0.7954545454545454,
+     "y": 0.18181818181818177
+    },
+    {
+     "t": "Emisión periódica de facturas de cuotas",
+     "x": 0.7954545454545454,
+     "y": 0.27272727272727276
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,35 +234,11 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "1.900",
-     "t": "€ de implantación, desde; terceros 0 a 20 €/mes"
+     "n": "1.900 €",
+     "t": "de implantación, desde; terceros 0 a 20 €/mes"
     }
    ],
    "pie": "95 certificados a 6 minutos son casi 10 horas; generados y revisados por muestreo quedan en una. El beneficio anual depende de cuántos lotes haya. Cifras propias, no de clientes; coste hora supuesto: 20 €. Sin IVA."
-  },
-  {
-   "tipo": "tabla",
-   "notas": "Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.",
-   "kicker": "Lo que hay que respetar",
-   "titulo": "Condiciones que fijamos por escrito",
-   "filas": [
-    [
-     "Antes de tocar datos reales"
-    ],
-    [
-     "Datos de menores y, a veces, de salud o necesidades educativas: máxima restricción"
-    ],
-    [
-     "Ninguna decisión sobre admisión, evaluación o disciplina de forma automática"
-    ],
-    [
-     "El uso de IA en educación puede ser de alto riesgo según el Reglamento europeo y requiere análisis previo"
-    ],
-    [
-     "Delegado de protección de datos cuando sea obligatorio"
-    ]
-   ],
-   "pie": "Sector con obligaciones específicas. Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
   },
   {
    "tipo": "cierre",

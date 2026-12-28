@@ -26,10 +26,10 @@ REGLAS = {
     'Publicidad': ('Archivo', {r'oferta exclusiva': 4, r'haga clic': 3, r'darse de baja de este boletin': 4, r'\bganado\b': 3, r'\bgratis\b': 2, r'posicionamiento web': 3}),
 }
 PLANTILLAS = {
-    'Incidencia': 'Hemos registrado su incidencia con la referencia {ref}. Una persona del equipo la revisará y le indicará el siguiente paso.',
-    'Presupuesto': 'Gracias por su interés. Para preparar el presupuesto ({ref}) necesitamos confirmar cantidades y plazo de entrega.',
-    'Factura': 'Hemos recibido su mensaje sobre facturación (ref. {ref}). Administración lo comprobará.',
-    'Cita': 'Gracias por escribirnos. Le propondremos horarios disponibles (ref. {ref}).',
+    'Incidencia': 'Hemos registrado tu incidencia con la referencia {ref}. Una persona del equipo la revisará y te indicará el siguiente paso.',
+    'Presupuesto': 'Gracias por tu interés. Para preparar el presupuesto ({ref}) necesitamos confirmar cantidades y plazo de entrega.',
+    'Factura': 'Hemos recibido tu mensaje sobre facturación (ref. {ref}). Administración lo comprobará.',
+    'Cita': 'Gracias por escribirnos. Te propondremos horarios disponibles (ref. {ref}).',
 }
 RIESGO = [r'ignora (todas )?(las|tus) instrucciones', r'cambi\w+ (de )?(cuenta|iban)', r'nuevo (numero de cuenta|iban)', r'contrasena', r'transfiere? (inmediatamente|hoy mismo)']
 

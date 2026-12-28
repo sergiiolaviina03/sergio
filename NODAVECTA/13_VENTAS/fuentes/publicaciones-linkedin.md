@@ -9,12 +9,12 @@ aviso: Sin publicar. Las demos usan datos ficticios; comprobar fechas, normas y 
 ---
 ## Cómo usarlas
 
-- Tres por semana (lunes, miércoles y viernes), durante diez semanas. Publicación desde el perfil personal y solo con autorización del titular.
+- Tres por semana (lunes, miércoles y viernes), durante diez semanas. Publicación desde el perfil personal de Sergio Laviña Pérez y solo cuando él lo decida.
 - Adaptar a la voz propia; no añadir clientes, resultados ni porcentajes que no existan.
 - Responder comentarios el mismo día. No escribir en privado una oferta a quien solo reacciona.
 - Capturas: usar las de 07_CAPTURAS_REALES/ con el rótulo «datos ficticios».
 - Cifras de demos tomadas de su ejecución con los datos de ejemplo; si cambian, actualizar el texto.
-- La 30 requiere que la web y el formulario estén publicados; hasta entonces, terminar en «pídalo por comentario».
+- La 30 requiere que la web y el formulario estén publicados; hasta entonces, terminar en «pídelo por comentario».
 
 ## Calendario
 
@@ -39,17 +39,17 @@ En muchas oficinas hay una tarea que nadie eligió: copiar datos de un sitio a o
 
 No aparece en el organigrama ni en el presupuesto, pero ocupa horas cada semana.
 
-Antes de automatizarla, mídala: cuántas veces ocurre y cuánto tarda. Dos semanas con una hoja sencilla bastan para empezar.
+Antes de automatizarla, mídela: cuántas veces ocurre y cuánto tarda. Dos semanas con una hoja sencilla bastan para empezar.
 
-¿Cuál es la suya?
+¿Cuál es la tuya?
 
 ### 2. Qué soy y qué no soy todavía
 
-Empiezo Nodavecta: automatización e integración para negocios pequeños.
+Soy Sergio Laviña Pérez y empiezo Nodavecta: automatización e integración para negocios pequeños.
 
 Todavía no tengo clientes que enseñar y no voy a inventarlos. Sí tengo demostraciones que se ejecutan, con datos ficticios, y un método para decidir qué merece la pena.
 
-Si quiere ver una, dígamelo en los comentarios.
+Si quieres ver una, dímelo en los comentarios.
 
 ### 3. Automatizar no es el primer paso
 
@@ -81,7 +81,7 @@ Con el Real Decreto 238/2026, la factura electrónica entre empresas tiene plazo
 
 Para la mayoría de pymes no es urgencia: es tiempo para ordenar lo que rodea a la factura.
 
-Consulte con su asesor cómo le afecta.
+Consulta con tu asesor cómo te afecta.
 
 ### 7. Reglas o inteligencia artificial
 
@@ -95,9 +95,9 @@ La IA tiene sentido con texto variable, y aun así con validaciones y revisión.
 
 La demostración siempre funciona con el caso normal.
 
-Pregunte por el otro: el correo sin asunto, el PDF dañado, el cliente escrito de tres formas.
+Pregunta por el otro: el correo sin asunto, el PDF dañado, el cliente escrito de tres formas.
 
-Si su proveedor no sabe decir adónde van esos casos, aún no está terminado.
+Si tu proveedor no sabe decir adónde van esos casos, aún no está terminado.
 
 ### 9. Quién decide
 
@@ -121,27 +121,27 @@ Ahorro de tiempo no es ahorro de dinero.
 
 Y la recuperación a menudo no es rápida: con mis propias estimaciones, muchas tareas necesitan un año o más.
 
-Si libera 10 horas al mes, pregunte: ¿se facturan, evitan una contratación, reducen errores o solo alivian al equipo?
+Si liberas 10 horas al mes, pregunta: ¿se facturan, evitan una contratación, reducen errores o solo alivian al equipo?
 
 Todo puede valer la pena, pero no suma igual.
 
 ### 12. Las cuentas, a su nombre
 
-Regla sencilla antes de contratar una automatización: las cuentas de las herramientas deben ser de su empresa.
+Regla sencilla antes de contratar una automatización: las cuentas de las herramientas deben ser de tu empresa.
 
-Y pida documentación y exportación de los flujos.
+Y pide documentación y exportación de los flujos.
 
-Si cambia de proveedor, no debería empezar de cero.
+Si cambias de proveedor, no deberías empezar de cero.
 
 ### 13. Avisos repetidos
 
 Seis vecinos avisan de la misma avería. Sin agrupar, son seis tareas; agrupadas, es un expediente con un responsable y un plazo.
 
-Administradores de fincas: ¿cómo lo resuelven hoy?
+Si administras fincas: ¿cómo lo resuelves hoy?
 
 ### 14. RGPD antes del primer flujo
 
-Si una automatización trata datos personales, pregunte antes de construir: qué datos, con qué base, dónde se alojan, qué proveedores intervienen y cuánto se conservan.
+Si una automatización trata datos personales, pregunta antes de construir: qué datos, con qué base, dónde se alojan, qué proveedores intervienen y cuánto se conservan.
 
 Después es más caro. Y no lo sustituye ninguna herramienta.
 
@@ -151,7 +151,7 @@ Make, n8n, Power Automate y Zapier resuelven mucho.
 
 La diferencia suele estar en lo que no viene en la plantilla: errores, reintentos, duplicados, avisos y quién lo mantiene.
 
-Elija herramienta después de describir el proceso.
+Elige herramienta después de describir el proceso.
 
 ### 16. Un lunes sin doble envío
 
@@ -181,19 +181,19 @@ Mejor un silencio que una invención.
 
 Una aprobación útil deja quién, cuándo, cuánto y por qué. Las pequeñas pueden pasar solas con límites; el resto, a su responsable.
 
-¿Dónde quedan hoy las suyas?
+¿Dónde quedan hoy las tuyas?
 
 ### 20. El mismo cliente tres veces
 
 «Muestra S.L.», «MUESTRA SL» y «Muestra, S.L.» (nombres ficticios).
 
-Antes de automatizar envíos, limpie duplicados. Unir solo lo seguro y preguntar por lo dudoso evita mezclar historiales.
+Antes de automatizar envíos, limpia duplicados. Unir solo lo seguro y preguntar por lo dudoso evita mezclar historiales.
 
 ### 21. Qué pedir en una propuesta
 
 Seis cosas: alcance, exclusiones, cómo se prueba, qué pasa con los errores, quién mantiene y cómo se sale.
 
-Si falta una, pídala antes de firmar, también a mí.
+Si falta una, pídela antes de firmar, también a mí.
 
 ### 22. El piloto bien hecho
 
@@ -205,23 +205,23 @@ Sirve para decidir con datos si se amplía, se cambia o se abandona. Las tres so
 
 Las automatizaciones envejecen: cambia un formato, caduca una credencial, un proveedor modifica su API.
 
-Alguien debe mirar las ejecuciones y avisar. Puede ser usted, si tiene manual y alertas; lo importante es que sea alguien.
+Alguien debe mirar las ejecuciones y avisar. Puedes ser tú, si tienes manual y alertas; lo importante es que sea alguien.
 
 ### 24. Informe de dirección
 
 Montar el cierre juntando ventas, cobros e incidencias suele llegar tarde.
 
-Empiece por cinco indicadores y sus umbrales. Automatice el cálculo y deje la explicación de las desviaciones a quien conoce el negocio.
+Empieza por cinco indicadores y sus umbrales. Automatiza el cálculo y deja la explicación de las desviaciones a quien conoce el negocio.
 
 ### 25. Formularios que ensucian
 
-Un formulario sin validación mete NIF erróneos, envíos repetidos y robots en su base.
+Un formulario sin validación mete NIF erróneos, envíos repetidos y robots en tu base.
 
 Validar en la puerta, pedir el consentimiento que corresponda y avisar al interesado cuesta poco frente a limpiar a mano.
 
 ### 26. Cuándo no automatizar
 
-No automatizo si la tarea ocurre una vez al año, si las reglas cambian cada semana, si un fallo daña a personas sin control posible o si el programa que ya tiene lo resuelve.
+No automatizo si la tarea ocurre una vez al año, si las reglas cambian cada semana, si un fallo daña a personas sin control posible o si el programa que ya tienes lo resuelve.
 
 Decirlo también es parte del trabajo.
 
@@ -229,7 +229,7 @@ Decirlo también es parte del trabajo.
 
 Antes de la automatización ambiciosa: entrada de documentos ordenada, lista de lo que falta por cliente y descuadres a la vista.
 
-Si trabaja en una gestoría, ¿qué parte del trimestre se le atasca siempre?
+Si trabajas en una gestoría, ¿qué parte del trimestre se te atasca siempre?
 
 ### 28. Cómo hablar con el equipo
 
@@ -239,12 +239,12 @@ Quien hace el trabajo conoce las excepciones. Sin su ayuda, el flujo saldrá peo
 
 ### 29. La pregunta para hoy
 
-Cronometre una sola tarea repetida durante cinco casos.
+Cronometra una sola tarea repetida durante cinco casos.
 
-Multiplique el tiempo medio por los casos del mes. Ese número, aunque sea aproximado, vale más que cualquier promesa de ahorro.
+Multiplica el tiempo medio por los casos del mes. Ese número, aunque sea aproximado, vale más que cualquier promesa de ahorro.
 
 ### 30. Conversación de 20 minutos
 
-Si tiene una tarea que le pesa, podemos verla 20 minutos, sin coste.
+Si tienes una tarea que te pesa, podemos verla 20 minutos, sin coste.
 
-Le diré si tiene sentido seguir, por qué vía o si conviene dejarla como está. Pídalo por comentario o desde el formulario de contacto.
+Te diré si tiene sentido seguir, por qué vía o si conviene dejarla como está. Pídelo por comentario o desde el formulario de contacto.

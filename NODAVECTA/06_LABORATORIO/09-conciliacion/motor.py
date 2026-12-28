@@ -13,11 +13,15 @@ META = {
                      'El extracto se exporta a CSV desde la banca online; no hay conexión bancaria.'],
 }
 TOLERANCIA_COMISION = 6.0
+MAX_APUNTES = 1500          # filas por fichero
+MAX_AGRUPABLES = 30         # facturas de un mismo cliente que se combinan
 
 def cargar(ctx, nombre, campos):
     filas = leer_csv(ctx.entrada / nombre)
     if not filas or not set(campos) <= filas[0].keys():
         raise EntradaInvalida(f'{nombre} necesita las columnas {", ".join(campos)}')
+    if len(filas) > MAX_APUNTES:
+        raise EntradaInvalida(f'{nombre}: demasiadas filas (máximo {MAX_APUNTES})')
     return filas
 
 def coincide_nombre(cliente, concepto):
@@ -63,7 +67,7 @@ def motor(ctx):
         if len(con_nombre) == 1:
             casar(m, con_nombre, 'importe y nombre'); continue
         cli = [f for f in libres.values() if coincide_nombre(f['cliente'], m['concepto'])]
-        grupos = [g for k in (2, 3) for g in combinations(cli, k) if abs(sum(f['total'] for f in g) - m['importe']) < 0.005]
+        grupos = [g for k in (2, 3) for g in combinations(sorted(cli, key=lambda f: f['fecha'])[:MAX_AGRUPABLES], k) if abs(sum(f['total'] for f in g) - m['importe']) < 0.005]
         if len(grupos) == 1:
             casar(m, list(grupos[0]), 'cobro agrupado'); continue
         propuesta = ref or con_nombre or exactos or [f for f in cli if 0 < f['total'] - m['importe'] <= TOLERANCIA_COMISION] or cli

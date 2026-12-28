@@ -14,6 +14,7 @@ META = {
                      'Comparación por bloques pensada para miles, no millones, de registros.'],
 }
 UMBRAL_AUTO, UMBRAL_DUDA = 0.90, 0.70
+MAX_PAREJAS = 50_000
 SUFIJOS = r'\b(s\.?\s?l\.?\s?u?\.?|s\.?\s?a\.?|s\.?\s?c\.?|cb|sociedad limitada)(?=\W|$)'
 
 def nombre_clave(n):
@@ -61,7 +62,12 @@ def motor(ctx):
             if k[1]:
                 bloques.setdefault(k, []).append(r['id'])
     por_id = {r['id']: r for r in regs}
-    parejas = {tuple(sorted((a, b))) for g in bloques.values() if len(g) < 200 for a in g for b in g if a < b}
+    parejas = set()
+    for g in bloques.values():
+        if len(g) < 200:
+            parejas.update(tuple(sorted((a, b))) for a in g for b in g if a < b)
+        if len(parejas) > MAX_PAREJAS:
+            raise EntradaInvalida(f'demasiadas parejas que comparar (máximo {MAX_PAREJAS}): divide el fichero')
     padre = {r['id']: r['id'] for r in regs}
     def raiz(x):
         while padre[x] != x:

@@ -71,12 +71,12 @@ Antes de cualquier envío a varios destinatarios: cruzar con la lista de exclusi
 **Primera capa (formularios y primer contacto)**
 
 > [!EJEMPLO]
-> Responsable: [TITULAR LEGAL], [NIF]. Finalidad: atender su solicitud. Base: su solicitud. Puede ejercer acceso, rectificación, supresión, oposición y demás derechos en [EMAIL DE CONTACTO]. Más información: [URL DE PRIVACIDAD].
+> Responsable: [TITULAR LEGAL], [NIF]. Finalidad: atender tu solicitud. Base: tu solicitud. Puedes ejercer acceso, rectificación, supresión, oposición y demás derechos en [EMAIL DE CONTACTO]. Más información: [URL DE PRIVACIDAD].
 
 **Pie de comunicación comercial a clientes o suscriptores**
 
 > [!EJEMPLO]
-> Publicidad de Nodavecta ([TITULAR LEGAL], [NIF], [DOMICILIO]). Recibe este correo porque [es cliente de un servicio similar / lo autorizó el FECHA]. Para no recibir más, escriba «BAJA» a [EMAIL DE CONTACTO]; es gratis.
+> Publicidad de Nodavecta ([TITULAR LEGAL], [NIF], [DOMICILIO]). Recibes este correo porque [eres cliente de un servicio similar / lo autorizaste el FECHA]. Para no recibir más, escribe «BAJA» a [EMAIL DE CONTACTO]; es gratis.
 
 ## 5. Plantillas
 
@@ -85,15 +85,16 @@ Sustituir lo que está entre corchetes. Si un hueco no se puede rellenar con alg
 ### 5.1. Respuesta a una solicitud (correo)
 
 > [!EJEMPLO]
-> Asunto: Su consulta sobre [tarea]
+> Asunto: Tu consulta sobre [tarea]
 >
 > Hola, [nombre]:
 >
-> Gracias por escribir. Entiendo que [resumen de lo que ha contado]. Propongo 20 minutos sin coste para ver el caso y decirle si tiene sentido seguir. ¿Le viene bien [día y hora] o [día y hora]?
+> Gracias por escribir. Entiendo que [resumen de lo que ha contado]. Te propongo 20 minutos sin coste para ver el caso y decirte si tiene sentido seguir. ¿Te viene bien [día y hora] o [día y hora]?
 >
-> Si puede, piense en el último caso que les dio guerra. No me envíe todavía documentos con datos personales.
+> Si puedes, piensa en el último caso que os dio guerra. No me envíes todavía documentos con datos personales.
 >
-> [Firma] · [primera capa de privacidad]
+> Sergio Laviña Pérez · Nodavecta · [TELÉFONO] · [EMAIL DE CONTACTO]
+> [primera capa de privacidad]
 
 ### 5.2. Resumen tras la conversación
 
@@ -102,34 +103,34 @@ Sustituir lo que está entre corchetes. Si un hueco no se puede rellenar con alg
 >
 > [Nombre], resumo: el problema es [X]; ocurre [frecuencia]; hoy lo hace [persona o puesto] y tarda [tiempo, o «falta medirlo»]. Las excepciones son [lista].
 >
-> Siguiente paso acordado: [acción] el [fecha]. Si algo no es así, corríjalo.
+> Siguiente paso acordado: [acción] el [fecha]. Si algo no es así, corrígelo.
 
 ### 5.3. Envío de propuesta pedida
 
 > [!EJEMPLO]
 > Asunto: Propuesta para [proceso]
 >
-> Le adjunto la propuesta que acordamos: alcance, lo que no incluye, precio sin IVA, plazo y cómo se acepta. Es válida hasta el [fecha]. ¿La vemos el [día]?
+> Te adjunto la propuesta que acordamos: alcance, lo que no incluye, precio sin IVA, plazo y cómo se acepta. Es válida hasta el [fecha]. ¿La vemos el [día]?
 
 ### 5.4. Seguimiento (solo de algo solicitado)
 
 > [!EJEMPLO]
-> [Nombre], quedamos en revisar la propuesta esta semana. ¿Sigue teniendo interés? Si prefiere dejarlo, dígamelo y lo cierro sin más.
+> [Nombre], quedamos en revisar la propuesta esta semana. ¿Sigues teniendo interés? Si prefieres dejarlo, dímelo y lo cierro sin más.
 
 ### 5.5. Invitación de LinkedIn (sin oferta)
 
 > [!EJEMPLO]
-> Hola, [nombre]. Coincidimos en [evento / sector / publicación concreta]. Me interesa lo que comentó sobre [tema]. Un saludo.
+> Hola, [nombre]. Coincidimos en [evento / sector / publicación concreta]. Me interesa lo que comentaste sobre [tema]. Un saludo.
 
 ### 5.6. Respuesta en LinkedIn a quien pregunta
 
 > [!EJEMPLO]
-> Gracias, [nombre]. En resumen: [respuesta útil en 3 líneas]. Si quiere que lo veamos con su caso, dígame cómo prefiere que le contacte.
+> Gracias, [nombre]. En resumen: [respuesta útil en 3 líneas]. Si quieres que lo veamos con tu caso, dime cómo prefieres que te contacte.
 
 ### 5.7. Petición de entrevista de aprendizaje (solo a personas conocidas, sin venta)
 
 > [!EJEMPLO]
-> Hola, [nombre]. Estoy arrancando un proyecto sobre tareas repetitivas y quiero entender cómo se trabaja en [sector]. ¿Me dedicaría 20 minutos? No voy a venderle nada en esa conversación.
+> Hola, [nombre]. Estoy arrancando un proyecto sobre tareas repetitivas y quiero entender cómo se trabaja en [sector]. ¿Me dedicarías 20 minutos? No voy a venderte nada en esa conversación.
 
 Criterio propio: válida solo si de verdad no hay oferta ni promoción. No usarla como puerta trasera comercial.
 
@@ -138,32 +139,32 @@ Criterio propio: válida solo si de verdad no hay oferta ni promoción. No usarl
 > [!EJEMPLO]
 > [Fecha]. A la atención de la dirección de [empresa].
 >
-> Somos Nodavecta, un proyecto de [ciudad] que ayuda a negocios pequeños a quitarse tareas repetidas: pedir documentos, pasar datos de un sitio a otro, perseguir avisos. Todavía no tenemos casos de clientes; sí demostraciones que funcionan y que puedo enseñarle en 15 minutos.
+> Soy Sergio Laviña Pérez, de Nodavecta, un proyecto de [ciudad] que ayuda a negocios pequeños a quitarse tareas repetidas: pedir documentos, pasar datos de un sitio a otro, perseguir avisos. Todavía no tenemos casos de clientes; sí demostraciones que funcionan y que puedo enseñarte en 15 minutos.
 >
-> Si le interesa, llame al [TELÉFONO] o escriba a [EMAIL DE CONTACTO]. Si no desea recibir más cartas, indíquelo en esa misma dirección y no le volveremos a escribir.
+> Si te interesa, llama al [TELÉFONO] o escribe a [EMAIL DE CONTACTO]. Si no quieres recibir más cartas, indícalo en esa misma dirección y no te volveremos a escribir.
 >
-> [TITULAR LEGAL], [NIF], [DOMICILIO]. Hemos obtenido la dirección de [fuente]. Tratamos estos datos por interés legítimo para presentar servicios profesionales. Puede oponerse y ejercer sus derechos en [EMAIL DE CONTACTO], y reclamar ante la AEPD.
+> [TITULAR LEGAL], [NIF], [DOMICILIO]. Hemos obtenido la dirección de [fuente]. Tratamos estos datos por interés legítimo para presentar servicios profesionales. Puedes oponerte y ejercer tus derechos en [EMAIL DE CONTACTO], y reclamar ante la AEPD.
 
 ### 5.9. Guion de visita presencial
 
 > [!EJEMPLO]
-> «Buenos días, soy [nombre], de Nodavecta. Ayudo a negocios como este a quitarse tareas repetitivas. No quiero interrumpir: ¿hay un momento mejor, o le dejo una hoja?»
+> «Buenos días, soy Sergio, de Nodavecta. Ayudo a negocios como este a quitarse tareas repetitivas. No quiero interrumpir: ¿hay un momento mejor, o te dejo una hoja?»
 
 ### 5.10. Cliente: nueva opción similar
 
 > [!EJEMPLO]
 > Asunto: Una mejora relacionada con [servicio contratado]
 >
-> [Nombre], desde que usa [flujo] hemos visto [hecho observado en su informe]. Puede resolverse con [servicio similar], por [precio sin IVA]. Si le interesa lo vemos; si no, no hace falta contestar.
+> [Nombre], desde que usas [flujo] hemos visto [hecho observado en tu informe]. Puede resolverse con [servicio similar], por [precio sin IVA]. Si te interesa lo vemos; si no, no hace falta contestar.
 >
 > [Pie de comunicación comercial con baja]
 
 ### 5.11. Petición de recomendación (dentro de la reunión de cierre)
 
 > [!EJEMPLO]
-> «Si conoce a alguien con un problema parecido, le agradecería que le diera mi contacto. Prefiero que me escriba esa persona».
+> «Si conoces a alguien con un problema parecido, te agradecería que le dieras mi contacto. Prefiero que me escriba esa persona».
 
 ### 5.12. Confirmación de baja
 
 > [!EJEMPLO]
-> Hecho. No recibirá más comunicaciones comerciales nuestras. Conservamos solo el dato necesario para respetar su decisión.
+> Hecho. No recibirás más comunicaciones comerciales nuestras. Conservamos solo el dato necesario para respetar tu decisión.

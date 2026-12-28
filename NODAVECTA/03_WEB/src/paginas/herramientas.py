@@ -78,7 +78,7 @@ def cuerpo(slug, ctx):
     elif slug == 'diagnostico-inicial':
         checks = ''.join(f'<label class="check"><input type="checkbox" name="dep[]" value="{v}"{" checked" if v == "administracion" else ""}> {e(t)}</label>' for v, t in deps_op)
         f = (select('sector', 'Sector', [('', 'Otro o prefiero no decirlo')] + secs_op) + f'<fieldset><legend>¿Dónde se pierde tiempo? (marca las que quieras)</legend><div class="row2">{checks}</div></fieldset>' +
-             select('claro', '¿Tenéis ya una tarea concreta en mente?', [('si', 'Sí, una clara'), ('no', 'No, queremos saber por dónde empezar')], 'no') +
+             select('claro', '¿Tienes ya una tarea concreta en mente?', [('si', 'Sí, una clara'), ('no', 'No, queremos saber por dónde empezar')], 'no') +
              numero('ops', 'Veces al mes que se repite la tarea principal', 150) + numero('minutos', 'Minutos por vez', 6) + numero('costeHora', 'Coste por hora aproximado (€)', 18) +
              select('datos', '¿Cómo llega la información?', [('digital', 'En digital'), ('mixto', 'Mezcla de digital y papel'), ('papel', 'Sobre todo en papel')], 'digital') +
              select('reglas', '¿Las reglas están claras?', [('si', 'Sí'), ('medio', 'Más o menos'), ('no', 'No, depende de quién lo haga')], 'medio') +

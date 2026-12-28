@@ -11,10 +11,10 @@
  },
  {
   "id": "roto.pdf",
-  "motivo": "PDF dañado",
+  "motivo": "el PDF está dañado o no es un PDF",
   "detalle": "Corregir o sustituir el fichero y volver a ejecutar.",
   "aprobable": false,
-  "huella": "6e5c335e5421",
+  "huella": "4ea4460f1760",
   "datos": {}
  }
 ]

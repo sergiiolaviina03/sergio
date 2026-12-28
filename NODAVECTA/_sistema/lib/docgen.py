@@ -11,6 +11,7 @@ tipo: Guía | Manual | Informe | Plantilla | Ejemplo cumplimentado ...
 version: 1.0
 fecha: 2026-12-28
 clasificacion: Público | Interno | Cliente
+denso: (opcional) si = composición compacta, con listas a dos columnas
 aviso: (opcional) texto visible en portada, p. ej. EJEMPLO FICTICIO
 ---
 Sintaxis: # ## ### · párrafos · **negrita** *cursiva* `código` [texto](url) · listas - y 1. ·
@@ -139,7 +140,21 @@ def h_inline(t):
                    else f'<a href="{html.escape(u)}">{v}</a>')
     return ''.join(out)
 
-def css(meta):
+# niveles de compactación: se usan para que no quede una última página casi vacía
+_C1 = '''
+html{font-size:9.6pt;line-height:1.46} h2{margin:5mm 0 2mm} h3{margin:3.5mm 0 1.5mm} p{margin:0 0 2.2mm} li{margin-bottom:.8mm} ul,ol{margin:0 0 2.2mm}
+table{margin:1mm 0 3.5mm} td{padding:1.4mm 2.2mm} th{padding:1.6mm 2.2mm} figure{margin:2.5mm 0 3.5mm} figure.flow img{max-height:88mm} figure.shot img{max-height:110mm}
+.callout{padding:2.5mm 3.5mm;margin:2mm 0 3.5mm}
+'''
+_C2 = _C1 + '''
+@page{margin:20mm 18mm 18mm}
+html{font-size:9pt;line-height:1.38} h1{font-size:18pt;margin-bottom:4mm;padding-bottom:2.5mm} h2{font-size:12pt;margin:3.5mm 0 1.5mm} h3{font-size:10pt;margin:2.5mm 0 1mm}
+table{font-size:8pt;line-height:1.3;margin:1mm 0 2.5mm} td{padding:.9mm 2mm} p{margin:0 0 1.6mm} li{margin-bottom:.3mm}
+figure.flow img{max-height:74mm} .toc a{padding:1.2mm 0}
+'''
+COMPACTO = ['', _C1, _C2]
+
+def css(meta, nivel=0):
     faces = ''.join(f"@font-face{{font-family:'{fam}';src:url('{(FONTS/f).as_uri()}');font-weight:{w}}}" for fam,f,w in [
         ('NV','Inter-Regular.otf',400),('NV','Inter-Medium.otf',500),('NV','Inter-SemiBold.otf',600),('NV','Inter-Bold.otf',700),
         ('NVD','InterDisplay-SemiBold.otf',600),('NVD','InterDisplay-Bold.otf',700),('NVM','JetBrainsMono-Regular.ttf',400),('NVM','JetBrainsMono-Medium.ttf',500)])
@@ -166,12 +181,15 @@ p{{margin:0 0 3mm;orphans:3;widows:3}} a{{color:{C['cobalto']}}} ul,ol{{margin:0
 code{{font:400 8.5pt NVM;background:{C['papel']};padding:0 1mm}} pre{{font:400 8pt/1.45 NVM;background:{C['noche']};color:{C['papel']};padding:4mm;white-space:pre-wrap}}
 table{{width:100%;border-collapse:collapse;margin:2mm 0 5mm;font-size:8.5pt;line-height:1.4}} thead{{display:table-header-group}} th{{background:{C['tinta']};color:{C['papel']};text-align:left;font-weight:600;padding:2.2mm 2.5mm}}
 td{{padding:2mm 2.5mm;border-bottom:.5pt solid {C['linea']};vertical-align:top;overflow-wrap:break-word}} tbody tr:nth-child(even){{background:{C['papel']}}} tr{{break-inside:avoid}}
-figure{{margin:4mm 0 5mm;break-inside:avoid;text-align:center}} figure img{{max-width:100%;max-height:190mm}} figure.shot img{{border:.6pt solid {C['linea']};max-height:135mm}} figure.flow img{{width:92%;max-height:210mm}}
+table.junta{{break-inside:avoid}} table.larga tbody tr:nth-child(-n+2){{break-after:avoid}} table.larga tbody tr:nth-last-child(-n+2){{break-before:avoid}}
+p.rotulo{{break-after:avoid;margin-bottom:1.5mm}}
+th code{{background:transparent;color:inherit}} li.casilla{{list-style:none;margin-left:-4mm}} .callout{{break-before:avoid}}
+figure{{margin:4mm 0 5mm;break-inside:avoid;text-align:center}} figure img{{max-width:100%;max-height:190mm}} figure.shot img{{border:.6pt solid {C['linea']};max-height:135mm}} figure.flow img{{max-width:74%;max-height:105mm}}
 figcaption{{font:400 7.5pt NVM;color:{C['grafito']};margin-top:2mm;text-align:left}}
 .callout{{border-left:3pt solid;background:{C['papel']};padding:3.5mm 4.5mm;margin:3mm 0 5mm;break-inside:avoid}} .callout b{{display:block;font:500 7.5pt NVM;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.5mm}} .callout p:last-child{{margin:0}}
-'''
+''' + COMPACTO[nivel]
 
-def to_html(meta, blocks):
+def to_html(meta, blocks, nivel=0, indice=True):
     toc=[]; body=[]; n=0; fig=0; first=True
     for t,d in blocks:
         if t=='h':
@@ -180,17 +198,19 @@ def to_html(meta, blocks):
             if lv==1: first=False
             if lv<=2: toc.append(f'<a class="l{lv}" href="#{hid}">{h_inline(tx)}</a>')
             body.append(f'<h{lv} id="{hid}"{cls}>{h_inline(tx)}</h{lv}>')
-        elif t=='p': body.append(f'<p>{h_inline(d)}</p>')
+        elif t=='p':
+            rot = ' class="rotulo"' if re.fullmatch(r'\*\*[^*]+\*\*:?', d) else ''
+            body.append(f'<p{rot}>{h_inline(d)}</p>')
         elif t in('ul','ol'):
             out=f'<{t}>'; depth=0
             for lvl,x in d:
                 while depth<lvl: out+=f'<{t}>'; depth+=1
                 while depth>lvl: out+=f'</{t}>'; depth-=1
-                out+=f'<li>{h_inline(x)}</li>'
+                out+=f'<li class="casilla">{h_inline(x)}</li>' if x[:1] in '☐☑' else f'<li>{h_inline(x)}</li>'
             body.append(out+f'</{t}>'*(depth+1))
         elif t=='tabla':
             head,*rows=d
-            body.append('<table><thead><tr>'+''.join(f'<th>{h_inline(c)}</th>' for c in head)+'</tr></thead><tbody>'+
+            body.append(f'<table class="{"junta" if len(rows)<=14 else "larga"}"><thead><tr>'+''.join(f'<th>{h_inline(c)}</th>' for c in head)+'</tr></thead><tbody>'+
                         ''.join('<tr>'+''.join(f'<td>{h_inline(c)}</td>' for c in r)+'</tr>' for r in rows)+'</tbody></table>')
         elif t=='img':
             fig+=1; body.append(f'<figure class="shot"><img src="{d[1].as_uri()}" alt="{html.escape(d[0])}"><figcaption>Figura {fig}. {h_inline(d[0])}</figcaption></figure>')
@@ -204,11 +224,37 @@ def to_html(meta, blocks):
     cover=(f'<section class="cover"><img class="logo" src="{(LOGO/"svg/horizontal-inverso.svg").as_uri()}" alt="Nodavecta">'
            f'<div class="kind">{html.escape(meta.get("tipo","Documento"))}</div><h1 style="border:0;break-before:auto">{html.escape(meta.get("titulo",""))}</h1>'
            f'<div class="sub">{html.escape(meta.get("subtitulo",""))}</div>{warn}<div class="meta">Versión {meta.get("version","1.0")} · {meta.get("fecha","")} · {meta.get("clasificacion","Interno")}</div></section>')
-    tochtml=f'<nav class="toc"><h2>Contenido</h2>{"".join(toc)}</nav>' if len(toc)>=8 else ''
-    return f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{html.escape(meta.get("titulo",""))}</title><meta name="author" content="Nodavecta"><style>{css(meta)}</style></head><body>{cover}{tochtml}{"".join(body)}</body></html>'
+    if sum('class="l2"' in x for x in toc) > 40: toc=[x for x in toc if 'class="l1"' in x]
+    tochtml=f'<nav class="toc"><h2>Contenido</h2>{"".join(toc)}</nav>' if indice and len(toc)>=6 else ''
+    denso = '.cover~ul{columns:2;column-gap:8mm} ul{columns:2;column-gap:8mm} li{break-inside:avoid}' if meta.get('denso')=='si' else ''
+    return f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{html.escape(meta.get("titulo",""))}</title><meta name="author" content="Nodavecta"><style>{css(meta, nivel)}{denso}</style></head><body>{cover}{tochtml}{"".join(body)}</body></html>'
+
+# ---------- maquetación ----------
+def _llenado(page):
+    """Fracción ocupada de la caja de contenido de una página."""
+    caja = page._page_box; alto = caja.height; arriba = caja.content_box_y(); fondo = arriba
+    for b in caja.descendants():
+        if type(b).__name__ in ('TextBox','BlockReplacedBox','InlineReplacedBox','TableCellBox'):
+            y = b.position_y + (b.margin_height() if hasattr(b,'margin_height') else 0)
+            if b.position_y >= arriba-1 and y <= arriba+alto+1: fondo = max(fondo, y)
+    return (fondo-arriba)/alto
+
+def maquetar(meta, blocks, base):
+    """Elige índice y compactación. Índice solo si el cuerpo tiene 8 páginas o más."""
+    from weasyprint import HTML
+    r = lambda n, i: HTML(string=to_html(meta, blocks, n, i), base_url=base).render()
+    nivel0 = 2 if meta.get('denso')=='si' else 0
+    d = r(nivel0, False); indice = len(d.pages)-1 >= 8
+    if indice: d = r(nivel0, True)
+    nivel = nivel0
+    if len(d.pages) > 2 and _llenado(d.pages[-1]) < .4:
+        for n in range(nivel0+1, len(COMPACTO)):
+            e = r(n, indice)
+            if len(e.pages) < len(d.pages): d, nivel = e, n; break
+    return d, indice, nivel
 
 # ---------- DOCX ----------
-def to_docx(meta, blocks, out):
+def to_docx(meta, blocks, out, indice=True, nivel=0):
     from docx import Document
     from docx.shared import Pt, Mm, RGBColor, Emu
     from docx.enum.text import WD_BREAK
@@ -220,14 +266,17 @@ def to_docx(meta, blocks, out):
     doc=Document(); s=doc.sections[0]
     s.page_width,s.page_height=Mm(210),Mm(297); s.left_margin=s.right_margin=Mm(20); s.top_margin=Mm(24); s.bottom_margin=Mm(22)
     s.different_first_page_header_footer=True
+    if nivel==2: s.left_margin=s.right_margin=Mm(18); s.top_margin=s.bottom_margin=Mm(18)
+    cuerpo=[10,9.6,9][nivel]; alto_flujo=Mm([105,88,74][nivel])
     def style(name,size,font='Inter',color=C['tinta'],bold=None,before=0,after=6):
         st=doc.styles[name]; st.font.name=font; st.font.size=Pt(size); st.font.color.rgb=rgb(color)
         if bold is not None: st.font.bold=bold
         rf=st.element.get_or_add_rPr().get_or_add_rFonts()
         for a in ('w:ascii','w:hAnsi','w:cs','w:eastAsia'): rf.set(qn(a),font)
         for a in ('w:asciiTheme','w:hAnsiTheme','w:cstheme','w:eastAsiaTheme'): rf.attrib.pop(qn(a),None)
-        st.paragraph_format.space_before=Pt(before); st.paragraph_format.space_after=Pt(after)
-    style('Normal',10)
+        st.paragraph_format.space_before=Pt(before); st.paragraph_format.space_after=Pt(after if not nivel else round(after*(1-.25*nivel)))
+    style('Normal',cuerpo)
+    for nombre in ('List Bullet','List Number','List Bullet 2','List Number 2'): doc.styles[nombre].font.size=Pt(cuerpo)
     style('Title',32,'Inter Display',bold=True,before=120,after=12)
     style('Heading 1',20,'Inter Display',after=12,bold=True); style('Heading 2',13.5,'Inter Display',before=14,bold=True)
     style('Heading 3',11,'Inter Display',C['cobalto'],before=8,bold=True); style('Heading 4',10,bold=True,before=6)
@@ -261,13 +310,24 @@ def to_docx(meta, blocks, out):
     hp=s.header.paragraphs[0]; inline(hp,f"nodavecta   ·   {meta.get('titulo','')}",8,C['grafito'])
     fp=s.footer.paragraphs[0]; inline(fp,f"{meta.get('clasificacion','Interno')} · v{meta.get('version','1.0')}    Página ",8,C['grafito']); field(fp,'PAGE')
     heads=[(d[0],d[1]) for t_,d in blocks if t_=='h' and d[0]<=2]
-    if len(heads)>=8:
+    solo1 = sum(lv==2 for lv,_ in heads) > 40
+    if indice and len(heads)>=6:
         inline(doc.add_paragraph(),'Contenido',20,C['tinta'],True)
+        entradas=[]
         # índice navegable (enlaces internos a marcadores)
         k=0
         for lv,tx in heads:
-            k+=1; p=doc.add_paragraph(); p.paragraph_format.space_after=Pt(3); p.paragraph_format.left_indent=Mm(0 if lv==1 else 7)
+            k+=1
+            if solo1 and lv==2: continue
+            p=doc.add_paragraph(); entradas.append(p); p.paragraph_format.space_after=Pt(3); p.paragraph_format.left_indent=Mm(0 if lv==1 else 7)
             h=OxmlElement('w:hyperlink'); h.set(qn('w:anchor'),f'_nv{k}'); r=p.add_run(re.sub(r'[*`]','',tx)); r.bold=lv==1; h.append(r._r); p._p.append(h)
+        # campo TOC real: Word puede actualizarlo y añadir los números de página
+        def fc(tipo):
+            r=OxmlElement('w:r'); e=OxmlElement('w:fldChar'); e.set(qn('w:fldCharType'),tipo); r.append(e); return r
+        ins=OxmlElement('w:r'); it=OxmlElement('w:instrText'); it.set(qn('xml:space'),'preserve'); it.text=f'TOC \\o "1-{1 if solo1 else 2}" \\h \\z \\u'; ins.append(it)
+        ini=entradas[0]._p; pos=1 if ini.pPr is not None else 0
+        for j,x in enumerate((fc('begin'),ins,fc('separate'))): ini.insert(pos+j,x)
+        entradas[-1]._p.append(fc('end'))
         doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
     usable=Mm(170); k=0; fig=0; firsth1=True
     def picture(path,maxh=Mm(200)):
@@ -281,12 +341,16 @@ def to_docx(meta, blocks, out):
                 p.paragraph_format.page_break_before=not firsth1; firsth1=False
             if lv<=2:
                 k+=1; a=OxmlElement('w:bookmarkStart'); a.set(qn('w:id'),str(k)); a.set(qn('w:name'),f'_nv{k}'); b=OxmlElement('w:bookmarkEnd'); b.set(qn('w:id'),str(k)); p._p.insert(1,a); p._p.append(b)
-        elif t_=='p': inline(doc.add_paragraph(),d)
+        elif t_=='p':
+            p=doc.add_paragraph(); inline(p,d)
+            if re.fullmatch(r'\*\*[^*]+\*\*:?', d): p.paragraph_format.keep_with_next=True
         elif t_ in('ul','ol'):
             base='List Bullet' if t_=='ul' else 'List Number'; start=None
             for lvl,x in d:
-                p=doc.add_paragraph(style=base+(' 2' if lvl else '')); inline(p,x); p.paragraph_format.space_after=Pt(2)
-                if t_=='ol' and not lvl:
+                casilla = x[:1] in '☐☑'
+                p=doc.add_paragraph(style='Normal' if casilla else base+(' 2' if lvl else '')); inline(p,x); p.paragraph_format.space_after=Pt(2)
+                if casilla: p.paragraph_format.left_indent=Mm(4)
+                if t_=='ol' and not lvl and not casilla:
                     # reinicia la numeración en cada lista
                     numbering=doc.part.numbering_part.element; st_num=doc.styles[base].element.pPr.numPr.numId.val
                     if start is None:
@@ -307,16 +371,25 @@ def to_docx(meta, blocks, out):
                     inline(p,row[c] if c<len(row) else '',8.5,C['papel'] if r==0 else None,r==0)
                     if r==0: shade(cell,C['tinta'])
                     elif r%2==0: shade(cell,C['papel'])
+            bordes=OxmlElement('w:tblBorders')   # filetes claros, como en el PDF
+            for lado in ('top','left','bottom','right','insideH','insideV'):
+                e=OxmlElement(f'w:{lado}'); e.set(qn('w:val'),'single'); e.set(qn('w:sz'),'4'); e.set(qn('w:color'),'D9D4CA'); bordes.append(e)
+            tb._tbl.tblPr.append(bordes)
             trPr=tb.rows[0]._tr.get_or_add_trPr(); th=OxmlElement('w:tblHeader'); trPr.append(th)
-            doc.add_paragraph().paragraph_format.space_after=Pt(0)
+            for r,fila in enumerate(tb.rows):
+                fila._tr.get_or_add_trPr().append(OxmlElement('w:cantSplit'))
+                if r < len(d)-1 and (len(d)<=15 or r<2 or r>=len(d)-3):
+                    for cell in fila.cells: cell.paragraphs[0].paragraph_format.keep_with_next=True
+            sep=doc.add_paragraph(); sep.paragraph_format.space_after=Pt(0); sep.paragraph_format.line_spacing=.8
         elif t_=='img':
             fig+=1; picture(d[1],Mm(125)); inline(doc.add_paragraph(),f'Figura {fig}. {d[0]}',8,C['grafito'])
-        elif t_=='flujo': picture(flow_png(d))
+        elif t_=='flujo': picture(flow_png(d), alto_flujo); doc.paragraphs[-1].alignment=1
         elif t_=='codigo': p=doc.add_paragraph(); r=p.add_run('\n'.join(d)); r.font.name='JetBrains Mono'; r.font.size=Pt(8)
         elif t_=='callout':
             kind,ls=d; lab,col=CALLOUTS.get(kind,CALLOUTS['NOTA']); tb=doc.add_table(rows=1,cols=1); cell=tb.cell(0,0); shade(cell,C['papel'])
             inline(cell.paragraphs[0],lab.upper(),8,col,True)
             for x in ls: inline(cell.add_paragraph(),x)
+            tb.rows[0]._tr.get_or_add_trPr().append(OxmlElement('w:cantSplit'))
             doc.add_paragraph().paragraph_format.space_after=Pt(0)
         elif t_=='salto': doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
     doc.save(out)
@@ -325,10 +398,9 @@ def build(src, outdir=None, formats=('pdf','docx')):
     src=Path(src).resolve(); meta,blocks=parse(src)
     out=Path(outdir) if outdir else (src.parent.parent if src.parent.name=='fuentes' else src.parent)
     out.mkdir(parents=True,exist_ok=True); made=[]
-    if 'pdf' in formats:
-        from weasyprint import HTML
-        HTML(string=to_html(meta,blocks),base_url=str(src.parent)).write_pdf(out/f'{src.stem}.pdf'); made.append(out/f'{src.stem}.pdf')
-    if 'docx' in formats: to_docx(meta,blocks,out/f'{src.stem}.docx'); made.append(out/f'{src.stem}.docx')
+    doc,indice,nivel = maquetar(meta,blocks,str(src.parent))
+    if 'pdf' in formats: doc.write_pdf(out/f'{src.stem}.pdf'); made.append(out/f'{src.stem}.pdf')
+    if 'docx' in formats: to_docx(meta,blocks,out/f'{src.stem}.docx',indice,max(nivel,int(meta.get('docx_nivel',0)))); made.append(out/f'{src.stem}.docx')
     return made
 
 if __name__=='__main__':

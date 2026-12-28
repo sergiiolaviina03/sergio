@@ -7,13 +7,14 @@ cluster: compra-y-mantenimiento
 keyword: contratar consultoría de automatización
 intencion: comercial
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: mantenimiento-de-automatizaciones,calcular-roi-automatizacion,rgpd-en-automatizaciones
 ---
 Contrata a quien te pida ver el proceso antes de ofrecer la herramienta, te diga qué no va a automatizar y te deje las cuentas, el código y la documentación a tu nombre. Compara por entregables y condiciones de salida, no por precio por hora. Nodavecta está en fase de lanzamiento y no tiene todavía clientes; esta guía vale para evaluar a cualquiera, también a nosotros.
 
 ## Antes de pedir ofertas
 
-Prepara una página: qué tarea, cuántas veces al mes, qué sistemas usáis, quién la hace, qué dolería que fallara y qué presupuesto y plazo manejas. Con eso las ofertas serán comparables. Sin eso, cada consultora presupuestará un problema distinto.
+Prepara una página: qué tarea, cuántas veces al mes, qué sistemas usas, quién la hace, qué dolería que fallara y qué presupuesto y plazo manejas. Con eso las ofertas serán comparables. Sin eso, cada consultora presupuestará un problema distinto.
 
 ## Diez preguntas que separan
 
@@ -102,7 +103,42 @@ Cerrado si el alcance está descrito y probado con ejemplos; por horas con tope 
 
 Sí, y con datos ficticios o anonimizados. Pide ver qué ocurre cuando algo falla, no solo el recorrido bonito. Si no existe demostración ni piloto posible, avanza con cautela.
 
-## Límites
+## Cómo pedir una prueba que discrimine
+
+Las demostraciones preparadas se parecen. Pide a cada candidato que resuelva el mismo caso, con datos ficticios que tú entregas, e incluye a propósito tres problemas: un registro duplicado, un dato que falta y un valor fuera de rango. No puntúes la interfaz. Puntúa si el duplicado se detecta, si el dato ausente se pide en lugar de inventarse y si el caso raro queda visible para una persona.
+
+## Qué debe traer una buena propuesta
+
+Antes de comparar precios, comprueba que cada oferta responde a lo mismo:
+
+| Apartado | Pregunta de control |
+|---|---|
+| Situación actual | ¿Describe el proceso con tus palabras y cifras? |
+| Alcance | ¿Lista lo incluido y lo excluido? |
+| Supuestos | ¿Marca qué son estimaciones? |
+| Pruebas | ¿Enumera casos de aceptación? |
+| Coste | ¿Separa inversión, licencias y mantenimiento? |
+| Salida | ¿Dice qué te entregan si no sigues? |
+
+Si una oferta no tiene la columna de supuestos, sus cifras de ahorro son opiniones.
+
+## Hitos y pagos
+
+Ata los pagos a entregables que puedas comprobar, no al paso del tiempo. Un reparto posible, a modo de ejemplo para un proyecto de 3.000 €: 30 % al aprobar el diseño y los casos de prueba (900 €), 40 % cuando el flujo pase las pruebas en tu entorno (1.200 €) y 30 % tras dos semanas en funcionamiento sin defectos graves (900 €). Negocia lo que tenga sentido para ambos; lo importante es que el último pago dependa de que funcione con casos reales.
+
+## Si ya tienes un proveedor
+
+Haz la misma revisión a lo que ya pagas: a nombre de quién están las cuentas, dónde está la documentación, quién recibe los avisos y qué pasaría si mañana no respondiera. Si no puedes contestar, pide el inventario por escrito. No es desconfianza: es la forma de que tu negocio no dependa de una persona concreta, sea de dentro o de fuera.
+
+## Una última pregunta útil
+
+Pregunta qué harían si el piloto sale mal. Una respuesta concreta (qué se desactiva, qué se devuelve, qué se entrega) vale más que cualquier promesa de éxito. Puedes contrastar el enfoque con nuestra guía sobre [automatización de procesos en Madrid](/recursos/automatizacion-de-procesos-en-madrid/) si quieres valorar la cercanía.
+
+## Qué guardar tras la selección
+
+Archiva la página de proceso, las ofertas, la puntuación con sus pesos y el motivo de la decisión. Si dentro de un año hay un desacuerdo, sabrás qué se pidió y qué se prometió.
+
+## Lo que ningún contrato garantiza
 
 Ni las preguntas ni el contrato garantizan el resultado. Si el proceso cambia mucho o la calidad de los datos es mala, incluso un proveedor bueno fallará. Las referencias se pueden preparar; lo que mejor filtra es un piloto con criterios claros.
 

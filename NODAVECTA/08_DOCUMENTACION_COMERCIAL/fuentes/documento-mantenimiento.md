@@ -86,9 +86,9 @@ Ejecuciones correctas y fallidas, excepciones abiertas y su antigüedad, cambios
 
 Las horas no consumidas no se presentan como ahorro; su traspaso, si existe, se acuerda en el contrato.
 
-## Lo que aporta el cliente
+## Lo que aportas tú
 
-Un responsable interno y suplente, procedimiento manual probado, aviso de cambios en sus programas o procesos y accesos con permisos justos.
+Un responsable interno y suplente, procedimiento manual probado, aviso de cambios en tus programas o procesos y accesos con permisos justos.
 
 ## Entrega, salida y retirada
 
@@ -102,4 +102,4 @@ Ejemplo SIMULADO: tres flujos con 2 horas al mes. Internamente a 25 €/h son 60
 > Los plazos, responsabilidades y límites deben fijarse en un contrato revisado por un profesional.
 
 > [!CTA]
-> ¿Quién recibe hoy el aviso si algo falla? Hablemos: [contacto](https://nodavecta.es/contacto/) · [EMAIL DE CONTACTO] · [TELÉFONO].
+> ¿Quién recibe hoy en tu empresa el aviso si algo falla? Hablemos: [contacto](https://nodavecta.es/contacto/) · [EMAIL DE CONTACTO] · [TELÉFONO].

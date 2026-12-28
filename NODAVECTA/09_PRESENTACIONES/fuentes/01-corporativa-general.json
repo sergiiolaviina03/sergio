@@ -3,7 +3,7 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Presentarse en 30 segundos y preguntar: «¿qué tarea os ha molestado esta semana?». La respuesta orienta el resto.",
+   "notas": "Presentarse en 30 segundos y preguntar: «¿qué tarea te ha molestado esta semana?». La respuesta orienta el resto.",
    "kicker": "Presentación corporativa",
    "titulo": "Procesos que avanzan. Decisiones que siguen siendo tuyas.",
    "sub": "Automatización, integración e IA aplicada para pymes en España."
@@ -67,7 +67,7 @@
     [
      "Etapa",
      "Qué entregamos",
-     "Qué decidís"
+     "Qué decides"
     ],
     [
      "V · Ver",
@@ -171,7 +171,7 @@
   },
   {
    "tipo": "imagen",
-   "notas": "Preguntar: «¿qué caso vuestro rompería esto?». Anotarlo como excepción; es material para la propuesta.",
+   "notas": "Preguntar: «¿qué caso tuyo rompería esto?». Anotarlo como excepción; es material para la propuesta.",
    "kicker": "La frontera",
    "titulo": "Lo dudoso lo decide una persona",
    "imagen": "../img/01-facturas-exc.png",
@@ -242,13 +242,9 @@
     {
      "n": "25",
      "t": "sectores analizados"
-    },
-    {
-     "n": "0",
-     "t": "clientes todavía. No mostramos casos que no existen"
     }
    ],
-   "pie": "Proyecto en fase de lanzamiento. Las demos prueban el método; no prueban resultados en tu empresa: para eso está el piloto."
+   "pie": "Nodavecta está en fase de lanzamiento: todavía no hay clientes y no enseñamos casos que no existen. Las demos prueban el método, no resultados en tu negocio: para eso está el piloto."
   },
   {
    "tipo": "puntos",

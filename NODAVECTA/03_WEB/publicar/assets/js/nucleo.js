@@ -22,5 +22,6 @@
     b.addEventListener('click', function () { var o = m.classList.toggle('abierto'); b.setAttribute('aria-expanded', String(o)); });
     d.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && m.classList.contains('abierto')) { cerrar(); b.focus(); } });
   }
+  if (window.matchMedia('(max-width: 900px)').matches) d.querySelectorAll('.toc details').forEach(function (x) { x.open = false; });
   d.querySelectorAll('[data-imprimir]').forEach(function (x) { x.addEventListener('click', function () { window.print(); }); });
 })();

@@ -26,6 +26,12 @@ Nodavecta ayuda a que el trabajo repetido avance solo y a que las decisiones imp
 - Palabras que usamos: proceso, excepción, revisar, medir, devolver horas.
 - Palabras que evitamos: disruptivo, 360, sinergias, «100 % automático», «sin errores».
 
+## Quién da la cara
+La persona visible de la marca es **Sergio Laviña Pérez**, con la fórmula «Al frente de Nodavecta». Se usa en portadas y cierres de presentaciones, tarjetas y firma de correo. No se añade trayectoria, titulación ni fotografía que no haya facilitado y verificado; el correo y el teléfono se toman de `_sistema/datos/negocio.json`.
+
+## Tratamiento
+Se habla siempre de tú, también en notas de presentación, formularios y mensajes.
+
 # Logotipo
 ![Versión horizontal principal](../logo/png/horizontal-color.png)
 ![Versión vertical](../logo/png/vertical-color.png)
@@ -58,6 +64,34 @@ El isotipo es una N trazada como recorrido: círculo de entrada, tramo automáti
 | Validado | #12805C | 18, 128, 92 | Comprobación superada |
 | Grafito | #4A5468 | 74, 84, 104 | Texto secundario |
 
+## Contraste (WCAG 2.2, calculado)
+| Primer plano | Fondo | Contraste | Uso |
+|---|---|---|---|
+| tinta | papel | 16,06:1 | Cualquier texto |
+| grafito | papel | 6,81:1 | Cualquier texto |
+| cobalto | papel | 6,36:1 | Cualquier texto |
+| senal texto | papel | 4,91:1 | Cualquier texto |
+| validado | blanco | 4,92:1 | Cualquier texto |
+| validado | papel | 4,40:1 | Solo texto grande (18 pt, o 14 pt negrita) y gráficos |
+| blanco | cobalto | 7,12:1 | Cualquier texto |
+| papel | tinta | 16,06:1 | Cualquier texto |
+| senal | tinta | 6,28:1 | Cualquier texto |
+| cobalto claro | tinta | 7,39:1 | Cualquier texto |
+| tinta | senal | 6,28:1 | Cualquier texto |
+| senal | papel | 2,56:1 | No usar para texto ni para informar |
+| blanco | senal | 2,86:1 | No usar para texto ni para informar |
+| cobalto claro | papel | 2,17:1 | No usar para texto ni para informar |
+| cobalto | tinta | 2,52:1 | No usar para texto ni para informar |
+
+El naranja señal (#FF6A2B) se usa como texto solo sobre tinta. Sobre claro, los textos y bordes que informan usan señal texto. El verde validado sobre papel no sirve para texto pequeño: úsalo sobre blanco o como borde. En el isotipo, el naranja es parte del logotipo, que WCAG exime.
+
+## Tamaños mínimos
+| Soporte | Texto mínimo |
+|---|---|
+| Presentaciones | 13 pt (cuerpo recomendado 16 a 22 pt) |
+| Capturas proyectadas | 12 pt equivalentes |
+| Tarjeta impresa | 7 pt |
+
 Proporción orientativa: 60 % papel, 25 % tinta, 12 % cobalto, 3 % señal. El color nunca es el único portador de información: se acompaña de etiqueta.
 
 # Tipografía
@@ -75,7 +109,7 @@ Las tres tienen licencia SIL Open Font License. Están en `fuentes/`: instálala
 ![Ilustración: varias entradas convergen en un control](../ilustraciones/convergencia.png)
 ![Ilustración: la excepción sale del recorrido y la resuelve una persona](../ilustraciones/excepcion.png)
 
-Ilustramos recorridos, no metáforas. No usamos robots humanoides, cerebros digitales, manos tocando hologramas ni degradados decorativos.
+Ilustramos recorridos, no metáforas. La persona se dibuja como cuadrado y el paso automático como círculo, para no depender solo del color. No usamos robots humanoides, cerebros digitales, manos tocando hologramas ni degradados decorativos.
 
 ## Componentes
 - **Diagrama de flujo:** entrada en tinta, paso automático con borde cobalto, persona con borde naranja, control verde, salida cobalto.

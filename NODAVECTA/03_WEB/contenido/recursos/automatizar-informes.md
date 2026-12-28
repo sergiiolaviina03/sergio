@@ -7,6 +7,7 @@ cluster: datos-y-documentos
 keyword: automatizar informes
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: automatizar-excel,automatizar-crm-ventas,excepciones-en-automatizacion
 ---
 Automatiza un informe solo cuando sabes qué decisión cambia según lo que muestre. Define cada indicador por escrito, identifica su fuente, comprueba que los datos cuadran y envía el resultado con una periodicidad acorde con la decisión. Un informe automático que nadie usa sigue siendo trabajo desperdiciado, solo que más rápido.
@@ -90,7 +91,7 @@ Durante el primer mes, genera el informe automático en paralelo con el manual y
 
 Cada trimestre, pregunta qué decisión se ha tomado gracias a él. Si la respuesta es ninguna, reduce o cancela.
 
-## Preguntas habituales
+## Panel, IA e histórico
 
 ### ¿Panel o informe enviado?
 
@@ -122,7 +123,39 @@ Un informe está listo cuando:
 
 Si alguno de estos puntos falla, publica el informe marcado como provisional hasta corregirlo.
 
-## Límites
+## Ejemplo de definición que evita una discusión
+
+«Ventas del mes» puede significar pedidos confirmados, facturas emitidas o cobros. En una empresa ficticia, octubre cierra con 48.000 € en pedidos, 41.500 € facturados y 33.200 € cobrados. Las tres cifras son correctas y responden preguntas distintas: carga de trabajo, resultado y caja. El informe debe nombrar cada una con su palabra y no llamar «ventas» a ninguna sin apellido. Si alguien compara los 48.000 € de un año con los 33.200 € de otro, creerá que el negocio se hunde.
+
+## Controles automáticos que merecen la pena
+
+| Control | Qué detecta |
+|---|---|
+| Número de filas de cada fuente frente a la media | Fuente que no ha cargado |
+| Fecha del último registro | Datos antiguos |
+| Suma contra el total del programa | Filtros mal puestos |
+| Valores negativos o fuera de rango | Errores de captura |
+| Registros sin categoría | Cambios en la clasificación |
+
+Cada control tiene tres salidas: correcto, aviso y bloqueo. Con bloqueo, el informe no sale y avisa a quien mantiene la conexión.
+
+## Redactar la nota que acompaña
+
+Un informe útil empieza con dos o tres frases: qué ha cambiado, por qué se cree que ha cambiado y qué se va a hacer. «El importe vencido sube de 6.200 a 9.100 € (ficticio), por dos facturas de un cliente en disputa; administración lo revisa el miércoles». El porqué es de una persona. Si no hay explicación, escribe «sin causa identificada», en lugar de dejar que quien lee la invente.
+
+## Archivar y comparar
+
+Guarda una foto de cada informe enviado. Los datos de origen cambian, y sin copia no podrás saber qué se sabía el día en que se decidió. Un PDF o un fichero con fecha basta. Define cuánto tiempo se conservan y quién puede verlos, sobre todo si incluyen nombres de clientes o de empleados.
+
+## Cuándo apagarlo
+
+Si tres meses seguidos nadie pregunta por él, deja de enviarlo una semana y observa si alguien lo nota. Si nadie reclama, archiva el flujo y revoca sus accesos. Es la comprobación más barata de utilidad que existe.
+
+## Una prueba de comprensión
+
+Antes de publicar, enseña el informe a quien lo va a leer sin explicarle nada y pídele que diga qué haría. Si no puede, o si interpreta una cifra al revés, cambia el nombre, el orden o la nota. Es más barato que añadir gráficos y muestra si el informe ayuda a decidir o solo informa.
+
+## Cuidado con las conclusiones
 
 Un informe solo es tan bueno como los datos de origen; automatizar no corrige registros mal hechos. Las tendencias con pocos datos son ruido. Y los indicadores pueden distorsionar el comportamiento: si se mide solo la velocidad de cierre, la calidad bajará.
 

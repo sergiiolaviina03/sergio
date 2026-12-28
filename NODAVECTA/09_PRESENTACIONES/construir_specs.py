@@ -11,6 +11,8 @@ CAT = {a['id']: a for a in load('05_CATALOGO_AUTOMATIZACIONES/datos/catalogo.jso
 SEC = {s['slug']: s for s in load('05_CATALOGO_AUTOMATIZACIONES/datos/sectores.json')['sectores']}
 DEM = {d['slug']: d for d in load('06_LABORATORIO/resumen.json')['demos']}
 NEG = load('_sistema/datos/negocio.json')
+import sys; sys.path.insert(0, str(AQUI))
+from sectores_visual import VISUAL
 
 def num(v): return f'{v:,.0f}'.replace(',', '.') if float(v).is_integer() else f'{v:.1f}'.replace('.', ',')
 def eur(v): return f'{v:,.0f} €'.replace(',', '.')
@@ -47,7 +49,7 @@ def precios(n='Dar el rango sin rodeos y callar. Todo precio es orientativo y si
         'Licencias y consumos de terceros, aparte. El 50 % del diagnóstico se descuenta si hay piloto en 60 días.', n)
 
 METODO = tabla('Método VECTA', 'Cinco etapas y una decisión al final de cada una',
-    [['Etapa', 'Qué entregamos', 'Qué decidís']] + [[f"{e['letra']} · {e['nombre']}", e['entregable'], e['decision']] for e in NEG['metodo']['etapas']],
+    [['Etapa', 'Qué entregamos', 'Qué decides']] + [[f"{e['letra']} · {e['nombre']}", e['entregable'], e['decision']] for e in NEG['metodo']['etapas']],
     'En cada puerta se puede parar. Nada pasa a datos reales sin aceptación por escrito.',
     'Recorrer las filas en un minuto. Cada etapa termina en una decisión del cliente y «no automatizar» es una salida válida.')
 
@@ -59,7 +61,7 @@ def generales():
     med = len(CAT)
     guardar('01-corporativa-general', 'Nodavecta · Presentación corporativa', [
         portada('Presentación corporativa', 'Procesos que avanzan. Decisiones que siguen siendo tuyas.', 'Automatización, integración e IA aplicada para pymes en España.',
-                'Presentarse en 30 segundos y preguntar: «¿qué tarea os ha molestado esta semana?». La respuesta orienta el resto.'),
+                'Presentarse en 30 segundos y preguntar: «¿qué tarea te ha molestado esta semana?». La respuesta orienta el resto.'),
         frase('El problema', 'Alguien de tu equipo copia datos de un sitio a otro. Cada día.', 'Y cuando se equivoca, se descubre tarde.',
               'Pausa. Pedir un ejemplo propio. No enseñar nada más hasta que lo den.'),
         puntos('Qué hacemos', 'Cuatro trabajos, un mismo criterio', [
@@ -88,12 +90,12 @@ def generales():
             ['9 PDF leídos: 4 registrados y 5 a revisión', 'El descuadre y el NIF erróneo no entran solos'], PIE_DEMO,
             'Si hay ordenador, pasar a la demo real (python3 app.py). Si no, contar la fila del descuadre: base más IVA no cuadra con el total.'),
         img('La frontera', 'Lo dudoso lo decide una persona', '01-facturas-exc', ['Cada excepción con su motivo', 'Aprobar o rechazar, y queda escrito'], PIE_DEMO,
-            'Preguntar: «¿qué caso vuestro rompería esto?». Anotarlo como excepción; es material para la propuesta.'),
+            'Preguntar: «¿qué caso tuyo rompería esto?». Anotarlo como excepción; es material para la propuesta.'),
         precios(),
         cifras('Dónde estamos', 'Empezamos ahora: esto es lo que puedes comprobar',
             [(str(med), 'automatizaciones descritas en el catálogo, con sus excepciones'), ('15', 'demos ejecutables en local, con datos ficticios'),
-             ('25', 'sectores analizados'), ('0', 'clientes todavía. No mostramos casos que no existen')],
-            'Proyecto en fase de lanzamiento. Las demos prueban el método; no prueban resultados en tu empresa: para eso está el piloto.',
+             ('25', 'sectores analizados')],
+            'Nodavecta está en fase de lanzamiento: todavía no hay clientes y no enseñamos casos que no existen. Las demos prueban el método, no resultados en tu negocio: para eso está el piloto.',
             'Decirlo sin disculparse. La garantía es el piloto acotado con aceptación por escrito, no un logo ajeno.'),
         puntos('Compromisos', 'Lo que puedes exigirnos', [
             ('Cuentas a tu nombre', 'Flujos, credenciales y datos son tuyos. Plan de salida documentado.'),
@@ -105,7 +107,7 @@ def generales():
     ])
 
     guardar('02-comercial-breve', 'Nodavecta · Presentación comercial breve', [
-        portada('En 10 minutos', 'Menos teclear. Más decidir.', 'Automatización para pymes, con las excepciones a la vista.', 'Para reuniones cortas o ferias. Pregunta inicial: «¿qué copiáis a mano?».'),
+        portada('En 10 minutos', 'Menos teclear. Más decidir.', 'Automatización para pymes, con las excepciones a la vista.', 'Para reuniones cortas o ferias. Pregunta inicial: «¿qué copias a mano?».'),
         frase('La idea', 'Lo repetido lo hace el flujo. Lo dudoso lo decides tú.', 'Azul: fluye solo. Naranja: decide una persona.', 'Explicar el código de color: aparecerá en todos los diagramas.'),
         flujo('Cómo funciona', 'Un flujo típico de entrada de documentos',
               [('inicio', 'Llega un documento'), ('paso', 'Se leen los datos'), ('ok', 'Se comprueban cuadres y duplicados'), ('humano', 'Revisas solo lo dudoso'), ('fin', 'Registro y archivo')],
@@ -118,34 +120,34 @@ def generales():
     ])
 
     guardar('03-primera-reunion', 'Nodavecta · Primera reunión', [
-        portada('Primera reunión', 'Antes de proponer nada, escuchar', '90 minutos para entender cómo trabajáis.', 'Pedir permiso para tomar notas. No grabar sin informar y acordarlo.'),
-        tabla('Agenda', 'Cómo usamos los 90 minutos', [['Minutos', 'Qué hacemos', 'Qué aportáis'], ['5', 'Objetivo y agenda', 'Permiso para tomar notas'], ['20', 'Vuestro negocio', 'Cómo entra un pedido o expediente'],
+        portada('Primera reunión', 'Antes de proponer nada, escuchar', '90 minutos para entender cómo trabajas.', 'Pedir permiso para tomar notas. No grabar sin informar y acordarlo.'),
+        tabla('Agenda', 'Cómo usamos los 90 minutos', [['Minutos', 'Qué hacemos', 'Qué aportas'], ['5', 'Objetivo y agenda', 'Permiso para tomar notas'], ['20', 'Tu negocio', 'Cómo entra un pedido o expediente'],
               ['45', 'Hasta 5 procesos', 'Quien hace la tarea, con datos tapados'], ['10', 'Puntuar en voz alta', 'Frecuencia, errores, estabilidad'], ['10', 'Siguientes pasos', 'Material y fecha de devolución']],
               'Nunca pedimos contraseñas en la reunión ni por correo.', 'Acordar la agenda y los tiempos. Si solo hay 45 minutos, mirar dos procesos, no cinco por encima.'),
-        puntos('Preguntas', 'Enséñanos el último caso real', [('Qué la dispara', '¿Cómo empieza la tarea y cómo sabéis que ha terminado?'), ('Quién la hace', '¿Qué pasa cuando esa persona no está?'),
-              ('Qué sobra', '¿Qué pasos existen solo «por si acaso»?'), ('Qué no delegar', '¿Qué decisión nunca dejaríais a un programa?')],
+        puntos('Preguntas', 'Enséñanos el último caso real', [('Qué la dispara', '¿Cómo empieza la tarea y cómo sabes que ha terminado?'), ('Quién la hace', '¿Qué pasa cuando esa persona no está?'),
+              ('Qué sobra', '¿Qué pasos existen solo «por si acaso»?'), ('Qué no delegar', '¿Qué decisión nunca dejarías a un programa?')],
               'Callar y dejar que lo enseñen. No proponer soluciones todavía.'),
         puntos('Números', 'Sin medida no hay cálculo', [('Volumen', '¿Cuántas veces ocurrió el mes pasado? ¿Hay meses punta?'), ('Tiempo', 'Minutos de un caso normal y de uno complicado.'),
               ('Errores', 'El último error y cuánto costó arreglarlo.'), ('Excepciones', 'De cada 10 casos, ¿cuántos se salen de lo normal?')],
               'Si son impresiones, anotarlo como hipótesis y proponer medir dos semanas antes de calcular ningún retorno.'),
-        puntos('Sistemas y datos', 'Lo que decide la viabilidad', [('Programas', '¿Cuáles intervienen y quién los administra?'), ('Acceso', '¿Exportación o API? ¿Qué plan tenéis contratado?'),
+        puntos('Sistemas y datos', 'Lo que decide la viabilidad', [('Programas', '¿Cuáles intervienen y quién los administra?'), ('Acceso', '¿Exportación o API? ¿Qué plan tienes contratado?'),
               ('Datos personales', '¿Los hay de salud, menores o financieros?'), ('Decisión', '¿Quién decide, con qué presupuesto y para cuándo?')],
               'Si hay datos sensibles, decir ya que hará falta análisis previo de protección de datos.'),
-        tabla('Intercambio', 'Lo que pedimos y lo que os dejamos', [['Nos dais', 'Os dejamos'], ['90 minutos con quien hace la tarea', 'Resumen escrito el mismo día'], ['3 a 5 ejemplos con datos tapados', 'Procesos puntuados con Índice NODA'],
+        tabla('Intercambio', 'Lo que pedimos y lo que te dejamos', [['Nos das', 'Te dejamos'], ['90 minutos con quien hace la tarea', 'Resumen escrito el mismo día'], ['3 a 5 ejemplos con datos tapados', 'Procesos puntuados con Índice NODA'],
               ['Un responsable que decida', 'Recomendación, incluso si es «no»'], ['Medir dos semanas si no hay datos', 'Fecha concreta de devolución']],
               'El informe de diagnóstico se entrega en 5 días laborables tras la sesión.', 'Cerrar fechas en la misma reunión.'),
         tabla('Después', 'Dos rutas posibles', [['Ruta', 'Para quién', 'Pasos']] + [[x['nombre'].split(' · ')[1], x['para'], ' → '.join(x['pasos'])] for x in NEG['metodo']['rutas']],
               'En las dos, cada paso se decide antes de dar el siguiente.', 'Preguntar en cuál se reconocen.'),
-        cierre('Manos a la obra', 'Empezamos por vuestro último caso real.', ['Resumen por escrito hoy', 'Nos enviáis ejemplos con datos tapados', 'Sesión de devolución de 45 minutos'], NOTA_CIERRE),
+        cierre('Manos a la obra', 'Empezamos por tu último caso real.', ['Resumen por escrito hoy', 'Nos envías ejemplos con datos tapados', 'Sesión de devolución de 45 minutos'], NOTA_CIERRE),
     ])
 
     guardar('04-auditoria-procesos', 'Nodavecta · Auditoría de procesos', [
         portada('Auditoría de procesos', 'Saber dónde se va el tiempo antes de gastar', 'Hasta 3 departamentos y 15 procesos. Desde 1.700 €.', 'Para quien no sabe por dónde empezar o sospecha que el problema es el proceso.'),
         frase('Por qué', 'Automatizar un proceso malo solo lo estropea más deprisa.', 'Primero se observa, después se simplifica y al final se automatiza.', 'Usar un ejemplo suyo: un paso que existe «porque siempre se ha hecho».'),
         tabla('Cómo la hacemos', 'De la observación a un plan', [['Paso', 'Qué pasa', 'Qué queda'], ['1 · Alcance', 'Acordamos departamentos y procesos', 'Lista y responsables'], ['2 · Observación', 'Medimos la tarea, no a las personas', 'Tiempos y volúmenes'],
-              ['3 · Mapas', 'Cómo se hace y cómo se propone', 'Mapa actual y propuesto'], ['4 · Puntuación', 'Índice NODA por proceso', 'Orden de prioridad'], ['5 · Devolución', 'Decidís vosotros', 'Plan de implantación']],
+              ['3 · Mapas', 'Cómo se hace y cómo se propone', 'Mapa actual y propuesto'], ['4 · Puntuación', 'Índice NODA por proceso', 'Orden de prioridad'], ['5 · Devolución', 'Decides tú', 'Plan de implantación']],
               'Antes de observar se informa al equipo de para qué es.', 'Aclarar que no es un control de rendimiento.'),
-        puntos('Entregables', 'Lo que queda en vuestra mano', [('Mapas', 'Cómo se trabaja hoy y cómo se propone, con excepciones.'), ('Línea base', 'Tiempos y volúmenes medidos, no supuestos.'),
+        puntos('Entregables', 'Lo que queda en tu mano', [('Mapas', 'Cómo se trabaja hoy y cómo se propone, con excepciones.'), ('Línea base', 'Tiempos y volúmenes medidos, no supuestos.'),
               ('Análisis económico', 'Escenarios prudente, medio y favorable.'), ('Plan', 'Orden, coste orientativo, riesgos y qué no tocar.')], 'El plan sirve aunque se ejecute con otro proveedor.'),
         tabla('Qué elegir', 'Diagnóstico o auditoría', [['', 'Diagnóstico NODA', 'Auditoría'], ['Precio', '550 €', 'desde 1.700 €'], ['Alcance', 'Hasta 5 procesos', '3 departamentos, 15 procesos'],
               ['Tiempos', 'Declarados', 'Observados y medidos'], ['Economía', 'Orientativa', 'Por escenarios'], ['Incluye desarrollo', 'No', 'No']],
@@ -168,7 +170,7 @@ def generales():
               ['Responder con un manual', 'Búsqueda con citas', 'Hay que ver la fuente'], ['Aceptar una reclamación', 'Persona', 'Tiene consecuencias'], ['Filtrar candidatos', 'No lo proponemos', 'Alto riesgo en el Reglamento de IA']],
               'La clasificación legal de cada caso se revisa con asesoramiento jurídico.', 'Pedir que coloquen una tarea suya en una fila.'),
         flujo('Patrón seguro', 'Cómo entra un modelo en un flujo', [('inicio', 'Documento o pregunta'), ('paso', 'El modelo propone'), ('ok', 'Reglas comprueban'), ('humano', 'Persona revisa lo dudoso'), ('fin', 'Acción registrada')],
-              'El modelo no escribe directamente en vuestros sistemas.', 'La idea clave: propone, no decide.'),
+              'El modelo no escribe directamente en tus sistemas.', 'La idea clave: propone, no decide.'),
         img('Demo sin modelo de lenguaje', 'Responder citando, o callarse', '07-asistente-documental-exc', ['Se abstiene si no hay evidencia', 'Excluye un documento con instrucciones ocultas'],
               PIE_DEMO + ' La demo busca por texto (BM25): no usa un LLM.', 'Ser explícito: esta demo no es IA generativa; enseña el comportamiento que exigiremos cuando la haya.'),
         puntos('Riesgos', 'Lo que puede salir mal y cómo se acota', [('Inventar', 'Citas obligatorias y abstención si no hay evidencia.'), ('Manipulación', 'El contenido de documentos se trata como dato, no como orden.'),
@@ -176,7 +178,7 @@ def generales():
               'Reconocer que la detección de inyecciones no es infalible: la barrera real son los permisos.'),
         tabla('Del catálogo', 'Cinco usos candidatos', [['Uso', 'Quién decide'], ['Asistente sobre documentación interna', 'El responsable de cada documento'], ['Clasificar documentos en lote', 'Revisión de los dudosos'],
               ['Sugerir cuenta contable', 'El contable'], ['Revisar contratos contra una lista', 'El profesional'], ['Leer formularios manuscritos', 'Revisión de baja confianza']],
-              'Ninguno se ofrece sin pruebas con ejemplos vuestros.', 'Preguntar cuál tiene ejemplos disponibles para probar.'),
+              'Ninguno se ofrece sin pruebas con ejemplos tuyos.', 'Preguntar cuál tiene ejemplos disponibles para probar.'),
         puntos('Antes de empezar', 'Cuatro condiciones', [('Ejemplos reales', 'Muestra representativa, con casos difíciles y datos tapados.'), ('Criterio de acierto', 'Qué es correcto y cuánto error es aceptable.'),
               ('Responsable', 'Alguien que revise y pueda apagarlo.'), ('Datos en regla', 'Base jurídica, encargo y, si procede, evaluación de impacto.')], 'Si falta alguna, se prepara primero.'),
         cierre('Probar en pequeño', 'Un caso, un banco de pruebas y un responsable.', CIERRE_STD, NOTA_CIERRE),
@@ -185,7 +187,7 @@ def generales():
     def tabla_cat(ids, nota):
         filas = [['Automatización', 'Problema que ataca', 'Decide una persona']]
         filas += [[CAT[i]['nombre'], CAT[i]['problema'], CAT[i]['humano']] for i in ids]
-        return tabla('Del catálogo', 'Candidatas para empezar', filas, 'El orden sale de puntuar vuestros procesos, no de esta lista.', nota)
+        return tabla('Del catálogo', 'Candidatas para empezar', filas, 'El orden sale de puntuar tus procesos, no de esta lista.', nota)
 
     guardar('06-automatizacion-administrativa', 'Nodavecta · Automatización administrativa', [
         portada('Administración', 'La oficina sin papeles perdidos', 'Archivo, vencimientos, formularios y aprobaciones.', 'Público: gerencia y responsable de administración.'),
@@ -193,7 +195,7 @@ def generales():
            ['Copia archivada con nombre claro', 'Aviso antes de cada vencimiento', 'Validación al entrar', 'Aprobación registrada'], 'Los originales no se borran ni se mueven en la demo.', 'Preguntar cuál de las cuatro les ha costado dinero.'),
         flujo('Flujo tipo', 'Del fichero suelto al aviso', [('inicio', 'Documento entra'), ('paso', 'Clasificar por reglas'), ('paso', 'Copiar y renombrar'), ('humano', 'Revisar lo no identificado'), ('fin', 'Aviso de vencimiento')],
               'Lo que no encaja en ningún tipo no se fuerza: va a revisión.', 'Destacar que no se inventa la clasificación.'),
-        img('Demo 10', 'Archivo y vencimientos', '10-tareas-admin-res', [], PIE_DEMO + ' 8 documentos, 5 archivados, 3 vencidos o por vencer, 2 a revisión. No hay OCR.', 'Enseñar cómo «contrato FINAL bueno.txt» acaba con fecha, tipo y entidad.'),
+        img('Demo 10', 'Archivo y vencimientos', '10-tareas-admin-res', ['Nombre nuevo con fecha, tipo y entidad', 'Lo que no se identifica va a revisión'], PIE_DEMO + ' 8 documentos, 5 archivados, 3 vencidos o por vencer, 2 a revisión. No hay OCR.', 'Enseñar cómo «contrato FINAL bueno.txt» acaba con fecha, tipo y entidad.'),
         img('Demo 11', 'Formularios validados', '11-formularios-res', ['2 altas válidas de 10 envíos', 'Robots, repetidos y sin consentimiento, fuera'], PIE_DEMO + ' Comprueba el formato de NIF, no que exista.', 'El texto de consentimiento debe revisarlo un jurista.'),
         img('Demo 14', 'Quién aprobó qué', '14-aprobaciones-res', ['Automático solo hasta 50 €', 'El resto espera a su responsable'], PIE_DEMO + ' Sin autenticación en la demo.', 'En producción la identidad viene del inicio de sesión. El registro detecta cambios, no los impide.'),
         tabla_cat(['ADM-17', 'ADM-12', 'ADM-06'], 'Elegir con ellos cuál de las tres se parece más a su problema.'),
@@ -228,29 +230,29 @@ def generales():
         img('Demo 02', 'Correo clasificado', '02-correos-res', ['4 borradores preparados', '0 correos enviados'], PIE_DEMO + ' Clasifica por palabras clave.', 'Nunca envía: una persona revisa.'),
         tabla_cat(['VEN-01', 'VEN-03', 'VEN-04'], 'Seguimiento de presupuestos suele ser la de recuperación más visible; hay que medirlo.'),
         puntos('Consentimiento', 'Vender sin molestar', [('Base jurídica', 'Se comprueba el origen antes de contactar.'), ('Baja sencilla', 'Se respeta de inmediato y queda registrada.'),
-              ('Sin listas compradas', 'No entran en el embudo sin revisión.'), ('Persona al envío', 'Lo que sale con vuestro nombre lo aprobáis.')], 'Evitar dar consejo jurídico: remitir a su asesor.'),
+              ('Sin listas compradas', 'No entran en el embudo sin revisión.'), ('Persona al envío', 'Lo que sale con tu nombre lo apruebas.')], 'Evitar dar consejo jurídico: remitir a su asesor.'),
         cierre('Que no se enfríe nadie', 'Empezamos por los presupuestos pendientes.', CIERRE_STD, NOTA_CIERRE),
     ])
 
     guardar('09-automatizacion-excel', 'Nodavecta · Automatización con Excel', [
-        portada('Excel', 'Seguid usando Excel. Sin copiar y pegar.', 'Consolidar, limpiar y generar informes a partir de vuestros libros.', 'Tranquilizar: no se trata de quitar Excel.'),
+        portada('Excel', 'Sigue usando Excel. Sin copiar y pegar.', 'Consolidar, limpiar y generar informes a partir de tus libros.', 'Tranquilizar: no se trata de quitar Excel.'),
         frase('El síntoma', 'La primera mañana del mes se va en juntar hojas.', 'Columnas distintas, fechas distintas, importes como texto.', 'Preguntar cuántos ficheros juntan y quién lo hace.'),
         ad('Antes y después', 'Consolidar', ['Abrir libro por libro', 'Arreglar fechas e importes', 'Filas repetidas sin ver', 'Fórmulas rotas al pegar'],
            ['Carpeta de entrada', 'Formatos normalizados', 'Dudas apartadas con motivo', 'Informe nuevo con fórmulas'], 'Solo .xlsx; no .xls ni macros.', 'Si tienen macros, hay que verlas antes de presupuestar.'),
         flujo('Flujo', 'De varios libros a uno', [('inicio', 'Libros de cada tienda'), ('paso', 'Detectar cabecera y columnas'), ('ok', 'Validar fechas e importes'), ('humano', 'Decidir filas dudosas'), ('fin', 'Informe con gráfico')],
               'Las fórmulas se calculan al abrir el informe.', 'Enseñar la lista de sinónimos de columnas como ejemplo de regla ampliable.'),
         img('Demo 04', '62 filas de 4 ficheros', '04-informes-excel-res', ['Un fichero dañado no para el resto', '5 filas apartadas'], PIE_DEMO, 'Cada fichero dice en qué fila encontró la cabecera.'),
-        img('Demo 04', 'Lo que no se adivina', '04-informes-excel-exc', ['Fecha imposible', 'Importe «gratis» y negativo'], PIE_DEMO, 'Pregunta: «¿qué hacéis hoy con una devolución?».'),
-        img('Demo 05', 'Clientes repetidos', '05-duplicados-res', [], PIE_DEMO + ' 11 registros, 9 clientes distintos. Une solo lo seguro; el original no se modifica.', 'La pareja dudosa (85 %) queda para decidir.'),
+        img('Demo 04', 'Lo que no se adivina', '04-informes-excel-exc', ['Fila idéntica repetida', 'Importe negativo: ¿es una devolución?'], PIE_DEMO, 'Pregunta: «¿qué haces hoy con una devolución?».'),
+        img('Demo 05', 'Clientes repetidos', '05-duplicados-res', ['Une solo lo seguro', 'La pareja dudosa queda para decidir'], PIE_DEMO + ' 11 registros, 9 clientes distintos. Une solo lo seguro; el original no se modifica.', 'La pareja dudosa (85 %) queda para decidir.'),
         matriz('Orientación', '¿Sigue valiendo una hoja?', 'Personas que escriben a la vez', 'Volumen y riesgo',
                [('Hoja personal', .10, .15), ('Lista compartida pequeña', .45, .28), ('Consolidado mensual', .25, .55), ('Stock en varios canales', .72, .80), ('Cobros y pedidos', .55, .68)],
                'Orientativo. Arriba a la derecha conviene una base de datos o el programa de gestión.', 'Ser honesto: a veces la respuesta es un módulo que ya pagan.'),
         tabla_cat(['DAT-01', 'DAT-02', 'DAT-04'], 'Relacionar con los ficheros que acaben de describir.'),
-        cierre('Traednos un libro', 'Con datos tapados basta.', CIERRE_STD, NOTA_CIERRE),
+        cierre('Tráenos un libro', 'Con datos tapados basta.', CIERRE_STD, NOTA_CIERRE),
     ])
 
     guardar('10-agentes-ia', 'Nodavecta · Agentes de IA', [
-        portada('Agentes de IA', 'Un agente propone. Vosotros autorizáis.', 'Herramientas acotadas, permisos mínimos y traza de cada paso.', 'Público con curiosidad por «agentes». Ajustar expectativas pronto.'),
+        portada('Agentes de IA', 'Un agente propone. Tú autorizas.', 'Herramientas acotadas, permisos mínimos y traza de cada paso.', 'Público con curiosidad por «agentes». Ajustar expectativas pronto.'),
         frase('Definición', 'Un agente elige qué herramienta usar. Por eso necesita límites.', 'Consultar puede ir solo. Escribir requiere permiso.', 'Explicar con el ejemplo de un empleado nuevo: acceso de lectura primero.'),
         tabla('No todo es un agente', 'Tres niveles de automatización', [['', 'Flujo fijo', 'Asistente', 'Agente'], ['Decide el camino', 'No', 'No', 'Sí, acotado'], ['Escribe en sistemas', 'Sí, definido', 'No', 'Con aprobación'], ['Previsibilidad', 'Alta', 'Media', 'Menor'], ['Cuándo', 'Reglas claras', 'Consultas', 'Peticiones variadas']],
               'Se elige el nivel más simple que resuelva el caso.', 'La mayoría de casos caben en las dos primeras columnas.'),
@@ -263,7 +265,7 @@ def generales():
                'Orientativo. Cuanto más daño, menos autonomía.', 'Pedir que coloquen una acción suya.'),
         puntos('Controles', 'Lo mínimo exigible', [('Permisos', 'Cada herramienta, lectura o escritura, con su propio límite.'), ('Aprobación', 'Toda escritura sensible espera a una persona.'),
               ('Registro', 'Cada paso con su resultado, para revisar.'), ('Interruptor', 'Se puede apagar y volver al proceso manual.')], 'Preguntar quién sería el responsable de aprobar.'),
-        cierre('Empezad en modo lectura', 'La escritura llega cuando haya confianza medida.', CIERRE_STD, NOTA_CIERRE),
+        cierre('Empieza en modo lectura', 'La escritura llega cuando haya confianza medida.', CIERRE_STD, NOTA_CIERRE),
     ])
 
     # demostraciones técnicas
@@ -271,8 +273,8 @@ def generales():
     sl = [portada('Demostraciones técnicas', '15 demos que se ejecutan', 'En local, con datos ficticios y límites declarados.', 'Elegir 2 o 3 según el interés; no recorrer las 15. Arrancar: cd 06_LABORATORIO y python3 app.py.'),
           puntos('Arquitectura', 'Todas siguen el mismo patrón', [('Entrada', 'Ficheros que se pueden editar o sustituir.'), ('Reglas y controles', 'Comprobaciones explícitas; sin modelo de lenguaje.'), ('Cola de decisión', 'Lo dudoso espera a una persona.'), ('Registro', 'Cada ejecución deja traza y ficheros de salida.')],
                  'Público técnico: enseñar registro.jsonl tras ejecutar.')]
-    for i in range(0, 15, 5):
-        sl.append(tabla('Índice', f'Demos {i+1} a {i+5}', [['Demo', 'Qué hace', 'Límite principal']] + [[d['nombre'], d['problema'], d['limitaciones'][0]] for d in ds[i:i+5]],
+    for i in range(0, 15, 3):
+        sl.append(tabla('Índice', f'Demos {i+1} a {i+3}', [['Demo', 'Qué hace', 'Límite principal']] + [[d['nombre'], d['problema'], d['limitaciones'][0]] for d in ds[i:i+3]],
                   'Datos ficticios.', 'Preguntar cuál quieren ver en vivo.'))
     for d in ds:
         cs = ' · '.join(f"{c['n']} {c['t']}" for c in d['cifras'][:4])
@@ -280,7 +282,7 @@ def generales():
                   f"En la ejecución: {cs}. Problema: {d['problema']} Qué hace: {d['que_hace']} Decir en voz alta: {' '.join(d['limitaciones'])}"))
     for slug, t in (('14-aprobaciones', 'Aprobaciones: cada caso, su responsable'), ('06-incidencias', 'Incidencias: lo ambiguo no se asigna'), ('07-asistente-documental', 'Documentación: abstenerse también es responder')):
         sl.append(img('Excepciones', t, f'{slug}-exc', [], PIE_DEMO, f"Enseñar la cola de decisión de la demo {slug[:2]} y aprobar o rechazar un caso en vivo."))
-    sl.append(cierre('¿Qué caso vuestro lo rompería?', 'Esa excepción es el principio de la propuesta.', ['Anotar la excepción', 'Probarla con datos de ejemplo vuestros', 'Acotar un piloto'], NOTA_CIERRE))
+    sl.append(cierre('¿Qué caso tuyo lo rompería?', 'Esa excepción es el principio de la propuesta.', ['Anotar la excepción', 'Probarla con datos de ejemplo tuyos', 'Acotar un piloto'], NOTA_CIERRE))
     guardar('11-demostraciones-tecnicas', 'Nodavecta · Demostraciones técnicas', sl)
 
     SIM = 'SIMULADO · '
@@ -300,23 +302,23 @@ def generales():
         cifras(SIM + 'Economía', 'La cuenta completa', [('363 €', 'al mes en tiempo (16,5 h × 22 €)'), ('−160 €', 'mantenimiento y licencias'), ('2.675', '€ entre piloto y diagnóstico'), ('≈13', 'meses para recuperar')],
                'SIMULADO. 2.400 + 550 − 275 € de descuento. Neto de 203 €/mes. Las horas solo son dinero si se usan en otra cosa.', N + 'No hay retorno rápido y se dice.'),
         puntos(SIM + 'Decisión', 'Qué se propone ahora', [('Mantener', 'Cuidado Base, revisión mensual.'), ('Corregir', 'Aviso de foto ilegible antes de ampliar.'), ('Medir', 'Repetir la medición a los tres meses.'), ('Retirar si no', 'Si la adopción no sube, se revisa o se apaga.')], N),
-        cierre('SIMULADO: la decisión es vuestra', 'Continuar, corregir, ampliar o retirar.', ['Revisar indicadores juntos', 'Elegir una de las cuatro opciones', 'Fijar la siguiente medición'], N),
+        cierre('SIMULADO: la decisión es tuya', 'Continuar, corregir, ampliar o retirar.', ['Revisar indicadores juntos', 'Elegir una de las cuatro opciones', 'Fijar la siguiente medición'], N),
     ])
 
     guardar('13-formacion-clientes', 'Nodavecta · Formación para clientes', [
-        portada('Formación práctica', 'Trabajar con vuestro flujo', 'Sesión de 3 horas, hasta 10 personas.', 'Presentarse y aclarar el objetivo: que mañana puedan resolver la cola sin ayuda.'),
-        tabla('Agenda', 'Tres horas, casi todo práctica', [['Bloque', 'Minutos', 'Al terminar sabréis'], ['Qué hace y qué no', '20', 'Dónde está la frontera'], ['La cola de excepciones', '60', 'Resolver casos'], ['Cuando algo falla', '40', 'A quién avisar y cómo seguir'], ['Datos y seguridad', '30', 'Qué no hacer'], ['Ejercicio final', '30', 'Hacerlo solos']],
+        portada('Formación práctica', 'Trabajar con tu flujo', 'Sesión de 3 horas, hasta 10 personas.', 'Presentarse y aclarar el objetivo: que mañana puedan resolver la cola sin ayuda.'),
+        tabla('Agenda', 'Tres horas, casi todo práctica', [['Bloque', 'Minutos', 'Al terminar sabrás'], ['Qué hace y qué no', '20', 'Dónde está la frontera'], ['La cola de excepciones', '60', 'Resolver casos'], ['Cuando algo falla', '40', 'A quién avisar y cómo seguir'], ['Datos y seguridad', '30', 'Qué no hacer'], ['Ejercicio final', '30', 'Hacerlo solos']],
               'La formación se hace con casos de ejemplo o con datos tapados.', 'Pedir que cada persona traiga un caso raro que recuerde.'),
-        flujo('Vuestro día', 'Cómo convive el flujo con vosotros', [('inicio', 'Llegan los casos'), ('paso', 'El flujo hace lo repetido'), ('humano', 'Miráis la cola'), ('humano', 'Aprobáis, rechazáis o corregís'), ('fin', 'Queda registrado')],
-              'La cola se revisa a diario; fijad quién y a qué hora.', 'Acordar en la sala el responsable y su suplente.'),
-        img('Práctica 1', 'Vuestra cola de decisiones', '01-facturas-exc', ['Primero leer el motivo', 'Luego mirar el original'], PIE_DEMO, 'Ejecutar la demo 01 y que cada persona resuelva un caso.'),
-        puntos('Tres acciones', 'Aprobar, rechazar o corregir', [('Aprobar', 'El dato es correcto y lo habéis comprobado con el original.'), ('Rechazar', 'No debe entrar. Dejad una nota con el porqué.'), ('Corregir', 'Arreglad la entrada y volved a ejecutar.'), ('Ante la duda', 'No aprobéis. Preguntad al responsable.')], 'Insistir: aprobar sin mirar anula el control.'),
+        flujo('Tu día', 'Cómo convive el flujo contigo', [('inicio', 'Llegan los casos'), ('paso', 'El flujo hace lo repetido'), ('humano', 'Miras la cola'), ('humano', 'Apruebas, rechazas o corriges'), ('fin', 'Queda registrado')],
+              'La cola se revisa a diario; fija quién y a qué hora.', 'Acordar en la sala el responsable y su suplente.'),
+        img('Práctica 1', 'Tu cola de decisiones', '01-facturas-exc', ['Primero leer el motivo', 'Luego mirar el original'], PIE_DEMO, 'Ejecutar la demo 01 y que cada persona resuelva un caso.'),
+        puntos('Tres acciones', 'Aprobar, rechazar o corregir', [('Aprobar', 'El dato es correcto y lo has comprobado con el original.'), ('Rechazar', 'No debe entrar. Deja una nota con el porqué.'), ('Corregir', 'Arregla la entrada y vuelve a ejecutar.'), ('Ante la duda', 'No apruebes. Pregunta al responsable.')], 'Insistir: aprobar sin mirar anula el control.'),
         img('Práctica 2', 'Quién puede aprobar qué', '14-aprobaciones-res', ['Cada importe tiene responsable', 'Lo que falta se devuelve'], PIE_DEMO, 'Revisar juntos las reglas reales de la empresa, no las de ejemplo.'),
-        tabla('Incidencias', 'Si algo falla', [['Señal', 'Qué hacéis'], ['No llegan casos', 'Comprobar la entrada y avisar'], ['Datos raros', 'No aprobar; apartar un ejemplo'], ['Error repetido', 'Avisar con el registro de la ejecución'], ['Hay urgencia', 'Proceso manual previsto en el plan'], ['Posible fraude', 'Parar y confirmar por otro canal']],
+        tabla('Incidencias', 'Si algo falla', [['Señal', 'Qué haces'], ['No llegan casos', 'Comprobar la entrada y avisar'], ['Datos raros', 'No aprobar; apartar un ejemplo'], ['Error repetido', 'Avisar con el registro de la ejecución'], ['Hay urgencia', 'Proceso manual previsto en el plan'], ['Posible fraude', 'Parar y confirmar por otro canal']],
               'El plazo de respuesta es el del plan de mantenimiento contratado.', 'Ensayar la vuelta al proceso manual una vez.'),
         puntos('Seguridad', 'Cuatro normas', [('Contraseñas', 'Nunca por correo ni mensajería. Gestor de contraseñas.'), ('Datos', 'No pegar datos personales en herramientas no autorizadas.'), ('Accesos', 'Cada persona el suyo. Se retiran al marcharse.'), ('Avisar', 'Un envío erróneo se comunica el mismo día.')], 'Explicar que una brecha tiene plazos legales: avisar pronto importa.'),
-        ad('Vuestro trabajo', 'Lo que cambia para el equipo', ['Teclear y copiar', 'Buscar el fichero', 'Recordar de memoria'], ['Revisar excepciones', 'Decidir con el motivo delante', 'Proponer reglas nuevas'], 'Las reglas mejoran con vuestras observaciones.', 'Recoger las preocupaciones abiertamente.'),
-        cierre('Ahora, vosotros', 'Ejercicio: resolver la cola sin ayuda.', ['Cada persona resuelve dos casos', 'Anotar una regla que falta', 'Confirmar responsable y suplente'], 'Cerrar con acta de formación y el manual entregado.'),
+        ad('Tu trabajo', 'Lo que cambia para el equipo', ['Teclear y copiar', 'Buscar el fichero', 'Recordar de memoria'], ['Revisar excepciones', 'Decidir con el motivo delante', 'Proponer reglas nuevas'], 'Las reglas mejoran con tus observaciones.', 'Recoger las preocupaciones abiertamente.'),
+        cierre('Ahora te toca', 'Ejercicio: resolver la cola sin ayuda.', ['Cada persona resuelve dos casos', 'Anotar una regla que falta', 'Confirmar responsable y suplente'], 'Cerrar con acta de formación y el manual entregado.'),
     ])
 
 # ---------- una por sector ----------
@@ -333,15 +335,26 @@ CORTO_PASO = {'Documentación lista para contabilizar': 'Listo para contabilizar
 TITULO_CORTO = {'ADM-11': 'Recogida mensual de documentación contable', 'OPE-05': 'Recepción de mercancía contra pedido', 'INT-11': 'Recogida programada de ficheros en portales'}
 DEMO_TIT = {'09-conciliacion': 'Conciliar cobros, con las dudas aparte', '07-asistente-documental': 'Responder citando, o abstenerse'}
 
+def prioridad(ids):
+    """Sitúa las candidatas según las puntuaciones del catálogo (mismas variables que el Índice NODA)."""
+    lim = lambda v: min(1.0, max(0.0, (v - 2) / 2.2))
+    out = []
+    for i in ids:
+        n = CAT[i]['indice']
+        out.append({'t': CAT[i]['nombre'], 'x': lim((n['estabilidad'] + n['datos'] + 6 - n['complejidad'] + 6 - n['riesgo']) / 4),
+                    'y': lim(sum(n[k] for k in ('frecuencia', 'tiempo', 'volumen', 'errores', 'retorno')) / 5)})
+    return out
+
 def sectores():
     g = guion()
-    assert set(g) == set(SEC), set(SEC) ^ set(g)
+    assert set(g) == set(SEC) == set(VISUAL), set(SEC) ^ set(VISUAL)
     for slug, s in SEC.items():
         lead, demo, medir, T, A, D, puente, C = g[slug]
+        orden, forma, tit_dolor, (tipo, tit_dia, dia), nota_dia = VISUAL[slug]
         a, d = CAT[lead], DEM[demo]
         h = a['hipotesis']; horas = h['ops_mes']*(h['min_manual']-h['min_automatizado'])/60
         nom = s['nombre']
-        resto = [i for i in s['automatizaciones'] if i != lead][:3]
+        resto = [i for i in s['automatizaciones'] if i != lead][:4]
         imagen = f'{demo}-exc' if demo == '07-asistente-documental' else f'{demo}-res'
         salud = slug.startswith('clinicas')
         cif = ' · '.join(f"{c['n']} {c['t']}" for c in d['cifras'][:3])
@@ -349,34 +362,40 @@ def sectores():
                  'Auditoría y análisis de protección de datos' if salud else 'Diagnóstico NODA (550 €) o ficha de proceso',
                  'Piloto acotado, con aceptación por escrito']
         if len(pasos[1]) > 80: pasos[1] = 'Dos semanas midiendo ' + medir
-        slides = [
-            portada('Automatización por sector', nom, s['mensaje_comercial'],
-                    f"{s['resumen']} Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: {s['propuesta_valor']}"),
-            puntos('Lo que suele pasar', 'Cuatro cosas que se comen el tiempo', list(zip(T, C)),
-                   f"Situaciones típicas: {'; '.join(s['problemas'])}. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió."),
-            ad('Un día normal', 'Antes y después', A, D, 'Escenario típico del sector, no un cliente real.',
-               f'Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: {"; ".join(s["oportunidades"])}.'),
-            flujo(f'Primer flujo candidato · {lead}', TITULO_CORTO.get(lead, a['nombre']), [(f['tipo'], CORTO_PASO.get(f['texto'], f['texto'])) for f in a['flujo']],
-                  'Decide una persona: ' + a['humano'],
-                  f"Excepciones que hay que preguntar: {'; '.join(a['excepciones'])}. Necesitaremos: {'; '.join(a['requisitos'])}. Plazo orientativo: {a['plazo_dias'][0]} a {a['plazo_dias'][1]} días laborables."),
-            tabla('Después del primero', 'Por dónde seguir', [['Automatización', 'Problema que ataca', 'Decide una persona']] + [[CAT[i]['nombre'], CAT[i]['problema'], CAT[i]['humano']] for i in resto],
-                  'No se abre la segunda hasta que la primera esté medida.', 'No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.'),
-            img(f'Demo {demo[:2]} · datos ficticios', DEMO_TIT.get(demo, d['nombre']), imagen,
-                [puente] + ([] if demo == '07-asistente-documental' else [f"{d['cifras'][-1]['n']} {d['cifras'][-1]['t']}"]),
-                'Datos ficticios. Límite: ' + d['limitaciones'][0],
-                f"Demo {demo}: {d['que_hace']} En la ejecución: {cif}. Decir en voz alta: {' '.join(d['limitaciones'])} Si hay ordenador, ejecutarla."),
-            cifras('Hipótesis de partida', 'Las cuentas, para corregirlas juntos',
-                   [(f"{num(h['min_manual'])}→{num(h['min_automatizado'])}", f"minutos por caso ({num(h['ops_mes'])} casos al mes)"),
-                    (f"{horas:.0f} h", 'liberables al mes, si la hipótesis se cumple'),
-                    (num(a['coste']['implantacion_desde']), f"€ de implantación, desde; terceros {a['coste']['mensual_terceros_desde']} a {a['coste']['mensual_terceros_hasta']} €/mes")],
-                   f"{s['argumento_economico']} Cifras propias, no de clientes; coste hora supuesto: {num(h['coste_hora'])} €. Sin IVA.",
-                   f"Pedir sus números y tachar los nuestros. No prometer retorno rápido: {MEDIANA} Restar licencias y mantenimiento antes de dar un plazo."),
-            tabla('Lo que hay que respetar', 'Condiciones que fijamos por escrito', [['Antes de tocar datos reales']] + [[x] for x in s['limitaciones']],
-                  ('Sector con obligaciones específicas. ' if s['regulado'] else '') + 'Esto no es asesoramiento jurídico: revisadlo con vuestro asesor.',
-                  'Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.'),
-            cierre('Empecemos por una tarea', s['propuesta_valor'], pasos, NOTA_CIERRE + (' En sanidad no se propone piloto sin auditoría previa.' if salud else '')),
-        ]
-        guardar(f'sector-{slug}', f'Nodavecta · {nom}', slides)
+
+        pr = portada('Automatización por sector', nom, s['mensaje_comercial'],
+                     f"{s['resumen']} Abrir preguntando qué situación te suena más. Propuesta de valor: {s['propuesta_valor']}")
+        dolor = puntos('Lo que suele pasar', tit_dolor, list(zip(T, C)),
+                       f"Situaciones típicas: {'; '.join(s['problemas'])}. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.")
+        dolor['forma'] = forma
+        diagrama = S(tipo, nota_dia + ' Es un escenario típico, no un cliente real.', kicker=f'{nom} · escenario típico', titulo=tit_dia, **dia)
+        antes = ad('Hoy y con flujo', 'Cuatro cambios concretos', A, D, 'Escenario típico del sector, no un cliente real.',
+                   f'Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: {"; ".join(s["oportunidades"])}.')
+        primero = flujo(f'Primer flujo candidato · {lead}', TITULO_CORTO.get(lead, a['nombre']), [(f['tipo'], CORTO_PASO.get(f['texto'], f['texto'])) for f in a['flujo']],
+                        'Decide una persona: ' + a['humano'],
+                        f"Excepciones que hay que preguntar: {'; '.join(a['excepciones'])}. Necesitaremos: {'; '.join(a['requisitos'])}. Plazo orientativo: {a['plazo_dias'][0]} a {a['plazo_dias'][1]} días laborables.")
+        prio = matriz('Orden propuesto', 'Qué se mira primero y qué después', 'Facilidad', 'Valor', [], 'El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis).',
+                      'El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. '
+                      + ' '.join(f"{CAT[i]['nombre']}: decide una persona: {CAT[i]['humano']}" for i in resto))
+        prio['items'] = prioridad([lead] + resto)
+        demo_ = img(f'Demo {demo[:2]} · datos ficticios', DEMO_TIT.get(demo, d['nombre']), imagen,
+                    [puente] + ([] if demo == '07-asistente-documental' else [f"{d['cifras'][-1]['n']} {d['cifras'][-1]['t']}"]),
+                    'Datos ficticios. Límite: ' + d['limitaciones'][0],
+                    f"Demo {demo}: {d['que_hace']} En la ejecución: {cif}. Decir en voz alta: {' '.join(d['limitaciones'])} Si hay ordenador, ejecutarla.")
+        cuentas = cifras('Hipótesis de partida', 'Las cuentas, para corregirlas juntos',
+                         [(f"{num(h['min_manual'])}→{num(h['min_automatizado'])}", f"minutos por caso ({num(h['ops_mes'])} casos al mes)"),
+                          (f"{horas:.0f} h", 'liberables al mes, si la hipótesis se cumple'),
+                          (num(a['coste']['implantacion_desde']) + ' €', f"de implantación, desde; terceros {a['coste']['mensual_terceros_desde']} a {a['coste']['mensual_terceros_hasta']} €/mes")],
+                         f"{s['argumento_economico']} Cifras propias, no de clientes; coste hora supuesto: {num(h['coste_hora'])} €. Sin IVA.",
+                         f"Pide sus números y tacha los nuestros. No prometas retorno rápido: {MEDIANA} Resta licencias y mantenimiento antes de dar un plazo.")
+        cond = tabla('Lo que hay que respetar', 'Condiciones que fijamos por escrito', [['Antes de tocar datos reales']] + [[x] for x in s['limitaciones']],
+                     ('Sector con obligaciones específicas. ' if s['regulado'] else '') + 'Esto no es asesoramiento jurídico: revísalo con tu asesor.',
+                     'Sacar el tema antes que ellos. Si no pueden cumplir una condición, se rediseña el alcance o no se hace.')
+        fin = cierre('Empecemos por una tarea', s['propuesta_valor'], pasos, NOTA_CIERRE + (' En sanidad no se propone piloto sin auditoría previa.' if salud else ''))
+
+        cuerpo = [diagrama, dolor, primero, demo_, prio, cuentas] if orden == 'mapa' else [dolor, antes, diagrama, primero, demo_, prio, cuentas]
+        cuerpo.insert(2 if s['regulado'] else len(cuerpo), cond)
+        guardar(f'sector-{slug}', f'Nodavecta · {nom}', [pr] + cuerpo + [fin])
 
 if __name__ == '__main__':
     generales(); sectores(); print(len(list(F.glob('*.json'))), 'especificaciones')

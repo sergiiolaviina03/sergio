@@ -7,6 +7,7 @@ cluster: compra-y-mantenimiento
 keyword: mantenimiento de automatizaciones
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: excepciones-en-automatizacion,errores-al-automatizar,contratar-consultoria-automatizacion
 ---
 Una automatización en marcha necesita que alguien vigile que se ejecuta, que hace lo correcto y que las piezas que conecta no han cambiado. Sin eso, se degrada en silencio. El mantenimiento no es «arreglar cuando se rompa»: es detectar pronto, corregir sin duplicar datos y retirar lo que ya no sirve.
@@ -20,7 +21,7 @@ Una automatización en marcha necesita que alguien vigile que se ejecuta, que ha
 - Se supera un límite de ejecuciones del plan contratado.
 - El proceso de negocio cambia y nadie avisa.
 
-Las plataformas ofrecen herramientas para fallos puntuales. En Make, por ejemplo, el gestor de errores de reintento (antes llamado *Break*) guarda la ejecución como incompleta para poder completarla después; requiere tener activadas las ejecuciones incompletas. Saberlo no basta: alguien tiene que mirar esa bandeja.
+Las plataformas ofrecen herramientas para fallos puntuales. En Make, por ejemplo, el gestor de errores de reintento guarda la ejecución como incompleta para poder completarla después; requiere tener activadas las ejecuciones incompletas. Saberlo no basta: alguien tiene que mirar esa bandeja.
 
 ## Calendario de revisión
 
@@ -111,7 +112,45 @@ Pide o prepara:
 - [ ] El acceso de un segundo responsable verificado.
 - [ ] La fecha de la próxima revisión en el calendario.
 
-## Límites
+## Una ficha por flujo
+
+Antes de decidir quién mantiene, escribe lo que hay que mantener. Ejemplo ficticio:
+
+| Campo | Contenido |
+|---|---|
+| Flujo | Pedidos de la web al programa de gestión |
+| Disparador | Cada pedido pagado |
+| Cuentas | Tienda, plataforma, programa (cuentas de empresa) |
+| Caducidades | Clave de la tienda, renovar cada año |
+| Aviso de fallo | Correo de operaciones y canal interno |
+| Plan manual | Exportar pedidos y cargarlos a mano |
+| Dueño y suplente | Dos personas con nombre |
+
+Con esta tabla, una incidencia se atiende sin tener que descubrir nada. Sin ella, el primer cuarto de hora se va en averiguar quién tiene acceso.
+
+## Cómo priorizar el mantenimiento
+
+No todos los flujos merecen la misma atención. Clasifícalos por dos preguntas: qué pasa si se para un día y cuánto tardarías en darte cuenta.
+
+- **Crítico** (afecta a cobros, entregas o plazos): aviso inmediato, conciliación diaria y plan manual ensayado.
+- **Importante** (retrasa trabajo interno): aviso en el día y revisión semanal.
+- **Accesorio** (un resumen que si no llega no pasa nada): revisión mensual, y valorar si sigue haciendo falta.
+
+Dedicar el mismo cuidado a todos gasta presupuesto donde no aporta y deja cortos los que importan.
+
+## Cambios sin sustos
+
+Trata cada cambio como un mini proyecto: anota qué se quiere cambiar y por qué, duplica el escenario o exporta la configuración, prueba con los casos guardados, activa en un momento de poco volumen y revisa la primera ejecución real. Después apunta la fecha en el registro. Si algo va mal, podrás volver a la versión anterior sin reconstruir de memoria.
+
+## Qué hacer cuando cambia un sistema ajeno
+
+Los avisos de cambio de una aplicación suelen llegar a un correo que nadie lee. Suscribe el buzón de operaciones a los avisos de tus proveedores y revisa una vez al trimestre las fechas de retirada anunciadas. Cuando te enteres, calcula cuánto queda y reserva las horas antes. Un flujo que se rompe el día de la retirada era una incidencia evitable.
+
+## Cuánto presupuestar
+
+Para estimar el coste anual de mantenimiento interno, suma la revisión periódica y un margen para imprevistos. Ejemplo hipotético: 2 horas al mes de revisión más 8 horas al año para cambios no previstos, 32 horas; a 25 €/h, **800 €**. Los primeros meses de un flujo nuevo suelen consumir más; ajusta la cifra con tu propio registro y no con porcentajes de otra empresa.
+
+## Qué no resuelve el mantenimiento
 
 El mantenimiento no evita que un tercero retire una función ni garantiza disponibilidad de servicios ajenos. Y una automatización mal diseñada seguirá siendo cara de mantener: a veces conviene rehacerla o eliminarla.
 

@@ -7,6 +7,7 @@ cluster: finanzas
 keyword: automatizar facturas
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: ocr-facturas,automatizar-gestion-documental,automatizar-recordatorios-de-cobro
 ---
 Para automatizar facturas de proveedor hace falta un único punto de entrada, extracción de datos, comprobaciones que no dependan de la confianza del lector, una cola para lo dudoso y el registro en tu programa. La parte difícil no es leer el PDF, sino decidir qué hacer cuando algo no cuadra.
@@ -99,7 +100,42 @@ Antes de usarlo con facturas reales:
 - [ ] Un cambio de IBAN detiene la factura.
 - [ ] Los originales se guardan y se pueden encontrar.
 
-## Límites
+## Qué hacer con las facturas que no cuadran
+
+Define una respuesta para cada motivo, no una cola genérica:
+
+| Motivo | Primera comprobación | Salida |
+|---|---|---|
+| Descuadre de importes | ¿Hay redondeo por línea o suplidos? | Corregir lectura o pedir rectificativa |
+| NIF no reconocido | ¿Proveedor nuevo? | Alta con validación previa |
+| Número repetido | ¿Es la misma o una copia? | Descartar copia con constancia |
+| IBAN distinto | Verificar por otro canal | No pagar hasta confirmar |
+| Sin pedido asociado | ¿Gasto autorizado? | Aprobación del responsable |
+
+Cada salida debe dejar rastro de quién decidió. Sin ese rastro no se puede saber después por qué una factura se pagó.
+
+## Casos que rompen los flujos
+
+- Un PDF con varias facturas seguidas: hay que separarlo antes de extraer.
+- Una factura repartida en dos archivos, con los totales solo en la última página.
+- Abonos con importes negativos que el sistema lee como positivos.
+- Retenciones de IRPF: el total a pagar no es la base más el IVA.
+- Facturas en otra moneda o con inversión del sujeto pasivo.
+- El mismo documento enviado por dos personas al buzón.
+
+Mete un ejemplo de cada uno, ficticio, en tu juego de pruebas. Si el proveedor de la herramienta solo te enseña facturas limpias, pide estas.
+
+## Ejemplo de sensibilidad
+
+El cálculo anterior daba 16,25 horas de diferencia al mes con un 85 % de facturas sin incidencias. Si en la prueba solo pasa el 60 % (180 facturas a 1 minuto, 180 minutos) y el 40 % requiere 6 minutos (120 facturas, 720 minutos), el total son 900 minutos, **15 horas**, y la diferencia cae a 10 horas. A 22 €/h, 220 € al mes. Todavía puede compensar, pero la inversión tarda bastante más en recuperarse. Por eso la cifra que hay que medir primero es el porcentaje que pasa las reglas con **tus** facturas.
+
+## Antes del primer día real
+
+Acuerda con administración quién atiende la cola, en qué plazo, qué pasa en agosto y cómo se vuelve a registrar a mano si el flujo se detiene. Guarda los originales en una carpeta que no dependa de la herramienta: si cambias de proveedor, los documentos deben seguir contigo. Y conserva durante el primer cierre la comparación entre lo que propuso el sistema y lo que contabilizó la persona; es la mejor prueba de que se puede confiar o de dónde no.
+
+Si las facturas llegan a un despacho en nombre de muchos clientes, el reto es además saber quién ha entregado qué; lo trata la guía para [gestorías](/recursos/automatizacion-para-gestorias/).
+
+## Documentos que seguirán dando trabajo
 
 Las facturas manuscritas, fotos torcidas o multipágina con varias facturas en un PDF elevan mucho las excepciones. La contabilización (cuenta y centro de coste) requiere reglas propias y revisión. Y la conservación de documentos tiene plazos legales que conviene revisar con tu asesor: ver [gestión documental](/recursos/automatizar-gestion-documental/).
 

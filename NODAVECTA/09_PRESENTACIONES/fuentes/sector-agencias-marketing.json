@@ -3,16 +3,16 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Agencias pequeñas y medianas con varios clientes, cuotas y bolsas de horas. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Menos horas no facturables y clientes que reciben informes iguales de claros cada mes.",
+   "notas": "Agencias pequeñas y medianas con varios clientes, cuotas y bolsas de horas. Abrir preguntando qué situación te suena más. Propuesta de valor: Menos horas no facturables y clientes que reciben informes iguales de claros cada mes.",
    "kicker": "Automatización por sector",
    "titulo": "Agencias de marketing y comunicación",
-   "sub": "El informe se monta solo; las conclusiones siguen siendo vuestras."
+   "sub": "El informe se monta solo; las conclusiones siguen siendo tuyas."
   },
   {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Informes mensuales manuales; Aprobaciones dispersas; Cuentas que consumen más de lo facturado; Arranques de cliente desordenados. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Informes mensuales manuales; Aprobaciones dispersas; Cuentas que consumen más de lo facturado; Arranques de cliente desordenados. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Horas que no se facturan",
    "puntos": [
     {
      "t": "Informes manuales",
@@ -30,13 +30,14 @@
      "t": "Arranques caóticos",
      "d": "El proyecto empieza con accesos y datos a medias"
     }
-   ]
+   ],
+   "forma": "columnas"
   },
   {
    "tipo": "antes_despues",
    "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Informe multiplataforma; Calendario con aprobación; Margen por cliente; Alta automatizada.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
+   "kicker": "Hoy y con flujo",
+   "titulo": "Cuatro cambios concretos",
    "antes": [
     "El informe se arma copiando capturas",
     "El visto bueno queda en un chat",
@@ -50,6 +51,50 @@
     "Alta con lista de pasos"
    ],
    "pie": "Escenario típico del sector, no un cliente real."
+  },
+  {
+   "tipo": "carriles",
+   "notas": "Preguntar cuántas horas cuesta el informe de la cuenta más pequeña. Es un escenario típico, no un cliente real.",
+   "kicker": "Agencias de marketing y comunicación · escenario típico",
+   "titulo": "Un informe mensual sin capturas pegadas",
+   "carriles": [
+    "Plataformas",
+    "Flujo",
+    "Equipo"
+   ],
+   "pasos": [
+    {
+     "c": 0,
+     "t": "Entregan datos",
+     "h": false
+    },
+    {
+     "c": 1,
+     "t": "Reúne y compara",
+     "h": false
+    },
+    {
+     "c": 1,
+     "t": "Redacta borrador",
+     "h": false
+    },
+    {
+     "c": 2,
+     "t": "Saca conclusiones",
+     "h": true
+    },
+    {
+     "c": 2,
+     "t": "Aprueba el envío",
+     "h": true
+    },
+    {
+     "c": 1,
+     "t": "Archiva por cuenta",
+     "h": false
+    }
+   ],
+   "pie": "El acceso a cada plataforma depende de sus permisos y de su API."
   },
   {
    "tipo": "flujo",
@@ -85,49 +130,56 @@
    "pie": "Decide una persona: El especialista interpreta y recomienda; no se envía sin revisar."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Calendario y programación de publicaciones",
-     "Se publica a ráfagas, sin aprobación clara y entrando en cada red por separado.",
-     "El responsable aprueba cada pieza y puede detener la cola."
-    ],
-    [
-     "Panel de rentabilidad por cliente o proyecto",
-     "Hay clientes que consumen más horas de las que pagan y no se sabe cuáles.",
-     "Dirección interpreta antes de actuar con el cliente."
-    ],
-    [
-     "Alta de cliente y expediente al ganar una venta",
-     "Cuando se gana un cliente, carpetas, ficha contable y tareas se crean a destiempo.",
-     "El responsable de cuenta confirma alcance y envía la bienvenida."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 12-informe-direccion: Calcula los indicadores del último mes, los compara con el anterior, dispara alertas por umbral y genera PDF y Excel. En la ejecución: 7.238,00 € ventas del mes · -20,3% frente al mes anterior · 3 alertas. Decir en voz alta: Indicadores y umbrales de ejemplo, a acordar con cada cliente. Las alertas señalan desviaciones; no explican las causas. Texto generado por plantillas, sin modelo de lenguaje. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 12 · datos ficticios",
    "titulo": "Informe mensual de dirección",
    "imagen": "../img/12-informe-direccion-res.png",
    "puntos": [
-    "Indicadores, alertas y documento generado. Las conclusiones las escribís vosotros.",
+    "Indicadores, alertas y documento generado. Las conclusiones las escribes tú.",
     "2 filas excluidas"
    ],
    "pie": "Datos ficticios. Límite: Indicadores y umbrales de ejemplo, a acordar con cada cliente."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Calendario y programación de publicaciones: decide una persona: El responsable aprueba cada pieza y puede detener la cola. Panel de rentabilidad por cliente o proyecto: decide una persona: Dirección interpreta antes de actuar con el cliente. Alta de cliente y expediente al ganar una venta: decide una persona: El responsable de cuenta confirma alcance y envía la bienvenida. Borradores de contenido a partir de material propio: decide una persona: Un experto firma el contenido final.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Informe de campañas con datos de varias plataformas",
+     "x": 0.7954545454545454,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Calendario y programación de publicaciones",
+     "x": 1.0,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Panel de rentabilidad por cliente o proyecto",
+     "x": 0.6818181818181818,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Alta de cliente y expediente al ganar una venta",
+     "x": 0.9090909090909091,
+     "y": 0.36363636363636354
+    },
+    {
+     "t": "Borradores de contenido a partir de material propio",
+     "x": 0.5681818181818181,
+     "y": 0.36363636363636354
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +192,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.800",
-     "t": "€ de implantación, desde; terceros 10 a 60 €/mes"
+     "n": "2.800 €",
+     "t": "de implantación, desde; terceros 10 a 60 €/mes"
     }
    ],
    "pie": "25 informes a 2,5 horas son más de 60 horas al mes; aun dejando 30 minutos de análisis, la diferencia es relevante. Cifras propias, no de clientes; coste hora supuesto: 26 €. Sin IVA."
@@ -168,7 +220,7 @@
      "La agencia suele actuar como encargada del tratamiento"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

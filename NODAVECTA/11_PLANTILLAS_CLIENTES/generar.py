@@ -25,6 +25,8 @@ TERCEROS = 25
 EVITABLE_H, EVITABLE_EUR = 6, 22   # horas extra de cierre pagadas y su coste
 IVA = 0.21
 ORDEN_CRIT = [c['id'] for c in CRIT]
+# En las plantillas en blanco, la persona de Nodavecta ya viene puesta; los ejemplos siguen siendo ficticios.
+PERSONA = {'Responsable en Nodavecta': NEG['empresa']['responsable'], 'Firma Nodavecta': NEG['empresa']['responsable']+' (firma)'}
 # ops/mes, min manual, min auto, % excepciones, min por excepción, inversión, terceros/mes, puntuaciones
 PROCESOS = [
  ('p1','Captura y registro de facturas de proveedor',420,6,1.5,15,5, None,TERCEROS,(5,3,4,4,5,4,None,3,3)),
@@ -116,7 +118,8 @@ def render(txt, d, ejemplo):
         elif l.startswith('%E'):
             if not ejemplo: continue
             l = l[3:]
-        l = CAMPO.sub((lambda m: m.group(2).format(**d)) if ejemplo else (lambda m: f'[{m.group(1).upper()}]'), l)
+        l = CAMPO.sub((lambda m: m.group(2).format(**d)) if ejemplo else
+                      (lambda m: PERSONA.get(m.group(1), f'[{m.group(1).upper()}]')), l)
         out.append(l)
     return '\n'.join(out)
 

@@ -3114,7 +3114,7 @@
     "Recordatorio previo",
     "Lista de espera para huecos anulados"
    ],
-   "ejemplo": "EJEMPLO FICTICIO: «¿tenéis el viernes por la tarde para la revisión?» recibe dos huecos y la cita se crea al responder «el de las 17:30».",
+   "ejemplo": "EJEMPLO FICTICIO: «¿hay hueco el viernes por la tarde para la revisión?» recibe dos huecos y la cita se crea al responder «el de las 17:30».",
    "demo": null,
    "indice": {
     "frecuencia": 5,

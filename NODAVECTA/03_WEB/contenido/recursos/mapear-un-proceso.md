@@ -7,6 +7,7 @@ cluster: metodo
 keyword: mapear un proceso
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: excepciones-en-automatizacion,que-automatizar-primero,errores-al-automatizar
 ---
 Mapear un proceso es escribir, paso a paso, qué lo inicia, qué se hace, quién decide, qué sistemas se usan, dónde se atasca y cómo termina. No necesitas BPMN ni un programa especial: una pizarra o una tabla bastan. Lo que importa es describir **lo que ocurre**, no lo que dice el procedimiento.
@@ -99,7 +100,35 @@ Anota las dos versiones sin decidir cuál es la correcta. Después, con datos, s
 
 Márcalo con un interrogante y busca a quien lo pidió. Puede venir de una obligación, de un cliente concreto o de un problema que ya no existe. Solo se elimina cuando alguien con autoridad confirma que no hace falta.
 
-## Límites
+## Plantilla de una fila por paso
+
+Para no depender de la memoria, lleva a la sesión una tabla con estas columnas y rellénala en voz alta: número, disparador, quién, sistema, dato de entrada, dato de salida, condición de desvío, minutos de trabajo y espera. Si una celda queda vacía, anota «no lo sabemos». Es un resultado válido y se resuelve después mirando registros del sistema o preguntando a otra persona.
+
+## El caso raro que descubre reglas
+
+Cuando ya tengas el camino normal, somételo a casos incómodos. Para el ejemplo del presupuesto, pregunta:
+
+- ¿Qué pasa si el cliente pide algo que no está en la tarifa?
+- ¿Y si llega un domingo?
+- ¿Y si el mismo cliente escribe dos veces?
+- ¿Y si el comercial está de baja?
+- ¿Y si la dirección no contesta en dos días?
+
+Cada respuesta que empiece por «depende» o «ya lo vemos» es una regla pendiente. Anótala con un responsable de decidirla. No hace falta cerrarlas en la sesión, pero sí antes de construir.
+
+## Medir sin vigilar a nadie
+
+Los minutos del mapa suelen ser estimaciones. Para comprobar los dos o tres pasos que pesan, basta con que quien los ejecuta anote hora de inicio y fin de diez casos. Explica para qué sirve y deja que vea la tabla. Si la media medida es muy distinta de la estimada, usa la medida y anota la diferencia: suele señalar esperas internas que nadie contaba como parte de la tarea.
+
+## Calcular la ganancia del mapa propuesto
+
+Con las dos versiones, calcula el ahorro antes de elegir herramienta. En el ejemplo, pasar de 39 a 16 minutos por solicitud ahorra 23 minutos. Con 40 solicitudes al mes (supuesto) son 920 minutos, **15,3 horas**. Fíjate en que parte del ahorro viene de un formulario con campos obligatorios, que no necesita desarrollo. Separa en la tabla lo que se consigue organizando de lo que requiere construir: a veces lo primero ya justifica parar ahí.
+
+## Cómo guardar el resultado
+
+Guarda el mapa donde se vea y ponle fecha y versión. Cuando cambie un paso, se cambia el mapa antes que el flujo automatizado. Si nadie lo actualiza, en un año describirá una empresa que ya no existe y la próxima automatización partirá de supuestos falsos.
+
+## Lo que un mapa no cuenta
 
 Un mapa es una foto de un momento con pocos casos. Los procesos estacionales (cierre fiscal, matrículas) piden volver en otra época. Tampoco revela por sí solo por qué existe un paso; a veces hay una obligación detrás que conviene confirmar antes de eliminarlo.
 

@@ -3,16 +3,45 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Agencias de compraventa y alquiler que compiten por responder antes y mantener la cartera al día. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Contestar en minutos y no perder a quien ya preguntó.",
+   "notas": "Agencias de compraventa y alquiler que compiten por responder antes y mantener la cartera al día. Abrir preguntando qué situación te suena más. Propuesta de valor: Contestar en minutos y no perder a quien ya preguntó.",
    "kicker": "Automatización por sector",
    "titulo": "Inmobiliarias",
    "sub": "El comprador que escribe a las diez de la noche recibe respuesta y hora de visita."
   },
   {
+   "tipo": "embudo",
+   "notas": "Pedir cuántos contactos entraron el mes pasado y cuántos llegaron a visita. Si no lo saben, ese es el primer trabajo. Es un escenario típico, no un cliente real.",
+   "kicker": "Inmobiliarias · escenario típico",
+   "titulo": "Cada escalón pierde interesados",
+   "niveles": [
+    {
+     "t": "Contacto de portal",
+     "d": "Llega de noche y espera al día siguiente"
+    },
+    {
+     "t": "Primera respuesta",
+     "d": "Otra agencia contesta antes"
+    },
+    {
+     "t": "Visita",
+     "d": "Se propone sin confirmar y no aparece"
+    },
+    {
+     "t": "Seguimiento",
+     "d": "Nadie vuelve a llamar tras la visita"
+    },
+    {
+     "t": "Firma",
+     "d": "Papeles y desplazamientos de más"
+    }
+   ],
+   "pie": "Escalones típicos, sin cifras: las proporciones las pone tu propio historial."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Solicitudes de portales contestadas tarde; Demandas que no se cruzan con nuevas captaciones; Hojas de visita y contratos en papel; Anuncios desactualizados. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Solicitudes de portales contestadas tarde; Demandas que no se cruzan con nuevas captaciones; Hojas de visita y contratos en papel; Anuncios desactualizados. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "Cuatro fugas entre el portal y la firma",
    "puntos": [
     {
      "t": "Respuesta tardía",
@@ -30,26 +59,8 @@
      "t": "Anuncios atrasados",
      "d": "Llamadas por inmuebles que ya no están"
     }
-   ]
-  },
-  {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Respuesta inicial inmediata con visita propuesta; Cruce de demandas y altas; Firma electrónica de documentos; Publicación desde una única ficha.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "El contacto del portal espera al día siguiente",
-    "La captación nueva no se cruza con demandas",
-    "La hoja de visita se archiva en papel",
-    "Cada portal se actualiza a mano"
    ],
-   "despues": [
-    "Acuse y visita propuesta al momento",
-    "Cruce automático al dar de alta",
-    "Firma electrónica y archivo",
-    "Una ficha publica en todos"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "forma": "rejilla"
   },
   {
    "tipo": "flujo",
@@ -85,35 +96,6 @@
    "pie": "Decide una persona: El agente decide la visita y toda negociación."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Cruce de demandas y ofertas de inmuebles o vehículos",
-     "Entra un producto que encaja con alguien que preguntó hace semanas y nadie lo relaciona.",
-     "El agente decide cada envío."
-    ],
-    [
-     "Firma electrónica y archivo del documento firmado",
-     "Los contratos se imprimen, se firman, se escanean y el ejemplar final se pierde.",
-     "Una persona autorizada revisa antes de enviar y decide la validez del procedimiento."
-    ],
-    [
-     "Actualización de catálogo en web y marketplaces",
-     "Precios y disponibilidad difieren entre la web, el marketplace y la tienda.",
-     "El responsable de producto aprueba cambios sensibles."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 08-crm: Importa los contactos, los une por email, puntúa, asigna etapa y crea la siguiente tarea con fecha. En la ejecución: 4 contactos · 3 cualificados · 4 tareas con fecha. Decir en voz alta: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API. Puntuación de ejemplo con reglas fijas, no predictiva. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 08 · datos ficticios",
@@ -126,8 +108,44 @@
    "pie": "Datos ficticios. Límite: CRM de demostración en SQLite; en un cliente se conecta a su CRM por API."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Cruce de demandas y ofertas de inmuebles o vehículos: decide una persona: El agente decide cada envío. Firma electrónica y archivo del documento firmado: decide una persona: Una persona autorizada revisa antes de enviar y decide la validez del procedimiento. Actualización de catálogo en web y marketplaces: decide una persona: El responsable de producto aprueba cambios sensibles. Archivo de correos y adjuntos en el expediente: decide una persona: El responsable del expediente confirma asignaciones dudosas y qué es confidencial.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Respuesta a solicitudes de portales inmobiliarios",
+     "x": 0.6818181818181818,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Cruce de demandas y ofertas de inmuebles o vehículos",
+     "x": 0.6818181818181818,
+     "y": 0.45454545454545453
+    },
+    {
+     "t": "Firma electrónica y archivo del documento firmado",
+     "x": 0.6818181818181818,
+     "y": 0.5454545454545455
+    },
+    {
+     "t": "Actualización de catálogo en web y marketplaces",
+     "x": 0.3409090909090909,
+     "y": 0.7272727272727273
+    },
+    {
+     "t": "Archivo de correos y adjuntos en el expediente",
+     "x": 0.45454545454545453,
+     "y": 0.45454545454545453
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +158,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "2.400",
-     "t": "€ de implantación, desde; terceros 10 a 40 €/mes"
+     "n": "2.400 €",
+     "t": "de implantación, desde; terceros 10 a 40 €/mes"
     }
    ],
    "pie": "Si la automatización permite atender una sola operación más al año, la comisión puede superar la inversión de un piloto; es un escenario posible, no una promesa. Cifras propias, no de clientes; coste hora supuesto: 20 €. Sin IVA."
@@ -168,7 +186,7 @@
      "Condiciones de uso de cada portal"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

@@ -21,7 +21,11 @@ class Herramientas:
     def __init__(self, ctx):
         self.ctx = ctx
         self.clientes = leer_csv(ctx.entrada / 'clientes.csv')
-        self.stock = {f['sku'].upper(): f for f in leer_csv(ctx.entrada / 'stock.csv')}
+        stock = leer_csv(ctx.entrada / 'stock.csv')
+        for nombre, filas, cols in (('clientes.csv', self.clientes, ('codigo', 'nombre', 'contrato')), ('stock.csv', stock, ('sku', 'nombre', 'unidades'))):
+            if filas and not set(cols) <= filas[0].keys():
+                raise EntradaInvalida(f'{nombre} necesita las columnas {", ".join(cols)}')
+        self.stock = {f['sku'].upper(): f for f in stock}
         self.indice = cargar_motor('07-asistente-documental').construir_indice(ctx.entrada, ctx)
 
     def buscar_documentos(self, consulta):

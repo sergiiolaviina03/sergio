@@ -12,6 +12,7 @@ from urllib.parse import urlparse, parse_qs
 import nucleo as N
 
 MAX = 20 * 1024 * 1024
+MAX_RESTAURAR = 200 * 1024 * 1024   # una base real puede crecer más que un CSV
 CSS = """*{box-sizing:border-box}body{margin:0;font:14px/1.5 Inter,system-ui,Arial,sans-serif;background:#F5F2EB;color:#0E1726;display:flex;min-height:100vh}
 nav{width:200px;background:#0E1726;padding:18px 0;flex:none}nav b{display:block;color:#fff;font-size:18px;padding:0 18px 12px}nav a{display:block;color:#c9cfdd;padding:5px 18px;text-decoration:none}
 nav a.on{background:#2440E6;color:#fff}main{flex:1;padding:24px 30px;min-width:0}h1{margin:0 0 14px;font-size:22px}h2{font-size:15px;margin:22px 0 8px}
@@ -39,6 +40,7 @@ class App(ThreadingHTTPServer):
 
 class H(BaseHTTPRequestHandler):
     server_version, sys_version, con = 'Nodavecta', '', None
+    timeout = 30   # corta conexiones que no terminan de enviar
     def log_message(self, *a): pass
 
     # ----- utilidades -----
@@ -48,7 +50,7 @@ class H(BaseHTTPRequestHandler):
         if self.con: self.con.commit()   # confirmar antes de responder
         self.send_response(code)
         for k, v in [('Content-Type', ctype), ('Content-Length', str(largo)), ('X-Content-Type-Options', 'nosniff'), ('X-Frame-Options', 'DENY'),
-                     ('Referrer-Policy', 'same-origin'), ('Cache-Control', 'no-store'),
+                     ('Referrer-Policy', 'same-origin'), ('Cache-Control', 'no-store'), ('Cross-Origin-Resource-Policy', 'same-origin'),
                      ('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"), *extra]:
             self.send_header(k, v)
         if self.nueva_cookie: self.send_header('Set-Cookie', f'sid={self.sid}; HttpOnly; SameSite=Strict; Path=/')
@@ -81,10 +83,18 @@ class H(BaseHTTPRequestHandler):
         self.despachar('GET', {}, {})
 
     def do_POST(self):
+        try: self.post()
+        except (BrokenPipeError, ConnectionResetError, TimeoutError): self.close_connection = True
+        except Exception as e:   # multipart malformado, URL imposible…
+            print(f'ERROR {type(e).__name__}: {e}', file=sys.stderr); self.close_connection = True
+            self.enviar('Petición no válida', 400, 'text/plain; charset=utf-8')
+
+    def post(self):
         if not self.preparar(): return self.enviar('Host no permitido', 403, 'text/plain; charset=utf-8')
         try: n = int(self.headers.get('Content-Length', '0'))
         except ValueError: n = -1
-        if not 0 <= n <= MAX:
+        tope = MAX_RESTAURAR if self.path == '/datos/restaurar' else MAX
+        if not 0 <= n <= tope:
             self.close_connection = True
             return self.enviar('Petición demasiado grande', 413, 'text/plain; charset=utf-8')
         body = self.rfile.read(n); ctype = self.headers.get('Content-Type', ''); datos, ficheros = {}, {}
@@ -103,11 +113,15 @@ class H(BaseHTTPRequestHandler):
         self.despachar('POST', datos, ficheros)
 
     def despachar(self, metodo, datos, ficheros):
-        url = urlparse(self.path); partes = [x for x in url.path.split('/') if x]
+        try: url = urlparse(self.path)
+        except ValueError: return self.enviar('Dirección no válida', 400, 'text/plain; charset=utf-8')
+        partes = [x for x in url.path.split('/') if x]
         q = {k: v[0] for k, v in parse_qs(url.query).items()}
         con = self.con = N.conectar(self.server.bd)
         try:
             with con:   # transacción: confirma o deshace
+                # cada escritura toma el bloqueo antes de comprobar el estado (evita añadir líneas a un presupuesto ya enviado)
+                if metodo == 'POST' and partes[:1] != ['datos']: con.execute('BEGIN IMMEDIATE')
                 self.ruta(con, metodo, partes, q, datos, ficheros)
         except N.Error as e:
             con.rollback(); self.pagina('No se pudo completar', f'<div class="err">{h(e)}</div><p>Usa «atrás» en el navegador para corregirlo.</p>', 400)
@@ -151,7 +165,7 @@ class H(BaseHTTPRequestHandler):
         if v is None: return ''
         if campo['t'].startswith('ref:'): return h(refs[campo['n']].get(v, v))
         if campo['t'] == 'fecha': return h(N.fecha_es(v))
-        if campo['t'] == 'num': return h(N.eur(v)) if campo['n'] in ('valor', 'precio', 'cuota', 'coste_variable') else f'{v:g}'
+        if campo['t'] == 'num': return h(N.eur(v)) if campo['n'] in ('valor', 'precio', 'cuota', 'coste_variable') else dec(v)
         return h(v)
 
     def entidad(self, con, m, ent, resto, q, d, f):
@@ -245,7 +259,7 @@ class H(BaseHTTPRequestHandler):
             return self.descarga(N.pdf_de_html(N.html_presupuesto(con, i, self.server.demo)), f'{p["numero"]}.pdf', 'application/pdf')
         b = p['estado'] == 'borrador'
         def post(accion, dentro): return f'<form method="post" action="/presupuestos/{i}/{accion}" style="display:inline">{self.csrf()}{dentro}</form>'
-        filas = [[h(l['concepto']), f'{l["cantidad"]:g}', N.eur(l['precio']), N.eur(l['importe']), post('quitar', f'<input type="hidden" name="linea" value="{l["id"]}"><button class="sec">Quitar</button>') if b else ''] for l in p['lineas']]
+        filas = [[h(l['concepto']), dec(l['cantidad']), N.eur(l['precio']), N.eur(l['importe']), post('quitar', f'<input type="hidden" name="linea" value="{l["id"]}"><button class="sec">Quitar</button>') if b else ''] for l in p['lineas']]
         acc = f'<a class="btn" href="/presupuestos/{i}/pdf">Descargar PDF</a>' + ''.join(post('estado', f'<input type="hidden" name="estado" value="{e}"><button class="sec">Marcar como {e}</button>') for e in N.TRANSICIONES[p['estado']]) + (post('borrar', '<button class="peligro">Borrar borrador</button>') if b else '')
         cuerpo = f'<div class="acc">{acc}</div><p>{h(clientes.get(p["cliente_id"]))} · {h(N.fecha_es(p["fecha"]))} · estado: <b>{h(p["estado"])}</b></p>'
         cuerpo += self.tabla(['Concepto', 'Cantidad', 'Precio', 'Importe', ''], filas)
@@ -260,7 +274,7 @@ class H(BaseHTTPRequestHandler):
         filas = []
         for r in N.rentabilidad(con):
             pct = '' if r['margen_pct'] is None else f'<span class="{"mal" if r["margen_pct"] < 0 else ""}">{r["margen_pct"]:.0f} %</span>'
-            filas.append([h(r['nombre']), h(r['cliente']), N.eur(r['precio']), f'{r["horas_previstas"] or 0:g}', f'{r["reales"]:g}', '' if r['desviacion'] is None else f'{r["desviacion"]:+.0f} %', N.eur(r['coste']), N.eur(r['margen']), pct, '' if r['por_hora'] is None else N.eur(r['por_hora'])])
+            filas.append([h(r['nombre']), h(r['cliente']), N.eur(r['precio']), dec(r['horas_previstas'] or 0), dec(r['reales']), '' if r['desviacion'] is None else f'{r["desviacion"]:+.0f} %', N.eur(r['coste']), N.eur(r['margen']), pct, '' if r['por_hora'] is None else N.eur(r['por_hora'])])
         self.pagina('Rentabilidad por proyecto', f'<p>Coste de la hora propia: {h(N.ajustes(con)["coste_hora"])} € (Ajustes). Coste = horas reales × coste hora + terceros. En proyectos en curso el margen es provisional.</p>'
                     + self.tabla(['Proyecto', 'Cliente', 'Precio', 'H. previstas', 'H. reales', 'Desviación', 'Coste', 'Margen', 'Margen %', '€/hora'], filas))
 
@@ -282,10 +296,12 @@ class H(BaseHTTPRequestHandler):
             if d.get('confirmo') != 'si': raise N.Error('Marca la casilla de confirmación')
             previa = N.restaurar(self.server.bd, f.get('archivo', b''), self.server.copias)
             return self.pagina('Datos y copias', f'<div class="ok">Restaurado. El estado anterior quedó en {h(previa)}</div>')
-        self.pagina('Datos y copias', f'<p>Base de datos: <code>{h(self.server.bd)}</code></p><h2>Copia de seguridad</h2><form method="post" action="/datos/copia">{self.csrf()}<button>Descargar copia</button></form>'
+        self.pagina('Datos y copias', f'<p>Base de datos: <code>{h(self.server.bd.relative_to(N.ROOT) if self.server.bd.is_relative_to(N.ROOT) else self.server.bd)}</code></p><h2>Copia de seguridad</h2><form method="post" action="/datos/copia">{self.csrf()}<button>Descargar copia</button></form>'
                     f'<p>La copia contiene datos personales y no va cifrada: guárdala en un soporte cifrado.</p><h2>Restaurar</h2><form class="f" method="post" action="/datos/restaurar" enctype="multipart/form-data">{self.csrf()}'
                     '<label>Archivo .db<input type="file" name="archivo" accept=".db" required></label><label><input type="checkbox" name="confirmo" value="si" required> Sustituye TODOS los datos actuales</label><button class="peligro">Restaurar</button></form>'
                     '<h2>CSV</h2><p>Cada listado tiene exportación e importación propias.</p>')
+
+def dec(x): return f'{x:g}'.replace('.', ',')
 
 def hoy_iso(): return dt.date.today().isoformat()
 

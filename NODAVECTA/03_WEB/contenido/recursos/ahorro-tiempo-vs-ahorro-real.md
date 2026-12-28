@@ -7,6 +7,7 @@ cluster: priorizacion-y-retorno
 keyword: ahorro real automatización
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: calcular-roi-automatizacion,coste-tareas-manuales,contratar-consultoria-automatizacion
 ---
 Liberar 30 horas al mes no significa gastar 30 horas menos de sueldo. Mientras la plantilla sea la misma, la nómina es la misma. El tiempo se convierte en dinero solo si sustituye un gasto que dejas de hacer o si se dedica a algo que genera ingresos o evita pérdidas. Lo demás es capacidad disponible: valiosa, pero no es caja.
@@ -94,7 +95,40 @@ Lo tiene, pero distinto. Puede reducir rotación o mejorar la atención, y eso s
 
 Puedes: compara el coste recurrente con lo que estás dispuesto a pagar por tener esa capacidad. Es una decisión de gestión legítima, como contratar un seguro, siempre que no la presentes como un retorno.
 
-## Límites
+## Comprueba que las horas son un bloque utilizable
+
+Treinta horas repartidas en 600 fragmentos de tres minutos no equivalen a treinta horas seguidas. Antes de prometer un destino, mira cómo se reparte el tiempo liberado. Si son minutos sueltos a lo largo del día, lo realista es menos interrupciones y menos errores, no una tarea nueva. Si se concentran, por ejemplo una mañana entera a fin de mes, sí se puede planificar otra cosa en ese hueco.
+
+Una forma práctica: pide a la persona afectada que señale qué bloque de su semana desaparecería. Si no puede señalar ninguno, anota las horas como «capacidad dispersa» y no las conviertas en ingresos.
+
+## Cuándo la capacidad se convierte en ventas
+
+El ejemplo de la gestoría supone que hay demanda. Hazte tres preguntas antes de contar con ella:
+
+1. ¿Hay clientes o pedidos que hoy rechazas o retrasas por falta de tiempo?
+2. ¿La persona cuyo tiempo se libera sabe hacer el trabajo que genera ese ingreso?
+3. ¿Existe otro cuello de botella que impida vender más (espacio, proveedor, cobro)?
+
+Si alguna respuesta es no, el escenario de ingresos no está justificado. En el ejemplo, cinco clientes nuevos a 90 € tienen además un coste de atenderlos que no se ha restado: si cada uno exige 4 horas al mes, son 20 de las 30 horas liberadas.
+
+## Una ficha para la dirección
+
+| Pregunta | Respuesta de ejemplo |
+|---|---|
+| Horas que se liberan | 30 al mes |
+| ¿Se concentran en bloques? | Sí, la primera semana |
+| Destino | Seguimiento de clientes pendientes |
+| Gasto que desaparece | Ninguno |
+| Ingreso posible y condición | 5 clientes, si los captamos |
+| Indicador y fecha | Clientes nuevos a 3 meses |
+
+Rellenarla en quince minutos obliga a decir en voz alta qué se espera. Muchos proyectos que sobre el papel «ahorran» se vuelven claramente defendibles, o claramente prescindibles, con estas seis líneas.
+
+## Qué decir al equipo
+
+Explica antes de empezar qué se hará con el tiempo. Si la respuesta es «reducir horas extra», dilo; si es «atender mejor», dilo. La incertidumbre hace que la gente proteja la tarea manual, informe mal los tiempos o mantenga una hoja paralela. Un destino claro y honesto es también lo que permite medir bien después.
+
+## Beneficios que no caben aquí
 
 El enfoque no sirve para todos los beneficios: seguridad, experiencia del cliente o trazabilidad no se convierten limpiamente en euros. Y algunas mejoras solo pagan cuando el volumen crece. Aun así, conviene escribir qué creces esperas para poder contrastarlo.
 

@@ -15,11 +15,11 @@ aviso: Cifras SIMULADAS con hipótesis declaradas. No se promete ningún ahorro.
 | Coste evitado | Horas extra, refuerzos o contrataciones que no hacen falta | Sí, si de verdad se evitan |
 | Riesgo reducido | Menos errores, recargos, pagos duplicados, plazos perdidos | A veces, y de forma irregular |
 
-Quien le presenta las horas liberadas como ahorro le está contando la mitad.
+Quien te presenta las horas liberadas como ahorro te está contando la mitad.
 
 ## Calcular el coste actual
 
-**Coste mensual de una tarea = veces al mes × minutos por vez ÷ 60 × coste hora.** El coste hora incluye salario y cotizaciones, no solo el neto. Puede usar la [calculadora de ahorro](https://nodavecta.es/herramientas/calculadora-ahorro/).
+**Coste mensual de una tarea = veces al mes × minutos por vez ÷ 60 × coste hora.** El coste hora incluye salario y cotizaciones, no solo el neto. Puedes usar la [calculadora de ahorro](https://nodavecta.es/herramientas/calculadora-ahorro/).
 
 | Tarea (SIMULADA) | Veces/mes | Min. hoy | Min. después | €/h | Liberado al mes |
 |---|---|---|---|---|---|
@@ -29,7 +29,7 @@ Quien le presenta las horas liberadas como ahorro le está contando la mitad.
 | Consolidar hojas de varias sedes | 30 | 30 | 4 | 21 | 273 € |
 | Controlar vencimientos de contratos | 15 | 20 | 4 | 24 | 96 € |
 
-Estas hipótesis son ejemplos de nuestro catálogo. Sustitúyalas por sus mediciones: basta una semana con un cronómetro.
+Estas hipótesis son ejemplos de nuestro catálogo. Sustitúyelas por tus mediciones: basta una semana con un cronómetro.
 
 ## La cuenta completa: restar antes de celebrar
 
@@ -62,14 +62,14 @@ De 118 automatizaciones estimadas (horas liberadas menos licencias, frente al pu
 | Sin mantenimiento | unos 14 meses | 10 |
 | Con 120 €/mes de mantenimiento cada una | unos 24 meses | 59, incluidas 14 que nunca la recuperan |
 
-El mantenimiento suele cubrir varios flujos a la vez, así que la realidad queda entre ambas filas. En cualquier caso, **ninguna promesa de retorno rápido es seria sin medir su caso**. Nuestras demostraciones prueban que el mecanismo funciona, no que a usted le salga rentable.
+El mantenimiento suele cubrir varios flujos a la vez, así que la realidad queda entre ambas filas. En cualquier caso, **ninguna promesa de retorno rápido es seria sin medir tu caso**. Nuestras demostraciones prueban que el mecanismo funciona, no que a ti te salga rentable.
 
 ## Ocho formas de recortar antes de automatizar
 
 1. Eliminar informes que nadie lee.
 2. Dejar de registrar dos veces el mismo dato.
 3. Pedir los documentos en un formato único y por un solo canal.
-4. Usar las funciones que ya paga (bancos, programa de facturación, hojas).
+4. Usar las funciones que ya pagas (bancos, programa de facturación, hojas).
 5. Fijar plantillas de respuesta y reglas de aprobación por escrito.
 6. Dar de baja licencias sin uso.
 7. Acordar plazos internos para que las urgencias no sean la norma.
@@ -79,9 +79,9 @@ Cuestan poco y, a menudo, dejan el proceso listo para automatizar lo que quede.
 
 ## Factura electrónica: aproveche el cambio
 
-El Real Decreto 238/2026 hará obligatoria la factura electrónica entre empresarios: desde el 6 de octubre de 2027 para quienes superen 8 millones de euros de volumen de operaciones y desde el 6 de octubre de 2028 para el resto. La adaptación a Verifactu también se fijó antes del 6 de octubre de 2028. Los calendarios han cambiado varias veces: confírmelos con su gestoría. No invierta en una solución de lectura de PDF como si el formato actual fuera a durar siempre.
+El Real Decreto 238/2026 hará obligatoria la factura electrónica entre empresarios: desde el 6 de octubre de 2027 para quienes superen 8 millones de euros de volumen de operaciones y desde el 6 de octubre de 2028 para el resto. La adaptación a Verifactu también se fijó antes del 6 de octubre de 2028. Los calendarios han cambiado varias veces: confírmalos con tu gestoría. No inviertas en una solución de lectura de PDF como si el formato actual fuera a durar siempre.
 
-Sobre ayudas: no hemos confirmado convocatorias abiertas y no contamos con ninguna en los cálculos. Compruebe la sede oficial antes de dar por hecha una subvención.
+Sobre ayudas: no hemos confirmado convocatorias abiertas y no contamos con ninguna en los cálculos. Comprueba la sede oficial antes de dar por hecha una subvención.
 
 ## Hoja de trabajo
 
@@ -92,4 +92,4 @@ Sobre ayudas: no hemos confirmado convocatorias abiertas y no contamos con ningu
 | …… | …… | …… | …… | …… | …… |
 
 > [!CTA]
-> El [Diagnóstico NODA](https://nodavecta.es/precios/) (550 €) puntúa hasta cinco procesos con sus números y puede concluir que no debe automatizar. [Contacto](https://nodavecta.es/contacto/).
+> El [Diagnóstico NODA](https://nodavecta.es/precios/) (550 €) puntúa hasta cinco procesos con sus números y puede concluir que no debes automatizar. [Contacto](https://nodavecta.es/contacto/).

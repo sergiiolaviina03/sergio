@@ -26,7 +26,9 @@ Antes del primer presupuesto real: completar titular, NIF y domicilio en **Ajust
 
 ## Seguridad y límites
 
-- Solo escucha en `127.0.0.1`; comprueba la cabecera Host; CSRF y escape de HTML.
+- Solo escucha en `127.0.0.1`; comprueba las cabeceras Host y Origin; CSRF y escape de HTML.
+- La base y las copias se crean con permisos de solo propietario (Linux y macOS; en Windows depende de la carpeta).
+- Restaurar valida tipos, fechas y estados antes de sustituir nada. La importación CSV admite hasta 20.000 filas por archivo.
 - **No tiene contraseña ni usuarios:** cualquier persona o programa con acceso a tu equipo puede entrar. No exponerla en red ni con túneles. Usar el equipo con bloqueo y disco cifrado.
 - La base y las copias no van cifradas. `.gitignore` las excluye; no copiarlas a carpetas públicas.
 - Pensada para una persona. No es un programa de facturación: las facturas (Verifactu incluido) deben salir de un software homologado.
@@ -38,7 +40,7 @@ Antes del primer presupuesto real: completar titular, NIF y domicilio en **Ajust
 python3 -m unittest discover -s tests
 ```
 
-Capturas de la demo en `07_CAPTURAS_REALES/sistema/`.
+Capturas de la demo en `07_CAPTURAS_REALES/sistema/`; se regeneran con `python3 _sistema/construir.py` (o `node capturar.js URL` con la demo en marcha).
 
 ## Migrar a HubSpot, Holded u Odoo
 

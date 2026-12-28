@@ -314,5 +314,22 @@ for r in res.iter_rows():
         c.font = Font(name='Inter', size=10, bold=c.row == 1, color='FFFFFF' if c.row == 1 else '000000'); c.alignment = Alignment(vertical='top', wrap_text=True, horizontal='left')
         if c.row == 1: c.fill = H
 res.page_setup.orientation = 'landscape'; res.page_setup.paperSize = 9; res.page_setup.fitToWidth = 1; res.sheet_properties.pageSetUpPr.fitToPage = True
+# Inventario de artículos: medido sobre los .md en cada generación
+cuerpos = {f.stem: f.read_text().split('\n---\n', 1)[1] for f in sorted((ROOT/'03_WEB/contenido/recursos').glob('*.md'))}
+inv = []
+for s, t in cuerpos.items():
+    entrantes = sum(f'](/recursos/{s}/' in o for k, o in cuerpos.items() if k != s)
+    inv.append([ARTS[s]['titulo'], f'/recursos/{s}/', ARTS[s].get('autor', ''), len(t.split()),
+                len(re.findall(r'\]\(/', t)), entrantes, len(set(re.findall(r'https?://[^\s)]+', t))),
+                dt.date.fromisoformat(ARTS[s]['fecha'])])
+wa = wb.create_sheet('Artículos')
+hoja(wa, ['Artículo','URL','Autor','Palabras','Enlaces internos','Artículos que lo enlazan','Fuentes externas','Fecha'], inv, [52,52,22,10,16,22,16,12])
+for c in wa['H'][1:]: c.number_format = 'dd/mm/yyyy'
+m = len(inv) + 1
+for k, v in [('Artículos', f"=COUNTA('Artículos'!A2:A{m})"), ('Palabras en artículos', f"=SUM('Artículos'!D2:D{m})"),
+             ('Palabras por artículo (media)', f"=ROUND(AVERAGE('Artículos'!D2:D{m}),0)"), ('Artículos sin fuentes externas', f"=COUNTIF('Artículos'!G2:G{m},0)")]:
+    res.insert_rows(res.max_row); r = res.max_row - 1
+    res.cell(r, 1, k); res.cell(r, 2, v)
+    for c in res[r]: c.font = Font(name='Inter', size=10); c.alignment = Alignment(vertical='top', wrap_text=True, horizontal='left')
 wb.save(ROOT/'04_SEO/plan-seo.xlsx')
 print(len(rows), 'palabras;', len(cal), 'filas de calendario;', len({r['url'] for r in rows}), 'URL')

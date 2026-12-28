@@ -7,6 +7,7 @@ cluster: datos-y-documentos
 keyword: automatizar pedidos e inventario
 intencion: informativa
 fecha: 2026-12-28
+autor: Sergio Laviña Pérez
 relacionados: excepciones-en-automatizacion,idempotencia-y-reintentos,automatizar-informes
 ---
 Automatiza primero la entrada de pedidos y la actualización del stock con un único registro maestro. Después, los avisos de reposición. La compra automática, solo al final y con límites. Si el inventario del sistema no coincide con el de la estantería, ninguna automatización lo arreglará.
@@ -91,7 +92,7 @@ Mídelos antes. Automatizar la entrada reduce tecleo, pero si la diferencia de i
 
 Empieza por el canal más estructurado (tienda web) y deja el teléfono y el mensaje para el final. Durante las primeras semanas, concilia a diario pedidos recibidos con órdenes creadas y con expediciones. Si los tres totales no coinciden, para y revisa antes de seguir.
 
-## Preguntas habituales
+## ERP, lotes, devoluciones y cortes
 
 ### ¿Necesito un ERP?
 
@@ -123,7 +124,33 @@ Comprueba con el almacén:
 
 Anota quién hace cada comprobación y cada cuánto; una lista sin responsable deja de revisarse al segundo mes.
 
-## Límites
+## Calcular el stock de seguridad
+
+Si la demanda o el plazo varían, una cifra fija de colchón se queda corta o sobra. Una aproximación sencilla: stock de seguridad = (consumo máximo diario × plazo máximo) − (consumo medio × plazo medio). Ejemplo hipotético con los datos anteriores: consumo medio 12 y máximo 18 unidades; plazo medio 6 y máximo 9 días. Seguridad = 18 × 9 − 12 × 6 = 162 − 72 = **90 unidades**, y el punto de pedido sería 72 + 90 = **162**. Es prudente y puede inmovilizar dinero: revísalo con quien conoce al proveedor, porque unos pocos días de retraso excepcional no justifican cargar con ellos todo el año.
+
+## Unidades de medida
+
+El error más caro suele ser de unidades. Si el proveedor factura en cajas de 12 y el sistema cuenta unidades, un pedido de 10 puede convertirse en 120 piezas. Guarda para cada artículo la unidad de compra, la de venta y el factor de conversión, y muestra ambas en el borrador de pedido. Una regla de revisión: si la cantidad supera tres veces el consumo del plazo, pide confirmación.
+
+## Casos límite del pedido
+
+- Cambio o anulación cuando ya se está preparando: ¿quién gana?
+- Pedido con un artículo disponible y otro no: ¿envío parcial?
+- Cliente que repite el pedido porque no recibió confirmación.
+- Precio que cambia entre el pedido y la preparación.
+- Devolución de una unidad que llega dañada.
+
+Escribe la respuesta antes de automatizar. Lo que no esté decidido lo decidirá quien esté en el almacén ese día, cada vez de una forma.
+
+## Un recuento cíclico sencillo
+
+Clasifica artículos por valor y rotación. Cuenta los del grupo alto cada semana, el medio cada mes y el resto cada trimestre. Registra la diferencia y la causa. Si en un grupo se repite la causa «recepción», revisa el proceso de entrada antes que el inventario. Con cinco artículos diarios a 3 minutos son 15 minutos, unas 5 horas al mes con 20 días: una inversión pequeña comparada con vender lo que no hay. El envío de esa información a un informe se explica en [automatizar informes](/recursos/automatizar-informes/).
+
+## Qué hacer si el inventario no es fiable
+
+No automatices la compra sobre un stock equivocado. Haz primero un recuento completo de los artículos de más rotación, corrige el sistema y observa dos semanas. Si la diferencia vuelve a aparecer, hay un fallo de recepción, preparación o devoluciones que ningún software resolverá. Una tienda online puede seguir con [automatización para ecommerce](/recursos/automatizacion-para-ecommerce/).
+
+## Demanda irregular
 
 La fórmula supone demanda bastante regular; productos estacionales, de moda o de cola larga piden otro tratamiento y mucho juicio. No predice promociones ni rupturas del proveedor.
 

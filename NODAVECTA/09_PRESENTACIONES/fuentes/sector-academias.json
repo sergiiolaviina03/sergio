@@ -3,16 +3,83 @@
  "slides": [
   {
    "tipo": "portada",
-   "notas": "Centros de idiomas, oposiciones, refuerzo o formación profesional con matrículas y cuotas recurrentes. Abrir preguntando cuál de las próximas cuatro situaciones les suena más. Propuesta de valor: Septiembre sin desbordamiento y cuotas sin sustos.",
+   "notas": "Centros de idiomas, oposiciones, refuerzo o formación profesional con matrículas y cuotas recurrentes. Abrir preguntando qué situación te suena más. Propuesta de valor: Septiembre sin desbordamiento y cuotas sin sustos.",
    "kicker": "Automatización por sector",
    "titulo": "Academias y centros de formación",
    "sub": "Matrículas atendidas a tiempo y recibos que salen bien a la primera."
   },
   {
+   "tipo": "calendario",
+   "notas": "Preguntar qué mes se desborda la secretaría y qué se repite ese mes. Es un escenario típico, no un cliente real.",
+   "kicker": "Academias y centros de formación · escenario típico",
+   "titulo": "Un curso tiene picos previsibles",
+   "periodos": [
+    "sep",
+    "oct",
+    "nov",
+    "dic",
+    "ene",
+    "feb",
+    "mar",
+    "abr",
+    "may",
+    "jun",
+    "jul",
+    "ago"
+   ],
+   "filas": [
+    {
+     "t": "Matrícula y consultas",
+     "tramos": [
+      [
+       0,
+       1
+      ],
+      [
+       9,
+       11
+      ]
+     ]
+    },
+    {
+     "t": "Remesas de cuotas",
+     "tramos": [
+      [
+       0,
+       9
+      ]
+     ]
+    },
+    {
+     "t": "Cambios de grupo y aula",
+     "tramos": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       4
+      ]
+     ]
+    },
+    {
+     "t": "Antiguos alumnos",
+     "tramos": [
+      [
+       8,
+       9
+      ]
+     ]
+    }
+   ],
+   "pie": "Calendario de ejemplo: cada centro tiene el suyo. Se prepara antes del pico, no durante."
+  },
+  {
    "tipo": "puntos",
-   "notas": "Situaciones típicas: Consultas repetidas en campaña de matrícula; Cuotas y remesas preparadas a mano; Avisos de cambios por grupos improvisados; Antiguos alumnos olvidados. Son hipótesis sobre el sector, no un diagnóstico de su empresa. Pedir que elijan una y que cuenten la última vez que ocurrió.",
+   "notas": "Situaciones típicas: Consultas repetidas en campaña de matrícula; Cuotas y remesas preparadas a mano; Avisos de cambios por grupos improvisados; Antiguos alumnos olvidados. Son hipótesis sobre el sector, no un diagnóstico de su negocio. Pedir que elijan una y que cuenten la última vez que ocurrió.",
    "kicker": "Lo que suele pasar",
-   "titulo": "Cuatro cosas que se comen el tiempo",
+   "titulo": "El curso se atasca siempre en lo mismo",
    "puntos": [
     {
      "t": "Consultas repetidas",
@@ -30,26 +97,8 @@
      "t": "Antiguos alumnos",
      "d": "Se pierde quien ya confiaba en el centro"
     }
-   ]
-  },
-  {
-   "tipo": "antes_despues",
-   "notas": "Contar la fila que hayan elegido. Preguntar quién hace hoy esa tarea. Oportunidades a tener en la cabeza: Respuesta con fuente a preguntas frecuentes; Emisión de cuotas desde los contratos; Avisos segmentados; Secuencias según interés.",
-   "kicker": "Un día normal",
-   "titulo": "Antes y después",
-   "antes": [
-    "Se responde lo mismo decenas de veces",
-    "La remesa se prepara recibo a recibo",
-    "El cambio de aula se avisa por grupos sueltos",
-    "Quien terminó no vuelve a saber nada"
    ],
-   "despues": [
-    "Borrador con la fuente, para revisar",
-    "Cuotas emitidas desde los contratos",
-    "Aviso segmentado y registrado",
-    "Secuencias según interés declarado"
-   ],
-   "pie": "Escenario típico del sector, no un cliente real."
+   "forma": "columnas"
   },
   {
    "tipo": "flujo",
@@ -85,35 +134,6 @@
    "pie": "Decide una persona: Una persona revisa el resumen de variaciones y lanza la emisión."
   },
   {
-   "tipo": "tabla",
-   "notas": "No vender las tres a la vez. Sirve para que vean el recorrido y corrijan la prioridad.",
-   "kicker": "Después del primero",
-   "titulo": "Por dónde seguir",
-   "filas": [
-    [
-     "Automatización",
-     "Problema que ataca",
-     "Decide una persona"
-    ],
-    [
-     "Generación de remesas SEPA con control previo",
-     "Preparar el fichero de domiciliaciones a mano provoca cargos a bajas, IBAN erróneos y devoluciones.",
-     "Gerencia aprueba los totales y sube el fichero al banco con sus credenciales; el sistema no las guarda."
-    ],
-    [
-     "Comunicaciones segmentadas de servicio a clientes",
-     "Avisos de cambios, cortes o plazos se envían con copia oculta desde listas desactualizadas.",
-     "El responsable aprueba cada envío masivo."
-    ],
-    [
-     "Asistente web de preguntas frecuentes con derivación",
-     "El equipo repite por teléfono información que ya está en la web y fuera de horario nadie responde.",
-     "Una persona atiende las derivaciones y revisa cada semana las respuestas erróneas."
-    ]
-   ],
-   "pie": "No se abre la segunda hasta que la primera esté medida."
-  },
-  {
    "tipo": "imagen",
    "notas": "Demo 02-correos: Lee mensajes .eml, los clasifica por reglas, asigna prioridad y responsable y deja un borrador para que una persona lo revise y envíe. En la ejecución: 9 mensajes leídos · 4 borradores preparados · 4 a revisión humana. Decir en voz alta: Clasificación por palabras clave ponderadas, sin modelo de lenguaje: no entiende ironías ni contexto. Lee ficheros .eml; la conexión a un buzón real (IMAP o Microsoft 365) se configura en el proyecto del cliente. Nunca envía: solo genera borradores. Si hay ordenador, ejecutarla.",
    "kicker": "Demo 02 · datos ficticios",
@@ -126,8 +146,44 @@
    "pie": "Datos ficticios. Límite: Clasificación por palabras clave ponderadas, sin modelo de lenguaje: no entiende ironías ni contexto."
   },
   {
+   "tipo": "matriz",
+   "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Generación de remesas SEPA con control previo: decide una persona: Gerencia aprueba los totales y sube el fichero al banco con sus credenciales; el sistema no las guarda. Comunicaciones segmentadas de servicio a clientes: decide una persona: El responsable aprueba cada envío masivo. Asistente web de preguntas frecuentes con derivación: decide una persona: Una persona atiende las derivaciones y revisa cada semana las respuestas erróneas. Secuencias de correo según interés declarado: decide una persona: Marketing escribe y aprueba; ventas atiende las respuestas.",
+   "kicker": "Orden propuesto",
+   "titulo": "Qué se mira primero y qué después",
+   "eje_x": "Facilidad",
+   "eje_y": "Valor",
+   "items": [
+    {
+     "t": "Emisión periódica de facturas de cuotas",
+     "x": 0.7954545454545454,
+     "y": 0.27272727272727276
+    },
+    {
+     "t": "Generación de remesas SEPA con control previo",
+     "x": 0.7954545454545454,
+     "y": 0.18181818181818177
+    },
+    {
+     "t": "Comunicaciones segmentadas de servicio a clientes",
+     "x": 0.7954545454545454,
+     "y": 0.27272727272727276
+    },
+    {
+     "t": "Asistente web de preguntas frecuentes con derivación",
+     "x": 0.5681818181818181,
+     "y": 0.6363636363636362
+    },
+    {
+     "t": "Secuencias de correo según interés declarado",
+     "x": 0.6818181818181818,
+     "y": 0.36363636363636354
+    }
+   ],
+   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+  },
+  {
    "tipo": "cifras",
-   "notas": "Pedir sus números y tachar los nuestros. No prometer retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Restar licencias y mantenimiento antes de dar un plazo.",
+   "notas": "Pide sus números y tacha los nuestros. No prometas retorno rápido: En el catálogo, la recuperación mediana estimada ronda los 14 meses. Resta licencias y mantenimiento antes de dar un plazo.",
    "kicker": "Hipótesis de partida",
    "titulo": "Las cuentas, para corregirlas juntos",
    "cifras": [
@@ -140,8 +196,8 @@
      "t": "liberables al mes, si la hipótesis se cumple"
     },
     {
-     "n": "1.900",
-     "t": "€ de implantación, desde; terceros 0 a 30 €/mes"
+     "n": "1.900 €",
+     "t": "de implantación, desde; terceros 0 a 30 €/mes"
     }
    ],
    "pie": "Con 140 cuotas mensuales, pasar de 5 minutos a menos de 1 por recibo ahorra unas 10 horas al mes y reduce devoluciones; la segunda parte depende de la calidad de los mandatos. Cifras propias, no de clientes; coste hora supuesto: 20 €. Sin IVA."
@@ -168,7 +224,7 @@
      "Las notas y evaluaciones no se deciden de forma automática"
     ]
    ],
-   "pie": "Esto no es asesoramiento jurídico: revisadlo con vuestro asesor."
+   "pie": "Esto no es asesoramiento jurídico: revísalo con tu asesor."
   },
   {
    "tipo": "cierre",

@@ -9,7 +9,7 @@ aviso: Los ejemplos y datos son SIMULADOS. Nodavecta está en fase de lanzamient
 ---
 ## El problema no es el volumen, es la propiedad
 
-Un buzón compartido falla cuando cada mensaje es de todos y por tanto de nadie. Antes de pensar en IA, fije tres cosas: categorías (pocas), responsable de cada una y plazo de respuesta.
+Un buzón compartido falla cuando cada mensaje es de todos y por tanto de nadie. Antes de pensar en IA, fija tres cosas: categorías (pocas), responsable de cada una y plazo de respuesta.
 
 | Categoría (ejemplo) | Responsable | Plazo | Tratamiento |
 |---|---|---|---|
@@ -39,13 +39,13 @@ Nueve mensajes ficticios: cuatro borradores, cuatro a revisión humana, cero env
 
 ![Bandeja ordenada por prioridad y responsable](../recortes/correos-resultado.png)
 
-![Motivos por los que un mensaje espera a una persona](../../07_CAPTURAS_REALES/laboratorio/02-correos_3-excepciones.png)
+![Motivos por los que un mensaje espera a una persona](../recortes/correos-excepciones.png)
 
-La demo clasifica por palabras clave ponderadas, lee ficheros .eml y no entiende ironías ni contexto. En su empresa, la conexión con Microsoft 365, Google Workspace o IMAP y, si conviene, un modelo de lenguaje se deciden en el proyecto. [Verla](https://nodavecta.es/demos/02-correos/).
+La demo clasifica por palabras clave ponderadas, lee ficheros .eml y no entiende ironías ni contexto. En tu empresa, la conexión con Microsoft 365, Google Workspace o IMAP y, si conviene, un modelo de lenguaje se deciden en el proyecto. [Verla](https://nodavecta.es/demos/02-correos/).
 
 ## Reglas, IA o ambas
 
-| Si | Use |
+| Si | Usa |
 |---|---|
 | Remitentes y asuntos previsibles | Reglas del propio correo |
 | Muchos temas con palabras claras | Clasificación por reglas con revisión |

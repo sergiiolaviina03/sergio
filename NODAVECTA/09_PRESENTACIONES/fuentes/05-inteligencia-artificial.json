@@ -81,7 +81,7 @@
      "texto": "Acción registrada"
     }
    ],
-   "pie": "El modelo no escribe directamente en vuestros sistemas."
+   "pie": "El modelo no escribe directamente en tus sistemas."
   },
   {
    "tipo": "imagen",
@@ -150,7 +150,7 @@
      "Revisión de baja confianza"
     ]
    ],
-   "pie": "Ninguno se ofrece sin pruebas con ejemplos vuestros."
+   "pie": "Ninguno se ofrece sin pruebas con ejemplos tuyos."
   },
   {
    "tipo": "puntos",

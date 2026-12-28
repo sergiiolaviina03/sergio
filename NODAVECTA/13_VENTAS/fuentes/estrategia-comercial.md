@@ -60,7 +60,7 @@ La prioridad es un juicio propio, no una medición (véase el informe de mercado
 
 ## 5. Propuestas de valor
 
-**General:** «Medimos la tarea, automatizamos lo que se repite y dejamos a una persona lo que hay que decidir. Si no compensa, se lo decimos».
+**General:** «Medimos la tarea, automatizamos lo que se repite y dejamos a una persona lo que hay que decidir. Si no compensa, te lo decimos».
 
 | Para | Propuesta | Prueba que se enseña |
 |---|---|---|
@@ -79,16 +79,16 @@ Lo que **no** se promete: porcentajes de ahorro, plazos sin haber visto el proce
 
 | Argumento | Frase | Respaldo |
 |---|---|---|
-| Método | «Cada etapa termina con un entregable y una decisión suya» | Método VECTA: Ver, Evaluar, Construir, Testar, Acompañar |
-| Control | «Sabrá qué ha entrado, qué falta y quién tiene que decidir» | Registro y cola de revisión |
+| Método | «Cada etapa termina con un entregable y una decisión tuya» | Método VECTA: Ver, Evaluar, Construir, Testar, Acompañar |
+| Control | «Sabrás qué ha entrado, qué falta y quién tiene que decidir» | Registro y cola de revisión |
 | Errores | «Los descuadres y duplicados se ven antes de que cuesten» | Demos 01 y 09 |
 | Capacidad | «Absorber más trabajo sin que la tarea crezca con él» | Horas medidas antes y después |
-| Priorización | «Puntuamos cada tarea de 0 a 100 con criterios que puede discutir» | Índice NODA, fórmula pública; 70 o más candidata a piloto |
+| Priorización | «Puntuamos cada tarea de 0 a 100 con criterios que puedes discutir» | Índice NODA, fórmula pública; 70 o más candidata a piloto |
 | Excepciones | «Lo importante es qué pasa cuando algo no cuadra» | Cola de revisión de las demos |
 | Honestidad sobre la IA | «Donde bastan reglas, usamos reglas» | Las demos declaran que no usan un modelo de lenguaje |
-| Independencia | «Las cuentas están a su nombre y el flujo está documentado» | Condiciones de contrato y plan de reversión |
-| Riesgo acotado | «Empiece por un flujo con pruebas por escrito» | Piloto con 30 días de corrección de defectos |
-| Somos nuevos | «No tenemos casos de clientes. Puede ver el trabajo funcionando y aceptar por escrito cada entrega» | Demostraciones ejecutables |
+| Independencia | «Las cuentas están a tu nombre y el flujo está documentado» | Condiciones de contrato y plan de reversión |
+| Riesgo acotado | «Empieza por un flujo con pruebas por escrito» | Piloto con 30 días de corrección de defectos |
+| Somos nuevos | «No tenemos casos de clientes. Puedes ver el trabajo funcionando y aceptar por escrito cada entrega» | Demostraciones ejecutables |
 
 ## 7. Escalera de oferta y venta cruzada
 
@@ -125,7 +125,7 @@ La venta cruzada a clientes por correo se limita a servicios similares a los con
 ## 9. Recomendaciones
 
 - Pedirla solo después de un resultado aceptado por el cliente, no antes.
-- Frase: «¿Conoce a alguien con un atasco parecido? Si quiere, entréguele este contacto; no le escribiremos nosotros sin que lo pida».
+- Frase: «¿Conoces a alguien con un atasco parecido? Si quieres, pásale mi contacto; no le escribiré sin que lo pida».
 - No pagar comisiones sin un acuerdo escrito y sin informar al recomendado si hay contraprestación.
 - Testimonios y casos: solo reales, con autorización escrita y revocable.
 
@@ -146,7 +146,7 @@ Cómo plantearlo: (1) ser su cliente o su interlocutor primero; (2) ofrecer una 
 
 ### 11.1. LinkedIn
 
-- Perfil personal del titular como canal principal; página de empresa cuando haya nombre y marca revisados.
+- Perfil personal de Sergio Laviña Pérez como canal principal; página de empresa cuando haya nombre y marca revisados.
 - 3 publicaciones por semana (calendario de 30 ya redactadas) y 15 minutos diarios de comentarios útiles.
 - Invitaciones a mano, sin herramientas automáticas, con nota sin oferta. Las condiciones de LinkedIn [prohíben la automatización](https://www.linkedin.com/help/linkedin/answer/a1341387).
 - El mensaje privado comercial se envía solo si la persona lo pide.
