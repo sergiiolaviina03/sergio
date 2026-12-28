@@ -1,0 +1,8 @@
+sku;nombre;proveedor;stock_inicial;coste;plazo_dias;lote
+BIS-10;Bisagra 35 mm;Herrajes Ejemplo;400;0,60;7;100
+TOR-20;Tornillo 4x40 (caja);Herrajes Ejemplo;60;3,20;7;10
+TAB-30;Tablero melamina;Maderas Muestra;70;28,00;14;5
+COL-40;Cola blanca 5 kg;Maderas Muestra;14;12,50;10;4
+LIJ-50;Disco de lija;Herrajes Ejemplo;90;0,45;5;50
+BAR-60;Barniz mate 4 l;Pinturas Supuestas;12;31,00;10;2
+CAN-70;Canto PVC rollo;Maderas Muestra;3;18,00;10;1

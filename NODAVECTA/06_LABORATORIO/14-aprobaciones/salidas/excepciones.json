@@ -1,0 +1,46 @@
+[
+ {
+  "id": "S-002",
+  "motivo": "pendiente de Iván (operaciones)",
+  "detalle": "Julia · viajes · 186,00 € · Tren a Valencia",
+  "aprobable": true,
+  "huella": "eb1a45b0eac7",
+  "datos": {
+   "importe": 186.0,
+   "concepto": "Tren a Valencia",
+   "solicitante": "Julia"
+  }
+ },
+ {
+  "id": "S-003",
+  "motivo": "pendiente de Carmen (dirección)",
+  "detalle": "Nico · software · 1.200,00 € · Licencia anual de diseño",
+  "aprobable": true,
+  "huella": "a011edffd810",
+  "datos": {
+   "importe": 1200.0,
+   "concepto": "Licencia anual de diseño",
+   "solicitante": "Nico"
+  }
+ },
+ {
+  "id": "S-004",
+  "motivo": "pendiente de Carmen (dirección)",
+  "detalle": "Rosa (compras) · material · 340,00 € · Estanterías",
+  "aprobable": true,
+  "huella": "3bc1771b9eba",
+  "datos": {
+   "importe": 340.0,
+   "concepto": "Estanterías",
+   "solicitante": "Rosa (compras)"
+  }
+ },
+ {
+  "id": "línea 8",
+  "motivo": "solicitud no válida: importe no reconocido: 'cien'",
+  "detalle": "{'id': 'S-007', 'fecha': '17/12/2026', 'solicitante': 'Julia', 'categoria': 'formacion', 'importe': 'cien', 'concepto': 'Curso', 'justificante': 'si'}",
+  "aprobable": false,
+  "huella": "fabcd9a26aef",
+  "datos": {}
+ }
+]

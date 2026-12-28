@@ -1,0 +1,90 @@
+@hoteles|Hoteles y alojamientos|no
+R: Hoteles, hostales, apartamentos turísticos y casas rurales con venta por múltiples canales.
+PR: Sobreventa entre canales / Preguntas repetidas a cualquier hora / Comentarios sin analizar / Mantenimiento reactivo
+OP: Sincronización de disponibilidad / Asistente con la información del alojamiento y relevo humano / Temas de reseñas / Órdenes preventivas
+AU: OPE-10 ATC-03 IAA-06 IAA-07 OPE-04 MKT-05 ATC-06 DAT-05 RRH-07
+PV: Huéspedes atendidos fuera de horario y habitaciones que no se venden dos veces.
+DE: 07-asistente-documental 06-incidencias 12-informe-direccion
+MC: La pregunta de las once de la noche, contestada; la avería previsible, revisada antes.
+AE: Evitar unas pocas sobreventas y sus compensaciones por temporada puede justificar la sincronización; conviene sacar el número real del último año.
+LI: Registro documental de viajeros según la normativa vigente, con datos tratados solo para ese fin / Las alergias y necesidades de accesibilidad se derivan a una persona / Dependencia de gestores de canales y sus condiciones / Estacionalidad que distorsiona las medias
+@ecommerce|Comercio electrónico|no
+R: Tiendas en línea propias o en marketplaces, de catálogo pequeño o medio.
+PR: Stock distinto en cada canal / Consultas sobre envíos / Devoluciones manuales / Fichas que actualizar una a una
+OP: Sincronización tienda-gestión / Estado de pedido autoservicio / Devoluciones con reglas / Catálogo desde una fuente única
+AU: INT-01 ATC-04 ATC-05 MKT-09 ADM-07 MKT-06 INT-03 DAT-05 IAA-06 MKT-03
+PV: Crecer en pedidos sin crecer al mismo ritmo en trabajo administrativo.
+DE: 13-inventario 06-incidencias 08-crm
+MC: Cada venta descuenta stock una sola vez y el cliente sabe dónde está su paquete.
+AE: A 900 pedidos al mes, cada minuto ahorrado por pedido son 15 horas; las campañas multiplican el efecto y también el riesgo de un fallo.
+LI: Derechos de consumo: desistimiento, plazos de reembolso y precios anteriores en rebajas / Consentimiento para comunicaciones y cookies / Datos de pago siempre en la pasarela, nunca en los flujos / Límites de las API de cada plataforma
+@comercios|Comercios y tiendas físicas|no
+R: Tiendas de barrio, pequeñas cadenas y puntos de venta especializados.
+PR: Roturas y sobrestock / Facturas de compra sin revisar / Escaparate digital abandonado / Clientes habituales que dejan de venir
+OP: Alertas de reposición / Cruce de compras / Calendario de publicaciones / Aviso a clientes que lo consintieron
+AU: OPE-01 ADM-14 DAT-08 MKT-01 VEN-09 OPE-05 ADM-01 DAT-05
+PV: Menos tiempo en la trastienda y más en el mostrador.
+DE: 13-inventario 09-conciliacion 04-informes-excel
+MC: Pedir lo justo antes de quedarse sin ello.
+AE: En comercios pequeños el retorno es ajustado: suele convenir un único flujo barato y no un proyecto amplio.
+LI: Depende de que el punto de venta permita exportar / Los inventarios teóricos fallan sin recuentos / Programa de fidelización solo con información y base válida / Presupuestos contenidos que obligan a priorizar
+@logistica|Logística y almacenaje|no
+R: Operadores de almacén, preparación de pedidos y última milla.
+PR: Recepciones sin contraste / Consultas de estado / Ficheros de clientes en formatos distintos / Incidencias sin trazabilidad
+OP: Contraste en muelle de lo recibido / Importación validada / Prueba de entrega digital / Escalado de incidencias
+AU: OPE-05 DAT-04 OPE-12 ATC-02 ATC-04 OPE-03 RRH-08 INT-09 COR-06
+PV: Que cada bulto tenga un dato fiable desde el muelle hasta la firma.
+DE: 13-inventario 06-incidencias 05-duplicados
+MC: La diferencia se anota en el muelle, no en la reclamación del mes siguiente.
+AE: El valor está en errores evitados y facturación más temprana; hay que medir diferencias de recepción y días de albarán a factura.
+LI: Cobertura en naves y lectores adecuados / Integración condicionada por el sistema de almacén del operador o del cliente / Turnos y picos que exigen plan de contingencia en papel / Sin vigilancia individual de rendimiento
+@transporte|Transporte de mercancías y viajeros|no
+R: Empresas de flota, autónomos agrupados y agencias de transporte.
+PR: Albaranes firmados que tardan / Planificación a mano / Pedidos de clientes en texto libre / Carnés y revisiones que caducan
+OP: Prueba de entrega en móvil / Propuesta de rutas / Extracción de encargos / Avisos de vencimientos
+AU: OPE-12 OPE-03 COR-06 RRH-08 OPE-04 ATC-04 INT-09 INT-02
+PV: Facturar antes y planificar con los datos delante.
+DE: 11-formularios 02-correos 13-inventario
+MC: La entrega de hoy, facturable hoy, con su firma.
+AE: Adelantar una semana la facturación mejora la caja sin vender más; el efecto se calcula con la facturación mensual y el plazo actual.
+LI: Tiempos de conducción y descanso y tacógrafo según normativa / Geolocalización de conductores solo informada y proporcionada / Cobertura irregular en ruta / Documentos de control de transporte con requisitos propios
+@constructoras|Constructoras y empresas de reformas|no
+R: Obra nueva, rehabilitación y reformas con subcontratas y compras por obra.
+PR: Presupuestos lentos / Ampliaciones de obra pactadas de palabra / Facturas de material sin cuadrar / Documentación de subcontratas caducada
+OP: Presupuesto desde partidas / Parte diario con fotos / Contraste de compras por obra / Control de vencimientos
+AU: VEN-03 OPE-07 ADM-14 DAT-10 RRH-08 IAA-08 IAA-04 DAT-11 ADM-16
+PV: Que el margen de la obra se vea durante la obra y no al liquidarla.
+DE: 03-presupuestos 11-formularios 14-aprobaciones
+MC: El extra se aprueba antes de taparlo, y queda la foto.
+AE: Cobrar un solo extra bien documentado puede cubrir el piloto; no es un ingreso garantizado y conviene revisar cuántos se perdieron el año anterior.
+LI: Coordinación de actividades y prevención de riesgos con responsable técnico / Imágenes de obra y trabajadores con información previa / Certificaciones y mediciones las firma el técnico / Uso en exteriores con conectividad limitada
+@mantenimiento|Empresas de mantenimiento e instalaciones|no
+R: Climatización, ascensores, electricidad, fontanería y servicios técnicos con contratos periódicos.
+PR: Avisos que llegan por todas partes / Partes en papel / Contratos que vencen sin gestión / Preventivos aplazados
+OP: Registro único con prioridad / Parte móvil firmado / Renovaciones anticipadas / Plan de revisiones por equipo
+AU: ATC-01 ATC-02 OPE-02 OPE-08 OPE-04 VEN-07 ADM-08 RRH-08 IAA-11
+PV: Del aviso a la factura sin reescribir nada.
+DE: 06-incidencias 11-formularios 10-tareas-admin
+MC: El técnico cierra el parte y la oficina ya puede facturarlo.
+AE: Recuperar horas y materiales no facturados suele pesar más que el ahorro administrativo; basta auditar un mes de partes para estimarlo.
+LI: Revisiones reglamentarias solo por empresa habilitada y con sus registros oficiales / Guardias y urgencias no se delegan a un flujo / Datos de acceso a domicilios restringidos / Modo sin conexión imprescindible
+@agencias-marketing|Agencias de marketing y comunicación|no
+R: Agencias pequeñas y medianas con varios clientes, cuotas y bolsas de horas.
+PR: Informes mensuales manuales / Aprobaciones dispersas / Cuentas que consumen más de lo facturado / Arranques de cliente desordenados
+OP: Informe multiplataforma / Calendario con aprobación / Margen por cliente / Alta automatizada
+AU: MKT-02 MKT-01 DAT-11 VEN-10 MKT-04 MKT-06 ADM-08 INT-08 VEN-03
+PV: Menos horas no facturables y clientes que reciben informes iguales de claros cada mes.
+DE: 04-informes-excel 12-informe-direccion 14-aprobaciones
+MC: El informe se monta solo; las conclusiones siguen siendo vuestras.
+AE: 25 informes a 2,5 horas son más de 60 horas al mes; aun dejando 30 minutos de análisis, la diferencia es relevante.
+LI: Accesos a cuentas de clientes con permisos mínimos y revocables / Cambios frecuentes en las API publicitarias / Derechos de autor e imagen y transparencia en contenido generado / La agencia suele actuar como encargada del tratamiento
+@servicios-profesionales|Consultoras y servicios profesionales|no
+R: Consultorías, estudios técnicos, informática y otros negocios que venden conocimiento y horas.
+PR: Propuestas lentas / Conocimiento en la cabeza de pocos / Reuniones sin acta / Horas sin imputar
+OP: Presupuesto y biblioteca de propuestas / Base de conocimiento / Actas con tareas / Rentabilidad por proyecto
+AU: VEN-03 VEN-06 IAA-01 ATC-09 DAT-11 VEN-05 VEN-10 IAA-08 ADM-06
+PV: Reutilizar lo que ya se sabe y seguir cada oportunidad.
+DE: 03-presupuestos 07-asistente-documental 08-crm
+MC: La siguiente propuesta no empieza en blanco.
+AE: Cada propuesta acelerada libera horas de perfiles caros; el beneficio existe si esas horas se venden o mejoran la tasa de aceptación.
+LI: Confidencialidad de datos de clientes en bibliotecas compartidas / Los contenidos generados los revisa un experto / Adopción: sin disciplina de registro no hay dato / Contratos con clientes que limiten el uso de terceros

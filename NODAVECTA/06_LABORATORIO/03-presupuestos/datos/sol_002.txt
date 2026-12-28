@@ -1,0 +1,7 @@
+# EJEMPLO FICTICIO
+Cliente: Clínica Muestra, S.L.
+NIF: B20000212
+Email: gerencia@example.org
+Descuento solicitado: 25 %
+4 x ARM-03
+2 x lampara escritorio led

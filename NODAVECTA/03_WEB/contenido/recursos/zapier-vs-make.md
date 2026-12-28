@@ -1,0 +1,115 @@
+---
+titulo: Zapier o Make: diferencias que sí afectan a su factura
+slug: zapier-vs-make
+descripcion: Zapier frente a Make: qué cuenta como tarea o crédito, frecuencia de ejecución, errores y cuándo compensa cambiar de herramienta.
+categoria: comparativa
+cluster: tecnologias
+keyword: zapier vs make
+intencion: comparar
+fecha: 2026-12-28
+relacionados: make-vs-n8n-vs-power-automate, webhooks-explicados, idempotencia-y-reintentos
+---
+Respuesta directa: **Zapier** es la opción más rápida para conectar dos o tres aplicaciones con una secuencia lineal; **Make** suele encajar mejor cuando hay bifurcaciones, listas que recorrer o transformaciones de datos, porque su lienzo las muestra de un vistazo. En coste, la clave es que no cuentan lo mismo: Zapier cobra por acción completada, Make por cada acción de módulo ejecutada.
+
+## Qué consume y qué no
+
+Antes de comparar precios, cuente lo que de verdad gasta su flujo.
+
+| Aspecto | Zapier | Make |
+| --- | --- | --- |
+| Unidad | Tarea: cada unidad de trabajo completada con éxito | Crédito: cada acción de módulo |
+| Lo que no cuenta | Disparadores, consultas periódicas, filtros, rutas, formateo y esperas; las acciones fallidas | Routers y gestores de errores |
+| Plan gratuito | 100 tareas al mes, Zaps de dos pasos | 1.000 créditos al mes, 2 escenarios activos |
+| Entrada de pago consultada | Professional desde 19,99 USD al mes, facturado anualmente, con 750 tareas | Core desde 12 USD al mes en pago mensual; anual, un 25 % menos |
+| Frecuencia mínima de consulta | 15 min gratis, 2 min en Professional, 1 min en Team | 15 min gratis, 1 min en planes de pago |
+| Plan para equipos | Team desde 69 USD al mes con pago anual | Teams desde 38 USD al mes en pago mensual |
+
+Los importes son en dólares, sin contar impuestos ni consumos de IA, que tienen tarifas propias. Revíselos antes de contratar.
+
+## El mismo proceso, dos facturas
+
+Ejemplo ficticio: un formulario web genera un contacto. Hay que filtrar el spam, crear la ficha en el CRM, avisar por correo y apuntar una fila en una hoja. Llegan 400 solicitudes al mes, 100 de ellas basura.
+
+- En Zapier, el disparador y el filtro no gastan. Quedan tres acciones por las 300 válidas: unas 900 tareas. Se pasa del escalón de 750.
+- En Make, las acciones de las 300 válidas son tres, y además cuentan los módulos que se ejecuten antes del filtro. El total ronda las 900 a 1.300 operaciones según el diseño, muy por debajo de los créditos habituales de un plan de pago.
+
+No concluya que Make siempre es más barato. Si casi todo son filtros y formateos, la diferencia se estrecha. Haga la cuenta con su volumen real.
+
+```flujo
+inicio: Envío del formulario web
+ok: Filtrar spam y datos incompletos
+paso: Crear o actualizar contacto en el CRM
+paso: Avisar al responsable
+humano: Llamar al contacto
+fin: Fila de registro con fecha y origen
+```
+
+## Errores: la parte que se ve al tercer mes
+
+En Zapier, la repetición automática de pasos fallidos (autoreplay) está disponible en planes de pago; en la documentación de los Zaps clásicos se detallan hasta cinco reintentos espaciados a lo largo de unas diez horas. Make permite gestores de error por módulo y guardar ejecuciones incompletas para reintentarlas, una opción que viene desactivada y hay que activar en cada escenario.
+
+En los dos casos hay que comprobar algo que ninguna hace sola: que repetir un paso no duplique el efecto. Un correo enviado dos veces es molesto; una factura creada dos veces es un problema contable. Lea [idempotencia y reintentos](/recursos/idempotencia-y-reintentos/).
+
+## Cuándo elegir Zapier
+
+- Necesita algo funcionando hoy, con pocos pasos y sin ramas.
+- Usa una aplicación de nicho que solo tiene integración en Zapier.
+- Quien lo va a mantener no quiere aprender estructuras de datos.
+
+## Cuándo elegir Make
+
+- Hay varios caminos según el tipo de cliente, importe o idioma.
+- Procesa listas: líneas de pedido, adjuntos, filas.
+- Quiere ver de un vistazo por dónde pasó cada ejecución.
+
+## Cuándo ninguna de las dos
+
+Si los datos no deben salir de su red, si necesita manejar un programa sin API o si el volumen es muy alto, mire otras vías: [Make, n8n o Power Automate](/recursos/make-vs-n8n-vs-power-automate/) y [RPA frente a API](/recursos/rpa-vs-api/).
+
+## Antes de migrar de una a otra
+
+No hay conversión automática. Haga este inventario:
+
+- Lista de flujos con propietario, frecuencia y qué pasa si se paran.
+- Credenciales usadas y en qué cuenta personal o corporativa están.
+- Disparadores instantáneos: las direcciones de [webhook](/recursos/webhooks-explicados/) cambiarán y habrá que actualizarlas en origen.
+- Datos guardados dentro de la plataforma (tablas, contadores, almacenes).
+- Plan de doble ejecución controlada y fecha de apagado del flujo antiguo.
+
+Si el único motivo es ahorrar unos euros al mes, calcule cuántas horas cuesta la migración: a menudo no se recupera en un año. La [calculadora de ROI](/herramientas/calculadora-roi/) sirve para hacer esa cuenta.
+
+## Coste oculto: la complejidad que se acumula
+
+Un Zap de tres pasos se entiende de un vistazo. Diez Zaps encadenados, en los que uno escribe en una hoja que dispara el siguiente, son un programa sin documentación. Antes de añadir otro, pregúntese si el conjunto debería ser un único flujo con ramas visibles.
+
+Señales de que ha llegado ese momento:
+
+- Nadie sabe qué pasa si se borra una columna de la hoja intermedia.
+- Un mismo dato se transforma en varios sitios.
+- Los errores llegan al correo de una persona que ya no está.
+- El consumo sube sin que suba el negocio.
+
+## Tres reglas que sirven en ambas
+
+1. Nombre cada flujo por lo que hace y para quién: «Web a CRM, ventas», no «Zap 7».
+2. Anote en una hoja propietario, disparador, sistemas, volumen y plan manual.
+3. Cree las conexiones con cuentas de la empresa, nunca con la cuenta personal de quien lo montó.
+
+Cumplir las tres cuesta una tarde y ahorra el peor escenario: descubrir que una automatización crítica estaba a nombre de alguien que se fue.
+
+## Límites
+
+Esta comparativa no puntúa la calidad de cada conector, que varía mucho entre aplicaciones, ni el soporte. Tampoco cubre las funciones de agentes e IA de ambas, que cambian de condiciones con frecuencia. Pruebe el caso concreto en el plan gratuito antes de pagar.
+
+Más detalle sobre cada una en Zapier y Make.
+
+> [!CTA]
+> ¿Tiene Zaps que nadie se atreve a tocar? Hacemos el inventario y le decimos cuáles conservar, simplificar o mover. Pida una [conversación inicial](/contacto/).
+
+## Fuentes
+
+- [Precios y tareas de Zapier](https://zapier.com/pricing), consultado el 2026-12-28.
+- [Zapier Help: repetir ejecuciones de Zaps clásicos](https://help.zapier.com/hc/en-us/articles/8496241726989-Replay-Zap-runs), consultado el 2026-12-28.
+- [Precios de Make](https://www.make.com/en/pricing), consultado el 2026-12-28.
+- [Make Help: gestión de errores](https://help.make.com/Overview-of-error-handling), consultado el 2026-12-28.
+- [Make Help: ejecuciones incompletas](https://help.make.com/incomplete-executions), consultado el 2026-12-28.

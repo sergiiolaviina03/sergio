@@ -1,0 +1,12 @@
+{"ts": "2026-12-28T18:16:18.786+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
+{"ts": "2026-12-28T18:16:18.786+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "INFO", "paso": "estado", "mensaje": "S-001: Aprobada · automática (≤ 50,00 €)"}
+{"ts": "2026-12-28T18:16:18.786+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "AVISO", "paso": "excepcion", "mensaje": "S-002: pendiente de Iván (operaciones)", "datos": {"id": "S-002"}}
+{"ts": "2026-12-28T18:16:18.787+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "INFO", "paso": "estado", "mensaje": "S-002: Pendiente · espera a Iván (operaciones)"}
+{"ts": "2026-12-28T18:16:18.787+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "AVISO", "paso": "excepcion", "mensaje": "S-003: pendiente de Carmen (dirección)", "datos": {"id": "S-003"}}
+{"ts": "2026-12-28T18:16:18.787+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "INFO", "paso": "estado", "mensaje": "S-003: Pendiente · espera a Carmen (dirección)"}
+{"ts": "2026-12-28T18:16:18.787+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "AVISO", "paso": "excepcion", "mensaje": "S-004: pendiente de Carmen (dirección)", "datos": {"id": "S-004"}}
+{"ts": "2026-12-28T18:16:18.787+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "INFO", "paso": "estado", "mensaje": "S-004: Pendiente · espera a Carmen (dirección)"}
+{"ts": "2026-12-28T18:16:18.787+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "INFO", "paso": "estado", "mensaje": "S-005: Devuelta · falta justificante"}
+{"ts": "2026-12-28T18:16:18.787+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "INFO", "paso": "estado", "mensaje": "S-006: Rechazada · categoría no permitida"}
+{"ts": "2026-12-28T18:16:18.787+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "AVISO", "paso": "excepcion", "mensaje": "línea 8: solicitud no válida: importe no reconocido: 'cien'", "datos": {"id": "línea 8"}}
+{"ts": "2026-12-28T18:16:18.788+00:00", "run": "b5e63e83", "demo": "14-aprobaciones", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 2 ms · 4 pendientes de revisión", "datos": {"ok": true}}

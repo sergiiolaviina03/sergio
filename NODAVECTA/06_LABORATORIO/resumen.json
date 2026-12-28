@@ -1,0 +1,552 @@
+{
+ "demos": [
+  {
+   "slug": "01-facturas",
+   "nombre": "Lectura y registro de facturas",
+   "problema": "Las facturas de proveedores se teclean a mano y los errores aparecen al cierre.",
+   "que_hace": "Lee cada PDF, extrae emisor, NIF, número, fecha e importes, comprueba cuadres y duplicados y genera el registro.",
+   "entrada": "Facturas en PDF con texto seleccionable (se pueden subir más).",
+   "resultado": "9 PDF leídos: 4 registrados, 0 ya estaban, 5 a revisión.",
+   "cifras": [
+    {
+     "n": "4",
+     "t": "facturas en el registro"
+    },
+    {
+     "n": "990,55 €",
+     "t": "importe registrado"
+    },
+    {
+     "n": "5",
+     "t": "a revisión humana"
+    }
+   ],
+   "limitaciones": [
+    "Solo PDF con texto: no hay OCR; los escaneados van a revisión.",
+    "La extracción usa reglas sobre etiquetas habituales en castellano; un diseño de factura nuevo puede requerir ajustar reglas.",
+    "Un solo tipo de IVA por factura; sin recargo de equivalencia ni rectificativas."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/01-facturas_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/01-facturas_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/01-facturas_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/01-facturas_4-registro.png"
+   ],
+   "video": "07_CAPTURAS_REALES/laboratorio/01-facturas.mp4"
+  },
+  {
+   "slug": "02-correos",
+   "nombre": "Triaje y borradores de correo",
+   "problema": "El buzón compartido mezcla pedidos, incidencias y publicidad; lo urgente se pierde.",
+   "que_hace": "Lee mensajes .eml, los clasifica por reglas, asigna prioridad y responsable y deja un borrador para que una persona lo revise y envíe.",
+   "entrada": "Ficheros .eml (editables o se pueden subir nuevos).",
+   "resultado": "9 mensajes: 4 borradores nuevos, 0 ya procesados, 4 para una persona.",
+   "cifras": [
+    {
+     "n": "9",
+     "t": "mensajes leídos"
+    },
+    {
+     "n": "4",
+     "t": "borradores preparados"
+    },
+    {
+     "n": "4",
+     "t": "a revisión humana"
+    },
+    {
+     "n": "0",
+     "t": "correos enviados"
+    }
+   ],
+   "limitaciones": [
+    "Clasificación por palabras clave ponderadas, sin modelo de lenguaje: no entiende ironías ni contexto.",
+    "Lee ficheros .eml; la conexión a un buzón real (IMAP o Microsoft 365) se configura en el proyecto del cliente.",
+    "Nunca envía: solo genera borradores."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/02-correos_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/02-correos_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/02-correos_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/02-correos_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "03-presupuestos",
+   "nombre": "Presupuestos a partir de solicitudes",
+   "problema": "Preparar un presupuesto exige buscar precios, calcular descuentos y maquetar; se envían tarde.",
+   "que_hace": "Lee la solicitud, localiza cada concepto en la tarifa, calcula descuentos, IVA y margen y genera el PDF. Si algo no cuadra, lo para.",
+   "entrada": "tarifa.csv (precios y costes) y solicitudes en .txt (cabecera + líneas «cantidad x concepto»).",
+   "resultado": "5 solicitudes procesadas.",
+   "cifras": [
+    {
+     "n": "5",
+     "t": "solicitudes"
+    },
+    {
+     "n": "1",
+     "t": "presupuestos emitidos"
+    },
+    {
+     "n": "4",
+     "t": "a revisión humana"
+    }
+   ],
+   "limitaciones": [
+    "Las líneas deben seguir el formato «cantidad x concepto»; el texto libre requeriría otra capa de interpretación.",
+    "Tarifa y reglas de descuento de ejemplo.",
+    "No envía el presupuesto."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/03-presupuestos_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/03-presupuestos_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/03-presupuestos_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/03-presupuestos_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "04-informes-excel",
+   "nombre": "Consolidación de Excel e informe",
+   "problema": "Cada tienda envía su Excel con columnas, fechas e importes distintos; consolidar lleva una mañana.",
+   "que_hace": "Detecta la cabecera y las columnas de cada libro, normaliza fechas e importes, aparta las filas dudosas y genera un informe con fórmulas y gráfico.",
+   "entrada": "Ficheros .xlsx de ventas con formatos heterogéneos (se pueden subir más).",
+   "resultado": "62 filas consolidadas de 4 ficheros.",
+   "cifras": [
+    {
+     "n": "62",
+     "t": "filas consolidadas"
+    },
+    {
+     "n": "1.960,10 €",
+     "t": "ventas totales"
+    },
+    {
+     "n": "5",
+     "t": "filas apartadas"
+    }
+   ],
+   "limitaciones": [
+    "Reconoce los nombres de columna de una lista de sinónimos ampliable.",
+    "Solo .xlsx (no .xls ni macros).",
+    "Las fórmulas del informe se calculan al abrirlo en Excel o LibreOffice."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/04-informes-excel_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/04-informes-excel_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/04-informes-excel_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/04-informes-excel_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "05-duplicados",
+   "nombre": "Limpieza de duplicados de clientes",
+   "problema": "El mismo cliente aparece tres veces con distintas grafías; se duplican envíos y se pierde el historial.",
+   "que_hace": "Normaliza nombres, teléfonos y NIF, puntúa parejas, une solo las seguras y propone las dudosas para decidir.",
+   "entrada": "clientes.csv con columnas id;nombre;nif;email;telefono;ciudad.",
+   "resultado": "11 registros analizados; quedan 9 clientes distintos. El original no se ha modificado.",
+   "cifras": [
+    {
+     "n": "11",
+     "t": "registros de entrada"
+    },
+    {
+     "n": "9",
+     "t": "clientes distintos"
+    },
+    {
+     "n": "2",
+     "t": "uniones"
+    },
+    {
+     "n": "1",
+     "t": "parejas por decidir"
+    }
+   ],
+   "limitaciones": [
+    "No modifica el fichero original: genera una propuesta y una tabla de correspondencias.",
+    "Similitud de cadenas, sin conocimiento externo: dos empresas con nombres casi iguales pueden requerir revisión.",
+    "Comparación por bloques pensada para miles, no millones, de registros."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/05-duplicados_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/05-duplicados_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/05-duplicados_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/05-duplicados_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "06-incidencias",
+   "nombre": "Registro y escalado de incidencias",
+   "problema": "Las incidencias llegan por varios canales, nadie sabe cuál va primero ni cuándo vence.",
+   "que_hace": "Clasifica cada incidencia, calcula la fecha límite en horario laborable, agrupa repetidas y marca las vencidas.",
+   "entrada": "incidencias.json: fecha de referencia y lista de avisos.",
+   "resultado": "8 avisos procesados a fecha 22/12/2026 13:00.",
+   "cifras": [
+    {
+     "n": "8",
+     "t": "avisos"
+    },
+    {
+     "n": "3",
+     "t": "vencidas"
+    },
+    {
+     "n": "3",
+     "t": "escalados nuevos"
+    },
+    {
+     "n": "2",
+     "t": "para triaje humano"
+    }
+   ],
+   "limitaciones": [
+    "Calendario de ejemplo: lunes a viernes 9:00–18:00 y festivos nacionales de fecha fija.",
+    "Clasificación por palabras clave; los casos sin señal van a una persona.",
+    "No envía avisos: los prepara."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/06-incidencias_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/06-incidencias_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/06-incidencias_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/06-incidencias_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "07-asistente-documental",
+   "nombre": "Asistente sobre documentación interna",
+   "problema": "El equipo pregunta lo mismo a las mismas personas porque nadie encuentra el procedimiento.",
+   "que_hace": "Busca en los documentos, responde con frases literales citando documento y apartado y se abstiene si no hay evidencia. No usa un LLM.",
+   "entrada": "Documentos (.md, .txt, .pdf, .docx) y preguntas.txt (una por línea).",
+   "resultado": "8 fragmentos indexados. Respuesta extractiva local, sin modelo de lenguaje.",
+   "cifras": [
+    {
+     "n": "8",
+     "t": "fragmentos indexados"
+    },
+    {
+     "n": "6",
+     "t": "respuestas con cita"
+    },
+    {
+     "n": "3",
+     "t": "abstenciones o rechazos"
+    }
+   ],
+   "limitaciones": [
+    "No usa un modelo de lenguaje: no redacta ni resume, cita frases literales.",
+    "La búsqueda es léxica (BM25): sinónimos no presentes en el texto pueden provocar abstención.",
+    "Los umbrales de evidencia están ajustados a este corpus; hay que calibrarlos con preguntas reales del cliente.",
+    "La detección de instrucciones inyectadas es por patrones y no es infalible."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/07-asistente-documental_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/07-asistente-documental_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/07-asistente-documental_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/07-asistente-documental_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "08-crm",
+   "nombre": "Contactos y seguimiento comercial (CRM)",
+   "problema": "Los contactos de la web, ferias y teléfono se apuntan en sitios distintos y se olvida llamar.",
+   "que_hace": "Importa los contactos, los une por email, puntúa, asigna etapa y crea la siguiente tarea con fecha.",
+   "entrada": "Uno o varios CSV: nombre;empresa;email;telefono;origen;interes;presupuesto;fecha.",
+   "resultado": "4 contactos nuevos, 1 actualizados, 0 entradas ya importadas.",
+   "cifras": [
+    {
+     "n": "4",
+     "t": "contactos"
+    },
+    {
+     "n": "3",
+     "t": "cualificados"
+    },
+    {
+     "n": "4",
+     "t": "tareas con fecha"
+    },
+    {
+     "n": "2",
+     "t": "a revisar"
+    }
+   ],
+   "limitaciones": [
+    "CRM de demostración en SQLite; en un cliente se conecta a su CRM por API.",
+    "Puntuación de ejemplo con reglas fijas, no predictiva."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/08-crm_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/08-crm_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/08-crm_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/08-crm_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "09-conciliacion",
+   "nombre": "Conciliación bancaria",
+   "problema": "Puntear el extracto contra las facturas es lento y los cobros parciales o agrupados se atascan.",
+   "que_hace": "Casa por referencia, importe y nombre, detecta cobros agrupados y comisiones y propone las parejas dudosas.",
+   "entrada": "extracto.csv (fecha;concepto;importe) y facturas.csv (numero;fecha;cliente;total).",
+   "resultado": "4 de 8 cobros conciliados.",
+   "cifras": [
+    {
+     "n": "4/8",
+     "t": "cobros conciliados"
+    },
+    {
+     "n": "3",
+     "t": "por decidir"
+    },
+    {
+     "n": "3.775,00 €",
+     "t": "pendiente de cobro"
+    }
+   ],
+   "limitaciones": [
+    "Solo cobros (importes positivos); los pagos se listan aparte.",
+    "Agrupaciones de hasta 3 facturas.",
+    "El extracto se exporta a CSV desde la banca online; no hay conexión bancaria."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/09-conciliacion_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/09-conciliacion_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/09-conciliacion_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/09-conciliacion_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "10-tareas-admin",
+   "nombre": "Archivo y vencimientos administrativos",
+   "problema": "«scan_0032.pdf», «contrato FINAL bueno.txt»: nadie encuentra nada y los contratos se renuevan solos.",
+   "que_hace": "Lee cada documento, lo clasifica, guarda una copia con nombre normalizado y avisa de los vencimientos próximos.",
+   "entrada": "Documentos .pdf (con texto) o .txt en una carpeta de entrada.",
+   "resultado": "8 documentos revisados; 0 ya estaban archivados. Originales intactos.",
+   "cifras": [
+    {
+     "n": "8",
+     "t": "documentos"
+    },
+    {
+     "n": "5",
+     "t": "archivados"
+    },
+    {
+     "n": "3",
+     "t": "vencidos o por vencer"
+    },
+    {
+     "n": "2",
+     "t": "a revisión"
+    }
+   ],
+   "limitaciones": [
+    "No borra ni mueve los originales: copia.",
+    "Reconoce los tipos definidos en reglas (contrato, factura, nómina, póliza, acta).",
+    "No hay OCR para documentos escaneados."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/10-tareas-admin_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/10-tareas-admin_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/10-tareas-admin_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/10-tareas-admin_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "11-formularios",
+   "nombre": "Formularios validados antes de entrar al sistema",
+   "problema": "Los formularios llegan con NIF erróneos, repetidos o de robots, y alguien los limpia a mano.",
+   "que_hace": "Valida cada envío, filtra robots, exige consentimiento, evita duplicados y prepara el acuse de recibo.",
+   "entrada": "envios.jsonl (una carga JSON por línea, como las que enviaría un formulario web).",
+   "resultado": "10 envíos: 2 altas nuevas, 1 repetidos, 1 de robots.",
+   "cifras": [
+    {
+     "n": "2",
+     "t": "altas válidas"
+    },
+    {
+     "n": "1",
+     "t": "robots filtrados"
+    },
+    {
+     "n": "1",
+     "t": "repetidos sin efecto"
+    },
+    {
+     "n": "6",
+     "t": "rechazados o a revisar"
+    }
+   ],
+   "limitaciones": [
+    "No expone un webhook público: procesa un fichero de cargas. En producción se añade un punto de entrada con firma y límite de peticiones.",
+    "Comprueba el formato de NIF e IBAN, no que existan.",
+    "El texto de consentimiento debe revisarlo un jurista."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/11-formularios_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/11-formularios_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/11-formularios_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/11-formularios_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "12-informe-direccion",
+   "nombre": "Informe mensual de dirección",
+   "problema": "El cierre del mes se monta a mano juntando ventas, cobros e incidencias y llega tarde.",
+   "que_hace": "Calcula los indicadores del último mes, los compara con el anterior, dispara alertas por umbral y genera PDF y Excel.",
+   "entrada": "ventas.csv (fecha;linea;importe), cobros.csv (factura;vencimiento;importe;cobrado) e incidencias.csv (fecha;horas_resolucion).",
+   "resultado": "Informe de 2026-12 generado. 2 filas excluidas: revisarlas.",
+   "cifras": [
+    {
+     "n": "7.238,00 €",
+     "t": "ventas del mes"
+    },
+    {
+     "n": "-20,3%",
+     "t": "frente al mes anterior"
+    },
+    {
+     "n": "3",
+     "t": "alertas"
+    },
+    {
+     "n": "2",
+     "t": "filas excluidas"
+    }
+   ],
+   "limitaciones": [
+    "Indicadores y umbrales de ejemplo, a acordar con cada cliente.",
+    "Las alertas señalan desviaciones; no explican las causas.",
+    "Texto generado por plantillas, sin modelo de lenguaje."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/12-informe-direccion_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/12-informe-direccion_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/12-informe-direccion_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/12-informe-direccion_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "13-inventario",
+   "nombre": "Control de existencias y reposición",
+   "problema": "Se compra por intuición: faltan unas referencias y sobran otras.",
+   "que_hace": "Calcula existencias desde los movimientos, estima el consumo, detecta roturas previstas y prepara pedidos para aprobar.",
+   "entrada": "productos.csv (sku;nombre;proveedor;stock_inicial;coste;plazo_dias;lote) y movimientos.csv (fecha;sku;tipo;cantidad).",
+   "resultado": "Situación a 28/11/2026.",
+   "cifras": [
+    {
+     "n": "7",
+     "t": "referencias"
+    },
+    {
+     "n": "4",
+     "t": "roturas previstas"
+    },
+    {
+     "n": "3",
+     "t": "pedidos propuestos"
+    },
+    {
+     "n": "4",
+     "t": "por decidir o corregir"
+    }
+   ],
+   "limitaciones": [
+    "Consumo medio de los últimos 30 días; no modela estacionalidad.",
+    "Los pedidos se generan como borrador: no se envían."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/13-inventario_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/13-inventario_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/13-inventario_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/13-inventario_4-registro.png"
+   ],
+   "video": null
+  },
+  {
+   "slug": "14-aprobaciones",
+   "nombre": "Aprobación de gastos y compras",
+   "problema": "Las autorizaciones se piden de palabra o por mensajería y después nadie sabe quién aprobó qué.",
+   "que_hace": "Aplica las reglas de cada solicitud, aprueba solo lo menor, pide decisión a quien corresponde y deja un registro que delata manipulaciones.",
+   "entrada": "solicitudes.csv (id;fecha;solicitante;categoria;importe;concepto;justificante) y reglas.json.",
+   "resultado": "Cadena de auditoría verificada: íntegra.",
+   "cifras": [
+    {
+     "n": "6",
+     "t": "solicitudes"
+    },
+    {
+     "n": "1",
+     "t": "aprobadas"
+    },
+    {
+     "n": "3",
+     "t": "pendientes de una persona"
+    },
+    {
+     "n": "6",
+     "t": "apuntes de auditoría"
+    }
+   ],
+   "limitaciones": [
+    "Sin autenticación: en la demo quien pulsa «Aprobar» figura como responsable. En producción la identidad viene del inicio de sesión.",
+    "La cadena de hashes detecta cambios en el registro, no los impide."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/14-aprobaciones_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/14-aprobaciones_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/14-aprobaciones_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/14-aprobaciones_4-registro.png"
+   ],
+   "video": "07_CAPTURAS_REALES/laboratorio/14-aprobaciones.mp4"
+  },
+  {
+   "slug": "15-agente",
+   "nombre": "Agente con herramientas y supervisión",
+   "problema": "Atender una petición obliga a mirar documentación, clientes y almacén y después escribir en otro sistema.",
+   "que_hace": "Entiende la petición por reglas, consulta herramientas de lectura, propone las acciones de escritura y solo las ejecuta si una persona las aprueba. No usa un LLM.",
+   "entrada": "peticiones.txt (una por línea), clientes.csv, stock.csv y documentos .md.",
+   "resultado": "Planificador determinista por reglas, sin modelo de lenguaje.",
+   "cifras": [
+    {
+     "n": "8",
+     "t": "peticiones"
+    },
+    {
+     "n": "12",
+     "t": "pasos trazados"
+    },
+    {
+     "n": "0",
+     "t": "acciones ejecutadas"
+    },
+    {
+     "n": "5",
+     "t": "esperan a una persona"
+    }
+   ],
+   "limitaciones": [
+    "El planificador son reglas: solo entiende las intenciones programadas. No razona ni improvisa.",
+    "Las acciones escriben en ficheros locales de la demo.",
+    "La detección de inyección por patrones es un apoyo; la barrera real son los permisos y la aprobación."
+   ],
+   "capturas": [
+    "07_CAPTURAS_REALES/laboratorio/15-agente_1-entrada.png",
+    "07_CAPTURAS_REALES/laboratorio/15-agente_2-resultado.png",
+    "07_CAPTURAS_REALES/laboratorio/15-agente_3-excepciones.png",
+    "07_CAPTURAS_REALES/laboratorio/15-agente_4-registro.png"
+   ],
+   "video": "07_CAPTURAS_REALES/laboratorio/15-agente.mp4"
+  }
+ ]
+}

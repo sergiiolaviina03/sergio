@@ -1,0 +1,166 @@
+{
+  "id": "NodaFormul000001",
+  "name": "Nodavecta · Formulario validado",
+  "nodes": [
+    {
+      "id": "nota",
+      "name": "Nota",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -260
+      ],
+      "parameters": {
+        "content": "## EJEMPLO FICTICIO\nDatos sintéticos. No envía nada ni se conecta a sistemas externos. Antes de publicar el webhook: autenticación, límite de peticiones y aviso de privacidad.",
+        "width": 460,
+        "height": 180
+      }
+    },
+    {
+      "id": "webhook",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "nodavecta-formulario",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "nodavecta-formulario"
+    },
+    {
+      "id": "validar-envio",
+      "name": "Validar envio",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const d = $input.first().json.body || {};\nconst L = 'TRWAGMYFPDXBNJZSQVHLCKE';\nconst nif = String(d.nif||'').toUpperCase().replace(/[\\s.-]/g,'');\nlet nifOk = false;\nif (/^\\d{8}[A-Z]$/.test(nif)) nifOk = L[Number(nif.slice(0,8)) % 23] === nif[8];\nelse if (/^[XYZ]\\d{7}[A-Z]$/.test(nif)) nifOk = L[Number('XYZ'.indexOf(nif[0]) + nif.slice(1,8)) % 23] === nif[8];\nelse if (/^[ABCDEFGHJNPQRSUVW]\\d{7}[0-9A-J]$/.test(nif)) {\n  const n = nif.slice(1,8).split('').map(Number);\n  const suma = n.reduce((s,c,i) => s + (i % 2 ? c : Math.floor(c*2/10) + (c*2) % 10), 0);\n  const c = (10 - suma % 10) % 10;\n  nifOk = nif[8] === String(c) || nif[8] === 'JABCDEFGHI'[c];\n}\nconst errores = [];\nif (!d.id_envio || !d.nombre) errores.push('faltan id_envio o nombre');\nif (!/^[^@\\s]+@[^@\\s]+\\.[A-Za-z]{2,}$/.test(d.email||'')) errores.push('email no válido');\nif (!nifOk) errores.push('NIF/CIF no válido');\nif (!/^(0[1-9]|[1-4]\\d|5[0-2])\\d{3}$/.test(String(d.cp||''))) errores.push('código postal no válido');\nif (d.consentimiento !== true) errores.push('sin consentimiento');\nif (d.web_oculta) errores.push('robot');\nreturn [{json: {id_envio: d.id_envio || null, valido: errores.length === 0, errores}}];"
+      }
+    },
+    {
+      "id": "es-valido",
+      "name": "Es valido",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.valido }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "aceptar",
+      "name": "Aceptar",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        -100
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "responseCode": 200
+        }
+      }
+    },
+    {
+      "id": "rechazar",
+      "name": "Rechazar",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        120
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "responseCode": 422
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Validar envio",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validar envio": {
+      "main": [
+        [
+          {
+            "node": "Es valido",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Es valido": {
+      "main": [
+        [
+          {
+            "node": "Aceptar",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Rechazar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

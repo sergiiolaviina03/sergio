@@ -1,0 +1,5 @@
+﻿Nombre;Empresa;Email;Origen;Puntos;Etapa;Presupuesto
+David Muestra;Reformas Supuestas;david@example.org;referido;100;Cualificado;6.000,00 €
+Elena Prueba;Gestoría Ejemplo;elena@example.com;feria;75;Cualificado;2.000,00 €
+Rubén Supuesto;Talleres Ejemplo;ruben@example.com;feria;65;Cualificado;1.800,00 €
+Nora Ficticia;Academia Imaginaria;nora@example.net;web;25;Nuevo;—

@@ -1,0 +1,11 @@
+{"ts": "2026-12-28T18:16:18.303+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
+{"ts": "2026-12-28T18:16:18.311+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "INFO", "paso": "clasificacion", "mensaje": "01.eml: Incidencia (Alta)", "datos": {"confianza": 1.0, "adjuntos": []}}
+{"ts": "2026-12-28T18:16:18.314+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "INFO", "paso": "clasificacion", "mensaje": "02.eml: Presupuesto (Media)", "datos": {"confianza": 1.0, "adjuntos": []}}
+{"ts": "2026-12-28T18:16:18.320+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "INFO", "paso": "clasificacion", "mensaje": "03.eml: Factura (Media)", "datos": {"confianza": 1.0, "adjuntos": ["factura_PS-2026-0412.pdf"]}}
+{"ts": "2026-12-28T18:16:18.323+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "INFO", "paso": "clasificacion", "mensaje": "04.eml: Cita (Media)", "datos": {"confianza": 1.0, "adjuntos": []}}
+{"ts": "2026-12-28T18:16:18.325+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "05.eml: solicitud de protección de datos: la responde siempre una persona", "datos": {"id": "05.eml"}}
+{"ts": "2026-12-28T18:16:18.327+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "INFO", "paso": "clasificacion", "mensaje": "06.eml: Publicidad (Baja)", "datos": {"confianza": 1.0, "adjuntos": []}}
+{"ts": "2026-12-28T18:16:18.329+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "07.eml: posible fraude o manipulación", "datos": {"id": "07.eml"}}
+{"ts": "2026-12-28T18:16:18.331+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "AVISO", "paso": "excepcion", "mensaje": "08.eml: clasificación poco segura", "datos": {"id": "08.eml"}}
+{"ts": "2026-12-28T18:16:18.331+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "ERROR", "paso": "error", "mensaje": "09_danado.eml: contenido binario: no es un correo", "datos": {"id": "09_danado.eml", "tipo": "EntradaInvalida"}}
+{"ts": "2026-12-28T18:16:18.332+00:00", "run": "8dc906bf", "demo": "02-correos", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 29 ms · 4 pendientes de revisión", "datos": {"ok": true}}

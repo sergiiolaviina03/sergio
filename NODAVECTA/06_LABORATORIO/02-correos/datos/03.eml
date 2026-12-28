@@ -1,0 +1,24 @@
+From: Proveedor Ejemplo <facturas@example.org>
+To: info@example.com
+Subject: Factura PS-2026-0412
+Date: Mon, 21 Dec 2026 11:15:00 +0100
+Message-ID: <ficticio-3@example.com>
+X-Ejemplo: EJEMPLO FICTICIO
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_ficticio_03"
+
+--=_ficticio_03
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Adjunto la factura de este mes. Vencimiento a 30 días.
+
+--=_ficticio_03
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="factura_PS-2026-0412.pdf"
+MIME-Version: 1.0
+
+RUpFTVBMTyBGSUNUSUNJTw==
+
+--=_ficticio_03--

@@ -1,0 +1,7 @@
+# EJEMPLO FICTICIO
+Cliente: Logística Supuesta, S.A.
+NIF: B20000246
+Email: pedidos@example.net
+
+20 x Mesa de trabajo 160 cm
+20 x Silla de oficina ergonómica

@@ -1,0 +1,8 @@
+id;fecha;solicitante;categoria;importe;concepto;justificante
+S-001;14/12/2026;Nico;material;22,40;Rotuladores;no
+S-002;14/12/2026;Julia;viajes;186,00;Tren a Valencia;si
+S-003;15/12/2026;Nico;software;1.200,00;Licencia anual de diseño;si
+S-004;15/12/2026;Rosa (compras);material;340,00;Estanterías;si
+S-005;16/12/2026;Julia;viajes;95,00;Taxi aeropuerto;no
+S-006;16/12/2026;Nico;obsequios;60,00;Cestas;si
+S-007;17/12/2026;Julia;formacion;cien;Curso;si

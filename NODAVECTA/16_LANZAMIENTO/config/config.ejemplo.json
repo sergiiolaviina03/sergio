@@ -1,0 +1,13 @@
+{
+  "base_url": "https://[DOMINIO]",
+  "titular": "[TITULAR LEGAL]",
+  "nif": "[NIF]",
+  "domicilio": "[DOMICILIO]",
+  "email": "[EMAIL DE CONTACTO]",
+  "telefono": "[TELÉFONO]",
+  "registro": "",
+  "estado": "[RELLENAR: frase sobre la situación real de la empresa, visible en el pie]",
+  "formularios": { "modo": "netlify", "endpoint": "" },
+  "encargados": "",
+  "revisado": false
+}

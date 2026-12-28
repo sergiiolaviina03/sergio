@@ -1,0 +1,59 @@
+{
+ "_aviso": "EJEMPLO FICTICIO",
+ "ahora": "2026-12-22T13:00",
+ "incidencias": [
+  {
+   "id": "INC-101",
+   "fecha": "2026-12-22T08:50",
+   "cliente": "Tienda Ejemplo",
+   "texto": "Urgente: nadie puede cobrar, el programa de la tienda está parado",
+   "resuelta": false
+  },
+  {
+   "id": "INC-102",
+   "fecha": "2026-12-18T16:30",
+   "cliente": "Oficina Muestra",
+   "texto": "La impresora de administración atasca el papel",
+   "resuelta": false
+  },
+  {
+   "id": "INC-103",
+   "fecha": "2026-12-21T10:00",
+   "cliente": "Comunidad Supuesta",
+   "texto": "Fuga de agua en el garaje, urgente, afecta a todos",
+   "resuelta": false
+  },
+  {
+   "id": "INC-104",
+   "fecha": "2026-12-21T11:15",
+   "cliente": "Comunidad Supuesta",
+   "texto": "Sigue la fuga de agua en el garaje, el suelo del garaje inundado",
+   "resuelta": false
+  },
+  {
+   "id": "INC-105",
+   "fecha": "2026-12-17T09:30",
+   "cliente": "Cliente Inventado",
+   "texto": "El pedido llegó incompleto, falta un paquete",
+   "resuelta": true
+  },
+  {
+   "id": "INC-106",
+   "fecha": "2026-12-22T12:10",
+   "cliente": "Oficina Muestra",
+   "texto": "Hay un ruido raro desde esta mañana",
+   "resuelta": false
+  },
+  {
+   "id": "INC-107",
+   "fecha": "2026-12-16T12:00",
+   "cliente": "Cliente Inventado",
+   "texto": "Me han hecho un cargo duplicado en la factura, necesito reembolso hoy",
+   "resuelta": false
+  },
+  {
+   "id": "INC-108",
+   "texto": "aviso sin fecha"
+  }
+ ]
+}

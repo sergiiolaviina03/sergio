@@ -1,0 +1,91 @@
+{
+ "titulo": "Plantilla Nodavecta",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "[Tipo de presentación]",
+   "titulo": "[Título]",
+   "sub": "[Cliente · fecha]",
+   "notas": "Sustituir los textos entre corchetes."
+  },
+  {
+   "tipo": "seccion",
+   "numero": "01",
+   "titulo": "[Sección]",
+   "sub": "[Qué vamos a ver]",
+   "notas": ""
+  },
+  {
+   "tipo": "puntos",
+   "kicker": "[Contexto]",
+   "titulo": "[Idea en una línea]",
+   "puntos": [
+    {
+     "t": "[Uno]",
+     "d": "[Detalle]"
+    },
+    {
+     "t": "[Dos]",
+     "d": "[Detalle]"
+    },
+    {
+     "t": "[Tres]",
+     "d": "[Detalle]"
+    }
+   ],
+   "notas": ""
+  },
+  {
+   "tipo": "flujo",
+   "kicker": "[Proceso]",
+   "titulo": "[Cómo funciona]",
+   "pasos": [
+    {
+     "tipo": "inicio",
+     "texto": "[Entrada]"
+    },
+    {
+     "tipo": "paso",
+     "texto": "[Paso]"
+    },
+    {
+     "tipo": "humano",
+     "texto": "[Revisión]"
+    },
+    {
+     "tipo": "fin",
+     "texto": "[Salida]"
+    }
+   ],
+   "notas": ""
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "[Datos]",
+   "titulo": "[Comparación]",
+   "filas": [
+    [
+     "[Criterio]",
+     "[A]",
+     "[B]"
+    ],
+    [
+     "[ ]",
+     "[ ]",
+     "[ ]"
+    ]
+   ],
+   "notas": ""
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "[Siguiente paso]",
+   "sub": "[Fecha y responsable]",
+   "pasos": [
+    "[Acción 1]",
+    "[Acción 2]"
+   ],
+   "notas": ""
+  }
+ ]
+}

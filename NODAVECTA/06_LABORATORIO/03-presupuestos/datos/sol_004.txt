@@ -1,0 +1,7 @@
+# EJEMPLO FICTICIO
+Cliente: Gestoría Inventada
+NIF: B20000188
+Email: info@example.com
+
+1 x Fotocopiadora a color
+2 x SIL-01

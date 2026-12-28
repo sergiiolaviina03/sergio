@@ -1,0 +1,20 @@
+[
+ {
+  "id": "leads_feria.csv:4",
+  "motivo": "origen sin consentimiento acreditado (lista comprada)",
+  "detalle": "Lista Externa · revisar base jurídica antes de contactar",
+  "aprobable": false,
+  "huella": "304c6e31f5e3",
+  "datos": {
+   "email": "contacto@example.org"
+  }
+ },
+ {
+  "id": "leads_web.csv:5",
+  "motivo": "email no válido o falta el nombre",
+  "detalle": "Hugo Inventado · hugo[arroba]example.com",
+  "aprobable": false,
+  "huella": "011035ecf112",
+  "datos": {}
+ }
+]

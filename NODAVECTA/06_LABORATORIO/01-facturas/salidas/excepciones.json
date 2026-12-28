@@ -1,0 +1,54 @@
+[
+ {
+  "id": "fra_corrupta.pdf",
+  "motivo": "el PDF está dañado o no es un PDF",
+  "detalle": "Corregir o sustituir el fichero y volver a ejecutar.",
+  "aprobable": false,
+  "huella": "94ca2f7b7337",
+  "datos": {}
+ },
+ {
+  "id": "fra_descuadre_90.pdf",
+  "motivo": "base + IVA (430,76 €) no coincide con el total (440,00 €)",
+  "detalle": "base + IVA (430,76 €) no coincide con el total (440,00 €)",
+  "aprobable": true,
+  "huella": "308c3431a31e",
+  "datos": {
+   "numero": "MS-90",
+   "emisor": "Muebles Supuestos, S.L.",
+   "total": "440,00"
+  }
+ },
+ {
+  "id": "fra_escaneada.pdf",
+  "motivo": "PDF sin texto (probablemente escaneado)",
+  "detalle": "Requiere OCR o tecleo manual.",
+  "aprobable": false,
+  "huella": "c7a5ec95ec18",
+  "datos": {}
+ },
+ {
+  "id": "fra_nif_erroneo_5.pdf",
+  "motivo": "NIF con dígito de control incorrecto (B12345670)",
+  "detalle": "NIF con dígito de control incorrecto (B12345670)",
+  "aprobable": true,
+  "huella": "db2e5359dbab",
+  "datos": {
+   "numero": "RI-5",
+   "emisor": "Rótulos Imaginarios, S.L.",
+   "total": "629,20"
+  }
+ },
+ {
+  "id": "fra_papeleria_0412_copia.pdf",
+  "motivo": "posible duplicado de fra_papeleria_0412.pdf (mismo NIF y número)",
+  "detalle": "posible duplicado de fra_papeleria_0412.pdf (mismo NIF y número)",
+  "aprobable": false,
+  "huella": "974bb3adbf50",
+  "datos": {
+   "numero": "PS-2026-0412",
+   "emisor": "Papelería Ejemplo Sur, S.L.",
+   "total": "272,25"
+  }
+ }
+]

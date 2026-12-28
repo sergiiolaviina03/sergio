@@ -1,0 +1,35 @@
+[
+ {
+  "id": "línea 13",
+  "motivo": "registro sin id o nombre, o id repetido",
+  "detalle": "{'id': 'C012', 'nombre': '', 'nif': '', 'email': 'vacio@example.com', 'telefono': '', 'ciudad': ''}",
+  "aprobable": false,
+  "huella": "12e8490e88c6",
+  "datos": {}
+ },
+ {
+  "id": "C007+C008",
+  "motivo": "¿son el mismo cliente?",
+  "detalle": "«Ferretería Inventada» y «Ferreteria Inventada SA» · 85% · nombre similar (100%), mismo teléfono",
+  "aprobable": true,
+  "huella": "ac9ef5a6e8dd",
+  "datos": {
+   "a": {
+    "id": "C007",
+    "nombre": "Ferretería Inventada",
+    "nif": "",
+    "email": "ferre@example.com",
+    "telefono": "600 000 004",
+    "ciudad": "Leganés"
+   },
+   "b": {
+    "id": "C008",
+    "nombre": "Ferreteria Inventada SA",
+    "nif": "",
+    "email": "",
+    "telefono": "600 000 004",
+    "ciudad": "Móstoles"
+   }
+  }
+ }
+]

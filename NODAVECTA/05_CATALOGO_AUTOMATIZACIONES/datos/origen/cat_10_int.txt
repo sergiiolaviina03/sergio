@@ -1,0 +1,220 @@
+@INT-01|Integración entre tienda en línea y programa de gestión|ecommerce,comercios,distribuidores|API, n8n, Make|13-inventario
+P: Stock, pedidos y clientes se mantienen dos veces y se vende lo que no hay.
+M: Exportar e importar ficheros cada tarde.
+A: Sincronización por API con reglas sobre qué sistema manda en cada dato.
+F: i:Cambio en tienda o gestión / p:Transformar y enviar por API / o:Comprobar respuesta y clave única / h:Resolver conflictos / f:Sistemas alineados y registrados
+H: APIs de tienda y gestión / n8n / Registro de sincronización
+RQ: Ambos sistemas con API / Sistema maestro por dato / Entorno de pruebas
+IN: Pedidos, stock, precios y clientes
+OUT: Datos sincronizados / Cola de errores
+V: Idempotencia por identificador de pedido / Recuento diario entre sistemas / Stock publicado con reserva de seguridad
+EX: Límite de peticiones alcanzado / Producto con variantes no mapeadas / Pedido modificado tras enviarse
+HU: Un responsable resuelve la cola y aprueba cambios de correspondencias.
+RI: Bucle de actualizaciones entre sistemas / Caída silenciosa durante campañas
+C: 5300,12800,20,100
+D: 20,40
+HY: 900,3,0.3,19
+IND: Discrepancias de stock / Pedidos con intervención / Latencia
+AMP: Devoluciones y abonos / Varios almacenes
+E: EJEMPLO FICTICIO: se vende la última unidad en tienda física y la web la retira en dos minutos.
+N: 5,4,4,3,4,3
+@INT-02|Robot para una aplicación sin API (RPA)|seguros,gestorias,transporte,clinicas,concesionarios|RPA, Python, Power Automate|10-tareas-admin
+P: Un programa antiguo o un portal externo obliga a repetir clics y teclear los mismos datos.
+M: Una persona copia registro a registro entre ventanas.
+A: Un robot reproduce los pasos permitidos, verifica cada alta y se detiene ante lo inesperado.
+F: i:Lote de registros / p:Abrir sesión con cuenta propia del robot / p:Introducir y guardar / o:Releer lo guardado / h:Atender excepciones con captura de pantalla / f:Informe del lote
+H: Power Automate Desktop o Python con Playwright / Equipo o máquina virtual dedicada
+RQ: Comprobación de que las condiciones de uso lo permiten / Cuenta específica con permisos mínimos / Pantallas estables
+IN: Fichero o cola de registros
+OUT: Registros introducidos / Capturas de fallos
+V: Lectura posterior igual al dato enviado / Parada tras tres errores seguidos / Ningún registro procesado dos veces
+EX: Cambio de pantalla en una actualización / Ventana emergente nueva / Doble factor de autenticación
+HU: Una persona resuelve excepciones y decide cuándo relanzar.
+RI: Fragilidad ante cambios de interfaz / Credenciales mal custodiadas / Vulnerar condiciones del portal
+C: 5200,9000,0,60
+D: 15,30
+HY: 500,4,0.5,19
+IND: Registros completados / Paradas por cambio de interfaz / Horas de mantenimiento
+AMP: Sustituir por API cuando exista / Planificación nocturna
+E: EJEMPLO FICTICIO: 40 altas diarias en un portal de compañía, con parada y captura cuando aparece un aviso nuevo.
+N: 5,3,3,4,4,3
+@INT-03|Recepción fiable de webhooks con reintentos|ecommerce,hoteles,logistica,servicios-profesionales|API, n8n, Python|-
+P: Eventos de pagos o formularios se pierden cuando el destino está caído.
+M: Se descubre por la queja del cliente y se reconstruye a mano.
+A: Un punto de entrada verifica la firma, guarda el evento, reintenta y avisa de fallos definitivos.
+F: i:Evento entrante / o:Verificar firma y descartar repetidos / p:Guardar en cola / p:Entregar al destino con reintentos / h:Revisar cola de fallidos / f:Evento procesado una vez
+H: n8n o servicio propio / Base de datos de eventos / Alertas
+RQ: Emisor que firme o autentique / Alojamiento con disponibilidad adecuada
+IN: Eventos HTTP
+OUT: Eventos entregados / Cola de fallidos / Métricas
+V: Firma válida y marca de tiempo reciente / Identificador único del evento / Espera creciente entre reintentos
+EX: Eventos fuera de orden / Cambio de esquema / Avalancha tras una caída
+HU: Un técnico revisa los fallidos y los relanza.
+RI: Endpoint abierto sin verificación / Retención de datos personales en la cola
+C: 2400,5300,5,40
+D: 7,15
+HY: 1500,0.3,0.02,30
+IND: Eventos perdidos / Fallidos sin atender / Tiempo de entrega
+AMP: Panel de reenvío / Esquemas versionados
+E: EJEMPLO FICTICIO: el programa de gestión está caído 20 minutos y 31 pagos entran después sin duplicarse.
+N: 5,4,4,3,3,3
+@INT-04|Vigilancia y alertas de automatizaciones en marcha|todos|n8n, Python, API|-
+P: Un flujo deja de ejecutarse y nadie lo sabe hasta que falta el resultado.
+M: Alguien abre el historial de cada herramienta de vez en cuando.
+A: Todas las ejecuciones informan a un panel que avisa de errores y de silencios anómalos.
+F: i:Ejecución o ausencia de ella / p:Registrar estado y volumen / o:Detectar error, retraso o cero registros / h:Responsable diagnostica / f:Incidencia cerrada con causa
+H: n8n u orquestador / Registro central / Canal de alertas
+RQ: Inventario de flujos con responsable / Acceso a los registros de ejecución
+IN: Estados de ejecución
+OUT: Panel / Alertas / Informe mensual
+V: Latido esperado por flujo / Volumen fuera de rango / Alerta sin datos personales
+EX: Mantenimiento programado / Plataforma que no expone registros / Fallo del propio monitor
+HU: Un responsable atiende cada alerta y documenta la causa.
+RI: Exceso de alertas ignoradas / Falsa tranquilidad si el monitor cae
+C: 1900,4200,0,25
+D: 7,14
+HY: 60,15,2,28
+IND: Tiempo hasta detectar un fallo / Fallos repetidos
+AMP: Vigilancia externa del monitor / Informe de ahorro medido
+E: EJEMPLO FICTICIO: el flujo de facturas lleva 26 horas sin ejecutarse y el responsable recibe el aviso.
+N: 5,3,5,4,2,3
+@INT-05|Sincronización de contactos entre CRM, correo y facturación|todos|Zapier, Make, API|08-crm
+P: Cambiar un teléfono obliga a actualizarlo en tres sitios y nunca se hace en todos.
+M: Cada herramienta tiene su propia lista.
+A: Los cambios se propagan según reglas, con un sistema maestro definido.
+F: i:Contacto creado o editado / p:Buscar equivalente en destinos / o:Aplicar regla de prevalencia / h:Resolver coincidencias dudosas / f:Fichas coherentes
+H: Zapier o Make / APIs de las herramientas
+RQ: Identificador común / Decisión sobre el sistema maestro
+IN: Cambios de contactos
+OUT: Fichas actualizadas / Registro de cambios
+V: No propagar campos vacíos sobre datos existentes / Evitar eco entre sistemas / Borrados con confirmación
+EX: Varias personas con el mismo correo genérico / Contacto particular y de empresa / Cuota de operaciones agotada
+HU: Una persona decide conflictos y borrados.
+RI: Sobrescribir datos buenos con antiguos / Replicar datos a herramientas que no deberían tenerlos
+C: 1900,3800,15,50
+D: 6,14
+HY: 250,3,0.2,20
+IND: Fichas divergentes / Correcciones manuales
+AMP: Sincronización de consentimientos / Agenda del móvil corporativo
+E: EJEMPLO FICTICIO: el nuevo correo de facturación de un cliente llega a las tres herramientas en un minuto.
+N: 5,3,4,3,2,2
+@INT-06|Firma electrónica y archivo del documento firmado|inmobiliarias,servicios-profesionales,seguros,academias,seleccion-personal,concesionarios|API, Make, Zapier|14-aprobaciones
+P: Los contratos se imprimen, se firman, se escanean y el ejemplar final se pierde.
+M: Enviar por correo, perseguir la copia firmada y guardarla a mano.
+A: El documento generado se envía a firma, se recuerdan pendientes y el firmado se archiva solo.
+F: i:Documento aprobado / h:Revisar firmantes y contenido / p:Enviar a firma / p:Recordar pendientes / o:Verificar firmas completas / f:Ejemplar y evidencias archivados
+H: Proveedor de firma electrónica / Make o Zapier / Gestor documental
+RQ: Tipo de firma adecuado validado jurídicamente / Plantillas revisadas
+IN: Contrato y datos de firmantes
+OUT: Documento firmado / Certificado de evidencias
+V: Orden y número de firmantes / Correo y teléfono correctos / Versión firmada igual a la aprobada
+EX: Firmante sin móvil / Representante sin poderes acreditados / Documento que exige firma cualificada o notario
+HU: Una persona autorizada revisa antes de enviar y decide la validez del procedimiento.
+RI: Usar un nivel de firma insuficiente / Enviar a un destinatario equivocado
+C: 1900,3900,15,60
+D: 6,14
+HY: 40,25,5,22
+IND: Días hasta firma completa / Documentos sin ejemplar final
+AMP: Verificación de identidad / Activación del servicio al firmar
+E: EJEMPLO FICTICIO: una hoja de visita se firma en el móvil y aparece en el expediente del inmueble.
+N: 4,3,4,3,2,3
+@INT-07|Migración de datos a un nuevo sistema con verificación|industria,distribuidores,clinicas,centros-educativos,talleres|Python, API|-
+P: El cambio de programa se frena porque nadie se atreve a mover los datos.
+M: Exportaciones improvisadas y alta manual de lo que no entra.
+A: Extracción, mapeo y carga repetibles, ensayados y cuadrados antes del corte.
+F: i:Extracción del origen / p:Mapear y transformar / p:Cargar en pruebas / o:Cuadrar recuentos y saldos / h:Usuarios clave aceptan / f:Carga final con plan de reversión
+H: Python / Importadores del nuevo sistema
+RQ: Acceso a los datos de origen / Entorno de pruebas / Fecha de corte y responsable
+IN: Base o exportaciones antiguas
+OUT: Datos en el nuevo sistema / Acta de conciliación
+V: Recuento por entidad / Saldos y existencias iguales / Muestreo de registros completos
+EX: Campos sin equivalente / Históricos corruptos / Codificación de caracteres antigua
+HU: Los responsables de cada área firman la aceptación.
+RI: Pérdida o alteración de datos / Parada de actividad en el corte
+C: 5300,18000,0,0
+D: 25,50
+HY: 3000,3,0.3,20
+IND: Incidencias tras el arranque / Diferencias en conciliación
+AMP: Archivo consultable del sistema antiguo / Limpieza previa
+E: EJEMPLO FICTICIO: el tercer ensayo cuadra clientes y saldos; se programa el corte un sábado.
+N: 1,4,2,3,4,4
+@INT-08|Gestión centralizada de usuarios y permisos entre herramientas|servicios-profesionales,agencias-marketing,centros-educativos,despachos-profesionales|API, Power Automate|-
+P: Cada herramienta tiene sus usuarios y nadie sabe quién accede a qué.
+M: Altas y permisos hechos a mano sin inventario.
+A: Un inventario único aplica perfiles y revisa periódicamente las diferencias.
+F: i:Cambio de puesto o revisión / p:Leer usuarios de cada sistema / o:Comparar con el perfil autorizado / h:Responsable aprueba cambios / p:Aplicar altas y bajas / f:Informe de accesos
+H: Directorio corporativo / APIs de administración / Power Automate
+RQ: Perfiles por puesto / Autenticación multifactor / Cuentas nominativas
+IN: Usuarios y roles de cada sistema
+OUT: Diferencias / Cambios aplicados / Evidencia de revisión
+V: Ningún administrador sin justificación / Cuentas inactivas 90 días señaladas / Cambios con aprobador
+EX: Cuentas compartidas heredadas / Colaboradores externos / Herramienta sin API de usuarios
+HU: El responsable de seguridad aprueba cada cambio de privilegios.
+RI: Automatizar con una cuenta demasiado poderosa / Dejar sin acceso a alguien en mitad del trabajo
+C: 5200,8300,0,40
+D: 15,28
+HY: 12,45,10,28
+IND: Cuentas sin propietario / Permisos excesivos corregidos
+AMP: Inicio de sesión único / Accesos temporales con caducidad
+E: EJEMPLO FICTICIO: la revisión descubre dos cuentas de becarios con permiso de administración.
+N: 2,4,4,3,4,4
+@INT-09|Publicación de datos internos mediante API propia segura|industria,distribuidores,logistica,transporte|API, Python|-
+P: Clientes y colaboradores piden datos que se envían a mano cada vez.
+M: Preparar un Excel por correo ante cada petición.
+A: Una API limitada y documentada expone solo lo acordado, con claves por cliente.
+F: i:Petición autenticada / o:Comprobar clave, alcance y límite / p:Consultar datos permitidos / p:Devolver respuesta y registrar / h:Revisar accesos y altas / f:Cliente servido sin intermediarios
+H: Servicio en Python / Pasarela con claves / Documentación OpenAPI
+RQ: Contrato de datos con cada consumidor / Alojamiento con HTTPS y copias
+IN: Peticiones con clave
+OUT: Datos en JSON / Registro de acceso
+V: Cada cliente solo ve sus registros / Límite de peticiones / Parámetros validados
+EX: Cliente que no puede consumir API / Clave filtrada / Cambio de versión
+HU: Una persona autoriza cada alta y revoca claves.
+RI: Exposición de datos de otros clientes / Mantenimiento permanente de un servicio público
+C: 6000,15000,10,60
+D: 25,45
+HY: 300,8,0.2,24
+IND: Peticiones manuales restantes / Errores de acceso / Disponibilidad
+AMP: Webhooks de cambios / Portal de autoservicio
+E: EJEMPLO FICTICIO: un cliente consulta su stock en depósito sin pedir el Excel cada lunes.
+N: 5,2,3,3,4,4
+@INT-10|Flujos de aprobación y alerta sobre Microsoft 365 o Google Workspace|todos|Power Automate, Zapier, API|14-aprobaciones
+P: Se paga la suite de oficina pero todo sigue yendo por adjuntos.
+M: Reenviar archivos y preguntar en qué versión se está.
+A: Formularios, listas y aprobaciones nativas sustituyen cadenas de correos sin licencias extra innecesarias.
+F: i:Formulario o archivo nuevo / p:Registrar en lista compartida / h:Aprobar en el propio chat o correo / p:Actualizar estado y mover archivo / f:Historial consultable
+H: Power Automate o Apps Script / Formularios y listas de la suite
+RQ: Licencias actuales revisadas / Espacio compartido ordenado
+IN: Solicitudes y documentos
+OUT: Lista con estados / Avisos
+V: Permisos del sitio revisados / Conector dentro del plan contratado / Propietario del flujo no personal
+EX: Conector premium no incluido / Usuario externo / Autor del flujo que deja la empresa
+HU: Las aprobaciones son personales y quedan firmadas por la cuenta.
+RI: Flujos ligados a una cuenta que se dará de baja / Límites del plan no previstos
+C: 1900,3800,0,30
+D: 5,12
+HY: 100,8,2,22
+IND: Solicitudes por correo restantes / Tiempo de ciclo
+AMP: Panel de estados / Plantillas para otros departamentos
+E: EJEMPLO FICTICIO: la petición de material pasa de un hilo de ocho correos a un botón de aprobar.
+N: 4,3,4,4,1,2
+@INT-11|Recogida programada de ficheros y descargas de portales autorizados|gestorias,distribuidores,seguros,administradores-fincas|RPA, Python, API|09-conciliacion
+P: Cada mañana se entra en varios portales a descargar liquidaciones y extractos.
+M: Usuario, contraseña, filtro, descargar y guardar, portal por portal.
+A: Se descargan por API o robot autorizado, se nombran y se avisa si falta alguno.
+F: i:Hora programada / p:Conectar con cada fuente autorizada / p:Descargar y nombrar / o:Comprobar que no falta periodo / h:Atender accesos fallidos / f:Archivos disponibles para procesar
+H: APIs o SFTP / Playwright como último recurso / Gestor de secretos
+RQ: Permiso de la fuente para automatizar / Credenciales en gestor de secretos
+IN: Portales y servidores autorizados
+OUT: Ficheros ordenados / Aviso de faltantes
+V: Archivo no vacío y del periodo correcto / Sin sobrescribir descargas previas / Bloqueo tras fallo de contraseña para no inhabilitar la cuenta
+EX: Captcha o doble factor / Portal en mantenimiento / Cambio de diseño
+HU: Una persona resuelve autenticaciones y renueva contraseñas.
+RI: Custodia deficiente de credenciales / Incumplir condiciones del portal
+C: 2200,4800,0,30
+D: 8,18
+HY: 150,5,0.5,19
+IND: Descargas completas / Minutos diarios
+AMP: Encadenar la conciliación / Sustituir robot por API
+E: EJEMPLO FICTICIO: a las 7:00 están las cinco liquidaciones y un aviso de que una compañía pide cambiar la clave.
+N: 5,3,3,4,3,3

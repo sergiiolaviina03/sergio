@@ -1,0 +1,9 @@
+{"ts": "2026-12-28T18:16:18.765+00:00", "run": "46822d93", "demo": "13-inventario", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
+{"ts": "2026-12-28T18:16:18.767+00:00", "run": "46822d93", "demo": "13-inventario", "nivel": "AVISO", "paso": "excepcion", "mensaje": "movimientos:135: SKU desconocido ZZZ-99", "datos": {"id": "movimientos:135"}}
+{"ts": "2026-12-28T18:16:18.768+00:00", "run": "46822d93", "demo": "13-inventario", "nivel": "AVISO", "paso": "excepcion", "mensaje": "movimientos:136: importe no reconocido: 'muchas'", "datos": {"id": "movimientos:136"}}
+{"ts": "2026-12-28T18:16:18.768+00:00", "run": "46822d93", "demo": "13-inventario", "nivel": "AVISO", "paso": "excepcion", "mensaje": "CAN-70: existencias negativas: falta registrar una entrada", "datos": {"id": "CAN-70"}}
+{"ts": "2026-12-28T18:16:18.776+00:00", "run": "46822d93", "demo": "13-inventario", "nivel": "INFO", "paso": "pedido", "mensaje": "PED-35C220 Herrajes Ejemplo: Borrador listo", "datos": {"total": 477.0}}
+{"ts": "2026-12-28T18:16:18.776+00:00", "run": "46822d93", "demo": "13-inventario", "nivel": "AVISO", "paso": "excepcion", "mensaje": "PED-EC0D9F: pedido por encima del límite: requiere aprobación", "datos": {"id": "PED-EC0D9F"}}
+{"ts": "2026-12-28T18:16:18.776+00:00", "run": "46822d93", "demo": "13-inventario", "nivel": "INFO", "paso": "pedido", "mensaje": "PED-EC0D9F Maderas Muestra: Pendiente de aprobación", "datos": {"total": 2110.0}}
+{"ts": "2026-12-28T18:16:18.781+00:00", "run": "46822d93", "demo": "13-inventario", "nivel": "INFO", "paso": "pedido", "mensaje": "PED-CBE382 Pinturas Supuestas: Borrador listo", "datos": {"total": 248.0}}
+{"ts": "2026-12-28T18:16:18.782+00:00", "run": "46822d93", "demo": "13-inventario", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 18 ms · 4 pendientes de revisión", "datos": {"ok": true}}

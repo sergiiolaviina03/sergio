@@ -1,0 +1,41 @@
+{
+  "fecha": "2026-12-28T18:06:01+00:00",
+  "n8n": "1.123.112",
+  "pruebas": [
+    {
+      "prueba": "importar 02-triaje-correo.json",
+      "ok": true,
+      "detalle": "Successfully imported 1 workflow."
+    },
+    {
+      "prueba": "importar 11-formulario-validado.json",
+      "ok": true,
+      "detalle": "Successfully imported 1 workflow."
+    },
+    {
+      "prueba": "importar 14-aprobacion-gastos.json",
+      "ok": true,
+      "detalle": "Successfully imported 1 workflow."
+    },
+    {
+      "prueba": "ejecutar NodaCorreo000001",
+      "ok": true,
+      "detalle": "elementos por salida: {'Cola de revision humana': 2, 'Preparar borrador': 2}"
+    },
+    {
+      "prueba": "ejecutar NodaAproba000001",
+      "ok": true,
+      "detalle": "elementos por salida: {'Pedir decision humana': 2, 'Registrar resultado': 2}"
+    },
+    {
+      "prueba": "webhook: envío válido -> 200",
+      "ok": true,
+      "detalle": "200 {'id_envio': 'W-1', 'valido': True, 'errores': []}"
+    },
+    {
+      "prueba": "webhook: envío no válido -> 422",
+      "ok": true,
+      "detalle": "422 {'id_envio': 'W-1', 'valido': False, 'errores': ['NIF/CIF no válido', 'sin consentimiento']}"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:15px/1.55 Inter,system-ui,sans-serif}
+a{color:var(--cobalto)}
+h1{font:700 34px/1.15 InterD,Inter,sans-serif;margin:0 0 10px;letter-spacing:-.01em}
+h2{font:700 20px/1.3 InterD,Inter,sans-serif;margin:0 0 14px}
+h3{font-size:14px;font-weight:600;margin:22px 0 8px}
+code,textarea,.registro td,.cifra b{font-family:JBM,monospace}
+.barra{display:flex;align-items:center;gap:18px;background:var(--tinta);color:#fff;padding:14px 28px;flex-wrap:wrap}
+.barra img{display:block}
+.barra span{font-weight:600;border-left:1px solid var(--grafito);padding-left:18px}
+.barra em{margin-left:auto;font-style:normal;font-size:12px;opacity:.75}
+main{max-width:1180px;margin:0 auto;padding:30px 24px 60px}
+.hero p,.intro p{max-width:70ch;color:var(--grafito)}
+.auto{color:var(--cobalto);font-weight:600}.humano{color:var(--senal_texto);font-weight:600}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:26px}
+.tarjeta{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:20px;text-decoration:none;color:inherit;display:flex;flex-direction:column;border-top:3px solid var(--cobalto)}
+.tarjeta:hover,.tarjeta:focus-visible{border-color:var(--cobalto)}
+.tarjeta h2{margin:6px 0;font-size:18px}.tarjeta p{margin:0 0 12px;color:var(--grafito);flex:1}.tarjeta b{color:var(--cobalto)}
+.num{font:12px JBM,monospace;color:var(--grafito)}
+.migas{font-size:13px;margin:0 0 8px}
+.caja{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:22px;margin-top:20px}
+.humano-caja{border-left:4px solid var(--senal)}
+.chip{display:inline-block;background:var(--senal);color:var(--tinta);border-radius:20px;padding:0 10px;font-size:14px;margin-left:6px}
+.nota,small{color:var(--grafito);font-size:13px}
+.vacio{color:var(--grafito)}
+details{margin:8px 0}summary{cursor:pointer;padding:4px 0}
+textarea{width:100%;border:1px solid var(--linea);border-radius:6px;padding:10px;font-size:12.5px;line-height:1.5;background:var(--papel);color:var(--tinta)}
+.binario{display:flex;gap:14px;align-items:center;padding:5px 0;border-bottom:1px solid var(--linea);font-size:13px;flex-wrap:wrap}
+.binario code{min-width:260px}.binario span{color:var(--grafito)}
+.subir{display:block;margin:16px 0;padding:14px;border:1px dashed var(--grafito);border-radius:8px;font-size:13px}
+.subir input{display:block;margin-top:8px}
+.acciones{margin-top:8px}
+button{font:600 14px Inter,sans-serif;border-radius:7px;padding:10px 20px;cursor:pointer;border:1px solid transparent}
+.principal{background:var(--cobalto);color:#fff;padding:12px 34px}
+.secundario{background:#fff;border-color:var(--grafito);color:var(--tinta)}
+.aprobar{background:var(--senal);color:var(--tinta)}
+.suelto{margin-top:10px}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--cobalto_claro);outline-offset:2px}
+.mensaje{border-left:4px solid var(--validado);padding:8px 14px;background:var(--papel);margin-top:0}
+.fallo,.aviso{border-left:4px solid var(--senal);padding:10px 14px;background:#fff}
+.cifras{display:flex;gap:12px;flex-wrap:wrap}
+.cifra{border:1px solid var(--linea);border-radius:8px;padding:12px 18px;min-width:160px}
+.cifra b{display:block;font-size:24px;color:var(--cobalto)}.cifra span{font-size:12.5px;color:var(--grafito)}
+.tabla{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{text-align:left;border-bottom:2px solid var(--cobalto);padding:6px 8px;white-space:nowrap}
+td{border-bottom:1px solid var(--linea);padding:6px 8px;vertical-align:top;overflow-wrap:break-word;min-width:44px}
+td.c{white-space:nowrap}
+td.h{color:var(--senal_texto);font-weight:600}
+.ficheros{columns:2;font-size:13px;overflow-wrap:anywhere}
+.cola{list-style:none;padding:0;margin:0}
+.cola li{display:flex;gap:18px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--linea);padding:12px 0;flex-wrap:wrap}
+.cola li>div{flex:1;min-width:320px;overflow-wrap:anywhere}
+.cola code{font-size:12px;color:var(--grafito);display:block}.cola p{margin:2px 0;font-size:13px}
+.decidir{display:flex;gap:8px;align-items:center}
+.decidir input[name=nota]{padding:9px;border:1px solid var(--linea);border-radius:7px;width:170px}
+.registro table{font-size:11.5px}
+.registro tr.AVISO td{color:var(--senal_texto)}.registro tr.ERROR td{color:var(--senal_texto);font-weight:700}
+@media(max-width:640px){h1{font-size:26px}.ficheros{columns:1}.cola li>div{min-width:0}}

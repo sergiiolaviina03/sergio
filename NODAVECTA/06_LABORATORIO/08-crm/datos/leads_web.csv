@@ -1,0 +1,5 @@
+nombre;empresa;email;telefono;origen;interes;presupuesto;fecha
+Elena Prueba;Gestoría Ejemplo;elena@example.com;600000011;web;Automatizar la recogida de facturas de clientes;3.000;14/12/2026
+David Muestra;Reformas Supuestas;david@example.org;600000012;referido;Presupuestos más rápidos desde el móvil;6.000;15/12/2026
+Nora Ficticia;Academia Imaginaria;nora@example.net;;web;Información;;16/12/2026
+Hugo Inventado;Bar de Prueba;hugo[arroba]example.com;600000013;telefono;Pedidos;500;16/12/2026

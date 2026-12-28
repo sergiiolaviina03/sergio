@@ -1,0 +1,4 @@
+nombre;empresa;email;telefono;origen;interes;presupuesto;fecha
+Elena Prueba;Gestoría Ejemplo;ELENA@example.com;600000011;feria;Quiere ver una demostración de conciliación;2.000;18/12/2026
+Rubén Supuesto;Talleres Ejemplo;ruben@example.com;600000014;feria;Recordatorios de revisión a clientes del taller;1.800;18/12/2026
+Lista Externa;Empresa X;contacto@example.org;;lista comprada;;;18/12/2026

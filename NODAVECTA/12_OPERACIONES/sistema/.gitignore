@@ -1,0 +1,6 @@
+# Bases de datos, copias y exportaciones: contienen datos reales. No subir nunca.
+datos/
+*.db
+*.db-*
+*.csv
+__pycache__/

@@ -1,0 +1,70 @@
+@talleres|Talleres mecánicos|no
+R: Talleres de automóvil, moto, chapa y pintura con cita previa y repuestos.
+PR: Llamadas para saber si está el coche / Presupuestos de palabra / Recambios que faltan / Clientes que no vuelven
+OP: Cita y recordatorio / Presupuesto desde baremo propio / Stock mínimo / Aviso de revisión autorizado
+AU: COR-09 ATC-08 VEN-03 OPE-01 IAA-03 VEN-09 OPE-02 IAA-11
+PV: Menos interrupciones en el elevador y presupuestos por escrito.
+DE: 03-presupuestos 13-inventario 11-formularios
+MC: El cliente aprueba desde el móvil y el mecánico no deja la llave para coger el teléfono.
+AE: Cada interrupción evitada es tiempo de taller facturable; hay que contarlas durante una semana antes de prometer nada.
+LI: Autorización expresa del cliente antes de reparar y presupuesto conforme a la normativa de talleres / Fotografías sin datos personales innecesarios / Programas de gestión cerrados pueden exigir exportación manual / El diagnóstico técnico es del mecánico
+@concesionarios|Concesionarios y compraventa de vehículos|no
+R: Venta de vehículos nuevos y de ocasión con taller y posventa.
+PR: Contactos de portales sin seguimiento / Demandas olvidadas / Comisiones discutidas / Renovaciones de garantía y revisiones
+OP: Captura y asignación de contactos / Cruce de demanda y stock / Liquidación trazable / Avisos de posventa
+AU: VEN-01 VEN-12 VEN-08 ADM-18 VEN-07 INT-06 MKT-09 IAA-03 ATC-08
+PV: Cada contacto con dueño y cada coche publicado correctamente.
+DE: 08-crm 13-inventario 14-aprobaciones
+MC: Quien preguntó por un familiar diésel se entera el día que entra.
+AE: El margen de una venta adicional al trimestre puede superar el coste del piloto; es un escenario y depende del equipo comercial.
+LI: Sistemas del fabricante con integraciones restringidas / Información de precio y financiación sujeta a normativa de consumo y crédito / Publicidad solo con consentimiento / La tasación la decide una persona
+@seguros|Corredurías y agencias de seguros|si
+R: Mediadores que gestionan pólizas, recibos, siniestros y renovaciones con varias compañías.
+PR: Portales de compañías sin integración / Renovaciones tardías / Siniestros con documentación dispersa / Liquidaciones por cuadrar
+OP: Descarga y conciliación programadas / Aviso de vencimientos / Agente que prepara expedientes / Resumen de llamadas validado
+AU: INT-11 VEN-07 IAA-02 INT-02 ATC-07 ADM-18 ATC-11 DAT-09 IAA-03 COR-03
+PV: Mediadores dedicados al cliente, no a los portales.
+DE: 15-agente 09-conciliacion 06-incidencias
+MC: El recibo devuelto y la póliza que vence aparecen antes de que llame el cliente.
+AE: Con 150 descargas y cruces mensuales el ahorro es claro; la mejora de renovaciones es el valor mayor y el más incierto.
+LI: Secreto profesional y datos de salud en ramos de vida y salud / La selección de riesgo, coberturas y resolución de siniestros no se deciden automáticamente / La tarificación con IA en vida y salud es de alto riesgo en el Reglamento europeo / Normativa de distribución de seguros y supervisión del asesoramiento
+@distribuidores|Distribuidores y mayoristas|no
+R: Comercio al por mayor con pedidos recurrentes, tarifas por cliente y almacén propio.
+PR: Pedidos por correo y teléfono transcritos / Tarifas de proveedor en PDF / Faltas en recepción / Comerciales sin información de cobros
+OP: Extracción de pedidos / Importación validada de tarifas / Recepción contra pedido / Ficha previa a la visita
+AU: COR-06 DAT-04 DAT-09 OPE-05 OPE-01 VEN-08 ADM-07 ADM-04 INT-09
+PV: El pedido entra una vez y bien.
+DE: 02-correos 13-inventario 08-crm
+MC: De la hoja del cliente al programa sin teclear, con las dudas a la vista.
+AE: 500 pedidos al mes con 4 minutos y medio de ahorro son unas 37 horas; las devoluciones evitadas se suman aparte.
+LI: Catálogo y equivalencias sucios limitan la extracción / Condiciones comerciales confidenciales por cliente / ERP antiguos con integración costosa / Pedidos atípicos siempre confirmados
+@industria|Industria y talleres de fabricación|no
+R: Fabricantes pequeños y medianos, mecanizado, alimentación y transformación.
+PR: Calidad en carpetas / Averías que paran la línea sin aviso / Precios de materia prima sin contrastar / Trazabilidad manual
+OP: No conformidades con responsable / Preventivo por horas de máquina / Contraste de pedido, albarán y factura / Lotes registrados
+AU: OPE-09 OPE-04 OPE-06 ADM-14 OPE-01 RRH-08 IAA-01 DAT-03 INT-07
+PV: Información de planta que llega a la oficina el mismo día.
+DE: 14-aprobaciones 13-inventario 07-asistente-documental
+MC: La avería previsible y el procedimiento vigente, a un clic.
+AE: Una parada evitada puede valer más que el proyecto, pero es un evento incierto: conviene justificar por horas y registros, y tratar lo demás como extra.
+LI: No se conecta con control de maquinaria ni con sistemas de seguridad sin ingeniería específica / Certificaciones de calidad las mantiene la empresa y su auditor / Redes de planta aisladas / Formación por turnos
+@administradores-fincas|Administradores de fincas|si
+R: Despachos que gestionan comunidades de propietarios, con incidencias, juntas y cuotas.
+PR: Incidencias repetidas por varios vecinos / Juntas que consumen semanas / Remesas y morosidad / Ofertas de proveedores difíciles de comparar
+OP: Registro único de averías / Convocatorias y acuerdos como tareas / Remesa validada / Comparativa de presupuestos
+AU: ATC-01 OPE-13 ADM-09 ADM-08 DAT-10 OPE-08 COR-05 ADM-12 ADM-16 DAT-09
+PV: Vecinos informados y acuerdos que se cumplen.
+DE: 06-incidencias 10-tareas-admin 12-informe-direccion
+MC: Una avería, un expediente, un responsable, aunque llamen seis vecinos.
+AE: Con decenas de comunidades, las horas por junta y por avería son la partida principal; hay que medir ambas en un mes representativo.
+LI: Ley de Propiedad Horizontal: plazos, mayorías y formas de notificación que valida el administrador / Datos de morosos solo en los supuestos permitidos / Videovigilancia y accesos fuera del alcance sin análisis específico / Deber de confidencialidad hacia cada comunidad
+@seleccion-personal|Empresas de selección de personal|si
+R: Consultoras de selección y agencias de colocación que gestionan muchas candidaturas y clientes.
+PR: Currículos en varios buzones / Candidatos sin respuesta / Coordinación de agendas / Plazos de conservación incumplidos
+OP: Registro y acuse sin puntuar personas / Elección de huecos / Documentos y firmas / Borrado programado
+AU: RRH-06 RRH-07 INT-06 DAT-06 COR-02 MKT-03 ADM-18 VEN-10
+PV: Más tiempo para entrevistar y ningún candidato sin respuesta, con la decisión siempre en manos humanas.
+DE: 11-formularios 02-correos 05-duplicados
+MC: Todos reciben respuesta; nadie es descartado por un algoritmo.
+AE: 200 candidaturas a 4 minutos de gestión son más de 13 horas al mes que pueden bajar a 3; la selección en sí no se automatiza.
+LI: La IA para filtrar o puntuar candidatos es de alto riesgo según el Reglamento europeo y queda fuera de nuestras propuestas / Derecho a no ser objeto de decisiones automatizadas e información a candidatos / Prohibidos criterios discriminatorios / Cesión a clientes solo con conocimiento del candidato

@@ -1,0 +1,200 @@
+@RRH-01|Alta de personas empleadas con lista de acogida|todos|Power Automate, API, n8n|10-tareas-admin
+P: El primer día falta el ordenador, el acceso o un documento firmado.
+M: Cada área se entera por un mensaje y actúa a su ritmo.
+A: La incorporación dispara tareas con fecha para documentación, equipo, accesos y formación.
+F: i:Incorporación confirmada / p:Crear tareas por puesto / p:Solicitar documentación por canal seguro / h:Responsable valida accesos / o:Verificar firmas y formación obligatoria / f:Primer día preparado
+H: Power Automate / Formulario seguro / Directorio de usuarios
+RQ: Plantilla de acogida por puesto / Principio de mínimo privilegio definido
+IN: Datos de la incorporación
+OUT: Tareas asignadas / Expediente completo / Estado visible
+V: Accesos solo los del perfil / Documentación recibida antes del alta / Formación preventiva programada
+EX: Fecha que se adelanta / Puesto nuevo sin plantilla / Persona sin correo personal
+HU: RR. HH. y el responsable directo autorizan accesos y resuelven incidencias.
+RI: Conceder permisos de más / Documentos de identidad en carpetas abiertas
+C: 1900,4500,0,30
+D: 8,16
+HY: 4,120,35,22
+IND: Tareas completadas antes del primer día / Accesos corregidos
+AMP: Acogida de temporada en lote / Encuesta a los 30 días
+E: EJEMPLO FICTICIO: para una recepcionista nueva se crean 14 tareas y a tres días del inicio falta solo el uniforme.
+N: 2,3,4,4,2,3
+@RRH-02|Baja de empleados y retirada de accesos|todos|Power Automate, API, Python|14-aprobaciones
+P: Cuentas de antiguos empleados siguen activas meses después.
+M: Se avisa a informática cuando alguien cae en ello.
+A: Al comunicar la baja se listan todos los accesos, se programan las retiradas y se exige evidencia.
+F: i:Baja comunicada con fecha / p:Consultar inventario de accesos / p:Programar revocaciones y traspasos / h:Responsable confirma qué se conserva / o:Comprobar cuentas desactivadas / f:Acta de cierre
+H: Directorio de usuarios / Power Automate / Inventario de accesos
+RQ: Inventario de sistemas y cuentas / Responsable de cada sistema
+IN: Fecha de baja y persona
+OUT: Accesos retirados / Traspaso de archivos y buzón / Acta
+V: Ninguna cuenta activa tras la fecha / Equipos devueltos registrados / Contraseñas compartidas rotadas
+EX: Salida inmediata no prevista / Cuenta personal usada para el trabajo / Sistema sin gestión de usuarios
+HU: Una persona autorizada ejecuta o aprueba cada revocación crítica.
+RI: Borrar datos que deban conservarse / Acceso residual a información de clientes
+C: 1900,4200,0,20
+D: 7,15
+HY: 3,90,25,24
+IND: Cuentas huérfanas / Horas hasta revocar
+AMP: Revisión semestral de permisos / Gestor de contraseñas corporativo
+E: EJEMPLO FICTICIO: el acta muestra que el CRM, el banco de imágenes y el wifi de oficina quedan revocados el mismo día.
+N: 2,4,4,3,2,4
+@RRH-03|Solicitud y aprobación de vacaciones y permisos|todos|Power Automate, Make, API|14-aprobaciones
+P: Las vacaciones se piden de palabra y los solapes se descubren tarde.
+M: Hoja compartida que cada uno edita y el responsable revisa cuando puede.
+A: La persona solicita, ve su saldo, el responsable aprueba y el calendario se actualiza.
+F: i:Solicitud / o:Comprobar saldo y cobertura mínima / h:Responsable aprueba o propone otra fecha / p:Actualizar calendario y saldo / f:Confirmación a la persona
+H: Formulario / Power Automate / Calendario compartido
+RQ: Convenio aplicable y política escrita / Calendario laboral
+IN: Fechas y tipo de permiso
+OUT: Calendario de ausencias / Saldos / Registro de decisiones
+V: Saldo suficiente / Aviso de solape con cobertura mínima / Festivos locales descontados
+EX: Permiso retribuido urgente / Cambio por baja médica / Contrato a tiempo parcial
+HU: El responsable decide siempre; el sistema informa de saldo y solapes.
+RI: Exponer el motivo de un permiso a compañeros / Saldos mal calculados según convenio
+C: 1900,3300,0,40
+D: 6,14
+HY: 50,10,2,22
+IND: Días hasta respuesta / Solapes no previstos
+AMP: Exportación a nómina / Planificación anual
+E: EJEMPLO FICTICIO: dos cocineros piden la misma semana; el jefe ve el solape y propone alternativa.
+N: 4,3,5,4,1,2
+@RRH-04|Control y consolidación del registro de jornada|todos|API, Python, Excel|04-informes-excel
+P: Los fichajes incompletos se corrigen a fin de mes sin rastro.
+M: Se recogen hojas firmadas y se pasan a Excel.
+A: Se consolidan fichajes, se señalan omisiones y cada corrección queda justificada y aceptada.
+F: i:Fichajes del día / p:Consolidar y calcular horas / o:Detectar omisiones y excesos / h:Persona y responsable confirman correcciones / f:Registro mensual disponible
+H: Aplicación de fichaje con API / Python / Informe mensual
+RQ: Sistema de registro conforme a la normativa vigente / Información a la plantilla y representantes
+IN: Entradas y salidas
+OUT: Resumen por persona / Incidencias de fichaje
+V: Cada jornada con entrada y salida / Descanso mínimo entre jornadas / Correcciones con autor y motivo
+EX: Turno que cruza medianoche / Trabajo fuera del centro / Olvido reiterado
+HU: Ninguna consecuencia se aplica automáticamente; las incidencias se hablan y se corrigen.
+RI: Vigilancia desproporcionada o geolocalización sin base / Alterar registros sin trazabilidad
+C: 1900,4500,0,45
+D: 8,16
+HY: 600,1.5,0.2,21
+IND: Jornadas incompletas / Horas de preparación mensual
+AMP: Envío del resumen a la persona / Alerta preventiva de exceso de horas
+E: EJEMPLO FICTICIO: un turno sin salida el día 12 aparece al día siguiente, no el 30.
+N: 5,3,4,4,2,4
+@RRH-05|Entrega de nóminas y documentos con acceso individual|todos|Python, API, Power Automate|-
+P: Las nóminas se envían una a una y un adjunto equivocado es una brecha de datos.
+M: Se separa el PDF de la gestoría y se adjunta a cada correo.
+A: El PDF se divide por persona, se verifica la identidad y se publica en un espacio individual.
+F: i:PDF conjunto de nóminas / p:Separar y asociar por identificador / o:Verificar que cada archivo corresponde a una sola persona / h:RR. HH. aprueba la publicación / p:Publicar y avisar / f:Acuse de descarga registrado
+H: Script Python / Portal o carpetas individuales / Correo de aviso sin adjunto
+RQ: Identificador presente en cada nómina / Acceso individual con autenticación
+IN: PDF de nóminas / Maestro de empleados
+OUT: Documento por persona / Registro de entrega
+V: Número de documentos igual a plantilla activa / Identificador coincidente en todas las páginas / Aviso sin datos salariales
+EX: Nómina de dos páginas / Persona dada de baja con finiquito / Identificador ilegible
+HU: RR. HH. revisa el emparejamiento antes de publicar.
+RI: Entregar una nómina a otra persona / Archivos temporales sin borrar
+C: 1900,3000,0,20
+D: 5,10
+HY: 40,5,0.5,22
+IND: Errores de entrega / Tiempo mensual
+AMP: Certificados de retenciones / Firma de recibí
+E: EJEMPLO FICTICIO: 38 nóminas separadas; una sin DNI legible queda apartada para revisión.
+N: 2,4,5,4,2,4
+@RRH-06|Organización de candidaturas sin filtrado automático|seleccion-personal,hoteles,restaurantes,comercios,logistica|API, Make, n8n|-
+P: Los currículos llegan por portales y correo, se pierden y no se cumple el plazo de borrado.
+M: Se guardan en carpetas y se responde a algunos.
+A: Cada candidatura se registra, se acusa recibo, se ordena por oferta y se borra al vencer el plazo; la valoración es humana.
+F: i:Candidatura recibida / p:Registrar y vincular a la oferta / p:Enviar acuse e información de datos / h:Personas revisan y deciden / p:Aplicar plazo de conservación / f:Candidatura cerrada o borrada
+H: Portal o formulario / n8n / Base de candidaturas
+RQ: Cláusula informativa / Plazo de conservación definido
+IN: Currículo y datos de contacto
+OUT: Registro por oferta / Acuses / Borrados documentados
+V: Ninguna puntuación ni descarte automático / Acceso limitado al equipo de selección / Fecha de borrado asignada
+EX: Candidatura espontánea / Currículo con datos especialmente protegidos / Misma persona en dos ofertas
+HU: La preselección, entrevista y decisión son íntegramente de personas.
+RI: Usar la herramienta para ordenar personas por criterios opacos / Conservar datos indefinidamente
+C: 1900,3900,0,35
+D: 7,14
+HY: 200,4,1,20
+IND: Candidaturas respondidas / Registros fuera de plazo de conservación
+AMP: Agenda de entrevistas / Comunicación de cierre a no seleccionados
+E: EJEMPLO FICTICIO: 70 currículos para camarero quedan en una lista por fecha de llegada, sin ranking, y todos reciben acuse.
+N: 4,3,4,3,2,4
+@RRH-07|Coordinación de entrevistas|seleccion-personal,servicios-profesionales,hoteles,logistica,industria|API, Make, Zapier|-
+P: Encajar agendas de candidato y entrevistadores cuesta varios mensajes.
+M: Se proponen horas por teléfono y se apuntan en calendarios separados.
+A: La persona candidata elige entre huecos reales y ambas partes reciben la información.
+F: i:Persona convocada por decisión humana / p:Ofrecer huecos comunes / p:Crear evento y videollamada / o:Confirmar asistencia / h:Entrevistar y anotar / f:Siguiente paso decidido por el equipo
+H: Calendario corporativo / Make / Videollamada
+RQ: Calendarios actualizados / Duración por tipo de entrevista
+IN: Disponibilidad / Datos de contacto
+OUT: Citas confirmadas / Recordatorios
+V: Sin solapes / Invitación sin copiar a otros candidatos / Accesibilidad preguntada
+EX: Reprogramación de última hora / Candidato sin correo / Entrevistador ausente
+HU: Quién se convoca y qué ocurre después lo decide el equipo.
+RI: Cruzar datos entre candidatos en invitaciones / Trato desigual por la herramienta
+C: 1900,2700,0,20
+D: 5,10
+HY: 40,15,3,22
+IND: Mensajes por entrevista / Ausencias
+AMP: Guion y ficha para el entrevistador / Encuesta de experiencia
+E: EJEMPLO FICTICIO: el candidato elige jueves 11:00 y la sala queda reservada a la vez.
+N: 4,3,4,3,1,2
+@RRH-08|Vencimientos de formación, certificados y reconocimientos|industria,constructoras,logistica,transporte,mantenimiento,talleres,clinicas|Excel, Power Automate, Python|-
+P: Un carné o curso obligatorio caduca y se detecta en una inspección.
+M: Se revisan carpetas cuando hay auditoría.
+A: Un registro avisa con antelación y señala quién no puede asignarse a una tarea que lo exige.
+F: i:Revisión diaria / p:Calcular vencimientos / p:Avisar a la persona y responsable / h:Programar renovación y decidir asignaciones / o:Adjuntar nuevo justificante / f:Registro al día
+H: Lista compartida / Power Automate / Gestor documental
+RQ: Requisitos por puesto / Fechas de emisión y caducidad
+IN: Certificados y puestos
+OUT: Avisos / Informe de cumplimiento
+V: Justificante adjunto para dar por renovado / Solo aptitud, sin datos médicos / Aviso a 60 y 15 días
+EX: Curso sin fecha de caducidad explícita / Personal de subcontrata / Renovación en trámite
+HU: El responsable decide la asignación; la herramienta solo advierte.
+RI: Guardar información de salud innecesaria / Dar por válido un documento no verificado
+C: 1900,3600,0,20
+D: 6,14
+HY: 30,12,3,22
+IND: Personas asignadas con la acreditación vencida / Renovaciones antes de plazo
+AMP: Control de documentación de subcontratas / Bloqueo consultivo en planificación
+E: EJEMPLO FICTICIO: el carné de carretillero de Iván vence en 45 días y se le reserva curso.
+N: 5,4,5,3,2,4
+@RRH-09|Consultas frecuentes de la plantilla con fuente citada|hoteles,industria,logistica,centros-educativos,comercios|IA (LLM), RAG|07-asistente-documental
+P: RR. HH. responde a diario sobre convenio, turnos y procedimientos.
+M: Se busca en PDF largos o se pregunta a quien lo sabe.
+A: Un asistente interno responde citando el apartado del documento vigente y deriva lo personal.
+F: i:Pregunta interna / p:Buscar en documentos vigentes / o:Exigir cita localizable / p:Responder con apartado / h:RR. HH. atiende casos personales / f:Consulta cerrada
+H: Modelo de lenguaje / Índice documental / Chat corporativo
+RQ: Documentos actualizados y sin datos personales / Control de acceso
+IN: Preguntas / Convenio, manuales y políticas
+OUT: Respuesta citada / Temas sin documentar
+V: Sin cita no hay respuesta / No responde sobre otras personas / Versión del documento visible
+EX: Pregunta sobre una situación disciplinaria / Convenio recién cambiado / Interpretación jurídica discutible
+HU: RR. HH. resuelve todo lo que afecte a un caso concreto.
+RI: Dar como definitiva una interpretación errónea / Registrar consultas sensibles identificadas
+C: 4000,7500,15,60
+D: 14,25
+HY: 120,10,3,23
+IND: Consultas resueltas con fuente / Temas sin documento
+AMP: Formularios enlazados / Versión multilingüe
+E: EJEMPLO FICTICIO: «¿cuántos días por mudanza?» responde con el artículo del convenio y su página.
+N: 5,2,4,3,3,3
+@RRH-10|Preparación de incidencias para la nómina|asesorias-fiscales-laborales,gestorias,hoteles,restaurantes,constructoras|Excel, Python, API|09-conciliacion
+P: Horas extra, ausencias y variables llegan en formatos distintos y la nómina se rehace.
+M: Cada responsable envía su lista y alguien la transcribe para la gestoría.
+A: Las incidencias se recogen en una plantilla validada, se cruzan con el registro y se entregan consolidadas.
+F: i:Fecha de corte / p:Recoger variables por responsable / o:Cruzar con jornada y ausencias aprobadas / h:RR. HH. valida diferencias / f:Fichero para la gestoría
+H: Formulario / Python / Programa de nómina de la gestoría
+RQ: Conceptos y códigos acordados con la gestoría / Fecha de corte fija
+IN: Partes de horas, ausencias y comisiones
+OUT: Fichero de incidencias / Lista de diferencias
+V: Persona activa en el periodo / Importe variable dentro de rango habitual / Sin conceptos sin código
+EX: Alta a mitad de mes / Incidencia del mes anterior / Embargo comunicado
+HU: Una persona valida el fichero completo antes de enviarlo.
+RI: Pagar de menos o de más / Datos salariales por correo sin protección
+C: 2400,4800,0,20
+D: 10,18
+HY: 90,10,3,23
+IND: Nóminas rectificadas / Días entre corte y envío
+AMP: Importación directa al programa de nómina / Devolución de dudas al responsable
+E: EJEMPLO FICTICIO: 12 horas extra declaradas sin fichaje que las respalde se devuelven al jefe de sala.
+N: 2,4,3,3,3,4

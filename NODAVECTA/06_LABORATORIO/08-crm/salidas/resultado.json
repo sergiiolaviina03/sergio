@@ -1,0 +1,113 @@
+{
+ "mensaje": "4 contactos nuevos, 1 actualizados, 0 entradas ya importadas.",
+ "cifras": [
+  {
+   "n": "4",
+   "t": "contactos"
+  },
+  {
+   "n": "3",
+   "t": "cualificados"
+  },
+  {
+   "n": "4",
+   "t": "tareas con fecha"
+  },
+  {
+   "n": "2",
+   "t": "a revisar"
+  }
+ ],
+ "tablas": [
+  {
+   "titulo": "Embudo ordenado por puntuación",
+   "columnas": [
+    "Nombre",
+    "Empresa",
+    "Email",
+    "Origen",
+    "Puntos",
+    "Etapa",
+    "Presupuesto"
+   ],
+   "filas": [
+    [
+     "David Muestra",
+     "Reformas Supuestas",
+     "david@example.org",
+     "referido",
+     100,
+     "Cualificado",
+     "6.000,00 €"
+    ],
+    [
+     "Elena Prueba",
+     "Gestoría Ejemplo",
+     "elena@example.com",
+     "feria",
+     75,
+     "Cualificado",
+     "2.000,00 €"
+    ],
+    [
+     "Rubén Supuesto",
+     "Talleres Ejemplo",
+     "ruben@example.com",
+     "feria",
+     65,
+     "Cualificado",
+     "1.800,00 €"
+    ],
+    [
+     "Nora Ficticia",
+     "Academia Imaginaria",
+     "nora@example.net",
+     "web",
+     25,
+     "Nuevo",
+     "—"
+    ]
+   ]
+  },
+  {
+   "titulo": "Próximas tareas",
+   "columnas": [
+    "Vence",
+    "Tarea",
+    "Contacto",
+    "Empresa"
+   ],
+   "filas": [
+    [
+     "2026-12-16",
+     "Llamar",
+     "David Muestra",
+     "Reformas Supuestas"
+    ],
+    [
+     "2026-12-21",
+     "Llamar",
+     "Elena Prueba",
+     "Gestoría Ejemplo"
+    ],
+    [
+     "2026-12-21",
+     "Enviar información",
+     "Nora Ficticia",
+     "Academia Imaginaria"
+    ],
+    [
+     "2026-12-21",
+     "Llamar",
+     "Rubén Supuesto",
+     "Talleres Ejemplo"
+    ]
+   ]
+  }
+ ],
+ "ok": true,
+ "run": "f17a8845",
+ "ms": 12,
+ "pendientes": 2,
+ "errores": 0
+}

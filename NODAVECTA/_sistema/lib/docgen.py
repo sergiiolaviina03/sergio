@@ -93,8 +93,8 @@ def spans(t):
         if not part: continue
         if part.startswith('**'): yield 'b', part[2:-2], None
         elif part.startswith('`'): yield 'c', part[1:-1], None
-        elif part.startswith('['):
-            m = re.match(r'\[(.+?)\]\((.+?)\)', part); yield 'a', m.group(1), m.group(2)
+        elif part.startswith('[') and (m := re.fullmatch(r'\[([^\]]+)\]\(([^)]+)\)', part)):
+            yield 'a', m.group(1), m.group(2)
         elif part.startswith('*') and len(part)>2: yield 'i', part[1:-1], None
         else: yield 't', part, None
 
@@ -164,7 +164,7 @@ h1.first{{break-before:auto}} h2{{font:700 13.5pt/1.25 NVD;margin:7mm 0 2.5mm;br
 p{{margin:0 0 3mm;orphans:3;widows:3}} a{{color:{C['cobalto']}}} ul,ol{{margin:0 0 3mm;padding-left:5.5mm}} li{{margin-bottom:1.2mm}} li::marker{{color:{C['cobalto']}}}
 code{{font:400 8.5pt NVM;background:{C['papel']};padding:0 1mm}} pre{{font:400 8pt/1.45 NVM;background:{C['noche']};color:{C['papel']};padding:4mm;white-space:pre-wrap}}
 table{{width:100%;border-collapse:collapse;margin:2mm 0 5mm;font-size:8.5pt;line-height:1.4}} thead{{display:table-header-group}} th{{background:{C['tinta']};color:{C['papel']};text-align:left;font-weight:600;padding:2.2mm 2.5mm}}
-td{{padding:2mm 2.5mm;border-bottom:.5pt solid {C['linea']};vertical-align:top;overflow-wrap:anywhere}} tbody tr:nth-child(even){{background:{C['papel']}}} tr{{break-inside:avoid}}
+td{{padding:2mm 2.5mm;border-bottom:.5pt solid {C['linea']};vertical-align:top;overflow-wrap:break-word}} tbody tr:nth-child(even){{background:{C['papel']}}} tr{{break-inside:avoid}}
 figure{{margin:4mm 0 5mm;break-inside:avoid;text-align:center}} figure img{{max-width:100%;max-height:190mm}} figure.shot img{{border:.6pt solid {C['linea']};max-height:135mm}} figure.flow img{{width:92%;max-height:210mm}}
 figcaption{{font:400 7.5pt NVM;color:{C['grafito']};margin-top:2mm;text-align:left}}
 .callout{{border-left:3pt solid;background:{C['papel']};padding:3.5mm 4.5mm;margin:3mm 0 5mm;break-inside:avoid}} .callout b{{display:block;font:500 7.5pt NVM;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.5mm}} .callout p:last-child{{margin:0}}
@@ -203,7 +203,7 @@ def to_html(meta, blocks):
     cover=(f'<section class="cover"><img class="logo" src="{(LOGO/"svg/horizontal-inverso.svg").as_uri()}" alt="Nodavecta">'
            f'<div class="kind">{html.escape(meta.get("tipo","Documento"))}</div><h1 style="border:0;break-before:auto">{html.escape(meta.get("titulo",""))}</h1>'
            f'<div class="sub">{html.escape(meta.get("subtitulo",""))}</div>{warn}<div class="meta">Versión {meta.get("version","1.0")} · {meta.get("fecha","")} · {meta.get("clasificacion","Interno")}</div></section>')
-    tochtml=f'<nav class="toc"><h2>Contenido</h2>{"".join(toc)}</nav>' if len(toc)>=4 else ''
+    tochtml=f'<nav class="toc"><h2>Contenido</h2>{"".join(toc)}</nav>' if len(toc)>=8 else ''
     return f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{html.escape(meta.get("titulo",""))}</title><meta name="author" content="Nodavecta"><style>{css(meta)}</style></head><body>{cover}{tochtml}{"".join(body)}</body></html>'
 
 # ---------- DOCX ----------
@@ -260,7 +260,7 @@ def to_docx(meta, blocks, out):
     hp=s.header.paragraphs[0]; inline(hp,f"nodavecta   ·   {meta.get('titulo','')}",8,C['grafito'])
     fp=s.footer.paragraphs[0]; inline(fp,f"{meta.get('clasificacion','Interno')} · v{meta.get('version','1.0')}    Página ",8,C['grafito']); field(fp,'PAGE')
     heads=[(d[0],d[1]) for t_,d in blocks if t_=='h' and d[0]<=2]
-    if len(heads)>=4:
+    if len(heads)>=8:
         inline(doc.add_paragraph(),'Contenido',20,C['tinta'],True)
         # índice navegable (enlaces internos a marcadores)
         k=0
@@ -294,6 +294,12 @@ def to_docx(meta, blocks, out):
                     np_=p._p.get_or_add_pPr().get_or_add_numPr(); np_.get_or_add_numId().val=start; np_.get_or_add_ilvl().val=0
         elif t_=='tabla':
             cols=len(d[0]); tb=doc.add_table(rows=len(d),cols=cols); tb.style='Table Grid'
+            # anchos proporcionales al contenido (mínimo por columna)
+            ws=[max(6,min(60,sum(len(r[c]) for r in d if c<len(r))/len(d)+4)) for c in range(cols)]
+            tot=sum(ws); tb.autofit=False
+            for c,wd in enumerate(ws):
+                W=int(usable*wd/tot); tb._tbl.tblGrid.findall(qn('w:gridCol'))[c].set(qn('w:w'),str(int(W/635)))
+                for cell in tb.columns[c].cells: cell.width=Emu(W)
             for r,row in enumerate(d):
                 for c in range(cols):
                     cell=tb.cell(r,c); p=cell.paragraphs[0]; p.paragraph_format.space_after=Pt(0)

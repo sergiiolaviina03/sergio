@@ -1,0 +1,37 @@
+[
+ {
+  "id": "movimientos:135",
+  "motivo": "SKU desconocido ZZZ-99",
+  "detalle": "{'fecha': '28/11/2026', 'sku': 'ZZZ-99', 'tipo': 'salida', 'cantidad': '1'}",
+  "aprobable": false,
+  "huella": "4c1e1bf44f18",
+  "datos": {}
+ },
+ {
+  "id": "movimientos:136",
+  "motivo": "importe no reconocido: 'muchas'",
+  "detalle": "{'fecha': '28/11/2026', 'sku': 'BIS-10', 'tipo': 'salida', 'cantidad': 'muchas'}",
+  "aprobable": false,
+  "huella": "9d2f51221704",
+  "datos": {}
+ },
+ {
+  "id": "CAN-70",
+  "motivo": "existencias negativas: falta registrar una entrada",
+  "detalle": "Canto PVC rollo: -2",
+  "aprobable": false,
+  "huella": "403be46ac2c8",
+  "datos": {}
+ },
+ {
+  "id": "PED-EC0D9F",
+  "motivo": "pedido por encima del límite: requiere aprobación",
+  "detalle": "Maderas Muestra: 2.110,00 € (límite 500,00 €)",
+  "aprobable": true,
+  "huella": "e73f05e4ebb5",
+  "datos": {
+   "proveedor": "Maderas Muestra",
+   "total": 2110.0
+  }
+ }
+]

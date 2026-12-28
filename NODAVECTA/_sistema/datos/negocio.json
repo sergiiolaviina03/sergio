@@ -14,13 +14,13 @@
     "paquetes": [
       {"id":"conversacion","nombre":"Conversación inicial","precio":0,"unidad":"20 min","horas":0.75,
        "incluye":["Entender la tarea o la preocupación","Decir si tiene sentido seguir y por qué vía"],"excluye":["Análisis de documentos","Propuesta detallada"]},
-      {"id":"diagnostico","nombre":"Diagnóstico NODA","precio":450,"unidad":"proyecto","horas":6,
+      {"id":"diagnostico","nombre":"Diagnóstico NODA","precio":550,"unidad":"proyecto","horas":6,
        "incluye":["1 sesión de 90 min","Hasta 5 procesos puntuados con Índice NODA","Informe, matriz y hoja de ruta","Sesión de devolución de 45 min"],"excluye":["Desarrollo","Observación presencial"],"descuento":"Se descuenta el 50 % si se contrata un piloto en 60 días"},
-      {"id":"auditoria","nombre":"Auditoría de procesos","precio":1400,"unidad":"desde","horas":20,
+      {"id":"auditoria","nombre":"Auditoría de procesos","precio":1700,"unidad":"desde","horas":20,
        "incluye":["Hasta 3 departamentos y 15 procesos","Observación y medición de tiempos","Mapas actual y propuesto","Análisis económico por escenarios","Plan de implantación"],"excluye":["Desarrollo","Licencias"]},
-      {"id":"piloto","nombre":"Piloto","precio":1200,"unidad":"desde","horas":18,
+      {"id":"piloto","nombre":"Piloto","precio":1900,"unidad":"desde","horas":18,
        "incluye":["1 flujo, hasta 2 sistemas","Reglas y excepciones acordadas","Pruebas documentadas","Manual y 1 sesión de formación","30 días de corrección de defectos"],"excluye":["Migración de datos históricos","Licencias","Cambios de alcance"]},
-      {"id":"proyecto","nombre":"Proyecto de automatización","precio":3500,"unidad":"desde","horas":52,
+      {"id":"proyecto","nombre":"Proyecto de automatización","precio":5200,"unidad":"desde","horas":52,
        "incluye":["Varios flujos o hasta 4 sistemas","Entorno de pruebas separado","Registro y alertas","Documentación, formación y plan de reversión","60 días de corrección de defectos"],"excluye":["Licencias","Desarrollo de software de gestión completo","Guardia 24/7"]}
     ],
     "mantenimiento": [

@@ -1,0 +1,1071 @@
+{
+ "sectores": [
+  {
+   "slug": "gestorias",
+   "nombre": "Gestorías administrativas",
+   "resumen": "Despachos que tramitan para terceros contabilidad, vehículos, extranjería y gestiones ante la Administración, con picos ligados a plazos.",
+   "problemas": [
+    "Perseguir documentación cliente a cliente cada trimestre",
+    "Teclear facturas de muchas carteras con criterios distintos",
+    "Portales oficiales y de compañías sin API que obligan a repetir pasos",
+    "Notificaciones y vencimientos repartidos entre varias bandejas"
+   ],
+   "oportunidades": [
+    "Lista de pendientes por cliente con subida segura",
+    "Lectura de facturas y propuesta de cuenta según precedentes",
+    "Robot acotado para portales sin integración",
+    "Registro único de avisos con responsable"
+   ],
+   "automatizaciones": [
+    "ADM-11",
+    "IAA-12",
+    "ADM-01",
+    "ADM-15",
+    "COR-07",
+    "IAA-09",
+    "INT-02",
+    "INT-11",
+    "COR-03"
+   ],
+   "propuesta_valor": "Dedicar el cierre a revisar y asesorar en lugar de perseguir y teclear.",
+   "demos": [
+    "01-facturas",
+    "11-formularios",
+    "09-conciliacion"
+   ],
+   "mensaje_comercial": "Menos correos para pedir papeles y el expediente de cada cliente a la vista antes de que empiece la campaña.",
+   "argumento_economico": "Con 90 carteras, pasar de 18 a 5 minutos de seguimiento por cliente y periodo libera unas 20 horas en cada ciclo; es una hipótesis que se mide en las dos primeras semanas.",
+   "limitaciones": [
+    "Deber de confidencialidad y secreto profesional sobre la documentación de clientes",
+    "Contrato de encargo de tratamiento con cada proveedor tecnológico",
+    "La presentación de modelos y trámites la decide y firma el profesional",
+    "Uso de certificados digitales solo con apoderamiento y custodia controlada"
+   ],
+   "regulado": true
+  },
+  {
+   "slug": "asesorias-fiscales-laborales",
+   "nombre": "Asesorías fiscales y laborales",
+   "resumen": "Firmas que llevan impuestos, contabilidad y nóminas de pymes y autónomos, con responsabilidad directa sobre plazos y cálculos.",
+   "problemas": [
+    "Incidencias de nómina que llegan tarde y en formatos dispares",
+    "Cuadres de IVA y retenciones rehechos a mano",
+    "Cambios normativos que hay que detectar a tiempo",
+    "Requerimientos con plazo corto"
+   ],
+   "oportunidades": [
+    "Plantilla validada de variables de nómina",
+    "Hoja de cuadre automática antes de liquidar",
+    "Boletín interno de fuentes oficiales",
+    "Escalado de notificaciones sin confirmar"
+   ],
+   "automatizaciones": [
+    "RRH-10",
+    "ADM-15",
+    "COR-07",
+    "ADM-11",
+    "IAA-12",
+    "MKT-10",
+    "DAT-04",
+    "ADM-01"
+   ],
+   "propuesta_valor": "Menos riesgo de error en los días de cierre y más tiempo para explicar números al cliente.",
+   "demos": [
+    "09-conciliacion",
+    "01-facturas",
+    "04-informes-excel"
+   ],
+   "mensaje_comercial": "Que las incidencias lleguen completas y los descuadres aparezcan antes de presentar, no después.",
+   "argumento_economico": "Evitar unas pocas declaraciones complementarias y nóminas rectificadas al año suele pesar tanto como las horas ahorradas; conviene contar ambas cosas por separado.",
+   "limitaciones": [
+    "Secreto profesional y categorías especiales de datos en nóminas (salud, afiliación)",
+    "Las reglas fiscales y laborales las valida un técnico y se revisan con cada cambio normativo",
+    "Ninguna presentación ante organismos se automatiza sin aprobación",
+    "Trazabilidad de quién validó cada cálculo"
+   ],
+   "regulado": true
+  },
+  {
+   "slug": "despachos-profesionales",
+   "nombre": "Despachos de abogados y otros despachos",
+   "resumen": "Bufetes, notarías colaboradoras, arquitectos e ingenierías que trabajan por expediente y facturan su tiempo.",
+   "problemas": [
+    "Correos y adjuntos fuera del expediente",
+    "Plazos anotados a mano",
+    "Contratos revisados con prisa",
+    "Tiempo trabajado que no llega a facturarse"
+   ],
+   "oportunidades": [
+    "Vinculación de correo a expediente",
+    "Registro y escalado de plazos",
+    "Contraste de contratos con lista propia",
+    "Margen por asunto"
+   ],
+   "automatizaciones": [
+    "COR-03",
+    "COR-07",
+    "IAA-04",
+    "IAA-01",
+    "DAT-11",
+    "INT-08",
+    "VEN-10",
+    "IAA-02"
+   ],
+   "propuesta_valor": "Expedientes completos y plazos visibles sin delegar el criterio profesional.",
+   "demos": [
+    "07-asistente-documental",
+    "15-agente",
+    "02-correos"
+   ],
+   "mensaje_comercial": "Cada documento en su asunto y cada plazo con nombre y apellidos.",
+   "argumento_economico": "Recuperar 2 horas facturables por profesional y mes, en un despacho de cuatro personas, puede cubrir el coste de un piloto en menos de un año; depende de cuánto de ese tiempo se facture de verdad.",
+   "limitaciones": [
+    "Secreto profesional: hay que decidir qué documentos pueden salir a servicios externos y cuáles no",
+    "Conflictos de interés y muros de información entre asuntos",
+    "La valoración jurídica y el cómputo de plazos son del profesional",
+    "Proveedores de IA sin entrenamiento con los datos y con ubicación conocida"
+   ],
+   "regulado": true
+  },
+  {
+   "slug": "inmobiliarias",
+   "nombre": "Inmobiliarias",
+   "resumen": "Agencias de compraventa y alquiler que compiten por responder antes y mantener la cartera al día.",
+   "problemas": [
+    "Solicitudes de portales contestadas tarde",
+    "Demandas que no se cruzan con nuevas captaciones",
+    "Hojas de visita y contratos en papel",
+    "Anuncios desactualizados"
+   ],
+   "oportunidades": [
+    "Respuesta inicial inmediata con visita propuesta",
+    "Cruce de demandas y altas",
+    "Firma electrónica de documentos",
+    "Publicación desde una única ficha"
+   ],
+   "automatizaciones": [
+    "VEN-11",
+    "VEN-12",
+    "INT-06",
+    "MKT-09",
+    "COR-03",
+    "IAA-04",
+    "ADM-18",
+    "VEN-01"
+   ],
+   "propuesta_valor": "Contestar en minutos y no perder a quien ya preguntó.",
+   "demos": [
+    "08-crm",
+    "02-correos",
+    "14-aprobaciones"
+   ],
+   "mensaje_comercial": "El comprador que escribe a las diez de la noche recibe respuesta y hora de visita.",
+   "argumento_economico": "Si la automatización permite atender una sola operación más al año, la comisión puede superar la inversión de un piloto; es un escenario posible, no una promesa.",
+   "limitaciones": [
+    "Prohibido filtrar o priorizar interesados por características personales",
+    "Documentación de solvencia e identidad con acceso restringido y plazo de borrado",
+    "Obligaciones de prevención del blanqueo que debe verificar una persona",
+    "Condiciones de uso de cada portal"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "clinicas",
+   "nombre": "Clínicas y centros sanitarios",
+   "resumen": "Consultas médicas, fisioterapia, psicología y diagnóstico, con agenda intensa y datos especialmente protegidos.",
+   "problemas": [
+    "Teléfono saturado para citas",
+    "Ausencias sin aviso",
+    "Formularios en papel transcritos",
+    "Reseñas sin responder"
+   ],
+   "oportunidades": [
+    "Recordatorios sin datos clínicos",
+    "Cita a partir de la solicitud",
+    "Formularios digitales verificados",
+    "Registro de caducidades y certificados"
+   ],
+   "automatizaciones": [
+    "ATC-08",
+    "COR-09",
+    "IAA-05",
+    "RRH-08",
+    "ATC-11",
+    "MKT-05",
+    "OPE-09",
+    "INT-07"
+   ],
+   "propuesta_valor": "Recepción atiende a quien tiene delante; la agenda se confirma sola dentro de límites claros.",
+   "demos": [
+    "11-formularios",
+    "10-tareas-admin",
+    "14-aprobaciones"
+   ],
+   "mensaje_comercial": "Menos huecos vacíos y menos llamadas, sin que el motivo de ninguna visita salga de la historia clínica.",
+   "argumento_economico": "Con 400 citas al mes, reducir las ausencias unos pocos puntos puede recuperar varias consultas semanales; hay que medir la tasa actual antes de estimar.",
+   "limitaciones": [
+    "Datos de salud: categoría especial que exige base jurídica, medidas reforzadas y normalmente evaluación de impacto",
+    "Secreto profesional de todo el personal",
+    "Ninguna decisión clínica ni triaje automático; las urgencias van a una persona",
+    "No enviar historiales a servicios de IA genéricos ni diagnósticos por mensajería"
+   ],
+   "regulado": true
+  },
+  {
+   "slug": "clinicas-dentales",
+   "nombre": "Clínicas dentales",
+   "resumen": "Clínicas con varios gabinetes, tratamientos por fases, presupuestos y financiación.",
+   "problemas": [
+    "Huecos por cancelaciones de última hora",
+    "Presupuestos de tratamiento sin seguimiento",
+    "Pacientes que no vuelven a revisión",
+    "Caja con varios medios de pago"
+   ],
+   "oportunidades": [
+    "Confirmación de cita y lista de espera",
+    "Seguimiento respetuoso de presupuestos",
+    "Aviso de revisión a quien lo autorizó",
+    "Cuadre diario"
+   ],
+   "automatizaciones": [
+    "ATC-08",
+    "COR-09",
+    "VEN-09",
+    "VEN-04",
+    "DAT-08",
+    "ADM-09",
+    "MKT-05"
+   ],
+   "propuesta_valor": "Agenda más llena y presupuestos con seguimiento, sin convertir la consulta en un centro de llamadas.",
+   "demos": [
+    "08-crm",
+    "09-conciliacion",
+    "03-presupuestos"
+   ],
+   "mensaje_comercial": "El sillón vacío no se recupera; el recordatorio a tiempo sí se puede poner.",
+   "argumento_economico": "Una hora de gabinete vacía tiene un coste directo; basta anotar durante dos semanas las ausencias para calcular el caso propio.",
+   "limitaciones": [
+    "Datos de salud y de menores con consentimiento del representante",
+    "Las comunicaciones de revisión requieren base válida y no deben revelar tratamientos",
+    "La publicidad sanitaria está regulada y varía por comunidad autónoma",
+    "El plan de tratamiento es siempre decisión del profesional"
+   ],
+   "regulado": true
+  },
+  {
+   "slug": "academias",
+   "nombre": "Academias y centros de formación",
+   "resumen": "Centros de idiomas, oposiciones, refuerzo o formación profesional con matrículas y cuotas recurrentes.",
+   "problemas": [
+    "Consultas repetidas en campaña de matrícula",
+    "Cuotas y remesas preparadas a mano",
+    "Avisos de cambios por grupos improvisados",
+    "Antiguos alumnos olvidados"
+   ],
+   "oportunidades": [
+    "Respuesta con fuente a preguntas frecuentes",
+    "Emisión de cuotas desde los contratos",
+    "Avisos segmentados",
+    "Secuencias según interés"
+   ],
+   "automatizaciones": [
+    "ADM-08",
+    "ADM-09",
+    "COR-05",
+    "ATC-03",
+    "MKT-03",
+    "MKT-08",
+    "COR-02",
+    "VEN-09",
+    "DAT-06"
+   ],
+   "propuesta_valor": "Septiembre sin desbordamiento y cuotas sin sustos.",
+   "demos": [
+    "02-correos",
+    "11-formularios",
+    "10-tareas-admin"
+   ],
+   "mensaje_comercial": "Matrículas atendidas a tiempo y recibos que salen bien a la primera.",
+   "argumento_economico": "Con 140 cuotas mensuales, pasar de 5 minutos a menos de 1 por recibo ahorra unas 10 horas al mes y reduce devoluciones; la segunda parte depende de la calidad de los mandatos.",
+   "limitaciones": [
+    "Menores: consentimiento de madres, padres o tutores y límite a lo necesario",
+    "Cuidado con imágenes en redes",
+    "Publicidad solo con base válida y baja sencilla",
+    "Las notas y evaluaciones no se deciden de forma automática"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "centros-educativos",
+   "nombre": "Centros educativos",
+   "resumen": "Colegios, escuelas infantiles y centros concertados o privados con secretaría, familias y obligaciones administrativas.",
+   "problemas": [
+    "Certificados y cartas uno a uno",
+    "Comunicados a familias con listas desactualizadas",
+    "Matrículas en papel",
+    "Preguntas internas de normativa y calendario"
+   ],
+   "oportunidades": [
+    "Generación verificada de documentos",
+    "Avisos por grupo sin exponer direcciones",
+    "Formularios de inscripción",
+    "Consulta interna con cita de la norma del centro"
+   ],
+   "automatizaciones": [
+    "DAT-06",
+    "COR-05",
+    "MKT-08",
+    "ADM-09",
+    "ADM-08",
+    "RRH-09",
+    "IAA-09",
+    "INT-08"
+   ],
+   "propuesta_valor": "Secretaría con menos repetición y familias mejor informadas.",
+   "demos": [
+    "11-formularios",
+    "07-asistente-documental",
+    "10-tareas-admin"
+   ],
+   "mensaje_comercial": "Cada familia recibe lo suyo, y secretaría deja de rehacer el mismo certificado.",
+   "argumento_economico": "95 certificados a 6 minutos son casi 10 horas; generados y revisados por muestreo quedan en una. El beneficio anual depende de cuántos lotes haya.",
+   "limitaciones": [
+    "Datos de menores y, a veces, de salud o necesidades educativas: máxima restricción",
+    "Ninguna decisión sobre admisión, evaluación o disciplina de forma automática",
+    "El uso de IA en educación puede ser de alto riesgo según el Reglamento europeo y requiere análisis previo",
+    "Delegado de protección de datos cuando sea obligatorio"
+   ],
+   "regulado": true
+  },
+  {
+   "slug": "restaurantes",
+   "nombre": "Restaurantes y hostelería",
+   "resumen": "Restaurantes, bares, catering y obradores con márgenes ajustados y personal en turnos.",
+   "problemas": [
+    "Subidas de precio de compra que se notan tarde",
+    "Albaranes sin cotejar",
+    "Caja que no cuadra con plataformas",
+    "Reservas repartidas entre teléfono y apps"
+   ],
+   "oportunidades": [
+    "Escandallos vivos",
+    "Cruce de albarán, pedido y factura",
+    "Cierre por medio de pago",
+    "Disponibilidad única de reservas"
+   ],
+   "automatizaciones": [
+    "OPE-11",
+    "ADM-14",
+    "DAT-08",
+    "OPE-10",
+    "OPE-06",
+    "OPE-01",
+    "MKT-05",
+    "RRH-10",
+    "DAT-10"
+   ],
+   "propuesta_valor": "Saber el margen de cada plato y cerrar el día sin calculadora.",
+   "demos": [
+    "04-informes-excel",
+    "13-inventario",
+    "09-conciliacion"
+   ],
+   "mensaje_comercial": "Antes de subir la carta, ver qué platos se han quedado sin margen.",
+   "argumento_economico": "Un punto de coste de materia prima sobre 400.000 € de ventas son 4.000 € al año; detectar desviaciones es la palanca, pero el resultado depende de actuar sobre ellas.",
+   "limitaciones": [
+    "Información de alérgenos revisada siempre por una persona",
+    "Registros de higiene conforme al plan de autocontrol",
+    "Cobertura y uso de móviles en sala y cocina",
+    "Registro de jornada y turnos según convenio"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "hoteles",
+   "nombre": "Hoteles y alojamientos",
+   "resumen": "Hoteles, hostales, apartamentos turísticos y casas rurales con venta por múltiples canales.",
+   "problemas": [
+    "Sobreventa entre canales",
+    "Preguntas repetidas a cualquier hora",
+    "Comentarios sin analizar",
+    "Mantenimiento reactivo"
+   ],
+   "oportunidades": [
+    "Sincronización de disponibilidad",
+    "Asistente con la información del alojamiento y relevo humano",
+    "Temas de reseñas",
+    "Órdenes preventivas"
+   ],
+   "automatizaciones": [
+    "OPE-10",
+    "ATC-03",
+    "IAA-06",
+    "IAA-07",
+    "OPE-04",
+    "MKT-05",
+    "ATC-06",
+    "DAT-05",
+    "RRH-07"
+   ],
+   "propuesta_valor": "Huéspedes atendidos fuera de horario y habitaciones que no se venden dos veces.",
+   "demos": [
+    "07-asistente-documental",
+    "06-incidencias",
+    "12-informe-direccion"
+   ],
+   "mensaje_comercial": "La pregunta de las once de la noche, contestada; la avería previsible, revisada antes.",
+   "argumento_economico": "Evitar unas pocas sobreventas y sus compensaciones por temporada puede justificar la sincronización; conviene sacar el número real del último año.",
+   "limitaciones": [
+    "Registro documental de viajeros según la normativa vigente, con datos tratados solo para ese fin",
+    "Las alergias y necesidades de accesibilidad se derivan a una persona",
+    "Dependencia de gestores de canales y sus condiciones",
+    "Estacionalidad que distorsiona las medias"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "ecommerce",
+   "nombre": "Comercio electrónico",
+   "resumen": "Tiendas en línea propias o en marketplaces, de catálogo pequeño o medio.",
+   "problemas": [
+    "Stock distinto en cada canal",
+    "Consultas sobre envíos",
+    "Devoluciones manuales",
+    "Fichas que actualizar una a una"
+   ],
+   "oportunidades": [
+    "Sincronización tienda-gestión",
+    "Estado de pedido autoservicio",
+    "Devoluciones con reglas",
+    "Catálogo desde una fuente única"
+   ],
+   "automatizaciones": [
+    "INT-01",
+    "ATC-04",
+    "ATC-05",
+    "MKT-09",
+    "ADM-07",
+    "MKT-06",
+    "INT-03",
+    "DAT-05",
+    "IAA-06",
+    "MKT-03"
+   ],
+   "propuesta_valor": "Crecer en pedidos sin crecer al mismo ritmo en trabajo administrativo.",
+   "demos": [
+    "13-inventario",
+    "06-incidencias",
+    "08-crm"
+   ],
+   "mensaje_comercial": "Cada venta descuenta stock una sola vez y el cliente sabe dónde está su paquete.",
+   "argumento_economico": "A 900 pedidos al mes, cada minuto ahorrado por pedido son 15 horas; las campañas multiplican el efecto y también el riesgo de un fallo.",
+   "limitaciones": [
+    "Derechos de consumo: desistimiento, plazos de reembolso y precios anteriores en rebajas",
+    "Consentimiento para comunicaciones y cookies",
+    "Datos de pago siempre en la pasarela, nunca en los flujos",
+    "Límites de las API de cada plataforma"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "comercios",
+   "nombre": "Comercios y tiendas físicas",
+   "resumen": "Tiendas de barrio, pequeñas cadenas y puntos de venta especializados.",
+   "problemas": [
+    "Roturas y sobrestock",
+    "Facturas de compra sin revisar",
+    "Escaparate digital abandonado",
+    "Clientes habituales que dejan de venir"
+   ],
+   "oportunidades": [
+    "Alertas de reposición",
+    "Cruce de compras",
+    "Calendario de publicaciones",
+    "Aviso a clientes que lo consintieron"
+   ],
+   "automatizaciones": [
+    "OPE-01",
+    "ADM-14",
+    "DAT-08",
+    "MKT-01",
+    "VEN-09",
+    "OPE-05",
+    "ADM-01",
+    "DAT-05"
+   ],
+   "propuesta_valor": "Menos tiempo en la trastienda y más en el mostrador.",
+   "demos": [
+    "13-inventario",
+    "09-conciliacion",
+    "04-informes-excel"
+   ],
+   "mensaje_comercial": "Pedir lo justo antes de quedarse sin ello.",
+   "argumento_economico": "En comercios pequeños el retorno es ajustado: suele convenir un único flujo barato y no un proyecto amplio.",
+   "limitaciones": [
+    "Depende de que el punto de venta permita exportar",
+    "Los inventarios teóricos fallan sin recuentos",
+    "Programa de fidelización solo con información y base válida",
+    "Presupuestos contenidos que obligan a priorizar"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "logistica",
+   "nombre": "Logística y almacenaje",
+   "resumen": "Operadores de almacén, preparación de pedidos y última milla.",
+   "problemas": [
+    "Recepciones sin contraste",
+    "Consultas de estado",
+    "Ficheros de clientes en formatos distintos",
+    "Incidencias sin trazabilidad"
+   ],
+   "oportunidades": [
+    "Contraste en muelle de lo recibido",
+    "Importación validada",
+    "Prueba de entrega digital",
+    "Escalado de incidencias"
+   ],
+   "automatizaciones": [
+    "OPE-05",
+    "DAT-04",
+    "OPE-12",
+    "ATC-02",
+    "ATC-04",
+    "OPE-03",
+    "RRH-08",
+    "INT-09",
+    "COR-06"
+   ],
+   "propuesta_valor": "Que cada bulto tenga un dato fiable desde el muelle hasta la firma.",
+   "demos": [
+    "13-inventario",
+    "06-incidencias",
+    "05-duplicados"
+   ],
+   "mensaje_comercial": "La diferencia se anota en el muelle, no en la reclamación del mes siguiente.",
+   "argumento_economico": "El valor está en errores evitados y facturación más temprana; hay que medir diferencias de recepción y días de albarán a factura.",
+   "limitaciones": [
+    "Cobertura en naves y lectores adecuados",
+    "Integración condicionada por el sistema de almacén del operador o del cliente",
+    "Turnos y picos que exigen plan de contingencia en papel",
+    "Sin vigilancia individual de rendimiento"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "transporte",
+   "nombre": "Transporte de mercancías y viajeros",
+   "resumen": "Empresas de flota, autónomos agrupados y agencias de transporte.",
+   "problemas": [
+    "Albaranes firmados que tardan",
+    "Planificación a mano",
+    "Pedidos de clientes en texto libre",
+    "Carnés y revisiones que caducan"
+   ],
+   "oportunidades": [
+    "Prueba de entrega en móvil",
+    "Propuesta de rutas",
+    "Extracción de encargos",
+    "Avisos de vencimientos"
+   ],
+   "automatizaciones": [
+    "OPE-12",
+    "OPE-03",
+    "COR-06",
+    "RRH-08",
+    "OPE-04",
+    "ATC-04",
+    "INT-09",
+    "INT-02"
+   ],
+   "propuesta_valor": "Facturar antes y planificar con los datos delante.",
+   "demos": [
+    "11-formularios",
+    "02-correos",
+    "13-inventario"
+   ],
+   "mensaje_comercial": "La entrega de hoy, facturable hoy, con su firma.",
+   "argumento_economico": "Adelantar una semana la facturación mejora la caja sin vender más; el efecto se calcula con la facturación mensual y el plazo actual.",
+   "limitaciones": [
+    "Tiempos de conducción y descanso y tacógrafo según normativa",
+    "Geolocalización de conductores solo informada y proporcionada",
+    "Cobertura irregular en ruta",
+    "Documentos de control de transporte con requisitos propios"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "constructoras",
+   "nombre": "Constructoras y empresas de reformas",
+   "resumen": "Obra nueva, rehabilitación y reformas con subcontratas y compras por obra.",
+   "problemas": [
+    "Presupuestos lentos",
+    "Ampliaciones de obra pactadas de palabra",
+    "Facturas de material sin cuadrar",
+    "Documentación de subcontratas caducada"
+   ],
+   "oportunidades": [
+    "Presupuesto desde partidas",
+    "Parte diario con fotos",
+    "Contraste de compras por obra",
+    "Control de vencimientos"
+   ],
+   "automatizaciones": [
+    "VEN-03",
+    "OPE-07",
+    "ADM-14",
+    "DAT-10",
+    "RRH-08",
+    "IAA-08",
+    "IAA-04",
+    "DAT-11",
+    "ADM-16"
+   ],
+   "propuesta_valor": "Que el margen de la obra se vea durante la obra y no al liquidarla.",
+   "demos": [
+    "03-presupuestos",
+    "11-formularios",
+    "14-aprobaciones"
+   ],
+   "mensaje_comercial": "El extra se aprueba antes de taparlo, y queda la foto.",
+   "argumento_economico": "Cobrar un solo extra bien documentado puede cubrir el piloto; no es un ingreso garantizado y conviene revisar cuántos se perdieron el año anterior.",
+   "limitaciones": [
+    "Coordinación de actividades y prevención de riesgos con responsable técnico",
+    "Imágenes de obra y trabajadores con información previa",
+    "Certificaciones y mediciones las firma el técnico",
+    "Uso en exteriores con conectividad limitada"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "mantenimiento",
+   "nombre": "Empresas de mantenimiento e instalaciones",
+   "resumen": "Climatización, ascensores, electricidad, fontanería y servicios técnicos con contratos periódicos.",
+   "problemas": [
+    "Avisos que llegan por todas partes",
+    "Partes en papel",
+    "Contratos que vencen sin gestión",
+    "Preventivos aplazados"
+   ],
+   "oportunidades": [
+    "Registro único con prioridad",
+    "Parte móvil firmado",
+    "Renovaciones anticipadas",
+    "Plan de revisiones por equipo"
+   ],
+   "automatizaciones": [
+    "ATC-01",
+    "ATC-02",
+    "OPE-02",
+    "OPE-08",
+    "OPE-04",
+    "VEN-07",
+    "ADM-08",
+    "RRH-08",
+    "IAA-11"
+   ],
+   "propuesta_valor": "Del aviso a la factura sin reescribir nada.",
+   "demos": [
+    "06-incidencias",
+    "11-formularios",
+    "10-tareas-admin"
+   ],
+   "mensaje_comercial": "El técnico cierra el parte y la oficina ya puede facturarlo.",
+   "argumento_economico": "Recuperar horas y materiales no facturados suele pesar más que el ahorro administrativo; basta auditar un mes de partes para estimarlo.",
+   "limitaciones": [
+    "Revisiones reglamentarias solo por empresa habilitada y con sus registros oficiales",
+    "Guardias y urgencias no se delegan a un flujo",
+    "Datos de acceso a domicilios restringidos",
+    "Modo sin conexión imprescindible"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "agencias-marketing",
+   "nombre": "Agencias de marketing y comunicación",
+   "resumen": "Agencias pequeñas y medianas con varios clientes, cuotas y bolsas de horas.",
+   "problemas": [
+    "Informes mensuales manuales",
+    "Aprobaciones dispersas",
+    "Cuentas que consumen más de lo facturado",
+    "Arranques de cliente desordenados"
+   ],
+   "oportunidades": [
+    "Informe multiplataforma",
+    "Calendario con aprobación",
+    "Margen por cliente",
+    "Alta automatizada"
+   ],
+   "automatizaciones": [
+    "MKT-02",
+    "MKT-01",
+    "DAT-11",
+    "VEN-10",
+    "MKT-04",
+    "MKT-06",
+    "ADM-08",
+    "INT-08",
+    "VEN-03"
+   ],
+   "propuesta_valor": "Menos horas no facturables y clientes que reciben informes iguales de claros cada mes.",
+   "demos": [
+    "04-informes-excel",
+    "12-informe-direccion",
+    "14-aprobaciones"
+   ],
+   "mensaje_comercial": "El informe se monta solo; las conclusiones siguen siendo vuestras.",
+   "argumento_economico": "25 informes a 2,5 horas son más de 60 horas al mes; aun dejando 30 minutos de análisis, la diferencia es relevante.",
+   "limitaciones": [
+    "Accesos a cuentas de clientes con permisos mínimos y revocables",
+    "Cambios frecuentes en las API publicitarias",
+    "Derechos de autor e imagen y transparencia en contenido generado",
+    "La agencia suele actuar como encargada del tratamiento"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "servicios-profesionales",
+   "nombre": "Consultoras y servicios profesionales",
+   "resumen": "Consultorías, estudios técnicos, informática y otros negocios que venden conocimiento y horas.",
+   "problemas": [
+    "Propuestas lentas",
+    "Conocimiento en la cabeza de pocos",
+    "Reuniones sin acta",
+    "Horas sin imputar"
+   ],
+   "oportunidades": [
+    "Presupuesto y biblioteca de propuestas",
+    "Base de conocimiento",
+    "Actas con tareas",
+    "Rentabilidad por proyecto"
+   ],
+   "automatizaciones": [
+    "VEN-03",
+    "VEN-06",
+    "IAA-01",
+    "ATC-09",
+    "DAT-11",
+    "VEN-05",
+    "VEN-10",
+    "IAA-08",
+    "ADM-06"
+   ],
+   "propuesta_valor": "Reutilizar lo que ya se sabe y seguir cada oportunidad.",
+   "demos": [
+    "03-presupuestos",
+    "07-asistente-documental",
+    "08-crm"
+   ],
+   "mensaje_comercial": "La siguiente propuesta no empieza en blanco.",
+   "argumento_economico": "Cada propuesta acelerada libera horas de perfiles caros; el beneficio existe si esas horas se venden o mejoran la tasa de aceptación.",
+   "limitaciones": [
+    "Confidencialidad de datos de clientes en bibliotecas compartidas",
+    "Los contenidos generados los revisa un experto",
+    "Adopción: sin disciplina de registro no hay dato",
+    "Contratos con clientes que limiten el uso de terceros"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "talleres",
+   "nombre": "Talleres mecánicos",
+   "resumen": "Talleres de automóvil, moto, chapa y pintura con cita previa y repuestos.",
+   "problemas": [
+    "Llamadas para saber si está el coche",
+    "Presupuestos de palabra",
+    "Recambios que faltan",
+    "Clientes que no vuelven"
+   ],
+   "oportunidades": [
+    "Cita y recordatorio",
+    "Presupuesto desde baremo propio",
+    "Stock mínimo",
+    "Aviso de revisión autorizado"
+   ],
+   "automatizaciones": [
+    "COR-09",
+    "ATC-08",
+    "VEN-03",
+    "OPE-01",
+    "IAA-03",
+    "VEN-09",
+    "OPE-02",
+    "IAA-11"
+   ],
+   "propuesta_valor": "Menos interrupciones en el elevador y presupuestos por escrito.",
+   "demos": [
+    "03-presupuestos",
+    "13-inventario",
+    "11-formularios"
+   ],
+   "mensaje_comercial": "El cliente aprueba desde el móvil y el mecánico no deja la llave para coger el teléfono.",
+   "argumento_economico": "Cada interrupción evitada es tiempo de taller facturable; hay que contarlas durante una semana antes de prometer nada.",
+   "limitaciones": [
+    "Autorización expresa del cliente antes de reparar y presupuesto conforme a la normativa de talleres",
+    "Fotografías sin datos personales innecesarios",
+    "Programas de gestión cerrados pueden exigir exportación manual",
+    "El diagnóstico técnico es del mecánico"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "concesionarios",
+   "nombre": "Concesionarios y compraventa de vehículos",
+   "resumen": "Venta de vehículos nuevos y de ocasión con taller y posventa.",
+   "problemas": [
+    "Contactos de portales sin seguimiento",
+    "Demandas olvidadas",
+    "Comisiones discutidas",
+    "Renovaciones de garantía y revisiones"
+   ],
+   "oportunidades": [
+    "Captura y asignación de contactos",
+    "Cruce de demanda y stock",
+    "Liquidación trazable",
+    "Avisos de posventa"
+   ],
+   "automatizaciones": [
+    "VEN-01",
+    "VEN-12",
+    "VEN-08",
+    "ADM-18",
+    "VEN-07",
+    "INT-06",
+    "MKT-09",
+    "IAA-03",
+    "ATC-08"
+   ],
+   "propuesta_valor": "Cada contacto con dueño y cada coche publicado correctamente.",
+   "demos": [
+    "08-crm",
+    "13-inventario",
+    "14-aprobaciones"
+   ],
+   "mensaje_comercial": "Quien preguntó por un familiar diésel se entera el día que entra.",
+   "argumento_economico": "El margen de una venta adicional al trimestre puede superar el coste del piloto; es un escenario y depende del equipo comercial.",
+   "limitaciones": [
+    "Sistemas del fabricante con integraciones restringidas",
+    "Información de precio y financiación sujeta a normativa de consumo y crédito",
+    "Publicidad solo con consentimiento",
+    "La tasación la decide una persona"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "seguros",
+   "nombre": "Corredurías y agencias de seguros",
+   "resumen": "Mediadores que gestionan pólizas, recibos, siniestros y renovaciones con varias compañías.",
+   "problemas": [
+    "Portales de compañías sin integración",
+    "Renovaciones tardías",
+    "Siniestros con documentación dispersa",
+    "Liquidaciones por cuadrar"
+   ],
+   "oportunidades": [
+    "Descarga y conciliación programadas",
+    "Aviso de vencimientos",
+    "Agente que prepara expedientes",
+    "Resumen de llamadas validado"
+   ],
+   "automatizaciones": [
+    "INT-11",
+    "VEN-07",
+    "IAA-02",
+    "INT-02",
+    "ATC-07",
+    "ADM-18",
+    "ATC-11",
+    "DAT-09",
+    "IAA-03",
+    "COR-03"
+   ],
+   "propuesta_valor": "Mediadores dedicados al cliente, no a los portales.",
+   "demos": [
+    "15-agente",
+    "09-conciliacion",
+    "06-incidencias"
+   ],
+   "mensaje_comercial": "El recibo devuelto y la póliza que vence aparecen antes de que llame el cliente.",
+   "argumento_economico": "Con 150 descargas y cruces mensuales el ahorro es claro; la mejora de renovaciones es el valor mayor y el más incierto.",
+   "limitaciones": [
+    "Secreto profesional y datos de salud en ramos de vida y salud",
+    "La selección de riesgo, coberturas y resolución de siniestros no se deciden automáticamente",
+    "La tarificación con IA en vida y salud es de alto riesgo en el Reglamento europeo",
+    "Normativa de distribución de seguros y supervisión del asesoramiento"
+   ],
+   "regulado": true
+  },
+  {
+   "slug": "distribuidores",
+   "nombre": "Distribuidores y mayoristas",
+   "resumen": "Comercio al por mayor con pedidos recurrentes, tarifas por cliente y almacén propio.",
+   "problemas": [
+    "Pedidos por correo y teléfono transcritos",
+    "Tarifas de proveedor en PDF",
+    "Faltas en recepción",
+    "Comerciales sin información de cobros"
+   ],
+   "oportunidades": [
+    "Extracción de pedidos",
+    "Importación validada de tarifas",
+    "Recepción contra pedido",
+    "Ficha previa a la visita"
+   ],
+   "automatizaciones": [
+    "COR-06",
+    "DAT-04",
+    "DAT-09",
+    "OPE-05",
+    "OPE-01",
+    "VEN-08",
+    "ADM-07",
+    "ADM-04",
+    "INT-09"
+   ],
+   "propuesta_valor": "El pedido entra una vez y bien.",
+   "demos": [
+    "02-correos",
+    "13-inventario",
+    "08-crm"
+   ],
+   "mensaje_comercial": "De la hoja del cliente al programa sin teclear, con las dudas a la vista.",
+   "argumento_economico": "500 pedidos al mes con 4 minutos y medio de ahorro son unas 37 horas; las devoluciones evitadas se suman aparte.",
+   "limitaciones": [
+    "Catálogo y equivalencias sucios limitan la extracción",
+    "Condiciones comerciales confidenciales por cliente",
+    "ERP antiguos con integración costosa",
+    "Pedidos atípicos siempre confirmados"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "industria",
+   "nombre": "Industria y talleres de fabricación",
+   "resumen": "Fabricantes pequeños y medianos, mecanizado, alimentación y transformación.",
+   "problemas": [
+    "Calidad en carpetas",
+    "Averías que paran la línea sin aviso",
+    "Precios de materia prima sin contrastar",
+    "Trazabilidad manual"
+   ],
+   "oportunidades": [
+    "No conformidades con responsable",
+    "Preventivo por horas de máquina",
+    "Contraste de pedido, albarán y factura",
+    "Lotes registrados"
+   ],
+   "automatizaciones": [
+    "OPE-09",
+    "OPE-04",
+    "OPE-06",
+    "ADM-14",
+    "OPE-01",
+    "RRH-08",
+    "IAA-01",
+    "DAT-03",
+    "INT-07"
+   ],
+   "propuesta_valor": "Información de planta que llega a la oficina el mismo día.",
+   "demos": [
+    "14-aprobaciones",
+    "13-inventario",
+    "07-asistente-documental"
+   ],
+   "mensaje_comercial": "La avería previsible y el procedimiento vigente, a un clic.",
+   "argumento_economico": "Una parada evitada puede valer más que el proyecto, pero es un evento incierto: conviene justificar por horas y registros, y tratar lo demás como extra.",
+   "limitaciones": [
+    "No se conecta con control de maquinaria ni con sistemas de seguridad sin ingeniería específica",
+    "Certificaciones de calidad las mantiene la empresa y su auditor",
+    "Redes de planta aisladas",
+    "Formación por turnos"
+   ],
+   "regulado": false
+  },
+  {
+   "slug": "administradores-fincas",
+   "nombre": "Administradores de fincas",
+   "resumen": "Despachos que gestionan comunidades de propietarios, con incidencias, juntas y cuotas.",
+   "problemas": [
+    "Incidencias repetidas por varios vecinos",
+    "Juntas que consumen semanas",
+    "Remesas y morosidad",
+    "Ofertas de proveedores difíciles de comparar"
+   ],
+   "oportunidades": [
+    "Registro único de averías",
+    "Convocatorias y acuerdos como tareas",
+    "Remesa validada",
+    "Comparativa de presupuestos"
+   ],
+   "automatizaciones": [
+    "ATC-01",
+    "OPE-13",
+    "ADM-09",
+    "ADM-08",
+    "DAT-10",
+    "OPE-08",
+    "COR-05",
+    "ADM-12",
+    "ADM-16",
+    "DAT-09"
+   ],
+   "propuesta_valor": "Vecinos informados y acuerdos que se cumplen.",
+   "demos": [
+    "06-incidencias",
+    "10-tareas-admin",
+    "12-informe-direccion"
+   ],
+   "mensaje_comercial": "Una avería, un expediente, un responsable, aunque llamen seis vecinos.",
+   "argumento_economico": "Con decenas de comunidades, las horas por junta y por avería son la partida principal; hay que medir ambas en un mes representativo.",
+   "limitaciones": [
+    "Ley de Propiedad Horizontal: plazos, mayorías y formas de notificación que valida el administrador",
+    "Datos de morosos solo en los supuestos permitidos",
+    "Videovigilancia y accesos fuera del alcance sin análisis específico",
+    "Deber de confidencialidad hacia cada comunidad"
+   ],
+   "regulado": true
+  },
+  {
+   "slug": "seleccion-personal",
+   "nombre": "Empresas de selección de personal",
+   "resumen": "Consultoras de selección y agencias de colocación que gestionan muchas candidaturas y clientes.",
+   "problemas": [
+    "Currículos en varios buzones",
+    "Candidatos sin respuesta",
+    "Coordinación de agendas",
+    "Plazos de conservación incumplidos"
+   ],
+   "oportunidades": [
+    "Registro y acuse sin puntuar personas",
+    "Elección de huecos",
+    "Documentos y firmas",
+    "Borrado programado"
+   ],
+   "automatizaciones": [
+    "RRH-06",
+    "RRH-07",
+    "INT-06",
+    "DAT-06",
+    "COR-02",
+    "MKT-03",
+    "ADM-18",
+    "VEN-10"
+   ],
+   "propuesta_valor": "Más tiempo para entrevistar y ningún candidato sin respuesta, con la decisión siempre en manos humanas.",
+   "demos": [
+    "11-formularios",
+    "02-correos",
+    "05-duplicados"
+   ],
+   "mensaje_comercial": "Todos reciben respuesta; nadie es descartado por un algoritmo.",
+   "argumento_economico": "200 candidaturas a 4 minutos de gestión son más de 13 horas al mes que pueden bajar a 3; la selección en sí no se automatiza.",
+   "limitaciones": [
+    "La IA para filtrar o puntuar candidatos es de alto riesgo según el Reglamento europeo y queda fuera de nuestras propuestas",
+    "Derecho a no ser objeto de decisiones automatizadas e información a candidatos",
+    "Prohibidos criterios discriminatorios",
+    "Cesión a clientes solo con conocimiento del candidato"
+   ],
+   "regulado": true
+  }
+ ]
+}

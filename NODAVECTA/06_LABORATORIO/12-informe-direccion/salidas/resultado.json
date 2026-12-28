@@ -1,0 +1,111 @@
+{
+ "mensaje": "Informe de 2026-12 generado. 2 filas excluidas: revisarlas.",
+ "cifras": [
+  {
+   "n": "7.238,00 €",
+   "t": "ventas del mes"
+  },
+  {
+   "n": "-20,3%",
+   "t": "frente al mes anterior"
+  },
+  {
+   "n": "3",
+   "t": "alertas"
+  },
+  {
+   "n": "2",
+   "t": "filas excluidas"
+  }
+ ],
+ "tablas": [
+  {
+   "titulo": "Indicadores",
+   "columnas": [
+    "Indicador",
+    "2026-12",
+    "2026-11",
+    "Variación"
+   ],
+   "filas": [
+    [
+     "Ventas del mes",
+     "7.238,00 €",
+     "9.086,00 €",
+     "-20,3%"
+    ],
+    [
+     "Incidencias",
+     "9",
+     "8",
+     "+12,5%"
+    ],
+    [
+     "Horas medias de resolución",
+     "30,0",
+     "17,0",
+     "+76,5%"
+    ],
+    [
+     "Cobros vencidos a fecha de corte",
+     "2.040,00 €",
+     "—",
+     "—"
+    ],
+    [
+     "Pendiente total de cobro",
+     "4.140,00 €",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "titulo": "Ventas por línea",
+   "columnas": [
+    "Línea",
+    "2026-12",
+    "2026-11"
+   ],
+   "filas": [
+    [
+     "Instalaciones",
+     "2.444,00 €",
+     "3.068,00 €"
+    ],
+    [
+     "Mantenimiento",
+     "846,00 €",
+     "1.062,00 €"
+    ],
+    [
+     "Venta en tienda",
+     "3.948,00 €",
+     "4.956,00 €"
+    ]
+   ]
+  },
+  {
+   "titulo": "Alertas",
+   "columnas": [
+    "Alerta"
+   ],
+   "filas": [
+    [
+     "Las ventas caen un 20% frente al mes anterior (umbral 10 %)."
+    ],
+    [
+     "Lo vencido sin cobrar (2.040,00 €) supera el 15 % de las ventas del mes."
+    ],
+    [
+     "La resolución media de incidencias supera las 24 horas."
+    ]
+   ]
+  }
+ ],
+ "ok": true,
+ "run": "7400f5c1",
+ "ms": 37,
+ "pendientes": 2,
+ "errores": 0
+}

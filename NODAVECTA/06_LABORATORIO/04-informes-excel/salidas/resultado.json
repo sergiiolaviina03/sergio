@@ -1,0 +1,99 @@
+{
+ "mensaje": "62 filas consolidadas de 4 ficheros.",
+ "cifras": [
+  {
+   "n": "62",
+   "t": "filas consolidadas"
+  },
+  {
+   "n": "1.960,10 €",
+   "t": "ventas totales"
+  },
+  {
+   "n": "5",
+   "t": "filas apartadas"
+  }
+ ],
+ "tablas": [
+  {
+   "titulo": "Lectura de cada fichero",
+   "columnas": [
+    "Fichero",
+    "Hoja",
+    "Válidas",
+    "Apartadas",
+    "Detalle"
+   ],
+   "filas": [
+    [
+     "tienda_centro.xlsx",
+     "Hoja1",
+     24,
+     0,
+     "cabecera en fila 3"
+    ],
+    [
+     "tienda_norte.xlsx",
+     "ventas nov",
+     20,
+     4,
+     "cabecera en fila 1"
+    ],
+    [
+     "tienda_online.xlsx",
+     "TPV",
+     18,
+     0,
+     "cabecera en fila 2"
+    ],
+    [
+     "tienda_sur_danado.xlsx",
+     "—",
+     0,
+     0,
+     "fichero ofimático dañado (no es un ZIP válido)"
+    ]
+   ]
+  },
+  {
+   "titulo": "Ventas por mes y origen",
+   "columnas": [
+    "Mes",
+    "tienda_centro",
+    "tienda_norte",
+    "tienda_online"
+   ],
+   "filas": [
+    [
+     "2026-09",
+     "56,00 €",
+     "288,00 €",
+     "69,00 €"
+    ],
+    [
+     "2026-10",
+     "544,00 €",
+     "75,90 €",
+     "125,00 €"
+    ],
+    [
+     "2026-11",
+     "124,20 €",
+     "125,00 €",
+     "28,00 €"
+    ],
+    [
+     "2026-12",
+     "237,50 €",
+     "31,50 €",
+     "256,00 €"
+    ]
+   ]
+  }
+ ],
+ "ok": true,
+ "run": "22fc194c",
+ "ms": 49,
+ "pendientes": 5,
+ "errores": 1
+}

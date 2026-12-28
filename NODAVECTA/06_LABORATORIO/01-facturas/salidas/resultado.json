@@ -1,0 +1,144 @@
+{
+ "mensaje": "9 PDF leídos: 4 registrados, 0 ya estaban, 5 a revisión.",
+ "cifras": [
+  {
+   "n": "4",
+   "t": "facturas en el registro"
+  },
+  {
+   "n": "990,55 €",
+   "t": "importe registrado"
+  },
+  {
+   "n": "5",
+   "t": "a revisión humana"
+  }
+ ],
+ "tablas": [
+  {
+   "titulo": "Resultado por fichero",
+   "columnas": [
+    "Fichero",
+    "Estado",
+    "Detalle"
+   ],
+   "filas": [
+    [
+     "fra_agua_2201.pdf",
+     "Registrada",
+     "AM-2201"
+    ],
+    [
+     "fra_corrupta.pdf",
+     "Error",
+     "el PDF está dañado o no es un PDF"
+    ],
+    [
+     "fra_descuadre_90.pdf",
+     "A revisión",
+     "base + IVA (430,76 €) no coincide con el total (440,00 €)"
+    ],
+    [
+     "fra_escaneada.pdf",
+     "A revisión",
+     "sin texto"
+    ],
+    [
+     "fra_hosting_77.pdf",
+     "Registrada",
+     "SI-77"
+    ],
+    [
+     "fra_limpieza_118.pdf",
+     "Registrada",
+     "LN/118"
+    ],
+    [
+     "fra_nif_erroneo_5.pdf",
+     "A revisión",
+     "NIF con dígito de control incorrecto (B12345670)"
+    ],
+    [
+     "fra_papeleria_0412.pdf",
+     "Registrada",
+     "PS-2026-0412"
+    ],
+    [
+     "fra_papeleria_0412_copia.pdf",
+     "A revisión",
+     "posible duplicado de fra_papeleria_0412.pdf (mismo NIF y número)"
+    ]
+   ]
+  },
+  {
+   "titulo": "Registro de facturas",
+   "columnas": [
+    "fecha",
+    "numero",
+    "emisor",
+    "nif",
+    "base",
+    "tipo",
+    "cuota",
+    "total",
+    "fichero",
+    "revisada"
+   ],
+   "filas": [
+    [
+     "2026-12-02",
+     "PS-2026-0412",
+     "Papelería Ejemplo Sur, S.L.",
+     "B10000016",
+     "225,00 €",
+     "21 %",
+     "47,25 €",
+     "272,25 €",
+     "fra_papeleria_0412.pdf",
+     "no"
+    ],
+    [
+     "2026-12-05",
+     "LN/118",
+     "Limpiezas Ficticias Norte, S.L.",
+     "B10000024",
+     "380,00 €",
+     "21 %",
+     "79,80 €",
+     "459,80 €",
+     "fra_limpieza_118.pdf",
+     "no"
+    ],
+    [
+     "2026-12-09",
+     "SI-77",
+     "Servidores Inventados, S.A.",
+     "A10000032",
+     "156,00 €",
+     "21 %",
+     "32,76 €",
+     "188,76 €",
+     "fra_hosting_77.pdf",
+     "no"
+    ],
+    [
+     "2026-12-11",
+     "AM-2201",
+     "Aguas de Muestra, S.L.",
+     "B10000040",
+     "63,40 €",
+     "10 %",
+     "6,34 €",
+     "69,74 €",
+     "fra_agua_2201.pdf",
+     "no"
+    ]
+   ]
+  }
+ ],
+ "ok": true,
+ "run": "bacceffa",
+ "ms": 408,
+ "pendientes": 5,
+ "errores": 1
+}

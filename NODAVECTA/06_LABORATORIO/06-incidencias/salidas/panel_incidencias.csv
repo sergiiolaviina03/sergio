@@ -1,0 +1,8 @@
+﻿Id;Cliente;Aviso;Equipo;Prioridad;Límite;Estado
+INC-101;Tienda Ejemplo;Urgente: nadie puede cobrar, el programa de la tienda está p;Informática;P1;22/12 13:00;En plazo
+INC-103;Comunidad Supuesta;Fuga de agua en el garaje, urgente, afecta a todos;Instalaciones;P1;21/12 14:00;VENCIDA · escalada
+INC-104;Comunidad Supuesta;Sigue la fuga de agua en el garaje, el suelo del garaje inun;Instalaciones;P2;22/12 11:15;VENCIDA · escalada
+INC-107;Cliente Inventado;Me han hecho un cargo duplicado en la factura, necesito reem;Facturación;P3;21/12 12:00;VENCIDA · escalada
+INC-102;Oficina Muestra;La impresora de administración atasca el papel;Informática;P4;28/12 16:30;En plazo
+INC-106;Oficina Muestra;Hay un ruido raro desde esta mañana;—;P4;—;Triaje humano
+INC-105;Cliente Inventado;El pedido llegó incompleto, falta un paquete;Logística;P4;24/12 09:30;Resuelta

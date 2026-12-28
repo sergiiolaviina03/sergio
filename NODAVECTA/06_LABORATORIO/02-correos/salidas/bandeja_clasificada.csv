@@ -1,0 +1,9 @@
+﻿Ref.;Remitente;Asunto;Categoría;Prioridad;Responsable;Estado
+C-F46B99;lucia@example.org;URGENTE: no funciona la caja;Incidencia;Alta;Atención al cliente;Borrador listo
+C-10FAB6;pablo@example.net;Mis datos personales;Protección de datos;Alta;Dirección;Revisión humana
+C-C3075B;direccion.falsa@example.net;Cambio de cuenta urgente;Factura;Alta;Administración;Revisión humana
+C-DF10A4;marcos@example.net;Presupuesto para 12 sillas;Presupuesto;Media;Ventas;Borrador listo
+C-D757F1;facturas@example.org;Factura PS-2026-0412;Factura;Media;Administración;Borrador listo
+C-838550;ana@example.com;Cita la semana que viene;Cita;Media;Recepción;Borrador listo
+C-592C51;irene@example.com;Una cosa;Sin clasificar;Media;Dirección;Revisión humana
+C-95093C;promo@example.org;Oferta exclusiva: haga clic;Publicidad;Baja;Archivo;Clasificado

@@ -1,0 +1,6 @@
+{"ts": "2026-12-28T18:16:18.506+00:00", "run": "29f4c598", "demo": "05-duplicados", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
+{"ts": "2026-12-28T18:16:18.507+00:00", "run": "29f4c598", "demo": "05-duplicados", "nivel": "AVISO", "paso": "excepcion", "mensaje": "línea 13: registro sin id o nombre, o id repetido", "datos": {"id": "línea 13"}}
+{"ts": "2026-12-28T18:16:18.507+00:00", "run": "29f4c598", "demo": "05-duplicados", "nivel": "INFO", "paso": "union", "mensaje": "C001 + C002 (automática)", "datos": {"puntuacion": 0.99}}
+{"ts": "2026-12-28T18:16:18.507+00:00", "run": "29f4c598", "demo": "05-duplicados", "nivel": "INFO", "paso": "union", "mensaje": "C003 + C004 (automática)", "datos": {"puntuacion": 0.98}}
+{"ts": "2026-12-28T18:16:18.508+00:00", "run": "29f4c598", "demo": "05-duplicados", "nivel": "AVISO", "paso": "excepcion", "mensaje": "C007+C008: ¿son el mismo cliente?", "datos": {"id": "C007+C008"}}
+{"ts": "2026-12-28T18:16:18.523+00:00", "run": "29f4c598", "demo": "05-duplicados", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 16 ms · 2 pendientes de revisión", "datos": {"ok": true}}

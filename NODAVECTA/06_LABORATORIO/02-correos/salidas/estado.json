@@ -1,0 +1,64 @@
+{
+ "procesados": {
+  "<ficticio-1@example.com>": {
+   "fichero": "01.eml",
+   "fila": [
+    "C-F46B99",
+    "lucia@example.org",
+    "URGENTE: no funciona la caja",
+    "Incidencia",
+    "Alta",
+    "Atención al cliente",
+    "Borrador listo"
+   ]
+  },
+  "<ficticio-2@example.com>": {
+   "fichero": "02.eml",
+   "fila": [
+    "C-DF10A4",
+    "marcos@example.net",
+    "Presupuesto para 12 sillas",
+    "Presupuesto",
+    "Media",
+    "Ventas",
+    "Borrador listo"
+   ]
+  },
+  "<ficticio-3@example.com>": {
+   "fichero": "03.eml",
+   "fila": [
+    "C-D757F1",
+    "facturas@example.org",
+    "Factura PS-2026-0412",
+    "Factura",
+    "Media",
+    "Administración",
+    "Borrador listo"
+   ]
+  },
+  "<ficticio-4@example.com>": {
+   "fichero": "04.eml",
+   "fila": [
+    "C-838550",
+    "ana@example.com",
+    "Cita la semana que viene",
+    "Cita",
+    "Media",
+    "Recepción",
+    "Borrador listo"
+   ]
+  },
+  "<ficticio-6@example.com>": {
+   "fichero": "06.eml",
+   "fila": [
+    "C-95093C",
+    "promo@example.org",
+    "Oferta exclusiva: haga clic",
+    "Publicidad",
+    "Baja",
+    "Archivo",
+    "Clasificado"
+   ]
+  }
+ }
+}

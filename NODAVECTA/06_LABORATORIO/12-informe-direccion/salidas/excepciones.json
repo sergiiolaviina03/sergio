@@ -1,0 +1,18 @@
+[
+ {
+  "id": "ventas.csv:38",
+  "motivo": "fila excluida del informe: fecha no reconocida: '31/12/2026x'",
+  "detalle": "{'fecha': '31/12/2026x', 'linea': 'Venta en tienda', 'importe': '100'}",
+  "aprobable": false,
+  "huella": "e127a6434eab",
+  "datos": {}
+ },
+ {
+  "id": "cobros.csv:6",
+  "motivo": "fila excluida del informe: importe no reconocido: 'pendiente'",
+  "detalle": "{'factura': 'F-205', 'vencimiento': '10/12/2026', 'importe': 'pendiente', 'cobrado': '0'}",
+  "aprobable": false,
+  "huella": "794466d0deea",
+  "datos": {}
+ }
+]

@@ -1,0 +1,5 @@
+﻿Mov.;Fecha;Concepto;Importe;Factura(s);Método;Diferencia
+M002;2026-12-01;TRANSF HOSTELERIA EJEMPLO FRA F-101;484,00 €;F-101;referencia e importe;—
+M003;2026-12-02;TRANSFERENCIA CLINICA MUESTRA;1.210,00 €;F-102;importe y nombre;—
+M004;2026-12-03;OBRAS SUPUESTAS PAGO DOS FACTURAS;750,50 €;F-103 + F-104;cobro agrupado;—
+M006;2026-12-07;BIZUM VIVERO;96,80 €;F-106;importe y nombre;—

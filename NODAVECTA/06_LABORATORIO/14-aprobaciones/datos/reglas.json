@@ -1,0 +1,20 @@
+{
+ "_aviso": "EJEMPLO FICTICIO",
+ "aprobacion_automatica_hasta": 50,
+ "justificante_obligatorio_desde": 30,
+ "requiere_direccion_desde": 800,
+ "categorias_permitidas": [
+  "material",
+  "viajes",
+  "software",
+  "formacion"
+ ],
+ "responsables": {
+  "material": "Rosa (compras)",
+  "viajes": "Iván (operaciones)",
+  "software": "Iván (operaciones)",
+  "formacion": "Rosa (compras)",
+  "direccion": "Carmen (dirección)",
+  "suplente": "Carmen (dirección)"
+ }
+}

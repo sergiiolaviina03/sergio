@@ -1,0 +1,200 @@
+@MKT-01|Calendario y programación de publicaciones|agencias-marketing,comercios,restaurantes,hoteles,academias|Make, Zapier, API|-
+P: Se publica a ráfagas, sin aprobación clara y entrando en cada red por separado.
+M: Se redacta el mismo día, se sube desde el móvil y se olvida qué se publicó.
+A: Un calendario único pasa de borrador a aprobado y programa la publicación en cada canal.
+F: i:Pieza en borrador / o:Comprobar imagen, texto y enlace / h:Aprobar contenido / p:Programar por canal / f:Publicada y registrada
+H: Tabla editorial / Make o herramienta de programación / APIs de redes permitidas
+RQ: Cuentas profesionales con acceso delegado / Responsable de aprobación
+IN: Textos, imágenes y fechas
+OUT: Publicaciones programadas / Historial
+V: Longitud y formato por red / Enlace que responde / Derechos de imagen anotados
+EX: Noticia que obliga a pausar la campaña / Permiso de la red caducado / Persona reconocible sin autorización
+HU: El responsable aprueba cada pieza y puede detener la cola.
+RI: Publicar algo inoportuno en automático / Usar imágenes sin derechos
+C: 1900,3000,10,40
+D: 5,10
+HY: 60,20,6,20
+IND: Publicaciones en fecha / Horas semanales dedicadas
+AMP: Recogida de métricas por pieza / Reutilización de contenidos vigentes
+E: EJEMPLO FICTICIO: el menú de temporada se programa el viernes para tres canales tras el visto bueno del jefe de sala.
+N: 4,2,4,4,1,2
+@MKT-02|Informe de campañas con datos de varias plataformas|agencias-marketing,ecommerce,hoteles,concesionarios|API, Python, Power Query|04-informes-excel
+P: Cada informe mensual exige exportar de cuatro plataformas y cuadrar nombres distintos.
+M: Se descargan CSV, se pegan en una plantilla y se rehacen los gráficos.
+A: Los datos se extraen por API, se unifican métricas y se genera el informe para añadir conclusiones.
+F: i:Cierre del mes / p:Extraer gasto y resultados / p:Homogeneizar campañas y monedas / o:Cuadrar gasto con factura de la plataforma / h:Redactar conclusiones / f:Informe entregado
+H: APIs publicitarias y analíticas / Python o conector / Plantilla de informe
+RQ: Accesos de solo lectura / Convención de nombres de campaña
+IN: Métricas de plataformas
+OUT: Informe por cliente / Alertas de desviación de gasto
+V: Gasto total igual al facturado con margen pequeño / Periodo idéntico en todas las fuentes / Métricas con definición escrita
+EX: Plataforma que reatribuye datos días después / Campaña sin convención / Cambio de API
+HU: El especialista interpreta y recomienda; no se envía sin revisar.
+RI: Sumar conversiones duplicadas entre plataformas / Conclusiones causales sin base
+C: 2800,6000,10,60
+D: 12,22
+HY: 25,150,30,26
+IND: Horas por informe / Correcciones pedidas por el cliente
+AMP: Panel en vivo / Aviso de presupuesto consumido
+E: EJEMPLO FICTICIO: el informe advierte de que dos plataformas se atribuyen las mismas 9 ventas.
+N: 2,3,4,3,3,1
+@MKT-03|Secuencias de correo según interés declarado|academias,ecommerce,servicios-profesionales,hoteles,concesionarios,seleccion-personal|API, Make, Zapier|-
+P: Quien descarga una guía o pide información no vuelve a saber nada.
+M: Se envía un boletín igual a todos cuando hay tiempo.
+A: Según lo pedido, entra en una secuencia corta con salida inmediata si se da de baja o compra.
+F: i:Alta con consentimiento / p:Elegir secuencia por interés / h:Aprobar textos antes de activarla / p:Enviar en los intervalos / o:Retirar al comprar o darse de baja / f:Contacto derivado a ventas si responde
+H: Plataforma de envío / Make / CRM
+RQ: Consentimiento registrado con fecha y texto / Contenido útil por interés
+IN: Formularios y preferencias
+OUT: Envíos programados / Contactos interesados
+V: Baja en un clic operativa / Una sola secuencia activa por persona / Autenticación del dominio correcta
+EX: Alta de un competidor o robot / Cliente actual que recibe texto de captación / Rebote permanente
+HU: Marketing escribe y aprueba; ventas atiende las respuestas.
+RI: Incumplir la normativa de comunicaciones comerciales / Daño a la reputación del dominio
+C: 1900,3900,15,60
+D: 7,15
+HY: 200,3,0.3,20
+IND: Bajas por envío / Respuestas / Oportunidades generadas
+AMP: Segmentos por comportamiento consentido / Pruebas de asunto
+E: EJEMPLO FICTICIO: quien pide el dossier de inglés B2 recibe tres correos y se detiene al matricularse.
+N: 5,2,4,3,2,3
+@MKT-04|Borradores de contenido a partir de material propio|agencias-marketing,servicios-profesionales,industria,hoteles,academias|IA (LLM), API|-
+P: Hay conocimiento en propuestas y charlas, pero nadie tiene tiempo de convertirlo en artículos.
+M: Se empieza de cero ante una página en blanco.
+A: Desde documentos propios seleccionados se generan esquema y borradores que un experto reescribe y verifica.
+F: i:Material propio elegido / p:Extraer ideas y proponer esquema / p:Redactar borrador con referencias / h:Experto verifica y reescribe / h:Aprobación editorial / f:Pieza publicada
+H: Modelo de lenguaje / Gestor de contenidos
+RQ: Material con derechos de uso / Guía de estilo / Revisor experto
+IN: Documentos, notas y entrevistas
+OUT: Borrador anotado / Lista de afirmaciones a comprobar
+V: Cifras con fuente localizable / Sin datos de clientes identificables / Revisión de originalidad
+EX: Fuentes contradictorias / Tema con implicaciones legales o sanitarias / Material confidencial mezclado
+HU: Un experto firma el contenido final.
+RI: Publicar datos inventados / Contenido genérico que no aporte
+C: 1900,4200,15,50
+D: 7,15
+HY: 8,180,75,26
+IND: Piezas publicadas / Correcciones factuales tras publicar
+AMP: Adaptación a redes / Traducción revisada
+E: EJEMPLO FICTICIO: de una charla interna sobre mantenimiento preventivo salen un artículo y cinco publicaciones revisadas.
+N: 3,2,3,3,2,3
+@MKT-05|Vigilancia y respuesta a reseñas|restaurantes,hoteles,clinicas,clinicas-dentales,talleres,comercios|API, Make, IA (LLM)|-
+P: Las reseñas negativas quedan sin respuesta durante semanas.
+M: Alguien mira las fichas de vez en cuando y contesta en caliente.
+A: Cada reseña avisa al responsable con un borrador respetuoso para revisar.
+F: i:Reseña nueva / p:Clasificar tema y tono / p:Proponer borrador / h:Revisar y publicar / o:Registrar el problema de origen / f:Reseña atendida
+H: API de fichas de negocio o avisos / Make / Modelo de lenguaje
+RQ: Administración de las fichas / Criterio de tono y de qué no decir
+IN: Reseñas públicas
+OUT: Alerta y borrador / Temas recurrentes
+V: Sin confirmar que el autor es paciente o cliente en sectores sensibles / Sin ofrecer contrapartidas por cambiar la nota / Plazo de respuesta
+EX: Reseña falsa o de competidor / Acusación grave / Reseña que menciona a un empleado
+HU: Una persona publica todas las respuestas.
+RI: Revelar datos al contestar / Respuestas clónicas que empeoren la imagen
+C: 1900,3300,10,40
+D: 5,10
+HY: 40,12,4,20
+IND: Reseñas respondidas en 48 h / Temas repetidos
+AMP: Informe por sede / Procedimiento de denuncia de reseñas falsas
+E: EJEMPLO FICTICIO: ante «tardaron una hora», el borrador pide disculpas, sin discutir, y propone hablar en privado.
+N: 4,3,3,4,2,3
+@MKT-06|Sincronización de audiencias y bajas entre herramientas|ecommerce,agencias-marketing,academias,concesionarios|n8n, API|-
+P: Alguien se da de baja en una herramienta y sigue recibiendo desde otra.
+M: Se exportan listas y se cruzan a mano antes de cada campaña.
+A: Las preferencias se mantienen en una fuente única y las bajas se propagan a todos los canales.
+F: i:Cambio de preferencia / p:Actualizar registro maestro / p:Propagar a las plataformas / o:Verificar que se aplicó / h:Resolver conflictos / f:Preferencias coherentes
+H: n8n / CRM y plataforma de envíos / Registro de consentimientos
+RQ: Identificador común de contacto / Inventario de herramientas que envían
+IN: Altas, bajas y oposiciones
+OUT: Listas sincronizadas / Registro de auditoría
+V: La baja siempre gana sobre un alta antigua / Reintento hasta confirmar / Recuento periódico entre sistemas
+EX: Persona con dos direcciones / Importación antigua que reactiva bajas / API con límite de peticiones
+HU: El responsable de datos revisa conflictos y peticiones de derechos.
+RI: Enviar a quien se opuso / Propagar un borrado masivo por error
+C: 2400,4800,10,40
+D: 10,18
+HY: 150,4,0.3,20
+IND: Quejas por envíos no deseados / Discrepancias entre listas
+AMP: Centro de preferencias / Atención de derechos de protección de datos
+E: EJEMPLO FICTICIO: una baja desde el boletín se refleja en el CRM y en anuncios personalizados en minutos.
+N: 5,4,4,4,3,4
+@MKT-07|Alertas de fallos en web y formularios|todos|n8n, API, Python|-
+P: El formulario de contacto deja de funcionar y se descubre semanas después.
+M: Alguien prueba la web cuando nota que no entran solicitudes.
+A: Comprobaciones periódicas prueban páginas clave y formularios y avisan si fallan.
+F: i:Comprobación programada / p:Cargar páginas y enviar formulario de prueba / o:Verificar certificado, enlaces y entrega / h:Técnico corrige el fallo / f:Incidencia cerrada y registrada
+H: Monitor de disponibilidad / n8n / Buzón de pruebas
+RQ: Autorización para automatizar pruebas sobre la web / Persona que reciba avisos
+IN: Lista de páginas y formularios
+OUT: Alertas / Historial de disponibilidad
+V: Dos fallos consecutivos antes de avisar / Caducidad del certificado a 21 días / Entradas de prueba marcadas y excluidas de métricas
+EX: Mantenimiento programado / Captcha que impide la prueba / Fallo solo en móvil
+HU: Un técnico diagnostica y corrige.
+RI: Contaminar el CRM con pruebas / Confiar en un monitor que también ha caído
+C: 1900,2500,0,20
+D: 3,7
+HY: 30,10,1,24
+IND: Horas de caída antes de detectarla / Incidencias por mes
+AMP: Revisión de enlaces rotos / Comprobación de velocidad
+E: EJEMPLO FICTICIO: un cambio de plugin rompe el envío un sábado y el aviso llega a los 20 minutos.
+N: 5,3,5,5,1,1
+@MKT-08|Inscripciones y asistencia a eventos o jornadas|academias,centros-educativos,hoteles,agencias-marketing,industria|Zapier, Make, API|11-formularios
+P: Las inscripciones se gestionan por correo y el día del evento no hay lista fiable.
+M: Se anota cada inscrito, se envían confirmaciones y se pasa lista en papel.
+A: El formulario controla el aforo, confirma, recuerda y registra la asistencia.
+F: i:Inscripción / o:Comprobar aforo y duplicado / p:Confirmar con código / p:Recordar la víspera / h:Acreditar en la entrada / f:Lista de asistencia cerrada
+H: Formulario / Zapier o Make / Hoja o CRM
+RQ: Aforo y condiciones definidos / Información de protección de datos
+IN: Datos de inscripción
+OUT: Confirmaciones / Lista y asistencia real
+V: Aforo no superado / Menores con autorización del tutor / Correo verificado
+EX: Cambio de sala o fecha / Acompañante no inscrito / Lista de espera
+HU: El organizador admite excepciones y acredita.
+RI: Publicar la lista de asistentes / Usar inscripciones para publicidad sin permiso
+C: 1900,3000,0,30
+D: 5,10
+HY: 150,5,0.8,19
+IND: Asistencia sobre inscritos / Tiempo de gestión por evento
+AMP: Certificados de asistencia / Encuesta posterior
+E: EJEMPLO FICTICIO: jornada de puertas abiertas con 80 plazas; la inscrita 81 pasa a espera.
+N: 2,2,4,3,1,2
+@MKT-09|Actualización de catálogo en web y marketplaces|ecommerce,comercios,distribuidores,concesionarios,inmobiliarias|API, Python, n8n|13-inventario
+P: Precios y disponibilidad difieren entre la web, el marketplace y la tienda.
+M: Se editan las fichas en cada plataforma por separado.
+A: Una fuente maestra publica cambios validados en todos los canales.
+F: i:Cambio en el maestro / o:Validar precio, stock y campos obligatorios / h:Aprobar cambios masivos o atípicos / p:Publicar en canales / o:Leer de vuelta y comparar / f:Catálogo coherente
+H: APIs de plataformas / n8n / Maestro de productos
+RQ: Referencia única por producto / Acceso API a cada canal
+IN: Fichas, precios, stock e imágenes
+OUT: Publicaciones actualizadas / Informe de rechazos
+V: Variación de precio superior al 15 % requiere aprobación / Precio nunca cero / Precio anterior mostrado conforme a normativa de rebajas
+EX: Atributos obligatorios distintos por canal / Imagen rechazada / Producto exclusivo de un canal
+HU: El responsable de producto aprueba cambios sensibles.
+RI: Vender a precio erróneo en todos los canales / Sobreventa por retraso de sincronización
+C: 5200,9000,20,90
+D: 15,30
+HY: 700,4,0.5,19
+IND: Discrepancias detectadas / Pedidos anulados por falta de stock
+AMP: Descripciones asistidas con revisión / Reglas de precio por canal
+E: EJEMPLO FICTICIO: un cero de menos en una bicicleta queda retenido para aprobación antes de publicarse.
+N: 5,4,3,3,4,3
+@MKT-10|Seguimiento de menciones y novedades del sector|agencias-marketing,asesorias-fiscales-laborales,seguros,industria,constructoras|n8n, IA (LLM), API|-
+P: Se llega tarde a cambios normativos, licitaciones o menciones de la marca.
+M: Cada uno consulta sus webs cuando puede.
+A: Se recogen fuentes autorizadas, se filtran por temas y se envía un boletín interno con enlaces.
+F: i:Rastreo programado de fuentes / p:Filtrar y quitar repetidos / p:Resumir con enlace original / h:Responsable selecciona lo relevante / f:Boletín interno
+H: Fuentes RSS y APIs / n8n / Modelo de lenguaje
+RQ: Lista de fuentes y temas / Respeto a las condiciones de uso de cada fuente
+IN: Publicaciones de fuentes oficiales y medios
+OUT: Boletín con enlaces / Histórico consultable
+V: Cada entrada con fuente y fecha / Fuentes oficiales identificadas como tales / Sin reproducir textos completos protegidos
+EX: Fuente que cambia de formato / Noticia falsa replicada / Término ambiguo que trae ruido
+HU: Un profesional decide qué importa y verifica antes de actuar.
+RI: Tomar un resumen como texto normativo / Perder una publicación fuera de las fuentes
+C: 1900,3600,10,30
+D: 6,12
+HY: 22,40,12,24
+IND: Alertas útiles sobre enviadas / Tiempo de vigilancia
+AMP: Alertas por cliente afectado / Licitaciones por criterios
+E: EJEMPLO FICTICIO: el boletín destaca una convocatoria de ayudas con enlace al diario oficial para revisarla.
+N: 4,2,3,4,2,2

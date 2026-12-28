@@ -1,0 +1,72 @@
+{
+ "auditoria": [
+  {
+   "n": 1,
+   "solicitud": "S-001",
+   "importe": 22.4,
+   "estado": "Aprobada",
+   "motivo": "automática (≤ 50,00 €)",
+   "run": "b5e63e83",
+   "anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "7594222125442fd2b7959b7e1b5ffe8494bdb2219f6524c69578b942c44809b7"
+  },
+  {
+   "n": 2,
+   "solicitud": "S-002",
+   "importe": 186.0,
+   "estado": "Pendiente",
+   "motivo": "espera a Iván (operaciones)",
+   "run": "b5e63e83",
+   "anterior": "7594222125442fd2b7959b7e1b5ffe8494bdb2219f6524c69578b942c44809b7",
+   "hash": "c0d855f4513b93996d7f2b8433e809b1758ebe68120f853a52c0f983cf143d91"
+  },
+  {
+   "n": 3,
+   "solicitud": "S-003",
+   "importe": 1200.0,
+   "estado": "Pendiente",
+   "motivo": "espera a Carmen (dirección)",
+   "run": "b5e63e83",
+   "anterior": "c0d855f4513b93996d7f2b8433e809b1758ebe68120f853a52c0f983cf143d91",
+   "hash": "d18a194b891f5a252ff4d695da67d5d2eb917b1b6c598fad4682a933658b7c15"
+  },
+  {
+   "n": 4,
+   "solicitud": "S-004",
+   "importe": 340.0,
+   "estado": "Pendiente",
+   "motivo": "espera a Carmen (dirección)",
+   "run": "b5e63e83",
+   "anterior": "d18a194b891f5a252ff4d695da67d5d2eb917b1b6c598fad4682a933658b7c15",
+   "hash": "6bbbc07a078fb8e799e0413a360d4a63ffbe209919e7936b839fc70c1d62c26e"
+  },
+  {
+   "n": 5,
+   "solicitud": "S-005",
+   "importe": 95.0,
+   "estado": "Devuelta",
+   "motivo": "falta justificante",
+   "run": "b5e63e83",
+   "anterior": "6bbbc07a078fb8e799e0413a360d4a63ffbe209919e7936b839fc70c1d62c26e",
+   "hash": "70fd17ea6327cc77fe680706c21de5216a459b80528836fbf592f5adc662c9f7"
+  },
+  {
+   "n": 6,
+   "solicitud": "S-006",
+   "importe": 60.0,
+   "estado": "Rechazada",
+   "motivo": "categoría no permitida",
+   "run": "b5e63e83",
+   "anterior": "70fd17ea6327cc77fe680706c21de5216a459b80528836fbf592f5adc662c9f7",
+   "hash": "976c2679717ddfdbd3737e6dbde6aa899f3768584b0c5866f21bed27383dd61c"
+  }
+ ],
+ "estados": {
+  "S-001": "85bf15d71ac861fd",
+  "S-002": "a9eccaf84c1a6d80",
+  "S-003": "b09884d6b37a80e8",
+  "S-004": "e6ef2512d6b41a0d",
+  "S-005": "d072fcdd6e935f8e",
+  "S-006": "4f2c23d1c9e7f09d"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "mensaje": "10 envíos: 2 altas nuevas, 1 repetidos, 1 de robots.",
+ "cifras": [
+  {
+   "n": "2",
+   "t": "altas válidas"
+  },
+  {
+   "n": "1",
+   "t": "robots filtrados"
+  },
+  {
+   "n": "1",
+   "t": "repetidos sin efecto"
+  },
+  {
+   "n": "6",
+   "t": "rechazados o a revisar"
+  }
+ ],
+ "tablas": [
+  {
+   "titulo": "Resultado de cada envío",
+   "columnas": [
+    "Línea",
+    "Id",
+    "Nombre",
+    "Resultado",
+    "Detalle"
+   ],
+   "filas": [
+    [
+     1,
+     "W-1",
+     "Clara Prueba",
+     "Aceptado",
+     "acuse preparado"
+    ],
+    [
+     2,
+     "W-2",
+     "Mario Muestra",
+     "Aceptado",
+     "acuse preparado"
+    ],
+    [
+     3,
+     "W-1",
+     "Clara Prueba",
+     "Repetido",
+     "ya registrado"
+    ],
+    [
+     4,
+     "W-3",
+     "Sara Supuesta",
+     "Rechazado",
+     "NIF/CIF no válido"
+    ],
+    [
+     5,
+     "W-4",
+     "Bot Spam",
+     "Spam",
+     "trampa, enlaces o envío instantáneo"
+    ],
+    [
+     6,
+     "W-5",
+     "Leo Ficticio",
+     "Rechazado",
+     "sin consentimiento de tratamiento de datos"
+    ],
+    [
+     7,
+     "W-6",
+     "Vera Inventada",
+     "Rechazado",
+     "email no válido; código postal no válido"
+    ],
+    [
+     8,
+     "W-7",
+     "=cmd|calc Prueba",
+     "Rechazado",
+     "email no válido"
+    ],
+    [
+     9,
+     "W-2",
+     "Mario Muestra",
+     "En revisión",
+     "id repetido con cambios"
+    ],
+    [
+     10,
+     "—",
+     "—",
+     "Error",
+     "JSON mal formado"
+    ]
+   ]
+  }
+ ],
+ "ok": true,
+ "run": "535a4972",
+ "ms": 3,
+ "pendientes": 6,
+ "errores": 1
+}

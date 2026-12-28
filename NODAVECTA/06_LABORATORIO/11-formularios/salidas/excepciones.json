@@ -1,0 +1,60 @@
+[
+ {
+  "id": "W-3",
+  "motivo": "NIF/CIF no válido",
+  "detalle": "NIF/CIF no válido",
+  "aprobable": false,
+  "huella": "85625e9d412e",
+  "datos": {
+   "nombre": "Sara Supuesta"
+  }
+ },
+ {
+  "id": "W-5",
+  "motivo": "sin consentimiento de tratamiento de datos",
+  "detalle": "sin consentimiento de tratamiento de datos",
+  "aprobable": false,
+  "huella": "4c5a5cb582d1",
+  "datos": {
+   "nombre": "Leo Ficticio"
+  }
+ },
+ {
+  "id": "W-6",
+  "motivo": "email no válido",
+  "detalle": "email no válido; código postal no válido",
+  "aprobable": false,
+  "huella": "74fe108dfa7a",
+  "datos": {
+   "nombre": "Vera Inventada"
+  }
+ },
+ {
+  "id": "W-7",
+  "motivo": "email no válido",
+  "detalle": "email no válido",
+  "aprobable": false,
+  "huella": "eabd8c67a2eb",
+  "datos": {
+   "nombre": "=cmd|calc Prueba"
+  }
+ },
+ {
+  "id": "W-2",
+  "motivo": "mismo id de envío con contenido distinto",
+  "detalle": "Posible reenvío alterado.",
+  "aprobable": true,
+  "huella": "428fa6a5daad",
+  "datos": {
+   "huella_nueva": "7093f93fe91cda9a"
+  }
+ },
+ {
+  "id": "línea 10",
+  "motivo": "JSON mal formado",
+  "detalle": "Corregir o sustituir el fichero y volver a ejecutar.",
+  "aprobable": false,
+  "huella": "01b4ca5bc281",
+  "datos": {}
+ }
+]

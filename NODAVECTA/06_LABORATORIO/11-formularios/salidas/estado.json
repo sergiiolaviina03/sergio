@@ -1,0 +1,24 @@
+{
+ "vistos": {
+  "W-1": "26c107157f27bc7b",
+  "W-2": "cfe33af2a1f7f03b"
+ },
+ "altas": {
+  "26c107157f27bc7b": {
+   "id_envio": "W-1",
+   "nombre": "Clara Prueba",
+   "email": "clara@example.com",
+   "nif": "10000084Y",
+   "cp": "28013",
+   "mensaje": "Quiero información sobre el curso. (EJEMPLO FICTICIO)"
+  },
+  "cfe33af2a1f7f03b": {
+   "id_envio": "W-2",
+   "nombre": "Mario Muestra",
+   "email": "mario@example.com",
+   "nif": "10000091J",
+   "cp": "28013",
+   "mensaje": "Quiero información sobre el curso. (EJEMPLO FICTICIO)"
+  }
+ }
+}

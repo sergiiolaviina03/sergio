@@ -1,0 +1,8 @@
+# EJEMPLO FICTICIO
+Cliente: Academia Ejemplo, S.L.
+NIF: B20000220
+Email: compras@example.com
+
+6 x Silla de oficina ergonómica
+3 x Mesa trabajo 160
+6 x montaje por puesto

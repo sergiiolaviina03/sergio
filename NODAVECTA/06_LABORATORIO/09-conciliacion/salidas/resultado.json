@@ -1,0 +1,144 @@
+{
+ "mensaje": "4 de 8 cobros conciliados.",
+ "cifras": [
+  {
+   "n": "4/8",
+   "t": "cobros conciliados"
+  },
+  {
+   "n": "3",
+   "t": "por decidir"
+  },
+  {
+   "n": "3.775,00 €",
+   "t": "pendiente de cobro"
+  }
+ ],
+ "tablas": [
+  {
+   "titulo": "Conciliados",
+   "columnas": [
+    "Mov.",
+    "Fecha",
+    "Concepto",
+    "Importe",
+    "Factura(s)",
+    "Método",
+    "Diferencia"
+   ],
+   "filas": [
+    [
+     "M002",
+     "2026-12-01",
+     "TRANSF HOSTELERIA EJEMPLO FRA F-101",
+     "484,00 €",
+     "F-101",
+     "referencia e importe",
+     "—"
+    ],
+    [
+     "M003",
+     "2026-12-02",
+     "TRANSFERENCIA CLINICA MUESTRA",
+     "1.210,00 €",
+     "F-102",
+     "importe y nombre",
+     "—"
+    ],
+    [
+     "M004",
+     "2026-12-03",
+     "OBRAS SUPUESTAS PAGO DOS FACTURAS",
+     "750,50 €",
+     "F-103 + F-104",
+     "cobro agrupado",
+     "—"
+    ],
+    [
+     "M006",
+     "2026-12-07",
+     "BIZUM VIVERO",
+     "96,80 €",
+     "F-106",
+     "importe y nombre",
+     "—"
+    ]
+   ]
+  },
+  {
+   "titulo": "Cobros sin casar",
+   "columnas": [
+    "Mov.",
+    "Fecha",
+    "Concepto",
+    "Importe"
+   ],
+   "filas": [
+    [
+     "M005",
+     "2026-12-04",
+     "INGRESO ACADEMIA IMAGINARIA",
+     "747,00 €"
+    ],
+    [
+     "M007",
+     "2026-12-09",
+     "TRANSPORTES PRUEBA A CUENTA F-107",
+     "1.000,00 €"
+    ],
+    [
+     "M008",
+     "2026-12-10",
+     "TRANSFERENCIA SIN DATOS",
+     "242,00 €"
+    ],
+    [
+     "M009",
+     "2026-12-11",
+     "DEVOLUCION DESCONOCIDA",
+     "55,00 €"
+    ]
+   ]
+  },
+  {
+   "titulo": "Facturas pendientes de cobro",
+   "columnas": [
+    "Número",
+    "Fecha",
+    "Cliente",
+    "Total"
+   ],
+   "filas": [
+    [
+     "F-105",
+     "2026-11-15",
+     "Academia Imaginaria",
+     "750,00 €"
+    ],
+    [
+     "F-107",
+     "2026-11-20",
+     "Transportes Prueba",
+     "2.420,00 €"
+    ],
+    [
+     "F-108",
+     "2026-11-22",
+     "Óptica Ficticia",
+     "242,00 €"
+    ],
+    [
+     "F-109",
+     "2026-11-25",
+     "Gimnasio Modelo",
+     "363,00 €"
+    ]
+   ]
+  }
+ ],
+ "ok": true,
+ "run": "2689a74f",
+ "ms": 22,
+ "pendientes": 3,
+ "errores": 0
+}

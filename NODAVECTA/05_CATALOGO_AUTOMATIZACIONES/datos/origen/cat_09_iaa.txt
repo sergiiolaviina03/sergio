@@ -1,0 +1,240 @@
+@IAA-01|Asistente sobre documentación interna con citas (RAG)|todos|RAG, IA (LLM), Python|07-asistente-documental
+P: La información existe en manuales y contratos, pero encontrarla cuesta más que preguntar a un compañero.
+M: Búsqueda por nombre de archivo y lectura de documentos largos.
+A: Se pregunta en lenguaje natural y se obtiene la respuesta con documento y apartado.
+F: i:Pregunta del usuario / o:Aplicar permisos sobre documentos / p:Recuperar fragmentos / p:Redactar respuesta citada / h:Usuario verifica en la fuente / f:Respuesta valorada
+H: Modelo de lenguaje / Índice vectorial / Gestor documental
+RQ: Documentos vigentes y ordenados / Permisos por colección / Preguntas de prueba con respuesta conocida
+IN: Documentos internos / Preguntas
+OUT: Respuestas con citas / Registro de preguntas sin respuesta
+V: Cada afirmación respaldada por un fragmento / Permisos comprobados antes de recuperar / Batería de preguntas de control tras cada cambio
+EX: Documentos contradictorios / Escaneado sin texto / Instrucciones ocultas dentro de un documento
+HU: El usuario contrasta la cita; las decisiones no se delegan al asistente.
+RI: Filtrar información a quien no tiene acceso / Respuesta verosímil pero falsa
+C: 5300,12000,25,150
+D: 20,40
+HY: 400,10,3,24
+IND: Aciertos en la batería de control / Preguntas sin fuente / Uso semanal
+AMP: Sincronización automática de cambios / Acceso desde el chat de empresa
+E: EJEMPLO FICTICIO: «¿qué garantía tiene la instalación?» devuelve «24 meses», contrato tipo, cláusula 7.
+N: 5,3,3,3,4,3
+@IAA-02|Agente acotado para preparar expedientes|gestorias,seguros,despachos-profesionales,administradores-fincas|IA (LLM), API, n8n|15-agente
+P: Reunir datos de cinco sitios para abrir un expediente ocupa la mayor parte del trabajo previo.
+M: Se abren programas, se copian datos y se redacta un resumen.
+A: Un agente con herramientas limitadas reúne información, prepara el borrador y se detiene antes de cualquier acción.
+F: i:Encargo nuevo / p:Planificar pasos permitidos / p:Consultar sistemas en modo lectura / o:Registrar cada llamada y su resultado / h:Aprobar el borrador y las acciones / f:Expediente preparado
+H: Modelo de lenguaje con llamada a herramientas / APIs de solo lectura / Registro de auditoría
+RQ: Lista cerrada de herramientas / Límite de pasos y de coste / Casos de prueba
+IN: Solicitud y referencias
+OUT: Expediente borrador / Traza de acciones / Dudas para la persona
+V: Sin permisos de escritura sin aprobación / Máximo de pasos por ejecución / Datos del borrador enlazados a su origen
+EX: Sistema que no responde / Encargo fuera del alcance / Texto adjunto que intenta dar órdenes
+HU: Una persona revisa la traza y ejecuta o aprueba cualquier envío o cambio.
+RI: Actuar más allá del encargo / Coste de consumo descontrolado / Fuga de datos entre expedientes
+C: 6800,14300,30,180
+D: 25,50
+HY: 80,35,10,25
+IND: Expedientes aceptados sin correcciones / Intervenciones / Coste por ejecución
+AMP: Más herramientas tras evaluar / Aprobación desde el móvil
+E: EJEMPLO FICTICIO: ante un siniestro, el agente reúne póliza, recibos y fotos y señala que el último recibo figura devuelto.
+N: 4,3,3,3,5,4
+@IAA-03|Lectura de imágenes de daños o estado con revisión|seguros,talleres,concesionarios,logistica,constructoras|IA (LLM), API|-
+P: Describir fotos para partes e informes es lento y desigual.
+M: El perito o técnico mira cada foto y redacta la descripción.
+A: Un modelo multimodal propone descripción y elementos visibles que el profesional corrige.
+F: i:Fotos del caso / o:Comprobar nitidez y encuadre / p:Proponer descripción y zonas / h:Profesional valida y valora / f:Informe con fotos anotadas
+H: Modelo multimodal / Formulario de captura
+RQ: Protocolo de fotografías / Base jurídica y contrato con el proveedor
+IN: Fotografías / Datos del caso
+OUT: Descripción propuesta / Informe validado
+V: Número mínimo de vistas / Matrículas y caras difuminadas si no son necesarias / Ninguna valoración económica automática
+EX: Daño interno no visible / Foto de otro objeto / Imagen manipulada o reutilizada
+HU: El profesional determina daño, causa e importe.
+RI: Que se tome la propuesta como peritaje / Sesgo hacia daños superficiales
+C: 4000,9000,20,120
+D: 15,30
+HY: 150,14,6,24
+IND: Correcciones por informe / Minutos de redacción
+AMP: Comparación entre entrada y salida de vehículo / Dictado de observaciones
+E: EJEMPLO FICTICIO: propone «arañazo en aleta delantera derecha»; el jefe de taller añade el faro fisurado.
+N: 4,2,2,3,3,3
+@IAA-04|Revisión asistida de contratos contra una lista propia|despachos-profesionales,inmobiliarias,constructoras,servicios-profesionales,administradores-fincas|IA (LLM), RAG|07-asistente-documental
+P: Se firma sin advertir cláusulas de renovación, penalización o responsabilidad.
+M: Lectura completa cuando hay tiempo; a veces solo el precio.
+A: El documento se contrasta con una lista de puntos y se señalan cláusulas presentes, ausentes o distintas.
+F: i:Contrato recibido / p:Extraer cláusulas clave / p:Comparar con la lista de referencia / h:Profesional revisa y decide / f:Nota de revisión archivada
+H: Modelo de lenguaje / Lista de control versionada
+RQ: Lista de puntos definida por un profesional del Derecho / Confidencialidad contractual con el proveedor
+IN: Contrato en PDF o Word
+OUT: Cuadro de cláusulas con cita / Puntos ausentes
+V: Cada hallazgo con texto literal y página / Declarar lo no encontrado / Sin redacción final automática
+EX: Contrato escaneado torcido / Anexos que modifican el cuerpo / Idioma distinto
+HU: La valoración jurídica y la negociación son del profesional.
+RI: Falsa sensación de revisión completa / Secreto profesional comprometido
+C: 4000,9000,20,100
+D: 15,30
+HY: 30,45,15,30
+IND: Puntos detectados frente a revisión manual / Minutos por contrato
+AMP: Comparación entre versiones / Registro de plazos extraídos
+E: EJEMPLO FICTICIO: se señala una renovación tácita anual con preaviso de 90 días en la página 11.
+N: 3,3,2,3,3,4
+@IAA-05|Extracción de datos de formularios manuscritos|clinicas,centros-educativos,logistica,industria|OCR, IA (LLM)|01-facturas
+P: Hojas rellenadas a mano se transcriben semanas después.
+M: Una persona teclea cada campo descifrando la letra.
+A: Se digitaliza, se extraen campos con nivel de confianza y se verifican los dudosos junto a la imagen.
+F: i:Hoja escaneada / p:Reconocer campos / o:Aplicar formatos y listas válidas / h:Verificar dudosos viendo el recorte / f:Datos cargados con imagen asociada
+H: Servicio de reconocimiento de escritura / Pantalla de verificación
+RQ: Formulario con casillas estables / Valoración de protección de datos si hay salud o menores
+IN: Imágenes de formularios
+OUT: Registros estructurados / Imagen vinculada
+V: Fechas posibles / Valores dentro de listas cerradas / Doble comprobación en campos críticos
+EX: Tachaduras / Anotaciones fuera de casilla / Modelo antiguo de impreso
+HU: Toda cifra o dato crítico dudoso lo confirma una persona.
+RI: Error de lectura en un dato sensible / Imágenes retenidas sin necesidad
+C: 4000,8300,20,110
+D: 15,30
+HY: 500,4,1.5,19
+IND: Campos corregidos / Días de retraso en la carga
+AMP: Sustituir el papel por formulario digital / Controles de calidad por lote
+E: EJEMPLO FICTICIO: un «7» leído con baja confianza se muestra recortado y resulta ser un «1».
+N: 5,4,4,2,3,4
+@IAA-06|Traducción de comunicaciones y fichas con glosario|hoteles,ecommerce,industria,transporte,restaurantes|IA (LLM), API|-
+P: Traducir cartas, fichas y avisos se retrasa o sale con términos inconsistentes.
+M: Se usa un traductor gratuito frase a frase.
+A: Traducción en lote respetando glosario y formato, con revisión según la criticidad.
+F: i:Texto origen aprobado / p:Traducir con glosario / o:Conservar cifras, unidades y variables / h:Revisar textos críticos / f:Versiones publicadas
+H: Servicio de traducción o modelo / Glosario / Gestor de contenidos
+RQ: Glosario inicial / Clasificación de textos por criticidad
+IN: Textos y glosario
+OUT: Traducciones versionadas
+V: Cifras idénticas al original / Términos del glosario aplicados / Alérgenos y seguridad siempre revisados por persona
+EX: Juegos de palabras comerciales / Texto legal / Idioma sin revisor disponible
+HU: Una persona competente revisa lo legal, sanitario y de seguridad.
+RI: Error en un alérgeno o instrucción peligrosa / Publicar sin revisar un idioma que nadie entiende
+C: 1900,3800,10,40
+D: 6,12
+HY: 100,15,4,22
+IND: Horas por lote / Correcciones de revisores
+AMP: Memoria de traducción / Publicación multicanal
+E: EJEMPLO FICTICIO: la carta se traduce a tres idiomas y «contiene frutos secos» se marca para verificación.
+N: 3,2,4,3,2,4
+@IAA-07|Análisis de comentarios y motivos de contacto|hoteles,ecommerce,seguros,concesionarios,transporte|IA (LLM), Python|06-incidencias
+P: Cientos de comentarios abiertos quedan sin leer y los problemas se repiten.
+M: Lectura de una muestra y conclusiones por impresión.
+A: Los textos se agrupan por tema con ejemplos literales y evolución mensual.
+F: i:Exportación de comentarios / p:Anonimizar / p:Clasificar por temas / h:Validar temas y muestra / f:Informe con citas y tendencia
+H: Python / Modelo de lenguaje / Informe
+RQ: Volumen suficiente de textos / Taxonomía inicial
+IN: Encuestas, reseñas y tickets
+OUT: Temas frecuentes / Ejemplos / Variaciones
+V: Datos identificativos retirados / Muestra revisada a mano para medir aciertos / Categoría «otros» vigilada
+EX: Sarcasmo / Comentario con varios temas / Mezcla de idiomas
+HU: El equipo valida la clasificación y decide acciones.
+RI: Priorizar por volumen e ignorar un caso grave / Exponer comentarios identificables
+C: 2200,4800,10,50
+D: 8,18
+HY: 500,1.5,0.2,26
+IND: Aciertos en muestra / Problemas corregidos
+AMP: Alerta de tema nuevo / Comparación por sede
+E: EJEMPLO FICTICIO: el 18 % de los comentarios de octubre menciona la espera en el check-in.
+N: 3,2,3,3,2,2
+@IAA-08|Respuestas a pliegos y ofertas desde una biblioteca propia|constructoras,servicios-profesionales,mantenimiento,industria|IA (LLM), RAG|03-presupuestos
+P: Cada licitación obliga a rebuscar memorias y certificados antiguos.
+M: Copiar de ofertas anteriores arrastrando nombres de otros clientes.
+A: Se extraen requisitos del pliego y se proponen apartados desde contenido aprobado.
+F: i:Pliego recibido / p:Extraer requisitos, plazos y criterios / p:Proponer contenido por requisito / o:Detectar nombres de otros clientes / h:Equipo técnico redacta y valida / f:Oferta montada con lista de control
+H: Modelo de lenguaje / Biblioteca documental / Plantilla de oferta
+RQ: Biblioteca revisada de memorias y certificados / Responsable de la oferta
+IN: Pliego / Documentos propios
+OUT: Matriz de requisitos / Borrador por apartados
+V: Cada requisito con respuesta o marcado pendiente / Certificados en vigor / Sin afirmar capacidades no acreditadas
+EX: Pliego escaneado / Aclaraciones posteriores / Requisito excluyente no cumplible
+HU: El equipo decide si se presenta y firma cada afirmación.
+RI: Declarar algo falso en una oferta / Omitir un requisito excluyente
+C: 5200,10500,20,90
+D: 18,35
+HY: 4,720,300,28
+IND: Horas por oferta / Ofertas excluidas por forma
+AMP: Alertas de licitaciones / Actualización de la biblioteca al cerrar
+E: EJEMPLO FICTICIO: la matriz muestra que falta un certificado exigido y se decide antes de invertir más horas.
+N: 2,3,2,2,4,4
+@IAA-09|Clasificación de documentos recibidos en lote|gestorias,seguros,logistica,administradores-fincas,centros-educativos|IA (LLM), OCR, Python|01-facturas
+P: Un escaneado de cien páginas mezcla contratos, DNI y facturas.
+M: Se separa y nombra documento por documento.
+A: Se divide el lote, se identifica cada tipo y se enruta, apartando lo dudoso.
+F: i:PDF de lote / p:Separar documentos / p:Identificar tipo y titular / o:Comprobar que no quedan páginas sin asignar / h:Revisar dudosos / f:Archivo y enrutado
+H: OCR / Modelo de clasificación / Python
+RQ: Tipos documentales definidos / Ejemplos de cada tipo
+IN: Lotes escaneados
+OUT: Documentos separados y nombrados / Cola de revisión
+V: Páginas de salida iguales a las de entrada / Confianza mínima por documento / Documentos de identidad en carpeta restringida
+EX: Páginas desordenadas / Dos documentos en una hoja / Tipo no contemplado
+HU: Una persona revisa la cola y muestrea lo aceptado.
+RI: Documento de un cliente en la carpeta de otro / Pérdida de una página
+C: 2800,6300,15,80
+D: 12,24
+HY: 600,2,0.4,19
+IND: Documentos reclasificados / Minutos por lote
+AMP: Extracción de campos por tipo / Separadores con código
+E: EJEMPLO FICTICIO: 112 páginas se convierten en 37 documentos y 3 quedan para revisar.
+N: 4,3,3,3,3,3
+@IAA-10|Evaluación continua y control de coste de funciones de IA|servicios-profesionales,ecommerce,seguros,industria|Python, API, IA (LLM)|15-agente
+P: Un cambio de modelo o de instrucciones empeora resultados y nadie lo mide.
+M: Pruebas sueltas cuando alguien se queja.
+A: Un conjunto de casos se ejecuta tras cada cambio y se vigilan aciertos, latencia y gasto.
+F: i:Cambio o calendario / p:Ejecutar casos de referencia / o:Comparar con umbrales / h:Responsable autoriza la versión / f:Informe de calidad y coste
+H: Python / API del modelo / Registro de versiones
+RQ: Casos reales anonimizados con resultado esperado / Umbrales acordados
+IN: Casos, instrucciones y versión de modelo
+OUT: Informe comparativo / Alerta de gasto
+V: Versión de modelo e instrucciones registrada / Casos de ataque incluidos / Tope de gasto mensual
+EX: Modelo retirado por el proveedor / Respuestas correctas con otra redacción / Casos que quedan obsoletos
+HU: Una persona revisa fallos y decide si se despliega.
+RI: Conjunto de pruebas poco representativo / Datos reales sin anonimizar en las pruebas
+C: 2400,5300,10,40
+D: 10,20
+HY: 6,120,15,32
+IND: Aciertos por versión / Coste por operación / Incidencias en producción
+AMP: Muestreo en producción con revisión / Modelo alternativo de respaldo
+E: EJEMPLO FICTICIO: al cambiar de modelo, los aciertos bajan del 94 % al 88 % y no se despliega.
+N: 2,3,3,4,3,2
+@IAA-11|Asistente de redacción de informes técnicos por voz|mantenimiento,talleres,constructoras,clinicas,industria|IA (LLM), API|-
+P: Los técnicos escriben poco y los informes salen pobres o tarde.
+M: Se redacta al final del día desde notas y memoria.
+A: El técnico dicta, se estructura en el formato de la empresa y él lo corrige antes de firmar.
+F: i:Dictado al terminar / p:Transcribir y ordenar por apartados / o:Marcar cifras y referencias / h:Técnico corrige y firma / f:Informe archivado
+H: Transcripción / Modelo de lenguaje / Plantilla de informe
+RQ: Plantilla por tipo de informe / Acuerdo sobre tratamiento del audio
+IN: Audio del profesional
+OUT: Informe estructurado
+V: Apartados obligatorios completos / Referencias de pieza contrastadas con catálogo / Audio borrado tras validar
+EX: Ruido de taller / Jerga o siglas propias / Dictado incompleto
+HU: El autor es el profesional, que revisa y firma.
+RI: El modelo añade cosas no dichas / Datos de salud o terceros en el audio
+C: 2400,5300,15,70
+D: 8,18
+HY: 200,15,5,23
+IND: Informes entregados en el día / Correcciones por informe
+AMP: Traducción para el cliente / Historial por equipo
+E: EJEMPLO FICTICIO: dos minutos de dictado generan el informe de una reparación con las piezas sustituidas.
+N: 5,2,3,3,2,3
+@IAA-12|Sugerencia de cuenta contable para revisión|gestorias,asesorias-fiscales-laborales|Python, IA (LLM)|01-facturas
+P: Codificar cada apunte según el criterio de cada cliente es lento y desigual.
+M: El contable recuerda o busca cómo se contabilizó antes.
+A: Se propone cuenta y tipo según el histórico del cliente, con explicación, para aceptar o cambiar.
+F: i:Documento ya extraído / p:Buscar precedentes del mismo cliente / p:Proponer cuenta y justificación / h:Contable acepta o cambia / f:Asiento registrado y corrección aprendida
+H: Histórico contable / Python / Modelo de lenguaje solo si no hay regla
+RQ: Histórico limpio de un ejercicio / Plan de cuentas por cliente
+IN: Datos de factura / Histórico
+OUT: Propuesta con precedentes
+V: Cuenta existente en el plan del cliente / Regla explícita antes que modelo / Importes altos con revisión obligatoria
+EX: Proveedor nuevo / Bien de inversión frente a gasto / Histórico con criterios contradictorios
+HU: El contable decide el criterio y responde de él.
+RI: Perpetuar errores del histórico / Aceptación en bloque sin revisar
+C: 3200,6800,10,50
+D: 15,28
+HY: 800,1.2,0.4,23
+IND: Propuestas aceptadas sin cambios / Reclasificaciones en el cierre
+AMP: Reglas sugeridas a partir de correcciones / Detección de gastos no deducibles para revisar
+E: EJEMPLO FICTICIO: para la gasolinera habitual se propone la cuenta usada en las 23 facturas anteriores.
+N: 5,3,3,4,3,3

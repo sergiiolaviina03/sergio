@@ -1,0 +1,4 @@
+EJEMPLO FICTICIO · avisos preparados, no enviados
+[P3] INC-107 (Facturación) vencida desde 21/12 12:00: Me han hecho un cargo duplicado en la factura, necesito reembolso hoy
+[P1] INC-103 (Instalaciones) vencida desde 21/12 14:00: Fuga de agua en el garaje, urgente, afecta a todos
+[P2] INC-104 (Instalaciones) vencida desde 22/12 11:15: Sigue la fuga de agua en el garaje, el suelo del garaje inundado

@@ -1,0 +1,9 @@
+{"ts": "2026-12-28T18:16:18.645+00:00", "run": "2689a74f", "demo": "09-conciliacion", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
+{"ts": "2026-12-28T18:16:18.647+00:00", "run": "2689a74f", "demo": "09-conciliacion", "nivel": "INFO", "paso": "casado", "mensaje": "M002 -> F-101 (referencia e importe)"}
+{"ts": "2026-12-28T18:16:18.647+00:00", "run": "2689a74f", "demo": "09-conciliacion", "nivel": "INFO", "paso": "casado", "mensaje": "M003 -> F-102 (importe y nombre)"}
+{"ts": "2026-12-28T18:16:18.647+00:00", "run": "2689a74f", "demo": "09-conciliacion", "nivel": "INFO", "paso": "casado", "mensaje": "M004 -> F-103, F-104 (cobro agrupado)"}
+{"ts": "2026-12-28T18:16:18.648+00:00", "run": "2689a74f", "demo": "09-conciliacion", "nivel": "AVISO", "paso": "excepcion", "mensaje": "M005: posible comisión bancaria", "datos": {"id": "M005"}}
+{"ts": "2026-12-28T18:16:18.648+00:00", "run": "2689a74f", "demo": "09-conciliacion", "nivel": "INFO", "paso": "casado", "mensaje": "M006 -> F-106 (importe y nombre)"}
+{"ts": "2026-12-28T18:16:18.648+00:00", "run": "2689a74f", "demo": "09-conciliacion", "nivel": "AVISO", "paso": "excepcion", "mensaje": "M007: cobro parcial", "datos": {"id": "M007"}}
+{"ts": "2026-12-28T18:16:18.648+00:00", "run": "2689a74f", "demo": "09-conciliacion", "nivel": "AVISO", "paso": "excepcion", "mensaje": "M008: mismo importe sin nombre ni referencia", "datos": {"id": "M008"}}
+{"ts": "2026-12-28T18:16:18.667+00:00", "run": "2689a74f", "demo": "09-conciliacion", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 22 ms · 3 pendientes de revisión", "datos": {"ok": true}}

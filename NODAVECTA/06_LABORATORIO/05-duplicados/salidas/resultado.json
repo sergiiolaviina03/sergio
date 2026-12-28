@@ -1,0 +1,139 @@
+{
+ "mensaje": "11 registros analizados; quedan 9 clientes distintos. El original no se ha modificado.",
+ "cifras": [
+  {
+   "n": "11",
+   "t": "registros de entrada"
+  },
+  {
+   "n": "9",
+   "t": "clientes distintos"
+  },
+  {
+   "n": "2",
+   "t": "uniones"
+  },
+  {
+   "n": "1",
+   "t": "parejas por decidir"
+  }
+ ],
+ "tablas": [
+  {
+   "titulo": "Uniones realizadas",
+   "columnas": [
+    "A",
+    "B",
+    "Puntuación",
+    "Razones",
+    "Cómo"
+   ],
+   "filas": [
+    [
+     "C001",
+     "C002",
+     "99%",
+     "mismo NIF",
+     "automática"
+    ],
+    [
+     "C003",
+     "C004",
+     "98%",
+     "nombre similar (100%), mismo email, mismo teléfono",
+     "automática"
+    ]
+   ]
+  },
+  {
+   "titulo": "Fichero maestro propuesto",
+   "columnas": [
+    "id",
+    "nombre",
+    "nif",
+    "email",
+    "telefono",
+    "ciudad"
+   ],
+   "filas": [
+    [
+     "C001",
+     "Talleres Ejemplo, S.L.",
+     "B30000012",
+     "taller@example.com",
+     "600 000 001",
+     "Getafe"
+    ],
+    [
+     "C003",
+     "Panadería La Muestra",
+     "B30000020",
+     "pan@example.org",
+     "600 000 002",
+     "Madrid"
+    ],
+    [
+     "C005",
+     "Clínica Dental Supuesta",
+     "B30000038",
+     "clinica@example.net",
+     "600 000 003",
+     "Alcorcón"
+    ],
+    [
+     "C006",
+     "Clinica Dental Supuesto",
+     "",
+     "",
+     "600 000 009",
+     "Alcorcón"
+    ],
+    [
+     "C007",
+     "Ferretería Inventada",
+     "",
+     "ferre@example.com",
+     "600 000 004",
+     "Leganés"
+    ],
+    [
+     "C008",
+     "Ferreteria Inventada SA",
+     "",
+     "",
+     "600 000 004",
+     "Móstoles"
+    ],
+    [
+     "C009",
+     "Academia Imaginaria",
+     "",
+     "hola@example.org",
+     "600 000 005",
+     "Madrid"
+    ],
+    [
+     "C010",
+     "Floristería de Prueba",
+     "",
+     "flor@example.net",
+     "600 000 006",
+     "Parla"
+    ],
+    [
+     "C011",
+     "=HYPERLINK(\"http://example.com\",\"pulsa\")",
+     "",
+     "x@example.com",
+     "600 000 007",
+     "Madrid"
+    ]
+   ]
+  }
+ ],
+ "ok": true,
+ "run": "29f4c598",
+ "ms": 16,
+ "pendientes": 2,
+ "errores": 0
+}

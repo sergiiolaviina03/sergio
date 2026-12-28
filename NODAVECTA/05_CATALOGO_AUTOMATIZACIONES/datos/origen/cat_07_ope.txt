@@ -1,0 +1,260 @@
+@OPE-01|Control de stock con alertas de reposición|comercios,distribuidores,industria,restaurantes,talleres,ecommerce,logistica|Python, Excel, API|13-inventario
+P: Las roturas se descubren al ir a servir y sobra de lo que no rota.
+M: Se revisan estanterías y se pide por intuición.
+A: Con existencias, consumo y plazo de proveedor se calcula el punto de pedido y se propone la compra.
+F: i:Movimiento de stock / p:Actualizar existencias y consumo medio / p:Calcular punto de reposición / h:Compras ajusta y confirma pedido / f:Pedido propuesto enviado
+H: Programa de almacén / Python o Excel / Correo a proveedor
+RQ: Movimientos registrados en el momento / Inventario inicial contado / Plazos de proveedor
+IN: Entradas, salidas y recuentos
+OUT: Alertas / Propuesta de pedido / Artículos sin rotación
+V: Stock nunca negativo sin incidencia / Recuento cíclico de referencias críticas / Unidad de compra frente a venta
+EX: Estacionalidad o promoción / Proveedor sin existencias / Merma no registrada
+HU: Compras aprueba cada pedido y corrige por contexto.
+RI: Pedir de más por datos sucios / Confiar en existencias teóricas
+C: 2400,6000,0,35
+D: 10,22
+HY: 120,12,3,19
+IND: Roturas por mes / Valor de stock sin rotación / Exactitud del inventario
+AMP: Pedido por API al proveedor / Lectura con código de barras
+E: EJEMPLO FICTICIO: quedan 18 filtros con consumo de 4 al día y plazo de 5 días: se propone pedir.
+N: 5,4,3,3,3,3
+@OPE-02|Partes de trabajo digitales desde el móvil|mantenimiento,constructoras,talleres,transporte,servicios-profesionales|API, Make, Power Automate|11-formularios
+P: Los partes en papel llegan tarde, ilegibles y la factura se retrasa.
+M: El técnico entrega el parte el viernes y oficina lo transcribe.
+A: El parte se rellena en el móvil con fotos y firma, y alimenta facturación al cerrarse.
+F: i:Orden asignada / p:Registrar tiempos, materiales y fotos / o:Exigir campos y firma / h:Oficina revisa antes de facturar / p:Generar PDF y prefactura / f:Parte archivado
+H: Formulario móvil con modo sin conexión / Make o Power Automate / Programa de facturación
+RQ: Móviles para el equipo / Catálogo de materiales y tarifas
+IN: Datos del parte, fotos y firma
+OUT: PDF firmado / Prefactura / Consumo de material
+V: Hora fin posterior a inicio / Material existente en catálogo / Firma o motivo de ausencia
+EX: Sin cobertura en un sótano / Cliente que no quiere firmar / Trabajo en garantía no facturable
+HU: El técnico redacta y oficina valida lo facturable.
+RI: Fotografías con personas o datos ajenos / Pérdida de partes sin sincronizar
+C: 2800,6800,10,70
+D: 12,25
+HY: 300,12,4,20
+IND: Días de parte a factura / Partes incompletos / Horas no facturadas
+AMP: Dictado de observaciones / Historial por equipo instalado
+E: EJEMPLO FICTICIO: el cambio de una bomba queda firmado a las 12:10 y facturable esa misma tarde.
+N: 5,4,4,3,3,2
+@OPE-03|Planificación asistida de rutas y visitas|transporte,logistica,mantenimiento,distribuidores|API, Python|-
+P: Las rutas se arman de memoria, con kilómetros de más y franjas incumplidas.
+M: El jefe de tráfico ordena las paradas en un mapa cada mañana.
+A: Se propone un orden según franjas, capacidad y ubicación que el responsable ajusta.
+F: i:Pedidos o avisos del día siguiente / p:Geocodificar y agrupar / p:Proponer rutas con restricciones / h:Jefe de tráfico ajusta / p:Enviar hoja al móvil / f:Entregas confirmadas
+H: Servicio de optimización de rutas / Python / Mapas
+RQ: Direcciones limpias / Capacidad de vehículos y franjas
+IN: Paradas, vehículos y turnos
+OUT: Hojas de ruta / Estimación de llegada
+V: Capacidad no superada / Tiempos de conducción y descanso respetados / Direcciones sin geolocalizar señaladas
+EX: Calle cortada / Cliente fuera de franja / Vehículo averiado
+HU: El jefe de tráfico decide la ruta final.
+RI: Rutas incompatibles con la normativa de conducción / Seguimiento excesivo del conductor
+C: 5300,12000,30,150
+D: 20,40
+HY: 24,90,30,23
+IND: Kilómetros por entrega / Franjas cumplidas / Minutos de planificación
+AMP: Avisos de llegada al cliente / Prueba de entrega digital
+E: EJEMPLO FICTICIO: 42 entregas en 3 furgonetas; el responsable mueve dos porque conoce una zona de carga imposible.
+N: 5,3,3,3,4,3
+@OPE-04|Mantenimiento preventivo programado|industria,mantenimiento,hoteles,transporte,logistica,administradores-fincas|Power Automate, API, Excel|-
+P: Las revisiones se aplazan sin querer y acaban en avería o incumplimiento.
+M: Calendario de pared o memoria del encargado.
+A: Cada equipo genera órdenes por fecha o uso, con lista de comprobación e historial.
+F: i:Fecha o contador alcanzado / p:Crear orden con lista de comprobación / h:Técnico ejecuta y registra / o:Verificar puntos obligatorios / f:Historial actualizado y próxima fecha
+H: Programa de mantenimiento o lista / Power Automate
+RQ: Inventario de equipos / Periodicidades del fabricante y normativa aplicable
+IN: Equipos, horas de uso y calendario
+OUT: Órdenes / Historial / Cumplimiento del plan
+V: Puntos críticos obligatorios / Revisión reglamentaria con entidad autorizada cuando proceda / Sin orden duplicada
+EX: Equipo parado o retirado / Repuesto no disponible / Contador sin lectura
+HU: El técnico certifica el trabajo y el encargado reprograma.
+RI: Dar por hecha una inspección no realizada / Periodicidades mal cargadas
+C: 2400,5300,0,40
+D: 10,20
+HY: 80,10,3,22
+IND: Órdenes en plazo / Averías no programadas
+AMP: Lecturas automáticas de sensores / Coste por equipo
+E: EJEMPLO FICTICIO: el compresor alcanza 500 horas y se abre la orden de cambio de aceite con repuesto reservado.
+N: 4,3,4,4,2,4
+@OPE-05|Recepción de mercancía con comprobación contra pedido|distribuidores,logistica,industria,comercios,restaurantes|OCR, API, Python|13-inventario
+P: Se firma sin contar y las faltas se descubren semanas después.
+M: Se coteja el albarán en papel con el recuerdo del pedido.
+A: Se escanea o registra lo recibido y se compara al momento con lo pedido.
+F: i:Llegada de mercancía / p:Leer albarán o códigos / o:Comparar con pedido abierto / h:Responsable anota faltas y daños / p:Actualizar stock / f:Recepción cerrada y reclamación preparada
+H: Lector de códigos o móvil / Programa de gestión / Python
+RQ: Pedidos abiertos consultables / Códigos en los artículos o tabla de equivalencias
+IN: Albarán / Pedido / Lecturas
+OUT: Stock actualizado / Incidencia al proveedor
+V: Cantidad recibida frente a pedida / Caducidad mínima en perecederos / Albarán no registrado antes
+EX: Sustitución de referencia por el proveedor / Palé mixto sin etiqueta / Entrega sin pedido
+HU: El mozo o responsable acepta, rechaza o acepta con reserva.
+RI: Aceptar mercancía por escanear solo el albarán / Parar la descarga si falla el sistema
+C: 3200,7500,5,45
+D: 14,28
+HY: 250,10,3.5,19
+IND: Diferencias detectadas en recepción / Minutos por descarga
+AMP: Ubicación sugerida / Fotografías de daños
+E: EJEMPLO FICTICIO: llegan 46 cajas de 48; la reclamación sale antes de que el camión abandone el muelle.
+N: 5,4,4,3,3,3
+@OPE-06|Trazabilidad de lotes y caducidades|restaurantes,industria,distribuidores,comercios,clinicas|Excel, API, Python|13-inventario
+P: Ante una retirada de producto no se sabe qué lotes entraron ni dónde acabaron.
+M: Se guardan etiquetas y se anotan fechas en libretas.
+A: Cada lote queda registrado desde la entrada y se avisa de caducidades próximas.
+F: i:Entrada de lote / p:Registrar lote y caducidad / p:Asociar consumos y salidas / o:Priorizar lo que caduca antes / h:Responsable decide retirada o uso / f:Trazabilidad consultable
+H: Lectura de etiquetas / Base de lotes / Avisos
+RQ: Plan de autocontrol vigente / Etiquetado legible
+IN: Lotes, fechas y movimientos
+OUT: Alertas de caducidad / Informe de trazabilidad
+V: Lote obligatorio en entradas trazables / Fecha de caducidad posterior a la entrada / Salida asignada a un lote existente
+EX: Etiqueta dañada / Elaboración con varios lotes / Retirada urgente del proveedor
+HU: El responsable de calidad decide retiradas y firma registros.
+RI: Registros incompletos que no sirvan en una inspección / Consumir producto caducado por un dato erróneo
+C: 3200,6800,0,30
+D: 12,25
+HY: 200,5,2,19
+IND: Merma por caducidad / Tiempo para reconstruir un lote
+AMP: Etiquetas internas impresas / Simulacro de retirada periódico
+E: EJEMPLO FICTICIO: ante un aviso del proveedor, en 3 minutos se sabe que el lote L-2291 se usó en dos elaboraciones.
+N: 5,3,4,3,3,5
+@OPE-07|Seguimiento de obra con parte diario y fotos|constructoras,mantenimiento|API, Make, IA (LLM)|-
+P: La oficina conoce el avance y los imprevistos con días de retraso.
+M: El encargado manda fotos sueltas por mensajería y llama.
+A: Un parte diario estructurado reúne avance, personal, material e incidencias por obra.
+F: i:Fin de jornada / p:Rellenar parte y adjuntar fotos / p:Ordenar por obra y partida / h:Jefe de obra revisa desviaciones / f:Diario de obra consultable
+H: Formulario móvil / Gestor documental / Make
+RQ: Partidas codificadas / Persona que rellene cada día
+IN: Parte, fotos y albaranes
+OUT: Diario de obra / Alertas de desviación / Resumen semanal para el cliente
+V: Obra y fecha únicas por parte / Personal identificado en la contrata / Fotos con obra asignada
+EX: Día sin actividad por lluvia / Trabajo no presupuestado / Subcontrata que no informa
+HU: El jefe de obra valida y decide los extras con el cliente.
+RI: Imágenes de trabajadores sin información previa / Tomar el diario como certificación oficial
+C: 2200,4800,10,50
+D: 10,18
+HY: 100,20,8,23
+IND: Obras con parte al día / Extras documentados antes de ejecutarse
+AMP: Comparación con planificación / Dictado por voz
+E: EJEMPLO FICTICIO: una tubería no prevista queda fotografiada y aprobada como extra antes de tapar la zanja.
+N: 5,4,3,3,2,3
+@OPE-08|Asignación y aviso de órdenes de servicio|mantenimiento,talleres,administradores-fincas,servicios-profesionales|n8n, API|06-incidencias
+P: Se llama a varios técnicos para saber quién puede ir.
+M: El coordinador mira una pizarra y telefonea.
+A: Se proponen técnicos por zona, especialidad y carga, y el aviso llega con toda la información.
+F: i:Aviso validado / p:Proponer técnico según criterios / h:Coordinador confirma asignación / p:Enviar orden al móvil / o:Verificar aceptación / f:Cliente informado de la franja
+H: Sistema de órdenes / n8n / Mensajería de empresa
+RQ: Especialidades y zonas definidas / Agenda del equipo
+IN: Aviso, ubicación y disponibilidad
+OUT: Orden asignada / Aviso al cliente
+V: Habilitación del técnico para la especialidad / Sin solape de franjas / Sin aceptación en 30 minutos se reasigna
+EX: Urgencia que desplaza otra visita / Técnico incomunicado / Acceso al inmueble no posible
+HU: El coordinador asigna y puede ignorar la propuesta.
+RI: Reparto injusto por criterios mal definidos / Enviar datos de acceso al domicilio a quien no va
+C: 2400,5300,10,45
+D: 10,20
+HY: 220,8,2,21
+IND: Tiempo de asignación / Segundas visitas / Puntualidad
+AMP: Geolocalización voluntaria durante el servicio / Valoración del cliente
+E: EJEMPLO FICTICIO: un aviso de calefacción se propone a la técnica de la zona norte con hueco a las 16:00.
+N: 5,3,4,3,3,3
+@OPE-09|Control documental de calidad y no conformidades|industria,distribuidores,clinicas,hoteles|Power Automate, API, Excel|14-aprobaciones
+P: Las no conformidades se apuntan y no se cierran; conviven versiones antiguas de procedimientos.
+M: Carpetas con «versión final definitiva» y una hoja de incidencias sin dueño.
+A: Cada no conformidad tiene responsable, acción y verificación; los documentos se publican con versión única.
+F: i:No conformidad detectada / p:Registrar y asignar / h:Analizar causa y definir acción / p:Seguir plazos / o:Verificar eficacia / f:Cierre documentado
+H: Lista o base de datos / Power Automate / Gestor documental con versiones
+RQ: Procedimiento de calidad / Responsables con tiempo asignado
+IN: Incidencias, auditorías y reclamaciones
+OUT: Registro de acciones / Indicadores / Documentos vigentes
+V: No se cierra sin verificación por otra persona / Acción con fecha / Solo una versión publicada
+EX: Causa fuera de la empresa / No conformidad repetida / Auditor que pide histórico
+HU: Calidad analiza cada desviación, fija la acción correctora y da el cierre.
+RI: Burocracia que desincentive registrar / Presentar el registro como certificación que no se tiene
+C: 2400,5300,0,30
+D: 10,22
+HY: 40,25,8,24
+IND: No conformidades cerradas en plazo / Reincidencias
+AMP: Lecturas obligatorias de procedimientos / Panel para auditoría
+E: EJEMPLO FICTICIO: tres piezas fuera de cota abren una acción sobre el calibre, verificada dos semanas después.
+N: 4,3,4,3,2,3
+@OPE-10|Reservas y sincronización de disponibilidad|hoteles,restaurantes,academias,clinicas|API, n8n|-
+P: Reservas de varios canales provocan sobreventa o huecos fantasma.
+M: Se copian las reservas de cada plataforma a un libro central.
+A: Todos los canales actualizan una disponibilidad única y los conflictos se señalan al instante.
+F: i:Reserva o anulación / p:Actualizar disponibilidad central / p:Propagar a canales / o:Detectar solapes / h:Recepción resuelve conflictos / f:Confirmación al cliente
+H: Gestor de canales o API / n8n / Programa de reservas
+RQ: Canales con API o calendario compartible / Inventario de recursos definido
+IN: Reservas de canales y teléfono
+OUT: Calendario único / Confirmaciones
+V: Capacidad no superada / Identificador externo para no duplicar / Comprobación periódica contra cada canal
+EX: Sincronización con retraso / Modificación parcial de una reserva / Grupo que ocupa varios recursos
+HU: Recepción reubica y compensa cuando haya conflicto.
+RI: Sobreventa en picos / Dependencia de un intermediario
+C: 5200,9000,20,100
+D: 15,30
+HY: 400,4,0.5,18
+IND: Sobreventas / Minutos por reserva / Ocupación
+AMP: Depósito o prepago / Mensaje previo a la llegada
+E: EJEMPLO FICTICIO: una mesa reservada por teléfono deja de ofrecerse en la plataforma en menos de un minuto.
+N: 5,4,4,4,4,3
+@OPE-11|Escandallos y coste de platos o productos|restaurantes,industria,comercios|Excel, Python|04-informes-excel
+P: Se venden platos o productos sin saber cuánto margen dejan tras las subidas.
+M: Escandallos en hojas que nadie actualiza.
+A: Los precios de compra recientes recalculan el coste de cada receta y avisan de márgenes bajos.
+F: i:Nuevo precio de compra / p:Actualizar coste de ingredientes / p:Recalcular recetas y márgenes / o:Señalar desviaciones / h:Decidir precio o receta / f:Carta o tarifa revisada
+H: Excel o base de datos / Python / Facturas de compra
+RQ: Recetas con cantidades y mermas / Unidades normalizadas
+IN: Precios de compra / Recetas / Ventas
+OUT: Coste y margen por producto / Alertas
+V: Conversión de unidades correcta / Merma informada / Ingredientes sin precio reciente señalados
+EX: Producto de temporada / Ingrediente sustituido / Precio puntual anómalo
+HU: Gerencia decide precios y recetas.
+RI: Decidir sobre escandallos incompletos / Alérgenos no sincronizados si cambia la receta
+C: 1900,4500,0,20
+D: 8,18
+HY: 60,20,4,22
+IND: Margen medio / Platos bajo objetivo
+AMP: Matriz de popularidad y margen / Ficha de alérgenos revisada
+E: EJEMPLO FICTICIO: la subida del aguacate deja la tostada por debajo del 65 % de margen bruto objetivo.
+N: 3,3,3,3,3,2
+@OPE-12|Seguimiento de envíos y prueba de entrega|transporte,logistica,distribuidores|API, Make, OCR|-
+P: Para facturar hay que reunir albaranes firmados que llegan tarde o se pierden.
+M: El conductor entrega los papeles al volver y oficina los escanea.
+A: La entrega se confirma en el móvil con firma o foto y se vincula al servicio para facturar.
+F: i:Entrega realizada / p:Capturar firma, foto y hora / o:Asociar con el servicio / h:Revisar entregas con incidencia / p:Marcar como facturable / f:Cliente con justificante
+H: Aplicación móvil de reparto / Make / ERP
+RQ: Servicios identificados con código / Aceptación del cliente de la prueba digital
+IN: Confirmación del conductor
+OUT: Prueba de entrega / Lista facturable
+V: Un justificante por servicio / Hora dentro de la jornada de la ruta / Incidencia obligatoria si no se entrega
+EX: Entrega parcial / Receptor que no firma / Móvil sin batería
+HU: Tráfico resuelve rechazos y reclamaciones.
+RI: Recoger DNI o datos de más / Prueba no admitida en una disputa
+C: 2400,6000,15,80
+D: 10,22
+HY: 600,3,0.8,19
+IND: Días de entrega a factura / Entregas sin justificante
+AMP: Portal de consulta para el cliente / Firma con código
+E: EJEMPLO FICTICIO: un palé con golpe se entrega con reserva y foto, visible en oficina al instante.
+N: 5,4,4,3,3,3
+@OPE-13|Convocatorias, actas y acuerdos de comunidades|administradores-fincas|Python, API, IA (LLM)|-
+P: Preparar juntas, certificar envíos y seguir acuerdos consume semanas al año.
+M: Se rehace la convocatoria en un procesador y los acuerdos quedan en el acta sin seguimiento.
+A: Se generan convocatoria y documentos desde los datos de la comunidad y cada acuerdo se convierte en tarea.
+F: i:Fecha de junta fijada / p:Componer convocatoria y adjuntos / o:Verificar propietarios, coeficientes y antelación / h:Administrador revisa y envía / h:Celebrar junta y validar acta / f:Acuerdos con responsable y plazo
+H: Programa de fincas / Generador documental / Envío con acreditación
+RQ: Censo y coeficientes al día / Canal de notificación consentido
+IN: Orden del día, propietarios y cuentas
+OUT: Convocatorias / Borrador de acta / Tareas de acuerdos
+V: Plazo legal de convocatoria / Suma de coeficientes igual a 100 / Morosidad tratada según la ley aplicable
+EX: Propietario que exige correo postal / Cambio de titularidad reciente / Junta extraordinaria urgente
+HU: El administrador redacta acuerdos definitivos y firma junto al presidente.
+RI: Defecto de convocatoria que permita impugnar / Difusión de datos de morosos fuera de lo permitido
+C: 2800,6000,5,35
+D: 12,24
+HY: 12,120,40,22
+IND: Horas por junta / Acuerdos ejecutados en plazo
+AMP: Voto delegado en línea / Portal del propietario
+E: EJEMPLO FICTICIO: el acuerdo de reparar la cubierta genera tarea de pedir tres ofertas antes del 30 de abril.
+N: 2,3,4,3,3,4

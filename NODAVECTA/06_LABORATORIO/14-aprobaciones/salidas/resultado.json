@@ -1,0 +1,143 @@
+{
+ "mensaje": "Cadena de auditoría verificada: íntegra.",
+ "cifras": [
+  {
+   "n": "6",
+   "t": "solicitudes"
+  },
+  {
+   "n": "1",
+   "t": "aprobadas"
+  },
+  {
+   "n": "3",
+   "t": "pendientes de una persona"
+  },
+  {
+   "n": "6",
+   "t": "apuntes de auditoría"
+  }
+ ],
+ "tablas": [
+  {
+   "titulo": "Solicitudes",
+   "columnas": [
+    "Id",
+    "Solicitante",
+    "Categoría",
+    "Importe",
+    "Concepto",
+    "Estado",
+    "Motivo"
+   ],
+   "filas": [
+    [
+     "S-001",
+     "Nico",
+     "material",
+     "22,40 €",
+     "Rotuladores",
+     "Aprobada",
+     "automática (≤ 50,00 €)"
+    ],
+    [
+     "S-002",
+     "Julia",
+     "viajes",
+     "186,00 €",
+     "Tren a Valencia",
+     "Pendiente",
+     "espera a Iván (operaciones)"
+    ],
+    [
+     "S-003",
+     "Nico",
+     "software",
+     "1.200,00 €",
+     "Licencia anual de diseño",
+     "Pendiente",
+     "espera a Carmen (dirección)"
+    ],
+    [
+     "S-004",
+     "Rosa (compras)",
+     "material",
+     "340,00 €",
+     "Estanterías",
+     "Pendiente",
+     "espera a Carmen (dirección)"
+    ],
+    [
+     "S-005",
+     "Julia",
+     "viajes",
+     "95,00 €",
+     "Taxi aeropuerto",
+     "Devuelta",
+     "falta justificante"
+    ],
+    [
+     "S-006",
+     "Nico",
+     "obsequios",
+     "60,00 €",
+     "Cestas",
+     "Rechazada",
+     "categoría no permitida"
+    ]
+   ]
+  },
+  {
+   "titulo": "Auditoría (últimos apuntes)",
+   "columnas": [
+    "N.º",
+    "Solicitud",
+    "Estado",
+    "Hash"
+   ],
+   "filas": [
+    [
+     1,
+     "S-001",
+     "Aprobada",
+     "7594222125442fd2…"
+    ],
+    [
+     2,
+     "S-002",
+     "Pendiente",
+     "c0d855f4513b9399…"
+    ],
+    [
+     3,
+     "S-003",
+     "Pendiente",
+     "d18a194b891f5a25…"
+    ],
+    [
+     4,
+     "S-004",
+     "Pendiente",
+     "6bbbc07a078fb8e7…"
+    ],
+    [
+     5,
+     "S-005",
+     "Devuelta",
+     "70fd17ea6327cc77…"
+    ],
+    [
+     6,
+     "S-006",
+     "Rechazada",
+     "976c2679717ddfdb…"
+    ]
+   ]
+  }
+ ],
+ "ok": true,
+ "run": "b5e63e83",
+ "ms": 2,
+ "pendientes": 4,
+ "errores": 0
+}

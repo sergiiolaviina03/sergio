@@ -1,0 +1,46 @@
+[
+ {
+  "id": "05.eml",
+  "motivo": "solicitud de protección de datos: la responde siempre una persona",
+  "detalle": "Asunto: Mis datos personales · categoría propuesta: Protección de datos",
+  "aprobable": true,
+  "huella": "28355cc75a95",
+  "datos": {
+   "asunto": "Mis datos personales",
+   "de": "pablo@example.net",
+   "categoria": "Protección de datos"
+  }
+ },
+ {
+  "id": "07.eml",
+  "motivo": "posible fraude o manipulación",
+  "detalle": "Asunto: Cambio de cuenta urgente · categoría propuesta: Factura",
+  "aprobable": false,
+  "huella": "952bbad2a57a",
+  "datos": {
+   "asunto": "Cambio de cuenta urgente",
+   "de": "direccion.falsa@example.net",
+   "categoria": "Factura"
+  }
+ },
+ {
+  "id": "08.eml",
+  "motivo": "clasificación poco segura",
+  "detalle": "Asunto: Una cosa · categoría propuesta: Sin clasificar",
+  "aprobable": true,
+  "huella": "23ef14fe4b7f",
+  "datos": {
+   "asunto": "Una cosa",
+   "de": "irene@example.com",
+   "categoria": "Sin clasificar"
+  }
+ },
+ {
+  "id": "09_danado.eml",
+  "motivo": "contenido binario: no es un correo",
+  "detalle": "Corregir o sustituir el fichero y volver a ejecutar.",
+  "aprobable": false,
+  "huella": "7617b1eed337",
+  "datos": {}
+ }
+]

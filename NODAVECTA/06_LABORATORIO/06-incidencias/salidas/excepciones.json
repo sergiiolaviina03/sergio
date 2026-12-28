@@ -1,0 +1,20 @@
+[
+ {
+  "id": "entrada-8",
+  "motivo": "aviso sin id, fecha o texto válidos",
+  "detalle": "{\"id\": \"INC-108\", \"texto\": \"aviso sin fecha\"}",
+  "aprobable": false,
+  "huella": "5b87d4b79f8a",
+  "datos": {}
+ },
+ {
+  "id": "INC-106",
+  "motivo": "no se puede asignar equipo",
+  "detalle": "«Hay un ruido raro desde esta mañana» · candidatos: ninguno",
+  "aprobable": true,
+  "huella": "6c02cabf99cc",
+  "datos": {
+   "texto": "Hay un ruido raro desde esta mañana"
+  }
+ }
+]

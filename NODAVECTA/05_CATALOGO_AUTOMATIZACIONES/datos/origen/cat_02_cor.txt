@@ -1,0 +1,180 @@
+@COR-01|Clasificación y reparto del buzón compartido|todos|IA (LLM), n8n, Power Automate, API|02-correos
+P: El buzón «info@» mezcla pedidos, quejas, facturas y publicidad, y varios responden lo mismo o nadie responde.
+M: Alguien lo revisa a ratos y reenvía cada mensaje a quien cree que corresponde.
+A: Cada correo se etiqueta por tipo y urgencia, se asigna a un responsable y queda visible su estado.
+F: i:Correo entrante / p:Clasificar por reglas y modelo / o:Comprobar remitente y adjuntos / h:Reasignar si la etiqueta es dudosa / p:Asignar responsable y plazo / f:Hilo con estado visible
+H: Microsoft Graph o Gmail API / n8n / Modelo de lenguaje con política de no entrenamiento
+RQ: Buzón compartido único / Categorías y responsables definidos / 200 correos históricos para calibrar
+IN: Asunto, cuerpo, remitente y adjuntos
+OUT: Etiqueta y asignación / Cola de dudosos / Resumen diario de pendientes
+V: Confianza mínima para asignar sin revisión / Un hilo tiene un solo responsable / Adjuntos ejecutables apartados
+EX: Correo con dos asuntos a la vez / Respuesta en un idioma no previsto / Texto que intenta dar órdenes al modelo
+HU: El coordinador corrige etiquetas dudosas; las respuestas las escribe o aprueba una persona.
+RI: Queja urgente clasificada como publicidad / Inyección de instrucciones desde el cuerpo del mensaje
+C: 2200,4500,10,50
+D: 8,18
+HY: 900,2,0.5,19
+IND: Tiempo hasta primera respuesta / Correos reasignados / Mensajes sin responsable a las 24 h
+AMP: Borradores de respuesta / Alta automática de incidencias
+E: EJEMPLO FICTICIO: «No me ha llegado el pedido y ya lo he pagado» entra como queja urgente y va a logística, no a contabilidad.
+N: 5,3,4,4,2,3
+@COR-02|Borradores de respuesta para consultas repetidas|todos|IA (LLM), RAG, Power Automate|02-correos
+P: Se redacta veinte veces la misma respuesta sobre horarios, plazos o documentación.
+M: Se busca un correo antiguo, se copia y se adapta, a veces con datos caducados.
+A: Se prepara un borrador a partir de respuestas aprobadas, citando la fuente, para revisar y enviar.
+F: i:Consulta reconocida / p:Buscar contenido aprobado / p:Redactar borrador con datos del caso / h:Revisar, ajustar y enviar / f:Respuesta archivada en el hilo
+H: Modelo de lenguaje / Base de respuestas aprobadas / Cliente de correo
+RQ: Respuestas modelo revisadas y fechadas / Persona propietaria de cada tema
+IN: Correo del cliente / Fichas de respuesta
+OUT: Borrador en la carpeta del agente / Temas sin ficha detectados
+V: Ningún borrador sale sin clic humano / Cada dato de plazo o precio procede de una ficha vigente / Nombre del destinatario coincide con el del hilo
+EX: Consulta fuera de las fichas / Cliente enfadado que requiere llamada / Petición que implica un compromiso económico
+HU: El agente revisa y envía; puede descartar el borrador y contestar a su manera.
+RI: Enviar información desactualizada con apariencia correcta / Aprobar borradores sin leerlos
+C: 2400,4800,15,60
+D: 10,20
+HY: 300,6,2,19
+IND: Borradores enviados sin cambios / Minutos por respuesta / Fichas caducadas
+AMP: Versiones en inglés o catalán con revisión / Sugerencia de fichas nuevas
+E: EJEMPLO FICTICIO: ante «¿qué documentos llevo a la matrícula?», el borrador cita la ficha de secretaría actualizada en septiembre.
+N: 5,2,4,3,3,3
+@COR-03|Archivo de correos y adjuntos en el expediente|despachos-profesionales,gestorias,asesorias-fiscales-laborales,seguros,constructoras,inmobiliarias|Power Automate, API, Python|-
+P: La documentación de cada asunto queda dispersa en bandejas personales.
+M: Cada profesional arrastra, cuando se acuerda, correos y adjuntos a la carpeta del expediente.
+A: El correo se vincula al expediente por referencia o remitente y se guarda con sus adjuntos.
+F: i:Correo enviado o recibido / p:Identificar referencia de expediente / o:Comprobar permisos del expediente / h:Asignar los no identificados / f:Copia y adjuntos en el expediente
+H: Microsoft Graph / SharePoint o gestor documental / Power Automate
+RQ: Referencia única por expediente / Política sobre correo personal y confidencial
+IN: Mensajes y adjuntos / Lista de expedientes abiertos
+OUT: Expediente completo y ordenado / Lista de correos sin asignar
+V: Remitente relacionado con las partes del expediente / Sin duplicar el mismo mensaje / Asunto marcado como privado excluido
+EX: Cliente con varios asuntos abiertos / Adjunto cifrado / Correo que menciona a un tercero ajeno
+HU: El responsable del expediente confirma asignaciones dudosas y qué es confidencial.
+RI: Archivar información protegida en un expediente equivocado / Acceso de personal no autorizado
+C: 2500,5300,0,30
+D: 10,22
+HY: 600,1.5,0.3,24
+IND: Correos asignados sin intervención / Incidencias de documento no encontrado
+AMP: Cronología automática del asunto / Aviso de plazos mencionados
+E: EJEMPLO FICTICIO: el correo con «EXP-2026-117» en el asunto se guarda con su escritura adjunta en ese expediente.
+N: 5,3,4,3,3,4
+@COR-04|Seguimiento de correos sin respuesta|todos|Power Automate, Make, Zapier|-
+P: Propuestas y peticiones de documentación se quedan sin contestar y nadie insiste.
+M: Se marcan con una bandera que acaba perdiéndose entre otras.
+A: Si no hay respuesta en el plazo fijado, se avisa al remitente interno y se le propone el recordatorio.
+F: i:Correo marcado para seguimiento / p:Vigilar respuestas en el hilo / o:Confirmar que no hubo contestación por otro canal / h:Decidir insistir, llamar o cerrar / f:Seguimiento cerrado
+H: Power Automate o Zapier / Correo corporativo
+RQ: Criterio de plazos por tipo de envío / Costumbre de marcar o categorizar
+IN: Correos enviados marcados
+OUT: Aviso interno con borrador / Cuadro de seguimientos vivos
+V: Respuestas automáticas de ausencia no cuentan como contestación / Un solo recordatorio activo por hilo
+EX: Respuesta desde otra dirección / Contacto que pide no ser insistido / Asunto resuelto por teléfono
+HU: El remitente decide si envía el recordatorio.
+RI: Insistir a quien ya respondió / Parecer un envío masivo
+C: 1900,2500,9,25
+D: 4,8
+HY: 120,4,1,20
+IND: Envíos con respuesta / Días hasta cierre del seguimiento
+AMP: Plazos distintos por cliente / Resumen semanal por persona
+E: EJEMPLO FICTICIO: cinco días después de pedir el DNI a un comprador, la agente recibe el aviso con el texto preparado.
+N: 5,3,4,4,1,1
+@COR-05|Comunicaciones segmentadas de servicio a clientes|academias,centros-educativos,administradores-fincas,clinicas,gestorias,hoteles|Make, API, Excel|-
+P: Avisos de cambios, cortes o plazos se envían con copia oculta desde listas desactualizadas.
+M: Se juntan direcciones de varias hojas, se pegan en el correo y se cruzan los dedos.
+A: Se envían avisos personalizados al segmento correcto desde la base única, con registro de entrega.
+F: i:Aviso redactado / p:Seleccionar segmento por criterios / o:Excluir bajas y direcciones erróneas / h:Aprobar texto y destinatarios / p:Enviar por lotes / f:Informe de entregas y rebotes
+H: Plataforma de envío transaccional / Base de contactos / Make
+RQ: Base de contactos con finalidad y base jurídica anotadas / Dominio con SPF y DKIM configurados
+IN: Texto del aviso / Criterios de segmento
+OUT: Envíos individuales / Lista de rebotes a corregir
+V: Ningún destinatario visible para otros / Recuento del segmento dentro de lo esperado / Campos de personalización sin vacíos
+EX: Dos tutores del mismo alumno / Vecino que pide solo correo postal / Cuota de envío del proveedor alcanzada
+HU: El responsable aprueba cada envío masivo.
+RI: Enviar datos de un grupo a otro / Usar contactos de servicio para publicidad sin base
+C: 1900,3600,10,40
+D: 6,14
+HY: 16,45,10,20
+IND: Tasa de rebote / Llamadas posteriores pidiendo la misma información
+AMP: SMS para avisos urgentes / Confirmación de lectura voluntaria
+E: EJEMPLO FICTICIO: el corte de agua llega solo a los 34 propietarios del portal B, sin copia visible.
+N: 3,3,4,4,2,3
+@COR-06|Extracción de pedidos recibidos por correo|distribuidores,industria,comercios,restaurantes,transporte,logistica|IA (LLM), OCR, API|02-correos
+P: Los clientes piden en texto libre o con hojas adjuntas y alguien lo transcribe.
+M: Se lee el correo, se buscan las referencias y se teclea el pedido.
+A: Se propone el pedido estructurado con referencias casadas y se confirma antes de grabarlo.
+F: i:Correo de pedido / p:Extraer líneas, cantidades y fecha / p:Casar con referencias del catálogo / h:Confirmar líneas ambiguas / p:Grabar pedido / f:Acuse de recibo al cliente
+H: Modelo de lenguaje / Catálogo de artículos / API del programa de gestión
+RQ: Catálogo con sinónimos habituales / Clientes identificables por dirección
+IN: Cuerpo del correo y adjuntos / Catálogo y tarifas
+OUT: Pedido en borrador / Acuse con líneas interpretadas
+V: Cantidad dentro del rango habitual del cliente / Referencia activa y con precio / Fecha de entrega en día hábil
+EX: «Lo de siempre» sin detalle / Pedido modificado en una respuesta posterior / Unidad confundida entre cajas y unidades
+HU: Ventas confirma cantidades atípicas y referencias no casadas antes de grabar.
+RI: Servir un pedido mal interpretado / Aceptar pedidos de una dirección suplantada
+C: 4000,9000,15,70
+D: 15,30
+HY: 500,6,1.5,19
+IND: Líneas casadas a la primera / Devoluciones por error de pedido / Minutos por pedido
+AMP: Pedidos por mensajería / Sugerencia de reposición
+E: EJEMPLO FICTICIO: «mándame 20 de la caja mediana el jueves» se propone como CAJ-M, 20 cajas, con aviso porque suele pedir 2.
+N: 5,4,3,4,3,3
+@COR-07|Registro de notificaciones y plazos administrativos|gestorias,asesorias-fiscales-laborales,despachos-profesionales,administradores-fincas|Python, RPA, Power Automate|-
+P: Los avisos de sedes electrónicas y juzgados llegan por varios canales y un plazo perdido es grave.
+M: Alguien entra cada día a revisar buzones y anota los plazos en una agenda.
+A: Los avisos recibidos se registran con cliente y fecha límite propuesta, y se escalan si nadie los atiende.
+F: i:Aviso de notificación / p:Registrar organismo, cliente y fecha de puesta a disposición / h:Profesional confirma el plazo / p:Avisar en escalones / f:Plazo cerrado con justificante
+H: Correo de avisos / Agenda compartida / Power Automate
+RQ: Revisión jurídica de cómo se calculan los plazos / Responsable y sustituto por cliente
+IN: Correos de aviso / Documento descargado por persona autorizada
+OUT: Registro de plazos / Alertas escaladas
+V: Ningún aviso sin responsable / Fecha límite introducida por un profesional / Contraste diario con la sede por quien tenga acceso
+EX: Aviso que no llega al correo / Plazo en días hábiles con festivo local / Cliente sin apoderamiento
+HU: El profesional calcula o confirma cada plazo; la herramienta solo recuerda y escala.
+RI: Confiar en que si no hay correo no hay notificación / Custodia de certificados digitales
+C: 3200,6800,5,30
+D: 12,25
+HY: 150,6,2,26
+IND: Plazos atendidos en el último día / Avisos sin responsable
+AMP: Descarga asistida con certificado custodiado / Informe por cliente
+E: EJEMPLO FICTICIO: un requerimiento queda registrado el lunes; al no confirmarse en 24 h, el aviso sube al socio.
+N: 5,4,4,2,3,5
+@COR-08|Resumen diario de mensajes pendientes para dirección|todos|IA (LLM), n8n|12-informe-direccion
+P: Gerencia recibe decenas de hilos en copia y no distingue lo que requiere su decisión.
+M: Lee en diagonal por la noche y se le escapan peticiones.
+A: Un resumen matinal separa lo que pide decisión, lo informativo y lo vencido, con enlace a cada hilo.
+F: i:Hora programada / p:Reunir hilos del día anterior / p:Resumir y marcar peticiones de decisión / h:Revisar y actuar en el original / f:Lista de decisiones pendientes
+H: Modelo de lenguaje / API de correo / n8n
+RQ: Acuerdo sobre buzones incluidos / Contrato de encargo con el proveedor del modelo
+IN: Hilos de correo seleccionados
+OUT: Resumen con enlaces / Lista de decisiones abiertas
+V: Cada punto enlaza a su mensaje / Hilos confidenciales excluidos por etiqueta / Recuento de hilos procesados mostrado
+EX: Ironía o negativa mal interpretada / Decisión pedida dentro de un adjunto / Hilo larguísimo con cambios de tema
+HU: La persona lee el original antes de decidir; el resumen no responde a nadie.
+RI: Omitir un asunto crítico y dar sensación de control / Enviar contenido sensible a un servicio externo
+C: 1900,3300,15,45
+D: 6,12
+HY: 22,25,10,35
+IND: Decisiones atrasadas / Minutos diarios de lectura
+AMP: Inclusión de mensajería de equipo / Resumen semanal por proyecto
+E: EJEMPLO FICTICIO: de 70 correos, el resumen muestra 4 que piden aprobación y 1 con plazo hoy.
+N: 4,2,3,4,2,3
+@COR-09|Gestión de citas y reservas solicitadas por correo|clinicas,clinicas-dentales,talleres,concesionarios,academias,restaurantes|IA (LLM), API, Make|-
+P: Cuadrar una cita exige varios mensajes de ida y vuelta.
+M: Se consulta la agenda, se proponen huecos por correo y se apunta al confirmar.
+A: Se detecta la petición, se ofrecen huecos reales y la cita se crea al confirmar el cliente.
+F: i:Petición de cita / p:Identificar servicio y preferencia / p:Ofrecer huecos libres / h:Atender casos especiales / o:Comprobar que el hueco sigue libre / f:Cita creada y confirmada
+H: API de la agenda / Make / Modelo de lenguaje
+RQ: Agenda digital única / Duración por tipo de servicio
+IN: Correo de solicitud / Disponibilidad
+OUT: Propuesta de huecos / Cita en agenda / Confirmación
+V: Sin solapes de profesional o recurso / Antelación mínima respetada / Datos mínimos sin historial clínico en el correo
+EX: Urgencia descrita en el mensaje / Cita para un menor / Cliente que propone una hora fuera de horario
+HU: Recepción atiende urgencias, cambios complejos y cualquier dato sensible.
+RI: Tratar información de salud por un canal inadecuado / Doble reserva si la agenda no se sincroniza
+C: 2400,5300,12,50
+D: 10,20
+HY: 260,5,1,18
+IND: Mensajes por cita / Ausencias / Citas creadas fuera de horario
+AMP: Recordatorio previo / Lista de espera para huecos anulados
+E: EJEMPLO FICTICIO: «¿tenéis el viernes por la tarde para la revisión?» recibe dos huecos y la cita se crea al responder «el de las 17:30».
+N: 5,3,3,3,3,3

@@ -1,0 +1,220 @@
+@ATC-01|Registro único de incidencias desde cualquier canal|todos|Make, n8n, API|06-incidencias
+P: Las incidencias llegan por teléfono, correo y mensajería y se pierden entre canales.
+M: Quien atiende apunta en un papel o responde sin dejar constancia.
+A: Todos los canales crean un caso numerado con cliente, motivo, prioridad y responsable.
+F: i:Aviso por cualquier canal / p:Crear caso y buscar al cliente / o:Detectar caso abierto igual / h:Completar y confirmar prioridad / p:Enviar número de seguimiento / f:Caso en cola con plazo
+H: Sistema de tickets o tabla compartida / Formulario interno / Make o n8n
+RQ: Catálogo de motivos / Prioridades con plazos / Disciplina de registrar las llamadas
+IN: Correos, formularios y notas de llamada
+OUT: Caso numerado / Acuse al cliente / Panel de casos abiertos
+V: Cliente identificado o marcado como anónimo / Motivo dentro del catálogo / Un aviso repetido se une al caso existente
+EX: Cliente que escribe desde un correo personal / Incidencia que afecta a muchos a la vez / Aviso que en realidad es una venta
+HU: El agente fija la prioridad final y es dueño de la respuesta.
+RI: Dar por registrado lo que se habló sin anotar / Acumular datos personales innecesarios en las notas
+C: 2100,4500,10,60
+D: 8,18
+HY: 250,6,2,19
+IND: Casos sin responsable / Tiempo de resolución por motivo / Reaperturas
+AMP: Encuesta al cierre / Análisis mensual de causas
+E: EJEMPLO FICTICIO: la llamada sobre una caldera y el correo posterior del mismo vecino quedan en el caso INC-0214.
+N: 5,4,4,4,2,3
+@ATC-02|Priorización y escalado por plazos de servicio|mantenimiento,administradores-fincas,servicios-profesionales,industria,hoteles,logistica|n8n, Power Automate, API|06-incidencias
+P: Lo urgente compite con lo trivial y el incumplimiento se descubre cuando el cliente protesta.
+M: El responsable repasa la lista por la mañana y reordena a ojo.
+A: Cada caso calcula su vencimiento según contrato y avisa antes de incumplir.
+F: i:Caso creado o actualizado / p:Calcular plazo según contrato y horario / p:Vigilar tiempo restante / h:Responsable reasigna o negocia / f:Caso cerrado dentro o fuera de plazo
+H: Sistema de tickets / n8n / Calendario laboral
+RQ: Plazos pactados por tipo de cliente / Calendario con festivos
+IN: Casos abiertos / Condiciones de servicio
+OUT: Avisos al 50 % y 80 % del plazo / Informe de cumplimiento
+V: Plazo calculado en horario laborable / Pausa solo con motivo registrado / Prioridad alta nunca sin persona asignada
+EX: Esperando respuesta del cliente / Emergencia fuera de horario / Contrato sin plazo definido
+HU: El responsable de servicio decide reasignaciones y excepciones de plazo.
+RI: Pausar casos para maquillar el cumplimiento / Fatiga de alertas
+C: 1900,3900,0,30
+D: 8,15
+HY: 300,2,0.3,22
+IND: Cumplimiento de plazo / Casos vencidos abiertos / Escalados por semana
+AMP: Guardias rotativas / Informe por cliente
+E: EJEMPLO FICTICIO: una fuga en garaje vence en 4 horas; a las 2 sin técnico asignado, avisa al coordinador.
+N: 5,4,4,4,2,3
+@ATC-03|Asistente web de preguntas frecuentes con derivación|ecommerce,hoteles,academias,clinicas,comercios,transporte|IA (LLM), RAG, API|07-asistente-documental
+P: El equipo repite por teléfono información que ya está en la web y fuera de horario nadie responde.
+M: Se contesta cada llamada o mensaje, interrumpiendo otras tareas.
+A: Un asistente responde solo con contenido aprobado, muestra la fuente y pasa a una persona cuando no sabe.
+F: i:Pregunta del visitante / p:Buscar en contenido aprobado / o:Comprobar que hay fuente suficiente / p:Responder citando la fuente / h:Atender la conversación derivada / f:Conversación registrada
+H: Modelo de lenguaje / Índice de documentos / Widget web
+RQ: Contenidos revisados / Aviso visible de que es un asistente automático / Canal humano disponible
+IN: Preguntas / Documentación pública de la empresa
+OUT: Respuestas con enlace / Derivaciones con resumen / Lista de preguntas sin respuesta
+V: Sin fuente no hay respuesta / No recoger datos sensibles en el chat / Temas excluidos declarados
+EX: Consulta sobre un caso personal / Intento de sacar instrucciones internas / Pregunta fuera del negocio
+HU: Una persona atiende las derivaciones y revisa cada semana las respuestas erróneas.
+RI: Respuesta inventada que el cliente tome como compromiso / No informar de que habla con una máquina
+C: 4000,8300,25,120
+D: 15,30
+HY: 600,4,0.8,19
+IND: Conversaciones resueltas sin derivar y confirmadas / Preguntas sin contenido / Valoración de usuarios
+AMP: Consulta del estado de un pedido autenticado / Idiomas adicionales
+E: EJEMPLO FICTICIO: a las 23:00 un huésped pregunta por la entrada tardía y recibe la política con enlace; una alergia alimentaria grave se deriva.
+N: 5,3,4,3,3,3
+@ATC-04|Consulta automática del estado de pedidos y envíos|ecommerce,distribuidores,transporte,comercios,logistica|API, Make, Zapier|-
+P: La pregunta «¿dónde está mi pedido?» satura el teléfono en campañas.
+M: Se busca el pedido, se entra en la web del transportista y se copia el estado.
+A: El cliente consulta con número y correo o recibe avisos en cada hito.
+F: i:Consulta o cambio de estado / o:Verificar identidad con dos datos / p:Leer estado del transportista / p:Responder o notificar / h:Gestionar envíos atascados / f:Estado comunicado
+H: API del transportista / Tienda o ERP / Make
+RQ: Transportista con API o webhooks / Número de seguimiento guardado en el pedido
+IN: Número de pedido / Eventos de transporte
+OUT: Mensaje de estado / Alerta de envío sin movimiento
+V: Pedido asociado al correo que consulta / Estado traducido de una tabla conocida / Sin movimiento en 48 h genera alerta
+EX: Envío partido en dos bultos / Dirección incorrecta / Estado nuevo no previsto del transportista
+HU: Atención al cliente actúa en retrasos y extravíos.
+RI: Mostrar dirección de entrega a un tercero / Informar «entregado» cuando no lo está
+C: 1900,4500,10,45
+D: 8,18
+HY: 450,4,0.5,18
+IND: Consultas sobre envíos / Retrasos avisados antes de la queja
+AMP: Autogestión de cambio de entrega / Encuesta de recepción
+E: EJEMPLO FICTICIO: un paquete lleva dos días en plataforma; el equipo llama al transportista antes que el cliente escriba.
+N: 5,2,5,3,2,2
+@ATC-05|Gestión de devoluciones y cambios|ecommerce,comercios,distribuidores|API, Make, n8n|-
+P: Cada devolución requiere varios correos, comprobaciones y un reembolso que se demora.
+M: Se comprueba la compra, se envía la etiqueta por correo y se anota el reembolso aparte.
+A: El cliente solicita en un formulario, se aplican las reglas de plazo y se sigue el paquete hasta la revisión.
+F: i:Solicitud de devolución / o:Comprobar plazo y artículo / p:Generar etiqueta e instrucciones / h:Revisar estado del producto recibido / p:Ordenar reembolso o cambio / f:Cliente informado
+H: Formulario / Plataforma de comercio / API de transporte y pagos
+RQ: Política de devoluciones ajustada a la normativa de consumo / Motivos tipificados
+IN: Pedido, artículo y motivo
+OUT: Etiqueta / Ficha de devolución / Reembolso solicitado
+V: Plazo legal o comercial aplicable / Importe no superior a lo pagado / Un reembolso por línea
+EX: Producto personalizado excluido / Llega dañado por transporte / Pago contra reembolso
+HU: Almacén valida el producto y una persona autoriza el reembolso fuera de regla.
+RI: Negar un derecho del consumidor por una regla mal puesta / Reembolso duplicado
+C: 2400,5300,10,40
+D: 10,20
+HY: 120,15,5,18
+IND: Días hasta el reembolso / Motivos principales / Devoluciones con contacto adicional
+AMP: Cambio por otra talla en el mismo paso / Informe de defectos a proveedor
+E: EJEMPLO FICTICIO: talla incorrecta dentro de plazo: etiqueta inmediata; el reembolso sale cuando almacén marca «apto».
+N: 4,3,4,4,3,3
+@ATC-06|Encuestas de satisfacción con alerta de casos negativos|todos|Zapier, Make, Excel|-
+P: Las quejas se conocen por una reseña pública cuando ya no hay margen.
+M: No se pregunta, o se envía una encuesta anual que nadie analiza.
+A: Tras cada servicio se envía una pregunta breve y las valoraciones bajas avisan al responsable.
+F: i:Servicio cerrado / p:Enviar encuesta de dos preguntas / o:Respetar frecuencia máxima por cliente / h:Llamar ante valoración baja / f:Resultado agregado mensual
+H: Herramienta de formularios / Zapier o Make / Hoja de resultados
+RQ: Evento claro de servicio finalizado / Responsable de recuperar clientes
+IN: Cierre de servicio / Respuesta del cliente
+OUT: Alerta inmediata / Tendencia por servicio
+V: Una encuesta cada 90 días como máximo / Sin condicionar ni filtrar reseñas públicas / Respuesta vinculada al servicio
+EX: Cliente que responde con datos sensibles / Valoración baja por precio / Servicio anulado
+HU: El responsable contacta y decide la compensación.
+RI: Muestras pequeñas tratadas como tendencia / Usar la respuesta para señalar a un empleado sin contexto
+C: 1900,2600,0,30
+D: 4,9
+HY: 100,4,0.5,19
+IND: Tasa de respuesta / Casos recuperados / Motivos de queja
+AMP: Análisis de comentarios abiertos con revisión / Comparación por sede
+E: EJEMPLO FICTICIO: un 2 sobre 5 tras una reparación genera una llamada el mismo día.
+N: 5,3,5,4,1,1
+@ATC-07|Transcripción y resumen de llamadas en la ficha|servicios-profesionales,seguros,mantenimiento,concesionarios,inmobiliarias|IA (LLM), API|-
+P: Lo hablado no queda escrito y el compañero siguiente pregunta todo otra vez.
+M: El agente anota de memoria al colgar, si no entra otra llamada.
+A: Con aviso previo, se transcribe y se propone un resumen con compromisos para validar.
+F: i:Llamada finalizada / o:Verificar que se informó de la grabación / p:Transcribir y resumir / h:Agente corrige y aprueba / f:Resumen y tareas en la ficha
+H: Centralita con API / Servicio de transcripción / CRM
+RQ: Información y base jurídica para grabar / Plazo de borrado del audio / Centralita exportable
+IN: Audio de la llamada
+OUT: Resumen validado / Tareas con fecha
+V: Audio borrado al vencer el plazo / Importes y fechas resaltados para verificar / Sin análisis de emociones ni evaluación del empleado
+EX: Mala calidad de audio / Interlocutor que se opone a la grabación / Datos de salud dichos espontáneamente
+HU: El agente aprueba el resumen antes de que forme parte del expediente.
+RI: Grabar sin informar / Cifras mal transcritas dadas por buenas
+C: 3200,6800,20,110
+D: 12,25
+HY: 350,5,1.5,20
+IND: Llamadas con nota / Minutos de documentación / Compromisos cumplidos
+AMP: Detección de temas recurrentes / Borrador de correo de confirmación
+E: EJEMPLO FICTICIO: el resumen recoge «enviar presupuesto antes del jueves» y crea la tarea tras revisarlo Pablo.
+N: 5,3,3,2,3,4
+@ATC-08|Recordatorio y confirmación de citas|clinicas,clinicas-dentales,talleres,concesionarios,academias,restaurantes,servicios-profesionales|Make, Zapier, API|-
+P: Las ausencias sin aviso dejan huecos vacíos que no se pueden recuperar.
+M: Recepción llama la víspera a quien le da tiempo.
+A: Se envía recordatorio con confirmar o cambiar, y los huecos liberados quedan a la vista.
+F: i:Cita a 48 horas / p:Enviar recordatorio con respuesta / o:Procesar confirmación o cancelación / h:Llamar a quien no responde en casos clave / f:Agenda actualizada
+H: Agenda con API / Pasarela de SMS o mensajería autorizada / Make
+RQ: Consentimiento o base para el canal / Teléfonos correctos
+IN: Citas / Preferencia de canal
+OUT: Recordatorios / Estado confirmado / Huecos liberados
+V: Sin detalles del tratamiento en el mensaje / Solo en horario razonable / No reenviar tras confirmar
+EX: Cita creada el mismo día / Número erróneo / Respuesta con una pregunta libre
+HU: Recepción decide a quién llamar y cómo cubrir el hueco.
+RI: Revelar el motivo de la cita en una pantalla bloqueada / Costes de mensajería no previstos
+C: 1900,3300,10,60
+D: 6,12
+HY: 400,2,0.3,18
+IND: Porcentaje de ausencias / Huecos recubiertos / Confirmaciones sin llamada
+AMP: Lista de espera automática / Instrucciones previas genéricas
+E: EJEMPLO FICTICIO: «Mañana 10:15 en el centro. Responde 1 para confirmar o 2 para cambiar», sin mencionar el tratamiento.
+N: 5,4,5,4,2,2
+@ATC-09|Base de conocimiento alimentada por casos resueltos|servicios-profesionales,mantenimiento,industria,ecommerce,hoteles|IA (LLM), RAG|07-asistente-documental
+P: La solución de un problema vive en la cabeza de quien lo resolvió.
+M: Se pregunta al compañero veterano o se rehace la investigación.
+A: De los casos cerrados se proponen artículos que un revisor publica en una base consultable.
+F: i:Caso cerrado marcado como reutilizable / p:Redactar borrador sin datos personales / h:Experto revisa y publica / p:Indexar para búsqueda / f:Artículo disponible con fecha de revisión
+H: Sistema de tickets / Modelo de lenguaje / Wiki o gestor documental
+RQ: Casos con descripción de la solución / Revisor designado
+IN: Historial de casos
+OUT: Artículos revisados / Aviso de artículos caducados
+V: Datos personales eliminados antes de publicar / Cada artículo con propietario y fecha / Sin duplicar artículos del mismo problema
+EX: Solución provisional que no debe difundirse / Dos soluciones contradictorias / Producto descatalogado
+HU: Un experto aprueba cada artículo.
+RI: Difundir un arreglo incorrecto o peligroso / Base que envejece sin mantenimiento
+C: 3200,6800,15,60
+D: 12,25
+HY: 80,20,6,23
+IND: Consultas resueltas con artículo / Artículos revisados en plazo
+AMP: Sugerencia de artículo al abrir un caso / Publicación parcial para clientes
+E: EJEMPLO FICTICIO: el «error E04» de una máquina de vacío pasa a ser un artículo con tres comprobaciones.
+N: 4,3,3,3,3,2
+@ATC-10|Acuse de recibo y expectativas de respuesta|todos|Zapier, Make, Power Automate|11-formularios
+P: Quien escribe no sabe si ha llegado y vuelve a llamar o reenvía.
+M: Nadie confirma la recepción hasta que se responde de verdad.
+A: Cada solicitud recibe confirmación con referencia, plazo real y canal para urgencias.
+F: i:Formulario o correo nuevo / o:Descartar respuestas automáticas y correo masivo / p:Enviar acuse con referencia / h:Responder dentro del plazo anunciado / f:Solicitud atendida
+H: Zapier o Power Automate / Formulario web / Registro de solicitudes
+RQ: Plazos que la empresa pueda cumplir / Texto aprobado
+IN: Solicitud entrante
+OUT: Acuse / Registro con hora de entrada
+V: No responder a direcciones no-reply / Máximo un acuse por hilo / Plazo ajustado a festivos
+EX: Bucle entre dos autorrespuestas / Envío en fin de semana / Dirección mal escrita en el formulario
+HU: La respuesta de fondo es siempre de una persona.
+RI: Prometer un plazo que no se cumple / Confirmar a direcciones de spam
+C: 1900,2500,0,15
+D: 3,6
+HY: 300,1.5,0.1,18
+IND: Reenvíos y llamadas de comprobación / Cumplimiento del plazo anunciado
+AMP: Contenido útil según el motivo / Aviso de cierre de vacaciones
+E: EJEMPLO FICTICIO: «Hemos recibido tu solicitud R-3021. Respondemos antes del martes».
+N: 5,2,5,5,1,1
+@ATC-11|Gestión de reclamaciones formales con expediente|seguros,hoteles,comercios,transporte,clinicas,concesionarios|n8n, Power Automate, API|06-incidencias
+P: Las hojas de reclamaciones y quejas formales tienen plazos legales y se gestionan como un correo más.
+M: Se archiva el papel y alguien intenta recordar la fecha límite.
+A: Cada reclamación abre expediente con plazos, documentación, responsable y respuesta aprobada.
+F: i:Reclamación recibida / p:Abrir expediente y fechas límite / p:Recabar documentación interna / h:Redactar y aprobar la respuesta / f:Respuesta enviada con justificante
+H: Gestor de expedientes / n8n o Power Automate / Firma y envío certificado
+RQ: Plazos y procedimiento validados por asesoría jurídica / Responsable con autoridad
+IN: Escrito de reclamación / Contratos, partes y facturas
+OUT: Expediente completo / Alertas de plazo / Respuesta registrada
+V: Fecha de entrada acreditada / Plazo asignado según tipo / Respuesta firmada por persona autorizada
+EX: Reclamación que llega a la sede equivocada / Solicitud de ejercicio de derechos mezclada / Posible parte al seguro
+HU: El responsable decide el fondo y firma; no hay respuestas automáticas a reclamaciones.
+RI: Superar un plazo legal / Reconocer responsabilidad sin revisión
+C: 2400,5300,0,30
+D: 10,20
+HY: 25,45,15,24
+IND: Expedientes respondidos en plazo / Días medios / Reclamaciones repetidas por causa
+AMP: Plantillas revisadas por tipo / Informe anual de reclamaciones
+E: EJEMPLO FICTICIO: un daño en equipaje abre expediente, pide el parte a recepción y avisa a cinco días del límite.
+N: 3,3,4,3,3,4

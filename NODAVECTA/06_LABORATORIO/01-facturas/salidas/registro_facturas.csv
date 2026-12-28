@@ -1,0 +1,5 @@
+﻿fecha;numero;emisor;nif;base;tipo;cuota;total;fichero;revisada
+2026-12-02;PS-2026-0412;Papelería Ejemplo Sur, S.L.;B10000016;225,0;21;47,25;272,25;fra_papeleria_0412.pdf;no
+2026-12-05;LN/118;Limpiezas Ficticias Norte, S.L.;B10000024;380,0;21;79,8;459,8;fra_limpieza_118.pdf;no
+2026-12-09;SI-77;Servidores Inventados, S.A.;A10000032;156,0;21;32,76;188,76;fra_hosting_77.pdf;no
+2026-12-11;AM-2201;Aguas de Muestra, S.L.;B10000040;63,4;10;6,34;69,74;fra_agua_2201.pdf;no

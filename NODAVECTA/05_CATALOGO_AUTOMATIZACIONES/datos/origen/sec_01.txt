@@ -1,0 +1,90 @@
+@gestorias|Gestorías administrativas|si
+R: Despachos que tramitan para terceros contabilidad, vehículos, extranjería y gestiones ante la Administración, con picos ligados a plazos.
+PR: Perseguir documentación cliente a cliente cada trimestre / Teclear facturas de muchas carteras con criterios distintos / Portales oficiales y de compañías sin API que obligan a repetir pasos / Notificaciones y vencimientos repartidos entre varias bandejas
+OP: Lista de pendientes por cliente con subida segura / Lectura de facturas y propuesta de cuenta según precedentes / Robot acotado para portales sin integración / Registro único de avisos con responsable
+AU: ADM-11 IAA-12 ADM-01 ADM-15 COR-07 IAA-09 INT-02 INT-11 COR-03
+PV: Dedicar el cierre a revisar y asesorar en lugar de perseguir y teclear.
+DE: 01-facturas 11-formularios 09-conciliacion
+MC: Menos correos para pedir papeles y el expediente de cada cliente a la vista antes de que empiece la campaña.
+AE: Con 90 carteras, pasar de 18 a 5 minutos de seguimiento por cliente y periodo libera unas 20 horas en cada ciclo; es una hipótesis que se mide en las dos primeras semanas.
+LI: Deber de confidencialidad y secreto profesional sobre la documentación de clientes / Contrato de encargo de tratamiento con cada proveedor tecnológico / La presentación de modelos y trámites la decide y firma el profesional / Uso de certificados digitales solo con apoderamiento y custodia controlada
+@asesorias-fiscales-laborales|Asesorías fiscales y laborales|si
+R: Firmas que llevan impuestos, contabilidad y nóminas de pymes y autónomos, con responsabilidad directa sobre plazos y cálculos.
+PR: Incidencias de nómina que llegan tarde y en formatos dispares / Cuadres de IVA y retenciones rehechos a mano / Cambios normativos que hay que detectar a tiempo / Requerimientos con plazo corto
+OP: Plantilla validada de variables de nómina / Hoja de cuadre automática antes de liquidar / Boletín interno de fuentes oficiales / Escalado de notificaciones sin confirmar
+AU: RRH-10 ADM-15 COR-07 ADM-11 IAA-12 MKT-10 DAT-04 ADM-01
+PV: Menos riesgo de error en los días de cierre y más tiempo para explicar números al cliente.
+DE: 09-conciliacion 01-facturas 04-informes-excel
+MC: Que las incidencias lleguen completas y los descuadres aparezcan antes de presentar, no después.
+AE: Evitar unas pocas declaraciones complementarias y nóminas rectificadas al año suele pesar tanto como las horas ahorradas; conviene contar ambas cosas por separado.
+LI: Secreto profesional y categorías especiales de datos en nóminas (salud, afiliación) / Las reglas fiscales y laborales las valida un técnico y se revisan con cada cambio normativo / Ninguna presentación ante organismos se automatiza sin aprobación / Trazabilidad de quién validó cada cálculo
+@despachos-profesionales|Despachos de abogados y otros despachos|si
+R: Bufetes, notarías colaboradoras, arquitectos e ingenierías que trabajan por expediente y facturan su tiempo.
+PR: Correos y adjuntos fuera del expediente / Plazos anotados a mano / Contratos revisados con prisa / Tiempo trabajado que no llega a facturarse
+OP: Vinculación de correo a expediente / Registro y escalado de plazos / Contraste de contratos con lista propia / Margen por asunto
+AU: COR-03 COR-07 IAA-04 IAA-01 DAT-11 INT-08 VEN-10 IAA-02
+PV: Expedientes completos y plazos visibles sin delegar el criterio profesional.
+DE: 07-asistente-documental 15-agente 02-correos
+MC: Cada documento en su asunto y cada plazo con nombre y apellidos.
+AE: Recuperar 2 horas facturables por profesional y mes, en un despacho de cuatro personas, puede cubrir el coste de un piloto en menos de un año; depende de cuánto de ese tiempo se facture de verdad.
+LI: Secreto profesional: hay que decidir qué documentos pueden salir a servicios externos y cuáles no / Conflictos de interés y muros de información entre asuntos / La valoración jurídica y el cómputo de plazos son del profesional / Proveedores de IA sin entrenamiento con los datos y con ubicación conocida
+@inmobiliarias|Inmobiliarias|no
+R: Agencias de compraventa y alquiler que compiten por responder antes y mantener la cartera al día.
+PR: Solicitudes de portales contestadas tarde / Demandas que no se cruzan con nuevas captaciones / Hojas de visita y contratos en papel / Anuncios desactualizados
+OP: Respuesta inicial inmediata con visita propuesta / Cruce de demandas y altas / Firma electrónica de documentos / Publicación desde una única ficha
+AU: VEN-11 VEN-12 INT-06 MKT-09 COR-03 IAA-04 ADM-18 VEN-01
+PV: Contestar en minutos y no perder a quien ya preguntó.
+DE: 08-crm 02-correos 14-aprobaciones
+MC: El comprador que escribe a las diez de la noche recibe respuesta y hora de visita.
+AE: Si la automatización permite atender una sola operación más al año, la comisión puede superar la inversión de un piloto; es un escenario posible, no una promesa.
+LI: Prohibido filtrar o priorizar interesados por características personales / Documentación de solvencia e identidad con acceso restringido y plazo de borrado / Obligaciones de prevención del blanqueo que debe verificar una persona / Condiciones de uso de cada portal
+@clinicas|Clínicas y centros sanitarios|si
+R: Consultas médicas, fisioterapia, psicología y diagnóstico, con agenda intensa y datos especialmente protegidos.
+PR: Teléfono saturado para citas / Ausencias sin aviso / Formularios en papel transcritos / Reseñas sin responder
+OP: Recordatorios sin datos clínicos / Cita a partir de la solicitud / Formularios digitales verificados / Registro de caducidades y certificados
+AU: ATC-08 COR-09 IAA-05 RRH-08 ATC-11 MKT-05 OPE-09 INT-07
+PV: Recepción atiende a quien tiene delante; la agenda se confirma sola dentro de límites claros.
+DE: 11-formularios 10-tareas-admin 14-aprobaciones
+MC: Menos huecos vacíos y menos llamadas, sin que el motivo de ninguna visita salga de la historia clínica.
+AE: Con 400 citas al mes, reducir las ausencias unos pocos puntos puede recuperar varias consultas semanales; hay que medir la tasa actual antes de estimar.
+LI: Datos de salud: categoría especial que exige base jurídica, medidas reforzadas y normalmente evaluación de impacto / Secreto profesional de todo el personal / Ninguna decisión clínica ni triaje automático; las urgencias van a una persona / No enviar historiales a servicios de IA genéricos ni diagnósticos por mensajería
+@clinicas-dentales|Clínicas dentales|si
+R: Clínicas con varios gabinetes, tratamientos por fases, presupuestos y financiación.
+PR: Huecos por cancelaciones de última hora / Presupuestos de tratamiento sin seguimiento / Pacientes que no vuelven a revisión / Caja con varios medios de pago
+OP: Confirmación de cita y lista de espera / Seguimiento respetuoso de presupuestos / Aviso de revisión a quien lo autorizó / Cuadre diario
+AU: ATC-08 COR-09 VEN-09 VEN-04 DAT-08 ADM-09 MKT-05
+PV: Agenda más llena y presupuestos con seguimiento, sin convertir la consulta en un centro de llamadas.
+DE: 08-crm 09-conciliacion 03-presupuestos
+MC: El sillón vacío no se recupera; el recordatorio a tiempo sí se puede poner.
+AE: Una hora de gabinete vacía tiene un coste directo; basta anotar durante dos semanas las ausencias para calcular el caso propio.
+LI: Datos de salud y de menores con consentimiento del representante / Las comunicaciones de revisión requieren base válida y no deben revelar tratamientos / La publicidad sanitaria está regulada y varía por comunidad autónoma / El plan de tratamiento es siempre decisión del profesional
+@academias|Academias y centros de formación|no
+R: Centros de idiomas, oposiciones, refuerzo o formación profesional con matrículas y cuotas recurrentes.
+PR: Consultas repetidas en campaña de matrícula / Cuotas y remesas preparadas a mano / Avisos de cambios por grupos improvisados / Antiguos alumnos olvidados
+OP: Respuesta con fuente a preguntas frecuentes / Emisión de cuotas desde los contratos / Avisos segmentados / Secuencias según interés
+AU: ADM-08 ADM-09 COR-05 ATC-03 MKT-03 MKT-08 COR-02 VEN-09 DAT-06
+PV: Septiembre sin desbordamiento y cuotas sin sustos.
+DE: 02-correos 11-formularios 10-tareas-admin
+MC: Matrículas atendidas a tiempo y recibos que salen bien a la primera.
+AE: Con 140 cuotas mensuales, pasar de 5 minutos a menos de 1 por recibo ahorra unas 10 horas al mes y reduce devoluciones; la segunda parte depende de la calidad de los mandatos.
+LI: Menores: consentimiento de madres, padres o tutores y límite a lo necesario / Cuidado con imágenes en redes / Publicidad solo con base válida y baja sencilla / Las notas y evaluaciones no se deciden de forma automática
+@centros-educativos|Centros educativos|si
+R: Colegios, escuelas infantiles y centros concertados o privados con secretaría, familias y obligaciones administrativas.
+PR: Certificados y cartas uno a uno / Comunicados a familias con listas desactualizadas / Matrículas en papel / Preguntas internas de normativa y calendario
+OP: Generación verificada de documentos / Avisos por grupo sin exponer direcciones / Formularios de inscripción / Consulta interna con cita de la norma del centro
+AU: DAT-06 COR-05 MKT-08 ADM-09 ADM-08 RRH-09 IAA-09 INT-08
+PV: Secretaría con menos repetición y familias mejor informadas.
+DE: 11-formularios 07-asistente-documental 10-tareas-admin
+MC: Cada familia recibe lo suyo, y secretaría deja de rehacer el mismo certificado.
+AE: 95 certificados a 6 minutos son casi 10 horas; generados y revisados por muestreo quedan en una. El beneficio anual depende de cuántos lotes haya.
+LI: Datos de menores y, a veces, de salud o necesidades educativas: máxima restricción / Ninguna decisión sobre admisión, evaluación o disciplina de forma automática / El uso de IA en educación puede ser de alto riesgo según el Reglamento europeo y requiere análisis previo / Delegado de protección de datos cuando sea obligatorio
+@restaurantes|Restaurantes y hostelería|no
+R: Restaurantes, bares, catering y obradores con márgenes ajustados y personal en turnos.
+PR: Subidas de precio de compra que se notan tarde / Albaranes sin cotejar / Caja que no cuadra con plataformas / Reservas repartidas entre teléfono y apps
+OP: Escandallos vivos / Cruce de albarán, pedido y factura / Cierre por medio de pago / Disponibilidad única de reservas
+AU: OPE-11 ADM-14 DAT-08 OPE-10 OPE-06 OPE-01 MKT-05 RRH-10 DAT-10
+PV: Saber el margen de cada plato y cerrar el día sin calculadora.
+DE: 04-informes-excel 13-inventario 09-conciliacion
+MC: Antes de subir la carta, ver qué platos se han quedado sin margen.
+AE: Un punto de coste de materia prima sobre 400.000 € de ventas son 4.000 € al año; detectar desviaciones es la palanca, pero el resultado depende de actuar sobre ellas.
+LI: Información de alérgenos revisada siempre por una persona / Registros de higiene conforme al plan de autocontrol / Cobertura y uso de móviles en sala y cocina / Registro de jornada y turnos según convenio

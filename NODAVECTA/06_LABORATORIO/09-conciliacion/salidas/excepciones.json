@@ -1,0 +1,38 @@
+[
+ {
+  "id": "M005",
+  "motivo": "posible comisión bancaria",
+  "detalle": "INGRESO ACADEMIA IMAGINARIA · 747,00 € → propuesta F-105 (Academia Imaginaria, 750,00 €)",
+  "aprobable": true,
+  "huella": "45ba4b9850fc",
+  "datos": {
+   "movimiento": "INGRESO ACADEMIA IMAGINARIA",
+   "importe": 747.0,
+   "factura": "F-105"
+  }
+ },
+ {
+  "id": "M007",
+  "motivo": "cobro parcial",
+  "detalle": "TRANSPORTES PRUEBA A CUENTA F-107 · 1.000,00 € → propuesta F-107 (Transportes Prueba, 2.420,00 €)",
+  "aprobable": true,
+  "huella": "7e20cd5f4f22",
+  "datos": {
+   "movimiento": "TRANSPORTES PRUEBA A CUENTA F-107",
+   "importe": 1000.0,
+   "factura": "F-107"
+  }
+ },
+ {
+  "id": "M008",
+  "motivo": "mismo importe sin nombre ni referencia",
+  "detalle": "TRANSFERENCIA SIN DATOS · 242,00 € → propuesta F-108 (Óptica Ficticia, 242,00 €)",
+  "aprobable": true,
+  "huella": "0fab778382c0",
+  "datos": {
+   "movimiento": "TRANSFERENCIA SIN DATOS",
+   "importe": 242.0,
+   "factura": "F-108"
+  }
+ }
+]

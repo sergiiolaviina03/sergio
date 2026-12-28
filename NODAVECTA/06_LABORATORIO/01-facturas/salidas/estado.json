@@ -1,0 +1,58 @@
+{
+ "registro": {
+  "B10000040|am-2201": {
+   "fichero": "fra_agua_2201.pdf",
+   "fecha": "2026-12-11",
+   "numero": "AM-2201",
+   "emisor": "Aguas de Muestra, S.L.",
+   "nif": "B10000040",
+   "base": 63.4,
+   "tipo": 10,
+   "cuota": 6.34,
+   "total": 69.74,
+   "revisada": "no"
+  },
+  "A10000032|si-77": {
+   "fichero": "fra_hosting_77.pdf",
+   "fecha": "2026-12-09",
+   "numero": "SI-77",
+   "emisor": "Servidores Inventados, S.A.",
+   "nif": "A10000032",
+   "base": 156.0,
+   "tipo": 21,
+   "cuota": 32.76,
+   "total": 188.76,
+   "revisada": "no"
+  },
+  "B10000024|ln/118": {
+   "fichero": "fra_limpieza_118.pdf",
+   "fecha": "2026-12-05",
+   "numero": "LN/118",
+   "emisor": "Limpiezas Ficticias Norte, S.L.",
+   "nif": "B10000024",
+   "base": 380.0,
+   "tipo": 21,
+   "cuota": 79.8,
+   "total": 459.8,
+   "revisada": "no"
+  },
+  "B10000016|ps-2026-0412": {
+   "fichero": "fra_papeleria_0412.pdf",
+   "fecha": "2026-12-02",
+   "numero": "PS-2026-0412",
+   "emisor": "Papelería Ejemplo Sur, S.L.",
+   "nif": "B10000016",
+   "base": 225.0,
+   "tipo": 21,
+   "cuota": 47.25,
+   "total": 272.25,
+   "revisada": "no"
+  }
+ },
+ "hashes": {
+  "e8d636d545af27992dcce823083932712d65278dc9e21253ca13ee038d85cd3e": "B10000040|am-2201",
+  "2a2cce903fe59d670b654939755a5d1c1d1b3acb62def9b4cd26dc469935501f": "A10000032|si-77",
+  "9fefa5820a481bea5542c70554dc6c1a292971dfc782646ae547027d9a28dbb6": "B10000024|ln/118",
+  "9f07ec2c6296657e21842515dc8031e9219e11254c1483f633445738539c3ed9": "B10000016|ps-2026-0412"
+ }
+}

@@ -1,0 +1,12 @@
+{"ts": "2026-12-28T18:16:18.715+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "INFO", "paso": "inicio", "mensaje": "Ejecución iniciada"}
+{"ts": "2026-12-28T18:16:18.716+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "INFO", "paso": "alta", "mensaje": "W-1: aceptado"}
+{"ts": "2026-12-28T18:16:18.717+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "INFO", "paso": "alta", "mensaje": "W-2: aceptado"}
+{"ts": "2026-12-28T18:16:18.717+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "INFO", "paso": "idempotencia", "mensaje": "W-1: envío repetido, sin efecto"}
+{"ts": "2026-12-28T18:16:18.717+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "AVISO", "paso": "excepcion", "mensaje": "W-3: NIF/CIF no válido", "datos": {"id": "W-3"}}
+{"ts": "2026-12-28T18:16:18.717+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "INFO", "paso": "antispam", "mensaje": "W-4: descartado como robot"}
+{"ts": "2026-12-28T18:16:18.717+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "AVISO", "paso": "excepcion", "mensaje": "W-5: sin consentimiento de tratamiento de datos", "datos": {"id": "W-5"}}
+{"ts": "2026-12-28T18:16:18.717+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "AVISO", "paso": "excepcion", "mensaje": "W-6: email no válido", "datos": {"id": "W-6"}}
+{"ts": "2026-12-28T18:16:18.717+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "AVISO", "paso": "excepcion", "mensaje": "W-7: email no válido", "datos": {"id": "W-7"}}
+{"ts": "2026-12-28T18:16:18.717+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "AVISO", "paso": "excepcion", "mensaje": "W-2: mismo id de envío con contenido distinto", "datos": {"id": "W-2"}}
+{"ts": "2026-12-28T18:16:18.718+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "ERROR", "paso": "error", "mensaje": "línea 10: JSON mal formado", "datos": {"id": "línea 10", "tipo": null}}
+{"ts": "2026-12-28T18:16:18.718+00:00", "run": "535a4972", "demo": "11-formularios", "nivel": "INFO", "paso": "fin", "mensaje": "Ejecución terminada en 3 ms · 6 pendientes de revisión", "datos": {"ok": true}}

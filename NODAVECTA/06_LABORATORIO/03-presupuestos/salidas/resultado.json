@@ -1,0 +1,98 @@
+{
+ "mensaje": "5 solicitudes procesadas.",
+ "cifras": [
+  {
+   "n": "5",
+   "t": "solicitudes"
+  },
+  {
+   "n": "1",
+   "t": "presupuestos emitidos"
+  },
+  {
+   "n": "4",
+   "t": "a revisión humana"
+  }
+ ],
+ "tablas": [
+  {
+   "titulo": "Presupuestos",
+   "columnas": [
+    "Número / fichero",
+    "Cliente",
+    "Base imponible",
+    "Estado"
+   ],
+   "filas": [
+    [
+     "P-2026-0001",
+     "Academia Ejemplo, S.L.",
+     "1.614,00 €",
+     "PDF generado"
+    ],
+    [
+     "sol_002.txt",
+     "Clínica Muestra, S.L.",
+     "614,25 €",
+     "Pendiente de aprobación"
+    ],
+    [
+     "sol_003.txt",
+     "Logística Supuesta, S.A.",
+     "6.441,00 €",
+     "Pendiente de aprobación"
+    ],
+    [
+     "sol_004.txt",
+     "Gestoría Inventada",
+     "—",
+     "Concepto desconocido"
+    ],
+    [
+     "sol_005.txt",
+     "Sin Correo, S.L.",
+     "—",
+     "Incompleta"
+    ]
+   ]
+  },
+  {
+   "titulo": "Cómo se ha interpretado cada línea",
+   "columnas": [
+    "Presupuesto",
+    "Código",
+    "Concepto de tarifa",
+    "Cant.",
+    "Similitud"
+   ],
+   "filas": [
+    [
+     "P-2026-0001",
+     "SIL-01",
+     "Silla de oficina ergonómica",
+     "6",
+     "100%"
+    ],
+    [
+     "P-2026-0001",
+     "MES-02",
+     "Mesa de trabajo 160 cm",
+     "3",
+     "84%"
+    ],
+    [
+     "P-2026-0001",
+     "MON-04",
+     "Montaje por puesto",
+     "6",
+     "100%"
+    ]
+   ]
+  }
+ ],
+ "ok": true,
+ "run": "043ba670",
+ "ms": 17,
+ "pendientes": 4,
+ "errores": 0
+}

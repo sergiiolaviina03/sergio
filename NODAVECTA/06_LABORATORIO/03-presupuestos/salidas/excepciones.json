@@ -1,0 +1,40 @@
+[
+ {
+  "id": "sol_002.txt",
+  "motivo": "requiere aprobación de dirección",
+  "detalle": "margen -5% inferior al mínimo 30%",
+  "aprobable": true,
+  "huella": "03e1a26db27b",
+  "datos": {
+   "base": 614.25,
+   "descuento": 0.25
+  }
+ },
+ {
+  "id": "sol_003.txt",
+  "motivo": "requiere aprobación de dirección",
+  "detalle": "importe 6.441,00 € superior a 3.000,00 €",
+  "aprobable": true,
+  "huella": "2f5f59d0f9b4",
+  "datos": {
+   "base": 6441.0,
+   "descuento": 0.05
+  }
+ },
+ {
+  "id": "sol_004.txt",
+  "motivo": "concepto no encontrado en la tarifa o cantidad anómala",
+  "detalle": "«Fotocopiadora a color» ×1",
+  "aprobable": false,
+  "huella": "cf4c85a69a0d",
+  "datos": {}
+ },
+ {
+  "id": "sol_005.txt",
+  "motivo": "solicitud incompleta",
+  "detalle": "Falta: email",
+  "aprobable": false,
+  "huella": "0059044b2741",
+  "datos": {}
+ }
+]

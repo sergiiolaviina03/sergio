@@ -1,0 +1,260 @@
+@VEN-01|Captura de contactos web al CRM sin duplicados|todos|Zapier, Make, API|11-formularios
+P: Las solicitudes de la web llegan a un correo y tardan en entrar al CRM, si entran.
+M: Se copia el formulario en una hoja y se busca a ojo si el contacto ya existía.
+A: El formulario crea o actualiza el contacto, registra origen y consentimiento y avisa al comercial.
+F: i:Formulario enviado / o:Validar datos y antispam / p:Buscar por correo y teléfono / p:Crear o actualizar oportunidad / h:Comercial hace el primer contacto / f:Seguimiento con fecha
+H: Formulario web / Zapier o Make / CRM
+RQ: CRM con API / Casilla de información de protección de datos / Regla de asignación
+IN: Datos del formulario y campaña de origen
+OUT: Contacto y oportunidad / Aviso al comercial
+V: Correo con formato y dominio existente / Sin crear segundo contacto con mismo email / Consentimiento comercial separado del de la consulta
+EX: Envío repetido por doble clic / Proveedor que ofrece servicios por el formulario / Teléfono de empresa compartido
+HU: El comercial cualifica y llama.
+RI: Perder solicitudes si cae el conector sin alerta / Enviar publicidad sin consentimiento
+C: 1900,3000,9,35
+D: 5,10
+HY: 100,6,0.5,20
+IND: Tiempo hasta primer contacto / Contactos duplicados / Conversión por origen
+AMP: Enriquecimiento con datos públicos de empresa / Agenda de reunión autoservicio
+E: EJEMPLO FICTICIO: Elena vuelve a escribir desde otra campaña y se añade a su ficha, no se crea otra.
+N: 5,3,5,4,1,2
+@VEN-02|Deduplicación y saneado del CRM|todos|Python, API, Excel|05-duplicados
+P: El mismo cliente aparece tres veces y los informes comerciales no son fiables.
+M: Se fusionan fichas una a una cuando molestan.
+A: Se detectan grupos de duplicados, se propone la ficha maestra y se fusiona tras revisión.
+F: i:Exportación de contactos / p:Normalizar nombres, correos y teléfonos / p:Agrupar por similitud / h:Confirmar fusiones / o:Verificar recuentos y copia previa / f:CRM saneado
+H: Python / API del CRM / Hoja de revisión
+RQ: Copia de seguridad antes de fusionar / Regla sobre qué campo prevalece
+IN: Contactos, empresas y actividades
+OUT: Grupos propuestos / Registro de fusiones / Indicadores de calidad
+V: No perder actividades al fusionar / Homónimos con distinto NIF no se unen / Consentimientos conservados con el criterio más restrictivo
+EX: Filiales con nombre casi igual / Persona que cambia de empresa / Correos genéricos compartidos
+HU: Un responsable comercial aprueba cada grupo dudoso.
+RI: Fusión irreversible de clientes distintos / Reactivar un contacto que se había opuesto
+C: 1900,3600,0,20
+D: 6,14
+HY: 250,4,0.8,20
+IND: Porcentaje de duplicados / Fichas sin correo ni teléfono
+AMP: Prevención en el alta / Revisión trimestral programada
+E: EJEMPLO FICTICIO: «Hnos. Vega SL», «Hermanos Vega» y «H. Vega» con el mismo NIF quedan en una ficha.
+N: 2,4,3,4,2,3
+@VEN-03|Generación de presupuestos desde tarifa y plantilla|constructoras,talleres,mantenimiento,agencias-marketing,servicios-profesionales,industria,distribuidores|Python, API, Excel|03-presupuestos
+P: Cada presupuesto se monta copiando uno anterior, con precios viejos y horas de retraso.
+M: Se duplica un documento, se cambian datos y se calculan márgenes a mano.
+A: A partir de partidas elegidas se calcula el importe con la tarifa vigente y se genera el PDF para aprobar.
+F: i:Datos de la solicitud / p:Aplicar tarifa y descuentos vigentes / o:Comprobar margen mínimo / h:Revisar y aprobar / p:Generar PDF y enviar / f:Oportunidad con importe y caducidad
+H: Catálogo de partidas / Script Python o generador documental / CRM
+RQ: Tarifa única y mantenida / Plantilla aprobada con condiciones
+IN: Cliente, partidas y cantidades
+OUT: Presupuesto numerado / Registro en CRM
+V: Margen por encima del mínimo / Descuento dentro de la autorización del comercial / Fecha de validez presente
+EX: Partida fuera de catálogo / Obra que requiere visita / Cliente con tarifa especial
+HU: El comercial revisa alcance y precio antes de enviar.
+RI: Propagar un precio erróneo a muchas ofertas / Condiciones desactualizadas
+C: 2400,5700,0,30
+D: 10,20
+HY: 60,45,12,24
+IND: Horas hasta enviar oferta / Tasa de aceptación / Errores de precio
+AMP: Aceptación en línea / Conversión a pedido
+E: EJEMPLO FICTICIO: una reforma de baño con 14 partidas sale en PDF en minutos y avisa de que el margen baja del 22 %.
+N: 4,4,3,4,3,3
+@VEN-04|Seguimiento de presupuestos enviados|todos|Make, n8n, API|03-presupuestos
+P: Se envían ofertas y nadie vuelve a preguntar.
+M: El comercial revisa su bandeja cuando baja la actividad.
+A: Cada oferta genera tareas de seguimiento según importe y caduca con aviso.
+F: i:Presupuesto enviado / p:Programar hitos de seguimiento / o:Comprobar estado en CRM / h:Contactar y registrar respuesta / f:Ganado, perdido o caducado con motivo
+H: CRM / Make o n8n / Correo
+RQ: Estado de oferta actualizado / Motivos de pérdida definidos
+IN: Ofertas abiertas
+OUT: Tareas con fecha / Cuadro de oportunidades vivas
+V: Detener al registrar respuesta / Ninguna oferta abierta sin próxima acción / Motivo obligatorio al perder
+EX: Cliente que pide esperar al próximo año / Oferta revisada en varias versiones / Decisor que cambia
+HU: El comercial decide el mensaje y el momento.
+RI: Seguimientos mecánicos que molesten / Cuadro inflado con ofertas muertas
+C: 1900,3300,9,30
+D: 6,12
+HY: 80,8,2,22
+IND: Ofertas con seguimiento / Días hasta decisión / Motivos de pérdida
+AMP: Borrador de recordatorio / Previsión de ventas ponderada
+E: EJEMPLO FICTICIO: a los 4 días se crea la tarea de llamada; la oferta de 9.400 € recibe además aviso a gerencia.
+N: 5,3,4,4,2,2
+@VEN-05|Puntuación de oportunidades por reglas transparentes|servicios-profesionales,industria,distribuidores,agencias-marketing,seguros|Python, API, Excel|08-crm
+P: Se dedica el mismo tiempo a una consulta curiosa que a un proyecto viable.
+M: Se atiende por orden de llegada o por intuición.
+A: Reglas visibles puntúan encaje e interés de la empresa solicitante y ordenan la cola.
+F: i:Oportunidad nueva / p:Aplicar reglas de encaje e interés / p:Ordenar la cola y explicar la puntuación / h:Comercial confirma o corrige / f:Siguiente acción asignada
+H: CRM / Reglas en Python o en el propio CRM
+RQ: Criterios acordados con ventas / Histórico mínimo para contrastar
+IN: Sector, tamaño, necesidad y actividad de la oportunidad
+OUT: Puntuación con desglose / Cola priorizada
+V: Sin atributos personales sensibles / Cada punto explicable / Revisión trimestral frente a resultados
+EX: Datos incompletos / Gran cliente que no encaja en las reglas / Recomendación personal
+HU: El comercial puede saltarse el orden y anota por qué.
+RI: Descartar buenas oportunidades por reglas sesgadas / Aplicar perfiles a personas físicas sin base
+C: 1900,4500,0,20
+D: 8,18
+HY: 150,6,2,24
+IND: Conversión por tramo de puntuación / Tiempo en atender las prioritarias
+AMP: Ajuste de pesos con histórico / Alertas de reactivación
+E: EJEMPLO FICTICIO: una distribuidora con proceso claro y presupuesto suma 78 y pasa delante de una consulta genérica.
+N: 5,2,3,3,2,2
+@VEN-06|Actas y próximos pasos de reuniones comerciales|servicios-profesionales,agencias-marketing,industria,constructoras,seguros|IA (LLM), API|-
+P: Tras la reunión, los acuerdos quedan en notas sueltas y el seguimiento se enfría.
+M: Cada comercial redacta el resumen por la noche, o no lo hace.
+A: De las notas o la transcripción autorizada se propone acta, tareas y correo de confirmación.
+F: i:Notas o transcripción / p:Extraer acuerdos, dudas y fechas / h:Comercial corrige y aprueba / p:Crear tareas y borrador de correo / f:Acta en la oportunidad
+H: Modelo de lenguaje / CRM / Correo
+RQ: Consentimiento si se graba / Plantilla de acta
+IN: Notas del comercial o audio autorizado
+OUT: Acta / Tareas / Borrador de seguimiento
+V: Cada compromiso con responsable y fecha / Precios citados contrastados con tarifa / Nada se envía sin aprobación
+EX: Varias personas hablando a la vez / Acuerdo condicionado / Comentario confidencial que no debe constar
+HU: El comercial filtra y aprueba antes de guardar o enviar.
+RI: Atribuir compromisos no asumidos / Guardar grabaciones más de lo necesario
+C: 1900,4200,15,50
+D: 7,15
+HY: 60,20,6,26
+IND: Reuniones con acta en 24 h / Tareas cumplidas
+AMP: Actualización de fase de la oportunidad / Preguntas frecuentes detectadas
+E: EJEMPLO FICTICIO: de la nota «quiere demo, decide en marzo» salen la tarea de demo y la fecha de revisión.
+N: 4,2,3,3,2,2
+@VEN-07|Avisos de renovación y venta recurrente|seguros,mantenimiento,concesionarios,talleres,gestorias,agencias-marketing|Make, Python, API|08-crm
+P: Las renovaciones se preparan tarde y los clientes se van sin que nadie lo note.
+M: Se filtra una hoja por mes cuando alguien se acuerda.
+A: El sistema anticipa cada vencimiento, prepara el contexto del cliente y asigna la gestión.
+F: i:Vencimiento a 60 días / p:Reunir historial e incidencias / p:Asignar tarea y propuesta base / h:Gestor contacta y negocia / f:Renovado o baja con motivo
+H: CRM / Make / Programa sectorial
+RQ: Fechas de vencimiento fiables / Gestor por cliente
+IN: Contratos o pólizas / Incidencias
+OUT: Tarea con ficha de contexto / Previsión de renovaciones
+V: Excluir bajas ya comunicadas / Precio propuesto con tarifa vigente / Aviso único por contrato
+EX: Cliente con incidencia grave abierta / Vehículo vendido / Renovación automática pactada
+HU: El gestor decide condiciones y habla con el cliente.
+RI: Contactar para renovar algo ya cancelado / Incumplir plazos de preaviso de cambios
+C: 1900,3900,9,30
+D: 8,15
+HY: 70,15,4,22
+IND: Tasa de renovación / Gestiones iniciadas en plazo / Bajas por motivo
+AMP: Oferta de servicio complementario con criterio / Encuesta de baja
+E: EJEMPLO FICTICIO: el mantenimiento de un ascensor vence en marzo; en enero el gestor recibe las tres averías del año.
+N: 4,3,4,4,2,2
+@VEN-08|Fichas de cliente antes de la visita|distribuidores,industria,seguros,concesionarios,servicios-profesionales|API, Power Automate, IA (LLM)|08-crm
+P: El comercial visita sin saber que hay facturas vencidas o una incidencia abierta.
+M: Llama a administración y revisa tres programas antes de salir.
+A: La víspera recibe una ficha con ventas, pendientes, incidencias y acuerdos previos.
+F: i:Visita en calendario / p:Reunir datos de CRM, facturación y soporte / o:Aplicar permisos del comercial / p:Componer ficha de una página / h:Comercial prepara la conversación / f:Ficha consultable en móvil
+H: API de CRM y ERP / Power Automate
+RQ: Cliente con identificador común entre sistemas / Permisos definidos
+IN: Agenda / Ventas, cobros e incidencias
+OUT: Ficha previa a la visita
+V: Datos con fecha de actualización visible / Solo clientes de su cartera / Sin márgenes si no tiene permiso
+EX: Cliente con varios NIF / Visita a un posible cliente sin historial / Sistema caído la víspera
+HU: El comercial interpreta y decide qué tratar.
+RI: Información financiera en un móvil perdido / Datos desfasados
+C: 3200,6800,5,40
+D: 12,22
+HY: 100,15,2,24
+IND: Minutos de preparación / Visitas con incidencia detectada a tiempo
+AMP: Sugerencia de reposición / Registro de visita por voz
+E: EJEMPLO FICTICIO: la ficha avisa de 1.300 € vencidos antes de ofrecer una ampliación de crédito.
+N: 5,3,4,3,3,2
+@VEN-09|Reactivación de clientes inactivos con revisión|comercios,talleres,clinicas-dentales,academias,hoteles,ecommerce|Python, Make, Excel|08-crm
+P: Clientes que compraban dejan de hacerlo y nadie lo ve.
+M: Alguna campaña genérica a toda la lista una vez al año.
+A: Se detecta quién ha superado su frecuencia habitual y se propone una acción concreta.
+F: i:Revisión mensual / p:Calcular frecuencia por cliente / o:Excluir oposiciones y sin base para contactar / h:Aprobar lista y mensaje / f:Contacto y resultado registrados
+H: Python / CRM o programa de ventas / Plataforma de envío
+RQ: Histórico de al menos 18 meses / Base jurídica para comunicaciones
+IN: Ventas por cliente / Preferencias
+OUT: Lista de inactivos con motivo / Resultado de reactivación
+V: Lista de exclusión aplicada antes de cada envío / Sin usar datos de salud para segmentar / Grupo de comparación sin contacto
+EX: Cliente estacional / Cliente que se fue con una queja / Fallecimiento o cierre comunicado
+HU: Una persona aprueba la lista y puede quitar a quien no proceda.
+RI: Envíos no consentidos / Mensajes inoportunos a casos delicados
+C: 1900,3600,10,35
+D: 8,14
+HY: 4,150,30,22
+IND: Clientes recuperados frente al grupo de control / Bajas tras el envío
+AMP: Mensajes según última compra / Aviso al comercial para grandes cuentas
+E: EJEMPLO FICTICIO: un taller ve 58 coches que no vuelven desde hace 20 meses y contacta solo a quienes lo autorizaron.
+N: 2,2,3,3,2,3
+@VEN-10|Alta de cliente y expediente al ganar una venta|agencias-marketing,servicios-profesionales,gestorias,constructoras,mantenimiento,despachos-profesionales,seleccion-personal|Make, n8n, API|-
+P: Cuando se gana un cliente, carpetas, ficha contable y tareas se crean a destiempo.
+M: El comercial avisa por chat y cada departamento hace su parte cuando lo lee.
+A: Al marcar ganada la oportunidad se crean ficha, carpeta, tareas y bienvenida para revisar.
+F: i:Oportunidad ganada / o:Comprobar datos fiscales y contrato / p:Crear cliente, carpeta y tareas / h:Responsable revisa la bienvenida / f:Equipo asignado y arranque fechado
+H: CRM / n8n o Make / Gestor de proyectos y contabilidad
+RQ: Datos mínimos obligatorios para cerrar / Plantilla de arranque por servicio
+IN: Oportunidad y propuesta aceptada
+OUT: Cliente creado / Carpeta / Lista de tareas / Correo de bienvenida
+V: NIF válido y sin ficha previa / Contrato firmado adjunto / Responsable asignado
+EX: Cliente ya existente con nuevo servicio / Facturación a sociedad distinta / Venta anulada antes de empezar
+HU: El responsable de cuenta confirma alcance y envía la bienvenida.
+RI: Crear accesos o carpetas con permisos demasiado amplios / Arrancar sin contrato
+C: 1900,4500,10,30
+D: 8,16
+HY: 20,45,10,22
+IND: Días desde firma hasta arranque / Altas con datos incompletos
+AMP: Solicitud de documentación al cliente / Primera factura programada
+E: EJEMPLO FICTICIO: al ganar la cuenta de Cafés Duna se generan carpeta, 11 tareas y el borrador de bienvenida.
+N: 3,3,4,4,2,2
+@VEN-11|Respuesta a solicitudes de portales inmobiliarios|inmobiliarias|API, Make, IA (LLM)|-
+P: Los interesados de portales escriben a varias agencias y contesta primero quien se lleva la visita.
+M: Se leen los avisos del portal, se copia el teléfono y se llama cuando se puede.
+A: La solicitud entra al CRM vinculada al inmueble, con respuesta inicial y huecos de visita.
+F: i:Aviso de portal / p:Extraer interesado e inmueble / o:Comprobar que el inmueble sigue disponible / p:Enviar respuesta inicial aprobada / h:Agente cualifica y visita / f:Visita agendada o descartada
+H: Correo de portales / CRM inmobiliario / Make
+RQ: Referencia del inmueble en cada anuncio / Texto de respuesta aprobado
+IN: Correos de portales / Cartera de inmuebles
+OUT: Contacto en CRM / Respuesta / Tarea de llamada
+V: Inmueble activo / Sin duplicar al mismo interesado / Sin filtrar solicitantes por características personales
+EX: Inmueble ya reservado / Interesado que pregunta por varios / Posible fraude de alquiler
+HU: El agente decide la visita y toda negociación.
+RI: Discriminación en la selección de inquilinos / Cambios de formato del portal que rompan la lectura
+C: 2400,4500,10,40
+D: 8,16
+HY: 250,7,1.5,20
+IND: Minutos hasta primera respuesta / Visitas por solicitud
+AMP: Cruce de demanda con nuevos inmuebles / Ficha de visita firmada
+E: EJEMPLO FICTICIO: a las 21:40 entra una consulta del piso REF-207 y recibe respuesta con dos horarios.
+N: 5,3,3,4,3,2
+@VEN-12|Cruce de demandas y ofertas de inmuebles o vehículos|inmobiliarias,concesionarios|Python, API|08-crm
+P: Entra un producto que encaja con alguien que preguntó hace semanas y nadie lo relaciona.
+M: El agente recuerda, o no, lo que buscaba cada persona.
+A: Cada alta se compara con las demandas vivas y propone avisos para que el agente los valide.
+F: i:Nuevo inmueble o vehículo / p:Comparar criterios objetivos / h:Agente selecciona a quién avisar / p:Enviar ficha autorizada / f:Interés registrado
+H: CRM / Script de cruce / Correo
+RQ: Demandas registradas con criterios estructurados / Consentimiento para avisos
+IN: Demandas / Ofertas nuevas
+OUT: Coincidencias ordenadas / Avisos enviados
+V: Solo criterios del producto y presupuesto declarado / Demandas caducadas excluidas / Consentimiento vigente
+EX: Precio ligeramente por encima con margen de negociación / Demanda ambigua de zona / Producto reservado el mismo día
+HU: El agente decide cada envío.
+RI: Saturar al cliente con avisos / Ofrecer algo no disponible
+C: 2200,4200,5,25
+D: 8,16
+HY: 60,25,5,20
+IND: Coincidencias que acaban en visita / Demandas sin actualizar
+AMP: Portal de alertas para el interesado / Informe de demanda insatisfecha
+E: EJEMPLO FICTICIO: un tres dormitorios a 238.000 € se propone a cuatro demandas; la agente avisa a tres.
+N: 4,2,3,3,2,2
+@VEN-13|Cuadro comercial semanal automático|todos|Power Query, Excel, API|12-informe-direccion
+P: La reunión de ventas empieza reconstruyendo cifras que nadie comparte igual.
+M: Cada comercial prepara su hoja y se consolidan la víspera.
+A: El CRM alimenta un cuadro con embudo, ofertas paradas y previsión, con definiciones fijas.
+F: i:Lunes a primera hora / p:Extraer oportunidades y actividades / o:Señalar registros incoherentes / p:Componer cuadro / h:Equipo revisa y decide acciones / f:Acuerdos anotados
+H: API del CRM / Power Query / Excel o Power BI
+RQ: Fases del embudo definidas / CRM usado por todo el equipo
+IN: Oportunidades, importes y fechas
+OUT: Cuadro semanal / Lista de registros a corregir
+V: Importe y fecha de cierre presentes / Totales iguales al CRM / Ofertas sin actividad en 30 días señaladas
+EX: Oportunidad compartida / Cambio de fases del embudo / Venta sin pasar por el CRM
+HU: Dirección interpreta y fija prioridades.
+RI: Cifras de vanidad que oculten la falta de seguimiento / Comparar personas sin contexto
+C: 1900,3900,0,25
+D: 7,14
+HY: 5,150,15,26
+IND: Horas de preparación / Registros incoherentes / Error de previsión
+AMP: Objetivos por línea / Envío resumido a dirección
+E: EJEMPLO FICTICIO: el cuadro muestra 12 ofertas sin actividad por 46.000 € y es lo primero que se trata.
+N: 3,3,4,4,2,1

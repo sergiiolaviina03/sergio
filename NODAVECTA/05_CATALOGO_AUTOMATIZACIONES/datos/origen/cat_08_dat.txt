@@ -1,0 +1,220 @@
+@DAT-01|Consolidación de hojas de varias sedes o personas|todos|Power Query, Python, Excel|04-informes-excel
+P: Cada sede envía su Excel con columnas distintas y juntar el dato lleva medio día.
+M: Copiar y pegar pestaña a pestaña y arreglar formatos.
+A: Se leen todos los archivos de una carpeta, se homogeneizan columnas y se genera el consolidado con control de totales.
+F: i:Archivos en la carpeta del periodo / p:Leer y mapear columnas / o:Cuadrar totales por archivo / h:Corregir filas rechazadas / f:Consolidado publicado
+H: Power Query o Python / Carpeta compartida
+RQ: Plantilla mínima acordada / Carpeta con nombre por periodo
+IN: Libros Excel o CSV
+OUT: Tabla consolidada / Informe de filas rechazadas
+V: Suma del consolidado igual a la suma de orígenes / Todos los archivos esperados presentes / Tipos de dato por columna
+EX: Columna renombrada por una sede / Celdas combinadas / Archivo abierto y bloqueado
+HU: Quien consolida revisa rechazos y pide correcciones al origen.
+RI: Perder filas en silencio / Fórmulas locales convertidas en valores erróneos
+C: 1900,3300,0,10
+D: 5,12
+HY: 30,30,4,21
+IND: Horas por consolidación / Filas rechazadas por origen
+AMP: Validación en la plantilla de entrada / Histórico comparativo
+E: EJEMPLO FICTICIO: cinco tiendas, una con la fecha como texto; se señalan 8 filas y el resto cuadra al céntimo.
+N: 3,4,4,4,2,1
+@DAT-02|Limpieza y normalización de bases de datos|todos|Python, Power Query|05-duplicados
+P: Teléfonos, provincias y nombres escritos de diez formas impiden filtrar o migrar.
+M: Buscar y reemplazar a mano sin saber qué se ha cambiado.
+A: Un proceso repetible aplica reglas de limpieza, deja registro y aparta lo que no puede resolver.
+F: i:Extracción de la base / p:Perfilar calidad / p:Aplicar reglas de normalización / h:Decidir casos apartados / o:Comparar antes y después / f:Base limpia con registro de cambios
+H: Python / Diccionarios de equivalencias
+RQ: Copia de la base original / Propietario del dato
+IN: Tablas de clientes, artículos o proveedores
+OUT: Datos normalizados / Informe de calidad / Registro de cambios
+V: Mismo número de registros salvo fusiones aprobadas / Códigos postales coherentes con provincia / Ningún valor inventado para rellenar
+EX: Nombres extranjeros / Direcciones incompletas / Códigos con ceros iniciales
+HU: El propietario del dato decide lo ambiguo.
+RI: Sobrescribir datos correctos / Trabajar sobre producción sin copia
+C: 1900,4200,0,0
+D: 6,15
+HY: 2,600,60,22
+IND: Registros completos y válidos / Errores en envíos o importaciones
+AMP: Validación en el alta / Revisión programada
+E: EJEMPLO FICTICIO: «MADRID», «Madrid » y «Madird» pasan a un único valor tras confirmar el diccionario.
+N: 1,4,3,4,2,3
+@DAT-03|Informe periódico de dirección desde varias fuentes|todos|Power Query, Python, API, Excel|12-informe-direccion
+P: Dirección decide con cifras de hace seis semanas y cada departamento da la suya.
+M: Alguien pide datos a todos y monta una presentación.
+A: Las fuentes se actualizan solas y el informe se genera con indicadores definidos y comentarios humanos.
+F: i:Fecha de informe / p:Extraer ventas, cobros, costes y operación / o:Cuadrar contra contabilidad / p:Generar cuadro e incidencias de datos / h:Responsables comentan desviaciones / f:Informe enviado
+H: Conectores o exportaciones / Power Query / Excel o Power BI
+RQ: Diccionario de indicadores aprobado / Accesos de lectura
+IN: CRM, facturación, contabilidad y operaciones
+OUT: Informe PDF o panel / Histórico
+V: Fecha de cada dato visible / Ventas cuadradas con contabilidad / Indicadores con fórmula documentada
+EX: Cierre contable pendiente / Cambio de plan de cuentas / Fuente caída
+HU: Las personas explican causas y deciden; no hay conclusiones automáticas.
+RI: Demasiados indicadores sin decisión asociada / Acceso a datos salariales por error
+C: 3200,7500,0,40
+D: 15,30
+HY: 4,480,90,30
+IND: Horas de preparación / Días desde cierre hasta informe
+AMP: Alertas entre informes / Comparación con presupuesto
+E: EJEMPLO FICTICIO: el día 8 llega el cuadro con margen por línea y la nota de que faltan dos facturas de subcontrata.
+N: 3,3,3,3,3,2
+@DAT-04|Importación validada de ficheros de terceros|distribuidores,seguros,ecommerce,logistica,gestorias,asesorias-fiscales-laborales|Python, API|-
+P: Cada proveedor o compañía manda su fichero y las importaciones fallan o meten basura.
+M: Se abre, se reordena en Excel y se prueba a importar.
+A: Un importador por origen valida, transforma y carga, con informe de rechazos.
+F: i:Fichero recibido / p:Detectar origen y versión / o:Validar estructura y reglas / h:Revisar rechazos / p:Cargar en destino / f:Acuse con recuentos
+H: Python / Importación o API del destino
+RQ: Ejemplos de cada formato / Entorno de pruebas
+IN: CSV, XML, Excel o texto fijo
+OUT: Registros cargados / Informe de errores
+V: Recuento y suma de control / Fichero no procesado antes / Codificación y separador correctos
+EX: Proveedor que cambia el formato sin avisar / Fichero vacío o truncado / Referencias nuevas
+HU: El responsable decide sobre rechazos y altas.
+RI: Carga parcial sin posibilidad de revertir / Sobrescribir datos maestros
+C: 2200,5300,0,15
+D: 8,18
+HY: 40,25,4,21
+IND: Importaciones correctas a la primera / Tiempo por fichero
+AMP: Recogida automática por SFTP / Aviso si no llega el fichero
+E: EJEMPLO FICTICIO: la tarifa llega con el precio en otra columna; se rechaza entera en vez de cargar 3.000 precios mal.
+N: 4,4,3,4,2,3
+@DAT-05|Alertas de anomalías en ventas y costes|comercios,restaurantes,hoteles,ecommerce,distribuidores|Python, API|12-informe-direccion
+P: Una caja mal cuadrada o un coste disparado se ve al cerrar el mes.
+M: Alguien mira el total diario si se acuerda.
+A: Se comparan cifras diarias con su patrón y se avisa de desviaciones con el detalle.
+F: i:Cierre diario / p:Comparar con histórico por día de la semana / o:Descartar festivos y promociones conocidas / p:Avisar con desglose / h:Responsable investiga / f:Causa anotada
+H: Python / Exportación del punto de venta
+RQ: Un año de histórico / Calendario de promociones y festivos
+IN: Ventas, devoluciones, descuentos y costes diarios
+OUT: Alertas explicadas / Registro de causas
+V: Datos completos antes de comparar / Umbral por tienda o línea / Máximo de alertas al día
+EX: Obras en la calle / Apertura reciente sin histórico / Cambio de horario
+HU: La persona determina la causa; la alerta no acusa a nadie.
+RI: Falsos positivos que se ignoren / Interpretarlo como sospecha sobre un empleado
+C: 2400,5300,0,20
+D: 10,20
+HY: 60,10,2,23
+IND: Alertas útiles / Días hasta detectar un problema
+AMP: Previsión de demanda simple / Comparativa entre sedes
+E: EJEMPLO FICTICIO: las anulaciones del martes triplican lo habitual y resultan ser un fallo del datáfono.
+N: 5,3,3,3,3,2
+@DAT-06|Generación masiva de documentos personalizados|centros-educativos,academias,gestorias,administradores-fincas,seguros,seleccion-personal|Python, Power Automate, Excel|-
+P: Certificados, cartas o anexos se rellenan uno a uno copiando de una hoja.
+M: Combinar correspondencia a medias y revisar nombres en cada archivo.
+A: Desde la tabla se generan PDF nombrados, se verifican y se entregan individualmente.
+F: i:Tabla aprobada / o:Comprobar campos obligatorios / p:Generar un documento por fila / h:Revisar muestra y aprobar lote / p:Entregar o archivar / f:Registro de emisión
+H: Plantilla documental / Python o Power Automate
+RQ: Plantilla revisada / Datos en formato tabular
+IN: Tabla de datos / Plantilla
+OUT: PDF individuales / Registro de emisión
+V: Ningún marcador sin sustituir / Número de documentos igual a filas válidas / Nombre de archivo sin datos sensibles
+EX: Nombres muy largos que descuadran / Dato ausente / Reemisión de un documento corregido
+HU: Quien firma revisa la muestra y autoriza el lote.
+RI: Datos de una persona en el documento de otra / Certificar información no verificada
+C: 1900,3000,0,20
+D: 5,10
+HY: 150,6,0.6,20
+IND: Documentos rehechos / Tiempo por lote
+AMP: Firma electrónica / Envío con acceso individual
+E: EJEMPLO FICTICIO: 95 certificados de asistencia generados; dos sin DNI quedan fuera y listados.
+N: 3,3,5,3,1,3
+@DAT-07|Copias de seguridad verificadas de datos operativos|todos|n8n, Python, API|-
+P: Se confía en la nube y nunca se ha probado a recuperar un archivo o una base.
+M: Copias ocasionales a un disco sin revisar.
+A: Se programan copias cifradas fuera del sistema, se comprueban y se ensaya la restauración.
+F: i:Horario programado / p:Exportar datos de cada sistema / p:Cifrar y copiar a destino separado / o:Verificar integridad y tamaño / h:Probar restauración periódica / f:Informe de copias
+H: Python o herramienta de copia / Almacenamiento cifrado / n8n para avisos
+RQ: Inventario de sistemas y plazos de retención / Custodia de la clave de cifrado
+IN: Bases, documentos y configuraciones de flujos
+OUT: Copias versionadas / Informe / Alertas de fallo
+V: Suma de comprobación / Tamaño anómalo alerta / Restauración de prueba trimestral documentada
+EX: Cuota de almacenamiento llena / API de exportación limitada / Clave perdida
+HU: Un responsable ensaya la recuperación y conserva las claves.
+RI: Copias ilegibles cuando se necesitan / Copia sin cifrar con datos personales
+C: 1900,3800,5,30
+D: 5,12
+HY: 30,15,2,23
+IND: Copias correctas / Tiempo real de restauración
+AMP: Copia inmutable frente a secuestro de datos / Plan de recuperación escrito
+E: EJEMPLO FICTICIO: el ensayo descubre que la base de citas no incluía los adjuntos y se corrige.
+N: 5,3,5,4,2,4
+@DAT-08|Cuadre de caja y cobros por canal|restaurantes,comercios,hoteles,clinicas-dentales,talleres|Excel, Python, API|09-conciliacion
+P: Efectivo, tarjeta y plataformas no cuadran con las ventas y se revisa de noche.
+M: Se suman tiques y liquidaciones con calculadora.
+A: Se cruzan ventas del punto de venta con liquidaciones y arqueo, y solo se revisan diferencias.
+F: i:Cierre de turno o día / p:Leer ventas, datáfono y plataformas / o:Comparar por medio de pago / h:Justificar diferencias / f:Cierre firmado
+H: Punto de venta / Ficheros de liquidación / Excel o Python
+RQ: Exportación del punto de venta / Liquidaciones descargables
+IN: Ventas, arqueo y liquidaciones
+OUT: Hoja de cierre / Diferencias acumuladas
+V: Comisiones separadas del importe bruto / Fondo de caja constante / Liquidación identificada por fecha de venta
+EX: Propinas con tarjeta / Liquidación que llega dos días después / Devolución en otro medio
+HU: El encargado justifica y firma el cierre.
+RI: Atribuir descuadres a una persona sin evidencia / Errores de fecha entre venta y abono
+C: 1900,3800,0,20
+D: 7,14
+HY: 30,25,6,19
+IND: Días con diferencia / Minutos de cierre
+AMP: Asiento diario propuesto / Comisiones por plataforma
+E: EJEMPLO FICTICIO: faltan 23,50 € que corresponden a un abono de reparto pendiente de liquidar.
+N: 5,4,4,4,2,2
+@DAT-09|Conversión de PDF tabulares a datos|seguros,distribuidores,administradores-fincas,gestorias,constructoras|Python, OCR|-
+P: Tarifas, listados y mediciones llegan en PDF y se transcriben.
+M: Se teclean tablas completas o se pega y se arregla columna a columna.
+A: Se extraen las tablas, se comprueban sumas y se entrega una hoja editable.
+F: i:PDF recibido / p:Extraer tablas / o:Comprobar totales y número de filas / h:Revisar celdas dudosas / f:Hoja lista para usar
+H: Python (extracción de tablas) / OCR para escaneados
+RQ: Ejemplos representativos / Totales impresos para contrastar
+IN: PDF nativo o escaneado
+OUT: Excel o CSV / Marcas de celdas a revisar
+V: Sumas iguales a las del documento / Columnas numéricas sin texto / Cabeceras repetidas eliminadas
+EX: Tablas partidas entre páginas / Celdas combinadas / Sellos sobre cifras
+HU: Una persona revisa marcas y valida antes de usar precios.
+RI: Desplazamiento de columnas inadvertido / Decimales mal interpretados
+C: 1900,4200,0,30
+D: 6,14
+HY: 40,35,6,20
+IND: Celdas corregidas / Minutos por documento
+AMP: Comparación entre versiones de tarifa / Carga directa al sistema
+E: EJEMPLO FICTICIO: una medición de 14 páginas se convierte y se detecta que la página 9 no suma.
+N: 4,3,3,4,3,2
+@DAT-10|Comparación de presupuestos de proveedores|constructoras,hoteles,administradores-fincas,industria,restaurantes|Excel, Python, IA (LLM)|-
+P: Las ofertas tienen partidas y unidades distintas y comparar lleva horas.
+M: Se rehace un cuadro comparativo a mano.
+A: Las ofertas se normalizan a las mismas partidas y se señalan exclusiones y diferencias.
+F: i:Ofertas recibidas / p:Extraer partidas y condiciones / p:Alinear a partidas comunes / h:Técnico confirma equivalencias / f:Cuadro comparativo con exclusiones
+H: Excel / Extracción asistida / Plantilla de petición de oferta
+RQ: Petición de oferta con partidas definidas / Persona con criterio técnico
+IN: Presupuestos en PDF o Excel
+OUT: Comparativa / Preguntas pendientes a cada proveedor
+V: Unidades homogéneas / Impuestos comparados en la misma base / Partidas sin ofertar visibles
+EX: Oferta a tanto alzado / Alternativa de material / Condiciones de pago distintas
+HU: La adjudicación la decide el comprador o la comunidad.
+RI: Elegir por precio ignorando exclusiones / Equivalencias mal asignadas
+C: 1900,4200,5,30
+D: 8,15
+HY: 12,120,35,26
+IND: Horas por comparativa / Extras no previstos tras adjudicar
+AMP: Histórico de precios por partida / Evaluación de proveedores
+E: EJEMPLO FICTICIO: la oferta más barata no incluye andamios y deja de serlo al añadirlos.
+N: 3,3,2,3,2,2
+@DAT-11|Panel de rentabilidad por cliente o proyecto|agencias-marketing,servicios-profesionales,despachos-profesionales,constructoras,mantenimiento|Power Query, API, Excel|04-informes-excel
+P: Hay clientes que consumen más horas de las que pagan y no se sabe cuáles.
+M: Se estima a ojo al renovar.
+A: Horas imputadas, gastos y facturación se cruzan para mostrar margen por cliente.
+F: i:Cierre semanal o mensual / p:Reunir horas, gastos y facturas / o:Señalar horas sin proyecto / p:Calcular margen / h:Dirección decide renegociar o ajustar / f:Acciones anotadas
+H: Control de horas / Facturación / Power Query
+RQ: Imputación de horas constante / Coste hora interno por perfil
+IN: Partes de horas, gastos y facturas
+OUT: Margen por cliente y proyecto / Alertas de presupuesto de horas
+V: Total de horas frente a jornada / Facturas asignadas a un proyecto / Coste hora revisado anualmente
+EX: Cuota fija con picos estacionales / Trabajo interno / Proyecto a éxito
+HU: Dirección interpreta antes de actuar con el cliente.
+RI: Usarlo para vigilar personas / Conclusiones con imputación incompleta
+C: 2400,5300,0,40
+D: 10,22
+HY: 4,300,45,30
+IND: Clientes bajo margen objetivo / Horas sin imputar
+AMP: Alerta al 80 % de la bolsa / Base para nuevos presupuestos
+E: EJEMPLO FICTICIO: una cuenta de 900 € al mes consume 31 horas y queda por debajo del coste.
+N: 3,3,3,3,2,2

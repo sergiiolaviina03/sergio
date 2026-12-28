@@ -1,0 +1,63 @@
+﻿fecha;origen;producto;unidades;importe;vendedor
+2026-09-01;tienda_centro;Cuaderno;1,0;3,5;Juan
+2026-09-01;tienda_centro;Cuaderno;4,0;14,0;Juan
+2026-09-01;tienda_centro;Cuaderno;2,0;7,0;Juan
+2026-09-01;tienda_norte;Mochila;1,0;32,0;Sergio P.
+2026-09-02;tienda_online;Bolígrafo premium;1,0;13,8;Lola
+2026-09-03;tienda_norte;Mochila;2,0;64,0;Sergio P.
+2026-09-06;tienda_online;Bolígrafo premium;1,0;13,8;Lola
+2026-09-09;tienda_norte;Mochila;1,0;32,0;Sergio P.
+2026-09-10;tienda_online;Bolígrafo premium;1,0;13,8;Lola
+2026-09-13;tienda_centro;Cuaderno;5,0;17,5;Juan
+2026-09-13;tienda_centro;Cuaderno;3,0;10,5;Juan
+2026-09-13;tienda_centro;Cuaderno;1,0;3,5;Juan
+2026-09-14;tienda_online;Bolígrafo premium;1,0;13,8;Lola
+2026-09-15;tienda_norte;Mochila;3,0;96,0;Sergio P.
+2026-09-18;tienda_online;Bolígrafo premium;1,0;13,8;Lola
+2026-09-21;tienda_norte;Mochila;2,0;64,0;Sergio P.
+2026-10-03;tienda_online;Agenda 2027;1,0;25,0;Lola
+2026-10-04;tienda_centro;Mochila;2,0;64,0;Marta
+2026-10-04;tienda_centro;Mochila;5,0;160,0;Marta
+2026-10-04;tienda_centro;Mochila;3,0;96,0;Marta
+2026-10-06;tienda_norte;Bolígrafo premium;2,0;13,8;Sergio P.
+2026-10-07;tienda_online;Agenda 2027;1,0;25,0;Lola
+2026-10-08;tienda_norte;Bolígrafo premium;3,0;20,7;Sergio P.
+2026-10-11;tienda_online;Agenda 2027;1,0;25,0;Lola
+2026-10-14;tienda_norte;Bolígrafo premium;2,0;13,8;Sergio P.
+2026-10-15;tienda_online;Agenda 2027;1,0;25,0;Lola
+2026-10-16;tienda_centro;Mochila;1,0;32,0;Marta
+2026-10-16;tienda_centro;Mochila;4,0;128,0;Marta
+2026-10-16;tienda_centro;Mochila;2,0;64,0;Marta
+2026-10-19;tienda_online;Agenda 2027;1,0;25,0;Lola
+2026-10-20;tienda_norte;Bolígrafo premium;1,0;6,9;Sergio P.
+2026-10-26;tienda_norte;Bolígrafo premium;3,0;20,7;Sergio P.
+2026-11-04;tienda_online;Cuaderno;1,0;7,0;Lola
+2026-11-05;tienda_norte;Agenda 2027;1,0;12,5;Sergio P.
+2026-11-07;tienda_centro;Bolígrafo premium;3,0;20,7;Juan
+2026-11-07;tienda_centro;Bolígrafo premium;1,0;6,9;Juan
+2026-11-07;tienda_centro;Bolígrafo premium;4,0;27,6;Juan
+2026-11-08;tienda_online;Cuaderno;1,0;7,0;Lola
+2026-11-11;tienda_norte;Agenda 2027;3,0;37,5;Sergio P.
+2026-11-12;tienda_online;Cuaderno;1,0;7,0;Lola
+2026-11-13;tienda_norte;Agenda 2027;1,0;12,5;Sergio P.
+2026-11-16;tienda_online;Cuaderno;1,0;7,0;Lola
+2026-11-19;tienda_centro;Bolígrafo premium;2,0;13,8;Juan
+2026-11-19;tienda_centro;Bolígrafo premium;5,0;34,5;Juan
+2026-11-19;tienda_centro;Bolígrafo premium;3,0;20,7;Juan
+2026-11-19;tienda_norte;Agenda 2027;3,0;37,5;Sergio P.
+2026-11-25;tienda_norte;Agenda 2027;2,0;25,0;Sergio P.
+2026-12-04;tienda_norte;Cuaderno;3,0;10,5;Sergio P.
+2026-12-05;tienda_online;Mochila;1,0;64,0;Lola
+2026-12-09;tienda_online;Mochila;1,0;64,0;Lola
+2026-12-10;tienda_centro;Agenda 2027;4,0;50,0;Marta
+2026-12-10;tienda_centro;Agenda 2027;2,0;25,0;Marta
+2026-12-10;tienda_centro;Agenda 2027;5,0;62,5;Marta
+2026-12-10;tienda_norte;Cuaderno;2,0;7,0;Sergio P.
+2026-12-13;tienda_online;Mochila;1,0;64,0;Lola
+2026-12-16;tienda_norte;Cuaderno;1,0;3,5;Sergio P.
+2026-12-17;tienda_online;Mochila;1,0;64,0;Lola
+2026-12-18;tienda_norte;Cuaderno;2,0;7,0;Sergio P.
+2026-12-22;tienda_centro;Agenda 2027;3,0;37,5;Marta
+2026-12-22;tienda_centro;Agenda 2027;1,0;12,5;Marta
+2026-12-22;tienda_centro;Agenda 2027;4,0;50,0;Marta
+2026-12-24;tienda_norte;Cuaderno;1,0;3,5;Sergio P.

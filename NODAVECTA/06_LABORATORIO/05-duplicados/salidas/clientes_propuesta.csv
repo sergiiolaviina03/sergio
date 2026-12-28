@@ -1,0 +1,10 @@
+﻿id;nombre;nif;email;telefono;ciudad
+C001;Talleres Ejemplo, S.L.;B30000012;taller@example.com;600 000 001;Getafe
+C003;Panadería La Muestra;B30000020;pan@example.org;600 000 002;Madrid
+C005;Clínica Dental Supuesta;B30000038;clinica@example.net;600 000 003;Alcorcón
+C006;Clinica Dental Supuesto;;;600 000 009;Alcorcón
+C007;Ferretería Inventada;;ferre@example.com;600 000 004;Leganés
+C008;Ferreteria Inventada SA;;;600 000 004;Móstoles
+C009;Academia Imaginaria;;hola@example.org;600 000 005;Madrid
+C010;Floristería de Prueba;;flor@example.net;600 000 006;Parla
+C011;"'=HYPERLINK(""http://example.com"",""pulsa"")";;x@example.com;600 000 007;Madrid

@@ -1,0 +1,20 @@
+[
+ {
+  "id": "notas sueltas.txt",
+  "motivo": "no se puede clasificar",
+  "detalle": "No se identifica: tipo, fecha, entidad",
+  "aprobable": true,
+  "huella": "cf617cc46b14",
+  "datos": {
+   "texto": "EJEMPLO FICTICIO\nllamar al fontanero y mirar lo del escaparate\n"
+  }
+ },
+ {
+  "id": "roto.pdf",
+  "motivo": "PDF dañado",
+  "detalle": "Corregir o sustituir el fichero y volver a ejecutar.",
+  "aprobable": false,
+  "huella": "6e5c335e5421",
+  "datos": {}
+ }
+]

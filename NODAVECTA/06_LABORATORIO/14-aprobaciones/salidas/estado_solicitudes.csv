@@ -1,0 +1,7 @@
+﻿Id;Solicitante;Categoría;Importe;Concepto;Estado;Motivo
+S-001;Nico;material;22,40 €;Rotuladores;Aprobada;automática (≤ 50,00 €)
+S-002;Julia;viajes;186,00 €;Tren a Valencia;Pendiente;espera a Iván (operaciones)
+S-003;Nico;software;1.200,00 €;Licencia anual de diseño;Pendiente;espera a Carmen (dirección)
+S-004;Rosa (compras);material;340,00 €;Estanterías;Pendiente;espera a Carmen (dirección)
+S-005;Julia;viajes;95,00 €;Taxi aeropuerto;Devuelta;falta justificante
+S-006;Nico;obsequios;60,00 €;Cestas;Rechazada;categoría no permitida
