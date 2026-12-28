@@ -41,7 +41,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .burger{display:none}
 @media (max-width:1060px){
  .burger{display:flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;background:none;border:1px solid var(--linea);border-radius:var(--r);align-items:center;cursor:pointer}
- .burger span:not(.sr){display:block;width:20px;height:2px;background:var(--tinta)}
+ .burger span:not(.sr){display:block;width:20px;height:2px;background:var(--tinta);box-shadow:0 -6px 0 var(--tinta),0 6px 0 var(--tinta)}
  .menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--papel);border-bottom:2px solid var(--tinta);flex-direction:column;align-items:stretch;padding:8px var(--g) 24px;gap:14px;max-height:calc(100vh - 68px);overflow:auto}
  .menu.abierto{display:flex}
  .menu ul{flex-direction:column;gap:0}

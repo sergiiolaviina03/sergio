@@ -292,7 +292,7 @@ def generales():
               'SIMULADO. Sin línea base no hay resultado que presentar.', N),
         ad(SIM + 'Cambio', 'Antes y después del piloto', ['Peticiones correo a correo', 'Pendientes en la cabeza de cada uno', 'Adjuntos sin nombre', 'Recordatorios cuando alguien se acuerda'],
            ['Lista de pendientes por cliente', 'Panel común con responsable', 'Subida con tipo de documento', 'Borradores de recordatorio que se aprueban'], 'SIMULADO.', N),
-        cifras(SIM + 'Resultado', 'Segundo mes tras la implantación', [('18→7', 'minutos por cliente y mes'), ('16 h', 'liberadas al mes'), ('61/90', 'clientes que usan la subida'), ('63/90', 'completos a día 10')],
+        cifras(SIM + 'Resultado', 'Segundo mes tras la implantación', [('18→7', 'minutos por cliente y mes'), ('16,5 h', 'liberadas al mes'), ('61/90', 'clientes que usan la subida'), ('63/90', 'completos a día 10')],
                'SIMULADO. 90 × 11 minutos = 16,5 horas. No mide calidad del asesoramiento ni ingresos.', N),
         tabla(SIM + 'Honestidad', 'Lo previsto frente a lo medido', [['Indicador', 'Previsto', 'Medido'], ['Minutos por cliente', '5', '7'], ['Adopción de la subida', '80 clientes', '61 clientes'], ['Documentos sin identificar', '3 %', '6 %'], ['Plazo de implantación', '4 semanas', '6 semanas']],
               'SIMULADO. Las desviaciones se enseñan en la primera página, no en un anexo.', N + 'Este es el mensaje principal: se informa también de lo que no salió.'),

@@ -1,0 +1,2 @@
+Abre centro-de-control.html (en esta carpeta). Lee después INFORME_EJECUTIVO.pdf.
+La web: desde 03_WEB ejecuta  python3 servir.py  . Las demos: desde 06_LABORATORIO  python3 app.py

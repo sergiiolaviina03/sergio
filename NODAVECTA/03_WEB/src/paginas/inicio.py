@@ -83,7 +83,7 @@ def paginas(ctx):
     servicios = [(s['nombre'], f'/servicios/{s["slug"]}/', s['corto']) for s in ctx['servicios']]
     filas = '<ul class="filas">' + ''.join(f'<li><a href="{u}"><strong>{e(n)}</strong><span>{e(x)}</span>{ARROW}</a></li>' for n, u, x in servicios) + '</ul>'
     vecta = '<ol class="vecta">' + ''.join(
-        f'<li><span class="l">{x["letra"]}</span><h3>{x["nombre"]}</h3><p>Entregable: {e(x["entregable"].lower())}.</p><p class="dec">{e(x["decision"])}</p></li>' for x in MET['etapas']) + '</ol>'
+        f'<li><span class="l">{x["letra"]}</span><h3>{x["nombre"]}</h3><p>Entregable: {e(x["entregable"][:1].lower() + x["entregable"][1:])}.</p><p class="dec">{e(x["decision"])}</p></li>' for x in MET['etapas']) + '</ol>'
     rutas = ''.join(f'<div class="panel borde"><h3>{e(r["nombre"])}</h3><p>{e(r["para"])}</p>{lista(r["pasos"])}</div>' for r in MET['rutas'])
     d = paquete('diagnostico')
 

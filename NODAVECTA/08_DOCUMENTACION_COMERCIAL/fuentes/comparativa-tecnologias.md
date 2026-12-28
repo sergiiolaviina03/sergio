@@ -25,7 +25,7 @@ Lo decide dónde están sus datos, cuánto se ejecuta y quién lo cuidará dentr
 
 | Plataforma | Unidad | Precio publicado consultado |
 |---|---|---|
-| Make | Créditos: cada acción de módulo | Core desde 12 USD/mes (mensual; anual 25 % menos). Gratis: 1.000 créditos, 2 escenarios |
+| Make | Créditos: cada acción de módulo | Core desde 12 USD/mes (periodicidad no aclarada en la página). Gratis: 1.000 créditos, 2 escenarios |
 | n8n Cloud | Ejecución completa | Starter 20 €/mes (2.500) y Pro 50 € (10.000), anual |
 | Power Automate | Usuario o bot | Premium 13 € por usuario y mes; Process 130 € por bot y mes (sin IVA, anual) |
 | Zapier | Tarea completada | Professional desde 19,99 USD/mes (anual, 750 tareas); gratis: 100 tareas |

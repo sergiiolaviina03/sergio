@@ -7,7 +7,7 @@ fecha: 2026-12-28
 clasificacion: Público
 aviso: Los ejemplos y datos son SIMULADOS. Nodavecta está en fase de lanzamiento y todavía no tiene clientes.
 ---
-## Procesos que avanzan. Decisiones que siguen siendo suyas.
+## Procesos que avanzan. Decisiones que siguen siendo tuyas.
 
 Nodavecta es una consultoría de automatización, integración de sistemas e inteligencia artificial aplicada para pymes en España, con base de partida en Madrid. Tomamos una tarea que hoy se hace a mano, la medimos, separamos lo que puede fluir solo de lo que exige criterio y construimos el recorrido con sus excepciones a la vista.
 

@@ -17,7 +17,7 @@ La unidad de facturación cambia el diseño del flujo. Un proceso de ocho pasos 
 
 | Plataforma | Unidad de cobro | Precio publicado consultado | Efecto en el diseño |
 | --- | --- | --- | --- |
-| Make | Créditos: cada acción de módulo consume uno | Core desde 12 USD al mes en pago mensual; el anual rebaja un 25 %. Plan gratuito: 1.000 créditos y 2 escenarios activos | Conviene filtrar pronto y agrupar |
+| Make | Créditos: cada acción de módulo consume uno | Core desde 12 USD al mes (la página no aclara si es pago mensual o anual). Plan gratuito: 1.000 créditos y 2 escenarios activos | Conviene filtrar pronto y agrupar |
 | n8n Cloud | Ejecución completa del flujo, tenga los pasos que tenga | Starter 20 € al mes (2.500 ejecuciones) y Pro 50 € (10.000), facturación anual | Los flujos largos no encarecen |
 | Power Automate | Licencia por usuario o por bot | Premium 13 € por usuario y mes, Process 130 € por bot y mes (sin IVA, anual) | El coste depende de quién y cuántos procesos desatendidos |
 

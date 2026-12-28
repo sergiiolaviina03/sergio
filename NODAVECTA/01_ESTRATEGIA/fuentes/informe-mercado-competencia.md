@@ -149,7 +149,7 @@ Valoración propia de 1 a 5: es juicio, no medición.
 
 En asesorías, un estudio de Wolters Kluwer indica que el 52 % usa IA generativa a diario y señala como principal freno la exactitud y la verificación de resultados (41 %) [F38]. El argumento no es «usa IA», sino integrar, controlar errores y preparar la factura electrónica. La construcción es la que menos IA usa [F1], lo que puede ser oportunidad o desinterés. Clínicas exige análisis de protección de datos antes de cualquier piloto.
 
-## 9. Modelos de precio y contraste con los precios actuales
+## 9. Modelos de precio y contraste con los precios anteriores (ya sustituidos)
 
 > [!AVISO] Actualización posterior a este contraste: el modelo de costes (14_FINANZAS) mostró pérdidas con piloto a 1.200 € y proyecto a 3.500 €. Los precios vigentes son diagnóstico 550 €, auditoría 1.700 €, piloto desde 1.900 € y proyecto desde 5.200 €.
 > Piloto y proyecto quedan **por encima** de las referencias publicadas que recoge la tabla. La tabla y la recomendación se conservan como contraste: hay que validar los precios vigentes en las primeras conversaciones y, si el mercado los rechaza, reducir alcance antes que vender a pérdida.

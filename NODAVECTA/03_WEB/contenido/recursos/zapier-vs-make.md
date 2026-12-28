@@ -20,7 +20,7 @@ Antes de comparar precios, cuente lo que de verdad gasta su flujo.
 | Unidad | Tarea: cada unidad de trabajo completada con éxito | Crédito: cada acción de módulo |
 | Lo que no cuenta | Disparadores, consultas periódicas, filtros, rutas, formateo y esperas; las acciones fallidas | Routers y gestores de errores |
 | Plan gratuito | 100 tareas al mes, Zaps de dos pasos | 1.000 créditos al mes, 2 escenarios activos |
-| Entrada de pago consultada | Professional desde 19,99 USD al mes, facturado anualmente, con 750 tareas | Core desde 12 USD al mes en pago mensual; anual, un 25 % menos |
+| Entrada de pago consultada | Professional desde 19,99 USD al mes, facturado anualmente, con 750 tareas | Core desde 12 USD al mes (periodicidad no aclarada en la página) |
 | Frecuencia mínima de consulta | 15 min gratis, 2 min en Professional, 1 min en Team | 15 min gratis, 1 min en planes de pago |
 | Plan para equipos | Team desde 69 USD al mes con pago anual | Teams desde 38 USD al mes en pago mensual |
 
