@@ -1,0 +1,2 @@
+ID;Tarea;Responsable;Operaciones mes;Minutos operación;Horas manuales mes;Coste hora;Porcentaje recuperable;Horas recuperables;Coste recurrente;Valor neto mensual;Inversión;Retorno meses;Frecuencia 1-5;Esfuerzo 1-5;Claridad 1-5;Acceso 1-5;Riesgo 1-5;Variabilidad 1-5;Puntuación;Excepciones;Sistemas;Estado
+EJEMPLO;Validación facturas sintéticas;Administración;300;6;30;25;70;21;79;446;1250;2,8;5;4;5;4;2;2;14;Duplicados y total incorrecto;Correo / ERP;Ejemplo no real

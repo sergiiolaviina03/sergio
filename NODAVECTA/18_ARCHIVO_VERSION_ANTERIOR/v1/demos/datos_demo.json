@@ -1,0 +1,33 @@
+{
+  "nota": "Datos sintéticos, validación aritmética no fiscal",
+  "facturas": [
+    {
+      "numero": "F-101",
+      "proveedor": "Suministros Delta",
+      "base": 100,
+      "iva": 21,
+      "total": 121
+    },
+    {
+      "numero": "F-102",
+      "proveedor": "Oficina Norte",
+      "base": 200,
+      "iva": 42,
+      "total": 250
+    },
+    {
+      "numero": "F-101",
+      "proveedor": "Suministros Delta",
+      "base": 100,
+      "iva": 21,
+      "total": 121
+    },
+    {
+      "numero": "F-103",
+      "proveedor": "Servicios Faro",
+      "base": 80,
+      "iva": 16.8,
+      "total": 96.8
+    }
+  ]
+}

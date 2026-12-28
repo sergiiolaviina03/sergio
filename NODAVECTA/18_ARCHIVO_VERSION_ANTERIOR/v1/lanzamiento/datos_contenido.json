@@ -1,0 +1,276 @@
+{
+  "servicios": [
+    [
+      "facturas",
+      "Facturas y administración",
+      "De adjuntos a registros listos para revisar.",
+      "Correo, PDFs y Excel que se transcriben a mano; facturas duplicadas o sin pedido.",
+      "Captura adjuntos autorizados; extrae campos con OCR o PDF; valida NIF, importe, IVA, moneda y duplicados; deriva discrepancias; exporta borrador al ERP.",
+      "Outlook/Gmail · OCR · Excel/Sheets · ERP vía API",
+      "Registro previo y trazabilidad; no contabilización ni pagos sin aprobación.",
+      "Nº documentos, minutos por documento, tasa de discrepancias y duplicados.",
+      "Un proveedor envía una factura; se detecta que el total no cuadra y se envía a revisión."
+    ],
+    [
+      "correo",
+      "Correo e incidencias",
+      "Cada solicitud, al lugar correcto.",
+      "Buzones compartidos, solicitudes perdidas, reenvíos y respuestas repetidas.",
+      "Clasifica remitente, asunto y contenido; aplica reglas; crea ticket con prioridad; propone respuesta; escala casos sin confianza.",
+      "Outlook · Gmail · Teams · Freshdesk · Zendesk",
+      "No responde automáticamente a reclamaciones delicadas; evita bucles y adjuntos maliciosos.",
+      "Tiempo de asignación, backlog, SLA y reclasificaciones.",
+      "Un correo de incidencia genera un ticket con responsable y vence según prioridad."
+    ],
+    [
+      "ventas-crm",
+      "Ventas y CRM",
+      "Menos copiar datos. Más seguimiento.",
+      "Leads dispersos, oportunidades olvidadas y datos incompletos.",
+      "Recoge formularios con base legal; deduplica; asigna responsable; crea tarea; registra etapas; prepara seguimiento autorizado.",
+      "HubSpot · Pipedrive · Zoho · formularios",
+      "No envía campañas sin permiso ni inventa contactos; controla duplicados.",
+      "Tiempo hasta contacto, % leads asignados, oportunidades sin actividad.",
+      "Una solicitud web crea una oportunidad y una tarea con vencimiento."
+    ],
+    [
+      "informes-excel",
+      "Excel, reporting y datos",
+      "Un informe reproducible, no una jornada perdida.",
+      "Copiar hojas, conciliar formatos y construir informes periódicos.",
+      "Importa fuentes; normaliza claves y fechas; valida totales; actualiza tabla o dashboard; distribuye copia autorizada.",
+      "Excel · Power Query · Power BI · Sheets · Python",
+      "Conserva fuente y fecha; bloquea envío si las validaciones fallan.",
+      "Horas por informe, errores y puntualidad de entrega.",
+      "El lunes se consolida el fichero semanal y se alerta si falta una fuente."
+    ],
+    [
+      "documentos",
+      "Documentos y aprobaciones",
+      "Del borrador a la versión aprobada.",
+      "Contratos, presupuestos y partes creados varias veces.",
+      "Combina datos con plantilla; genera PDF; solicita revisión; registra versión; archiva y notifica.",
+      "Word · SharePoint · Google Drive · firma electrónica",
+      "No firma por una persona; limita permisos y acceso a carpetas.",
+      "Tiempo de ciclo, documentos con errores y versiones fuera de control.",
+      "Un presupuesto aceptado genera una orden interna y una carpeta de proyecto."
+    ],
+    [
+      "pedidos-stock",
+      "Pedidos, inventario y ecommerce",
+      "Pedidos sincronizados, excepciones a la vista.",
+      "Pedidos duplicados, stock desactualizado y estados manuales.",
+      "Recibe evento de pedido; comprueba idempotencia; sincroniza stock y estado; alerta si hay error de referencia.",
+      "Shopify · WooCommerce · ERP · webhooks",
+      "No modifica precios o inventario crítico sin reglas aprobadas y conciliación.",
+      "Pedidos con error, retrasos y ajustes manuales.",
+      "Una venta online reserva inventario y avisa si un SKU no existe."
+    ],
+    [
+      "atencion-cliente",
+      "Atención al cliente e IA",
+      "Respuestas útiles con control humano.",
+      "Preguntas repetidas, consultas fuera de horario, escalados tardíos.",
+      "Busca en base de conocimiento autorizada; redacta sugerencia con fuente; escala dudas; registra conversación.",
+      "Helpdesk · RAG · modelos de lenguaje · chat",
+      "Sin promesas inventadas; supervisión, minimización de datos y prueba de respuestas.",
+      "Tiempo de primera respuesta, resolución y escalado.",
+      "Una consulta frecuente recibe borrador basado en una política vigente."
+    ],
+    [
+      "recursos-humanos",
+      "Recursos humanos y onboarding",
+      "Altas y tareas internas coordinadas.",
+      "Recopilación de documentos, accesos, recordatorios y checklist.",
+      "Recibe alta autorizada; genera tareas por rol; programa recordatorios; registra finalización y revocación.",
+      "Microsoft 365 · Google Workspace · HRIS",
+      "No clasifica candidatos ni decide sobre empleo; permisos mínimos y revisión legal.",
+      "Tareas a tiempo, accesos pendientes y tiempo de alta.",
+      "La incorporación activa una lista de tareas para administración e IT."
+    ],
+    [
+      "marketing",
+      "Marketing y operaciones de contenido",
+      "Publicar y medir sin duplicar esfuerzo.",
+      "Calendarios dispersos, aprobaciones y reporting manual.",
+      "Consolida contenidos; solicita revisión; programa por API si está permitido; reúne métricas; detecta fallos.",
+      "Metricool · Meta APIs · Sheets · CMS",
+      "No realiza spam ni publica sin aprobación; respeta políticas de plataformas.",
+      "Horas de preparación, publicaciones fallidas y entregas.",
+      "Una pieza aprobada pasa al calendario y se recoge su rendimiento."
+    ],
+    [
+      "integraciones",
+      "Integraciones API y sistemas",
+      "Tus herramientas, conectadas con criterio.",
+      "CRM, ERP y hojas que no se hablan.",
+      "Mapea campos y permisos; usa API/webhook; valida esquema; aplica reintentos, idempotencia y cola de errores.",
+      "REST · webhooks · Make · n8n · Power Automate · Python",
+      "Secretos en almacén seguro; límites de API, backups y rollback.",
+      "Eventos correctos, latencia, reintentos y reconciliación.",
+      "Un cliente nuevo se sincroniza sin duplicarlo en el segundo sistema."
+    ],
+    [
+      "rpa",
+      "RPA y aplicaciones sin API",
+      "Automatizar pantallas cuando no hay mejor opción.",
+      "Software antiguo con exportaciones o clics repetidos.",
+      "Prueba primero exportación/API; si no existe, robot autorizado con selectores, validaciones y capturas de error; pausa ante cambios.",
+      "Power Automate Desktop · Playwright autorizado · scripts",
+      "Sin eludir CAPTCHA, controles o condiciones de uso; cuenta dedicada y supervisión.",
+      "Ejecuciones correctas, cambios de interfaz y tiempo de mantenimiento.",
+      "Un proceso autorizado descarga un informe y lo deja en una carpeta segura."
+    ],
+    [
+      "alertas-control",
+      "Alertas, calidad y control operativo",
+      "Detectar antes de que el problema crezca.",
+      "Incidencias que se ven tarde y tareas que nadie reclama.",
+      "Define reglas y umbrales; consulta fuentes; deduplica alertas; asigna responsable; registra cierre y escalado.",
+      "Teams · Slack · email · dashboards · cron",
+      "Evita alertas masivas; no sustituye controles regulatorios o de seguridad.",
+      "Tiempo de detección, falsos positivos y casos sin cierre.",
+      "Una fecha límite próxima crea aviso y se cierra al confirmar la tarea."
+    ]
+  ],
+  "guias": [
+    [
+      "que-automatizar",
+      "Qué tareas automatizar primero en una pyme",
+      "Prioriza por valor, estabilidad y riesgo.",
+      [
+        [
+          "Inventario",
+          "Anota entradas, salidas, responsable, frecuencia, minutos reales, herramientas, excepciones y coste de error. Mide una semana representativa antes de estimar."
+        ],
+        [
+          "Matriz de decisión",
+          "Puntúa frecuencia, tiempo, claridad de reglas y facilidad de acceso de 1 a 5. Resta riesgo y variabilidad. No automatices tareas sin dueño o reglas; corrige el proceso primero."
+        ],
+        [
+          "Primer piloto",
+          "Selecciona un flujo con entrada digital, reglas explícitas, pocos permisos y salida reversible. Ejemplo: consolidar un Excel semanal. Define un resultado medible y una prueba de excepción."
+        ],
+        [
+          "Checklist",
+          "¿Quién aprueba? ¿Qué ocurre si faltan datos? ¿Existe API? ¿Hay datos personales? ¿Se puede volver al método anterior? Si alguna respuesta falta, investiga antes de implantar."
+        ]
+      ]
+    ],
+    [
+      "calcular-roi",
+      "Cómo calcular el retorno de una automatización",
+      "Distingue capacidad recuperada de dinero realmente ahorrado.",
+      [
+        [
+          "Mide la base",
+          "Volumen mensual × minutos manuales ÷ 60. Incluye revisión, incidencias y esperas activas; no cuentes tiempos de espera pasivos como horas de trabajo."
+        ],
+        [
+          "Calcula el beneficio",
+          "Horas potenciales × coste hora total. Multiplica por la proporción automatizable y resta revisión residual; si no reduces nómina ni gasto externo, es capacidad recuperada, no ahorro de caja."
+        ],
+        [
+          "Costes",
+          "Incluye implantación, licencias, consumo, soporte, formación y coste interno. Beneficio neto mensual = valor de capacidad recuperada menos costes recurrentes."
+        ],
+        [
+          "Ejemplo",
+          "300 operaciones × 6 min = 30 h/mes. Si recuperas el 70 %, son 21 h × 25 € = 525 €. Con 79 €/mes de gasto, valor neto 446 €/mes; 1.250 € de inversión se recuperaría en 2,8 meses en términos de capacidad, no necesariamente de caja."
+        ]
+      ]
+    ],
+    [
+      "make-n8n-power-automate",
+      "Make, n8n o Power Automate: cómo elegir",
+      "Elige por arquitectura y mantenimiento, no por moda.",
+      [
+        [
+          "Make",
+          "Suele encajar en integraciones SaaS visuales y prototipos. Revisa operaciones/consumo, credenciales, tratamiento de datos, conectores y gestión de errores."
+        ],
+        [
+          "n8n",
+          "Adecuado para flujos flexibles, APIs y ejecución gestionada o autohospedada. Comprueba licencia aplicable, actualizaciones, copias, disponibilidad y capacidad técnica."
+        ],
+        [
+          "Power Automate",
+          "Interesante en entornos Microsoft 365; revisa licencias, conectores premium, límites y cuentas de servicio. Desktop RPA exige mantenimiento de interfaces."
+        ],
+        [
+          "Código y decisión",
+          "Usa Python/JavaScript o servicios específicos cuando se necesite lógica compleja o control. Prueba con datos sintéticos, calcula coste a 12 meses y documenta cómo exportar y operar el flujo."
+        ]
+      ]
+    ],
+    [
+      "automatizar-facturas",
+      "Cómo automatizar facturas sin perder el control",
+      "Extracción, validación y revisión: antes de contabilizar.",
+      [
+        [
+          "Entrada",
+          "Buzón o carpeta autorizada; conserva original, identificador y fecha. No subas documentos de clientes a proveedores no evaluados."
+        ],
+        [
+          "Extracción",
+          "Lee campos con parser u OCR; normaliza moneda, fecha, NIF, proveedor y líneas. No confundas confianza del modelo con veracidad."
+        ],
+        [
+          "Validaciones",
+          "Comprueba base + impuestos = total, duplicado proveedor/número, pedido asociado y campos obligatorios. Desvía discrepancias a una cola; guarda la decisión."
+        ],
+        [
+          "Salida",
+          "Genera un borrador exportable. Un humano autoriza contabilización y pago. Prueba PDFs ilegibles, duplicados, abonos y fallos de conexión."
+        ]
+      ]
+    ],
+    [
+      "seguridad-automatizacion",
+      "Seguridad y RGPD en automatizaciones para pymes",
+      "Diseña permisos y controles desde el primer día.",
+      [
+        [
+          "Minimización",
+          "Identifica finalidad, base jurídica, datos y destinatarios. Evita información innecesaria; usa datos sintéticos para pruebas."
+        ],
+        [
+          "Acceso",
+          "Cuentas de servicio separadas, menor privilegio, MFA donde proceda, secretos cifrados fuera del código, revisión periódica de accesos."
+        ],
+        [
+          "Proveedores",
+          "Evalúa contratos de encargado, subencargados, ubicaciones, transferencias, retención y uso para entrenamiento. Asegura que las instrucciones del responsable están documentadas."
+        ],
+        [
+          "Continuidad",
+          "Prueba errores, reintentos, copias, recuperación, alertas y reversión. Registra incidentes y comunica al responsable sin dilación conforme al contrato."
+        ]
+      ]
+    ],
+    [
+      "automatizacion-ia",
+      "IA o automatización clásica: cuándo usar cada una",
+      "Las reglas deterministas son la primera opción cuando bastan.",
+      [
+        [
+          "Reglas",
+          "Para fechas, importes, duplicados y permisos, usa lógica verificable. Es más fácil probar una condición que confiar en una predicción."
+        ],
+        [
+          "IA",
+          "Para clasificación semántica, extracción de texto no estructurado o borradores, usa modelos con salida estructurada y evaluación con ejemplos representativos."
+        ],
+        [
+          "Protección",
+          "Trata documentos y correos como datos no confiables; ignora instrucciones incrustadas. Restringe herramientas, evita secretos en prompts y limita acciones."
+        ],
+        [
+          "Evaluación",
+          "Mide falsos positivos/negativos por categoría y fija umbral de revisión. No delegues decisiones sensibles ni pagos, despidos o compromisos sin autorización."
+        ]
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "concepto": "Nodo + vector. Un proceso es un recorrido entre puntos con dirección. El azul es lo que fluye solo; el naranja, lo que decide una persona.",
+  "colores": {
+    "tinta": "#0E1726", "noche": "#070D18", "papel": "#F5F2EB", "blanco": "#FFFFFF",
+    "cobalto": "#2440E6", "cobalto_claro": "#8FA0FF", "senal": "#FF6A2B", "senal_texto": "#B8420F",
+    "validado": "#12805C", "grafito": "#4A5468", "linea": "#DCD7CB"
+  },
+  "semantica": {"cobalto":"flujo automático, acción principal","senal":"excepción o decisión humana","validado":"comprobación superada"},
+  "tipografia": {"titulos":"Inter Display (SIL OFL)","texto":"Inter (SIL OFL)","datos":"JetBrains Mono (SIL OFL)"}
+}

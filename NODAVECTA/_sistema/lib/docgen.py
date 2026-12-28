@@ -1,0 +1,331 @@
+"""Markdown → PDF (WeasyPrint) + DOCX editable, con identidad Nodavecta.
+
+Uso:  python3 _sistema/lib/docgen.py fuente.md [más.md ...] [--out CARPETA]
+Por defecto escribe PDF y DOCX junto a la carpeta padre de `fuentes/` (…/fuentes/x.md → …/x.pdf).
+
+Cabecera obligatoria del .md:
+---
+titulo: ...
+subtitulo: ...
+tipo: Guía | Manual | Informe | Plantilla | Ejemplo cumplimentado ...
+version: 1.0
+fecha: 2026-12-28
+clasificacion: Público | Interno | Cliente
+aviso: (opcional) texto visible en portada, p. ej. EJEMPLO FICTICIO
+---
+Sintaxis: # ## ### · párrafos · **negrita** *cursiva* `código` [texto](url) · listas - y 1. ·
+tablas | a | b | · ![pie](ruta relativa al .md) · > [!NOTA|AVISO|EJEMPLO|CTA|LEGAL] y líneas > siguientes ·
+<!-- salto --> · bloques de diagrama:
+```flujo
+inicio: Llega el correo
+paso: Extraer datos
+humano: Revisar excepción
+fin: Registro en ERP
+```
+"""
+import re, sys, html, json, hashlib, tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+C = json.loads((ROOT/'_sistema/datos/marca.json').read_text())['colores']
+FONTS = ROOT/'_sistema/fuentes'
+LOGO = ROOT/'02_IDENTIDAD_CORPORATIVA/logo'
+CALLOUTS = {'NOTA':('Nota',C['cobalto']),'AVISO':('Atención',C['senal']),'EJEMPLO':('Ejemplo',C['validado']),
+            'CTA':('Siguiente paso',C['cobalto']),'LEGAL':('Requiere revisión jurídica profesional',C['senal_texto'])}
+
+# ---------- análisis ----------
+def parse(path):
+    text = Path(path).read_text(encoding='utf-8')
+    meta = {}
+    m = re.match(r'---\n(.*?)\n---\n', text, re.S)
+    if m:
+        for l in m.group(1).splitlines():
+            if ':' in l: k,v = l.split(':',1); meta[k.strip()] = v.strip()
+        text = text[m.end():]
+    lines = text.split('\n'); blocks = []; i = 0
+    while i < len(lines):
+        l = lines[i]; s = l.strip()
+        if not s: i += 1; continue
+        if s.startswith('```'):
+            lang = s[3:].strip(); body = []; i += 1
+            while i < len(lines) and not lines[i].strip().startswith('```'): body.append(lines[i]); i += 1
+            i += 1; blocks.append(('flujo' if lang=='flujo' else 'codigo', body)); continue
+        if s == '<!-- salto -->': blocks.append(('salto',None)); i += 1; continue
+        if s.startswith('<!--'): i += 1; continue
+        h = re.match(r'(#{1,4})\s+(.*)', s)
+        if h: blocks.append(('h', (len(h.group(1)), h.group(2)))); i += 1; continue
+        im = re.match(r'!\[(.*?)\]\((.*?)\)$', s)
+        if im:
+            p = (Path(path).parent/im.group(2)).resolve()
+            if not p.exists(): raise SystemExit(f'{path}: imagen inexistente {im.group(2)}')
+            blocks.append(('img', (im.group(1), p))); i += 1; continue
+        if s.startswith('|'):
+            rows = []
+            while i < len(lines) and lines[i].strip().startswith('|'):
+                cells = [c.strip() for c in lines[i].strip().strip('|').split('|')]
+                if not all(re.fullmatch(r':?-+:?', c or '-') for c in cells): rows.append(cells)
+                i += 1
+            blocks.append(('tabla', rows)); continue
+        if s.startswith('>'):
+            body = []
+            while i < len(lines) and lines[i].strip().startswith('>'): body.append(lines[i].strip()[1:].strip()); i += 1
+            k = re.match(r'\[!(\w+)\]\s*(.*)', body[0]); kind = 'NOTA'
+            if k: kind = k.group(1).upper(); body[0] = k.group(2)
+            blocks.append(('callout', (kind, [b for b in body if b]))); continue
+        lm = re.match(r'(\s*)([-*]|\d+\.)\s+(.*)', l)
+        if lm:
+            ordered = lm.group(2)[0].isdigit(); items = []
+            while i < len(lines):
+                n = re.match(r'(\s*)([-*]|\d+\.)\s+(.*)', lines[i])
+                if n and not (items and not n.group(1) and n.group(2)[0].isdigit()!=ordered): items.append([len(n.group(1))//2, n.group(3)]); i += 1
+                elif lines[i].startswith('  ') and lines[i].strip() and items: items[-1][1] += ' '+lines[i].strip(); i += 1
+                else: break
+            blocks.append(('ol' if ordered else 'ul', items)); continue
+        para = [s]; i += 1
+        while i < len(lines) and lines[i].strip() and not re.match(r'(#|\||>|```|!\[|<!--|\s*([-*]|\d+\.)\s)', lines[i]):
+            para.append(lines[i].strip()); i += 1
+        blocks.append(('p', ' '.join(para)))
+    return meta, blocks
+
+INLINE = re.compile(r'(\*\*.+?\*\*|\*[^*\s][^*]*?\*|`[^`]+`|\[[^\]]+\]\([^)]+\))')
+def spans(t):
+    for part in INLINE.split(t):
+        if not part: continue
+        if part.startswith('**'): yield 'b', part[2:-2], None
+        elif part.startswith('`'): yield 'c', part[1:-1], None
+        elif part.startswith('['):
+            m = re.match(r'\[(.+?)\]\((.+?)\)', part); yield 'a', m.group(1), m.group(2)
+        elif part.startswith('*') and len(part)>2: yield 'i', part[1:-1], None
+        else: yield 't', part, None
+
+# ---------- diagramas ----------
+def flow_png(body):
+    from PIL import Image, ImageDraw, ImageFont
+    steps = []
+    for l in body:
+        if ':' in l: k,v = l.split(':',1); steps.append((k.strip(), v.strip()))
+    W, BW, BH, GAP = 1800, 1100, 120, 56
+    f = ImageFont.truetype(str(FONTS/'Inter-SemiBold.otf'), 38); fs = ImageFont.truetype(str(FONTS/'JetBrainsMono-Medium.ttf'), 24)
+    H = len(steps)*(BH+GAP)
+    im = Image.new('RGB', (W,H), 'white'); d = ImageDraw.Draw(im)
+    style = {'inicio':(C['tinta'],C['tinta'],'white','ENTRADA'),'paso':('white',C['cobalto'],C['tinta'],'AUTOMÁTICO'),
+             'humano':('#FFF1EA',C['senal'],C['tinta'],'PERSONA'),'ok':('#EAF5F1',C['validado'],C['tinta'],'CONTROL'),
+             'fin':(C['cobalto'],C['cobalto'],'white','SALIDA')}
+    x = (W-BW)//2 + 110
+    for n,(k,v) in enumerate(steps):
+        fill,line,txt,lab = style.get(k, style['paso']); y = n*(BH+GAP)+4
+        d.rounded_rectangle([x,y,x+BW,y+BH], 18, fill=fill, outline=line, width=4)
+        d.text((x-30,y+BH/2), lab, font=fs, fill=C['senal_texto'] if k=='humano' else C['grafito'], anchor='rm')
+        words = v.split(); ls=['']
+        for w in words:
+            t = (ls[-1]+' '+w).strip()
+            if d.textlength(t,font=f) > BW-60: ls.append(w)
+            else: ls[-1] = t
+        for j,t in enumerate(ls[:2]):
+            d.text((x+BW/2, y+BH/2+(j-(len(ls[:2])-1)/2)*44), t, font=f, fill=txt, anchor='mm')
+        if n < len(steps)-1:
+            cx = x+BW/2; d.line([cx,y+BH,cx,y+BH+GAP-12], fill=C['cobalto'], width=6)
+            d.polygon([(cx-14,y+BH+GAP-18),(cx+14,y+BH+GAP-18),(cx,y+BH+GAP)], fill=C['cobalto'])
+    p = Path(tempfile.gettempdir())/f'flow-{hashlib.md5(repr(steps).encode()).hexdigest()}.png'
+    im.save(p); return p
+
+# ---------- PDF ----------
+def h_inline(t):
+    out = []
+    for k,v,u in spans(t):
+        v = html.escape(v)
+        out.append({'b':f'<strong>{v}</strong>','i':f'<em>{v}</em>','c':f'<code>{v}</code>','t':v}.get(k) if k!='a'
+                   else f'<a href="{html.escape(u)}">{v}</a>')
+    return ''.join(out)
+
+def css(meta):
+    faces = ''.join(f"@font-face{{font-family:'{fam}';src:url('{(FONTS/f).as_uri()}');font-weight:{w}}}" for fam,f,w in [
+        ('NV','Inter-Regular.otf',400),('NV','Inter-Medium.otf',500),('NV','Inter-SemiBold.otf',600),('NV','Inter-Bold.otf',700),
+        ('NVD','InterDisplay-SemiBold.otf',600),('NVD','InterDisplay-Bold.otf',700),('NVM','JetBrainsMono-Regular.ttf',400),('NVM','JetBrainsMono-Medium.ttf',500)])
+    q = lambda s: s.replace('\\','').replace('"','\\"')
+    return faces + f'''
+@page{{size:A4;margin:24mm 20mm 22mm;
+ @top-left{{content:"nodavecta";font:700 10pt NVD;color:{C['tinta']}}}
+ @top-right{{content:"{q(meta.get('titulo',''))}";font:400 7.5pt NVM;color:{C['grafito']}}}
+ @bottom-left{{content:"{q(meta.get('clasificacion','Interno'))} · v{q(meta.get('version','1.0'))} · {q(meta.get('fecha',''))}";font:400 7.5pt NVM;color:{C['grafito']}}}
+ @bottom-right{{content:counter(page);font:500 8.5pt NVM;color:{C['cobalto']}}}}}
+@page cover{{margin:0;@top-left{{content:none}}@top-right{{content:none}}@bottom-left{{content:none}}@bottom-right{{content:none}}}}
+html{{font:400 10pt/1.55 NV;color:{C['tinta']}}} body{{margin:0}}
+.cover{{page:cover;height:297mm;width:210mm;background:{C['tinta']};color:{C['papel']};position:relative;break-after:page}}
+.cover .logo{{position:absolute;top:20mm;left:20mm;width:52mm}} .cover .kind{{position:absolute;top:92mm;left:20mm;font:500 9pt NVM;color:{C['senal']};text-transform:uppercase;letter-spacing:.14em}}
+.cover h1{{position:absolute;top:100mm;left:20mm;right:24mm;margin:0;font:700 34pt/1.08 NVD;letter-spacing:-.02em}}
+.cover .sub{{position:absolute;top:172mm;left:20mm;right:45mm;font-size:13pt;color:{C['cobalto_claro']}}}
+.cover .warn{{position:absolute;bottom:42mm;left:20mm;right:20mm;border:1.5pt solid {C['senal']};padding:4mm 5mm;font-weight:600;font-size:9.5pt}}
+.cover .meta{{position:absolute;bottom:20mm;left:20mm;font:400 8pt NVM;color:#AEB6C8}}
+.toc{{break-after:page}} .toc h2{{font:700 22pt NVD;margin:0 0 8mm}} .toc a{{display:block;text-decoration:none;color:{C['tinta']};border-bottom:.5pt solid {C['linea']};padding:2.2mm 0;font-weight:600}}
+.toc a.l2{{font-weight:400;padding-left:7mm;font-size:9pt;color:{C['grafito']}}} .toc a::after{{content:target-counter(attr(href),page);float:right;font:500 8.5pt NVM;color:{C['cobalto']}}}
+h1{{font:700 21pt/1.15 NVD;margin:0 0 6mm;padding-bottom:4mm;border-bottom:2pt solid {C['cobalto']};break-before:page;break-after:avoid}}
+h1.first{{break-before:auto}} h2{{font:700 13.5pt/1.25 NVD;margin:7mm 0 2.5mm;break-after:avoid}} h3{{font:600 11pt NVD;margin:5mm 0 2mm;color:{C['cobalto']};break-after:avoid}} h4{{font:600 10pt NV;margin:3mm 0 1mm;break-after:avoid}}
+p{{margin:0 0 3mm;orphans:3;widows:3}} a{{color:{C['cobalto']}}} ul,ol{{margin:0 0 3mm;padding-left:5.5mm}} li{{margin-bottom:1.2mm}} li::marker{{color:{C['cobalto']}}}
+code{{font:400 8.5pt NVM;background:{C['papel']};padding:0 1mm}} pre{{font:400 8pt/1.45 NVM;background:{C['noche']};color:{C['papel']};padding:4mm;white-space:pre-wrap}}
+table{{width:100%;border-collapse:collapse;margin:2mm 0 5mm;font-size:8.5pt;line-height:1.4}} thead{{display:table-header-group}} th{{background:{C['tinta']};color:{C['papel']};text-align:left;font-weight:600;padding:2.2mm 2.5mm}}
+td{{padding:2mm 2.5mm;border-bottom:.5pt solid {C['linea']};vertical-align:top;overflow-wrap:anywhere}} tbody tr:nth-child(even){{background:{C['papel']}}} tr{{break-inside:avoid}}
+figure{{margin:4mm 0 5mm;break-inside:avoid;text-align:center}} figure img{{max-width:100%;max-height:190mm}} figure.shot img{{border:.6pt solid {C['linea']};max-height:135mm}} figure.flow img{{width:92%;max-height:210mm}}
+figcaption{{font:400 7.5pt NVM;color:{C['grafito']};margin-top:2mm;text-align:left}}
+.callout{{border-left:3pt solid;background:{C['papel']};padding:3.5mm 4.5mm;margin:3mm 0 5mm;break-inside:avoid}} .callout b{{display:block;font:500 7.5pt NVM;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.5mm}} .callout p:last-child{{margin:0}}
+'''
+
+def to_html(meta, blocks):
+    toc=[]; body=[]; n=0; fig=0; first=True
+    for t,d in blocks:
+        if t=='h':
+            lv,tx=d; n+=1; hid=f's{n}'
+            cls=' class="first"' if lv==1 and first else ''
+            if lv==1: first=False
+            if lv<=2: toc.append(f'<a class="l{lv}" href="#{hid}">{h_inline(tx)}</a>')
+            body.append(f'<h{lv} id="{hid}"{cls}>{h_inline(tx)}</h{lv}>')
+        elif t=='p': body.append(f'<p>{h_inline(d)}</p>')
+        elif t in('ul','ol'):
+            out=f'<{t}>'; depth=0
+            for lvl,x in d:
+                while depth<lvl: out+=f'<{t}>'; depth+=1
+                while depth>lvl: out+=f'</{t}>'; depth-=1
+                out+=f'<li>{h_inline(x)}</li>'
+            body.append(out+f'</{t}>'*(depth+1))
+        elif t=='tabla':
+            head,*rows=d
+            body.append('<table><thead><tr>'+''.join(f'<th>{h_inline(c)}</th>' for c in head)+'</tr></thead><tbody>'+
+                        ''.join('<tr>'+''.join(f'<td>{h_inline(c)}</td>' for c in r)+'</tr>' for r in rows)+'</tbody></table>')
+        elif t=='img':
+            fig+=1; body.append(f'<figure class="shot"><img src="{d[1].as_uri()}" alt="{html.escape(d[0])}"><figcaption>Figura {fig}. {h_inline(d[0])}</figcaption></figure>')
+        elif t=='flujo': body.append(f'<figure class="flow"><img src="{flow_png(d).as_uri()}" alt="Diagrama de flujo"></figure>')
+        elif t=='codigo': body.append('<pre>'+html.escape('\n'.join(d))+'</pre>')
+        elif t=='callout':
+            k,ls=d; lab,col=CALLOUTS.get(k,CALLOUTS['NOTA'])
+            body.append(f'<div class="callout" style="border-color:{col}"><b style="color:{col}">{lab}</b>'+''.join(f'<p>{h_inline(x)}</p>' for x in ls)+'</div>')
+        elif t=='salto': body.append('<div style="break-after:page"></div>')
+    warn=f'<div class="warn">{h_inline(meta["aviso"])}</div>' if meta.get('aviso') else ''
+    cover=(f'<section class="cover"><img class="logo" src="{(LOGO/"svg/horizontal-inverso.svg").as_uri()}" alt="Nodavecta">'
+           f'<div class="kind">{html.escape(meta.get("tipo","Documento"))}</div><h1 style="border:0;break-before:auto">{html.escape(meta.get("titulo",""))}</h1>'
+           f'<div class="sub">{html.escape(meta.get("subtitulo",""))}</div>{warn}<div class="meta">Versión {meta.get("version","1.0")} · {meta.get("fecha","")} · {meta.get("clasificacion","Interno")}</div></section>')
+    tochtml=f'<nav class="toc"><h2>Contenido</h2>{"".join(toc)}</nav>' if len(toc)>=4 else ''
+    return f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{html.escape(meta.get("titulo",""))}</title><meta name="author" content="Nodavecta"><style>{css(meta)}</style></head><body>{cover}{tochtml}{"".join(body)}</body></html>'
+
+# ---------- DOCX ----------
+def to_docx(meta, blocks, out):
+    from docx import Document
+    from docx.shared import Pt, Mm, RGBColor, Emu
+    from docx.enum.text import WD_BREAK
+    from docx.enum.section import WD_SECTION
+    from docx.oxml.ns import qn
+    from docx.oxml import OxmlElement
+    from PIL import Image
+    rgb=lambda h: RGBColor.from_string(h.lstrip('#'))
+    doc=Document(); s=doc.sections[0]
+    s.page_width,s.page_height=Mm(210),Mm(297); s.left_margin=s.right_margin=Mm(20); s.top_margin=Mm(24); s.bottom_margin=Mm(22)
+    s.different_first_page_header_footer=True
+    def style(name,size,font='Inter',color=C['tinta'],bold=None,before=0,after=6):
+        st=doc.styles[name]; st.font.name=font; st.font.size=Pt(size); st.font.color.rgb=rgb(color)
+        if bold is not None: st.font.bold=bold
+        rf=st.element.get_or_add_rPr().get_or_add_rFonts()
+        for a in ('w:ascii','w:hAnsi','w:cs','w:eastAsia'): rf.set(qn(a),font)
+        for a in ('w:asciiTheme','w:hAnsiTheme','w:cstheme','w:eastAsiaTheme'): rf.attrib.pop(qn(a),None)
+        st.paragraph_format.space_before=Pt(before); st.paragraph_format.space_after=Pt(after)
+    style('Normal',10)
+    style('Title',32,'Inter Display',bold=True,before=120,after=12)
+    style('Heading 1',20,'Inter Display',after=12,bold=True); style('Heading 2',13.5,'Inter Display',before=14,bold=True)
+    style('Heading 3',11,'Inter Display',C['cobalto'],before=8,bold=True); style('Heading 4',10,bold=True,before=6)
+    doc.core_properties.title=meta.get('titulo',''); doc.core_properties.author='Nodavecta'; doc.core_properties.language='es-ES'
+    def shade(cell,fill):
+        sh=OxmlElement('w:shd'); sh.set(qn('w:val'),'clear'); sh.set(qn('w:fill'),fill.lstrip('#')); cell._tc.get_or_add_tcPr().append(sh)
+    def field(par,instr):
+        for kind,val in (('begin',None),(None,instr),('separate',None),('t','1'),('end',None)):
+            r=par.add_run()._r
+            if kind=='t': t=OxmlElement('w:t'); t.text=val; r.append(t)
+            elif kind: e=OxmlElement('w:fldChar'); e.set(qn('w:fldCharType'),kind); r.append(e)
+            else: e=OxmlElement('w:instrText'); e.set(qn('xml:space'),'preserve'); e.text=val; r.append(e)
+    def inline(par,text,size=None,color=None,bold=False):
+        for k,v,u in spans(text):
+            if k=='a' and u.startswith(('http','mailto:')):
+                rid=par.part.relate_to(u,'http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink',is_external=True)
+                h=OxmlElement('w:hyperlink'); h.set(qn('r:id'),rid); r=par.add_run(v); r.font.color.rgb=rgb(C['cobalto']); r.underline=True; h.append(r._r); par._p.append(h)
+            else: r=par.add_run(v)
+            r.bold=bold or k=='b'; r.italic=k=='i'
+            if k=='c': r.font.name='JetBrains Mono'; r.font.size=Pt(8.5)
+            if size: r.font.size=Pt(size)
+            if color: r.font.color.rgb=rgb(color)
+    # portada
+    doc.add_picture(str(LOGO/'png/horizontal-color.png'),width=Mm(55))
+    p=doc.add_paragraph(); p.paragraph_format.space_before=Pt(110); inline(p,meta.get('tipo','Documento').upper(),9,C['senal_texto'],True)
+    t=doc.add_paragraph(meta.get('titulo',''),style='Title'); t.paragraph_format.space_before=Pt(4)
+    inline(doc.add_paragraph(),meta.get('subtitulo',''),13,C['cobalto'])
+    if meta.get('aviso'): p=doc.add_paragraph(); p.paragraph_format.space_before=Pt(40); inline(p,meta['aviso'],10,C['senal_texto'],True)
+    p=doc.add_paragraph(); p.paragraph_format.space_before=Pt(60); inline(p,f"Versión {meta.get('version','1.0')} · {meta.get('fecha','')} · {meta.get('clasificacion','Interno')}",8,C['grafito'])
+    p.add_run().add_break(WD_BREAK.PAGE)
+    hp=s.header.paragraphs[0]; inline(hp,f"nodavecta   ·   {meta.get('titulo','')}",8,C['grafito'])
+    fp=s.footer.paragraphs[0]; inline(fp,f"{meta.get('clasificacion','Interno')} · v{meta.get('version','1.0')}    Página ",8,C['grafito']); field(fp,'PAGE')
+    heads=[(d[0],d[1]) for t_,d in blocks if t_=='h' and d[0]<=2]
+    if len(heads)>=4:
+        inline(doc.add_paragraph(),'Contenido',20,C['tinta'],True)
+        # índice navegable (enlaces internos a marcadores)
+        k=0
+        for lv,tx in heads:
+            k+=1; p=doc.add_paragraph(); p.paragraph_format.space_after=Pt(3); p.paragraph_format.left_indent=Mm(0 if lv==1 else 7)
+            h=OxmlElement('w:hyperlink'); h.set(qn('w:anchor'),f'_nv{k}'); r=p.add_run(re.sub(r'[*`]','',tx)); r.bold=lv==1; h.append(r._r); p._p.append(h)
+        doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+    usable=Mm(170); k=0; fig=0; firsth1=True
+    def picture(path,maxh=Mm(200)):
+        w,h=Image.open(path).size; W=usable
+        if W*h/w>maxh: W=int(maxh*w/h)
+        doc.add_picture(str(path),width=Emu(W))
+    for t_,d in blocks:
+        if t_=='h':
+            lv,tx=d; p=doc.add_heading(level=lv); inline(p,tx)
+            if lv==1:
+                p.paragraph_format.page_break_before=not firsth1; firsth1=False
+            if lv<=2:
+                k+=1; a=OxmlElement('w:bookmarkStart'); a.set(qn('w:id'),str(k)); a.set(qn('w:name'),f'_nv{k}'); b=OxmlElement('w:bookmarkEnd'); b.set(qn('w:id'),str(k)); p._p.insert(1,a); p._p.append(b)
+        elif t_=='p': inline(doc.add_paragraph(),d)
+        elif t_ in('ul','ol'):
+            base='List Bullet' if t_=='ul' else 'List Number'; start=None
+            for lvl,x in d:
+                p=doc.add_paragraph(style=base+(' 2' if lvl else '')); inline(p,x); p.paragraph_format.space_after=Pt(2)
+                if t_=='ol' and not lvl:
+                    # reinicia la numeración en cada lista
+                    numbering=doc.part.numbering_part.element; st_num=doc.styles[base].element.pPr.numPr.numId.val
+                    if start is None:
+                        absid=numbering.num_having_numId(st_num).abstractNumId.val
+                        num=numbering.add_num(absid); num.add_lvlOverride(ilvl=0).add_startOverride(1); start=num.numId
+                    np_=p._p.get_or_add_pPr().get_or_add_numPr(); np_.get_or_add_numId().val=start; np_.get_or_add_ilvl().val=0
+        elif t_=='tabla':
+            cols=len(d[0]); tb=doc.add_table(rows=len(d),cols=cols); tb.style='Table Grid'
+            for r,row in enumerate(d):
+                for c in range(cols):
+                    cell=tb.cell(r,c); p=cell.paragraphs[0]; p.paragraph_format.space_after=Pt(0)
+                    inline(p,row[c] if c<len(row) else '',8.5,C['papel'] if r==0 else None,r==0)
+                    if r==0: shade(cell,C['tinta'])
+                    elif r%2==0: shade(cell,C['papel'])
+            trPr=tb.rows[0]._tr.get_or_add_trPr(); th=OxmlElement('w:tblHeader'); trPr.append(th)
+            doc.add_paragraph().paragraph_format.space_after=Pt(0)
+        elif t_=='img':
+            fig+=1; picture(d[1],Mm(125)); inline(doc.add_paragraph(),f'Figura {fig}. {d[0]}',8,C['grafito'])
+        elif t_=='flujo': picture(flow_png(d))
+        elif t_=='codigo': p=doc.add_paragraph(); r=p.add_run('\n'.join(d)); r.font.name='JetBrains Mono'; r.font.size=Pt(8)
+        elif t_=='callout':
+            kind,ls=d; lab,col=CALLOUTS.get(kind,CALLOUTS['NOTA']); tb=doc.add_table(rows=1,cols=1); cell=tb.cell(0,0); shade(cell,C['papel'])
+            inline(cell.paragraphs[0],lab.upper(),8,col,True)
+            for x in ls: inline(cell.add_paragraph(),x)
+            doc.add_paragraph().paragraph_format.space_after=Pt(0)
+        elif t_=='salto': doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+    doc.save(out)
+
+def build(src, outdir=None, formats=('pdf','docx')):
+    src=Path(src).resolve(); meta,blocks=parse(src)
+    out=Path(outdir) if outdir else (src.parent.parent if src.parent.name=='fuentes' else src.parent)
+    out.mkdir(parents=True,exist_ok=True); made=[]
+    if 'pdf' in formats:
+        from weasyprint import HTML
+        HTML(string=to_html(meta,blocks),base_url=str(src.parent)).write_pdf(out/f'{src.stem}.pdf'); made.append(out/f'{src.stem}.pdf')
+    if 'docx' in formats: to_docx(meta,blocks,out/f'{src.stem}.docx'); made.append(out/f'{src.stem}.docx')
+    return made
+
+if __name__=='__main__':
+    a=sys.argv[1:]; out=None
+    if '--out' in a: i=a.index('--out'); out=a[i+1]; del a[i:i+2]
+    for f in a:
+        for m in build(f,out): print(m)

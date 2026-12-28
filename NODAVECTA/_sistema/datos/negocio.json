@@ -1,0 +1,74 @@
+{
+  "empresa": {
+    "nombre": "Nodavecta",
+    "lema": "Procesos que avanzan. Decisiones que siguen siendo tuyas.",
+    "descripcion": "Consultoría de automatización, integración e inteligencia artificial aplicada para pymes en España.",
+    "dominio_provisional": "nodavecta.es",
+    "titular": "[TITULAR LEGAL]", "nif": "[NIF]", "domicilio": "[DOMICILIO]",
+    "email": "[EMAIL DE CONTACTO]", "telefono": "[TELÉFONO]", "ciudad_base": "Madrid",
+    "estado": "Proyecto en fase de lanzamiento: sin constitución, dominio, registro de marca ni clientes todavía."
+  },
+  "precios": {
+    "nota": "Precios orientativos sin IVA, propuestos para validar en mercado. Licencias y consumos de terceros aparte.",
+    "tarifa_hora_referencia": 65,
+    "paquetes": [
+      {"id":"conversacion","nombre":"Conversación inicial","precio":0,"unidad":"20 min","horas":0.75,
+       "incluye":["Entender la tarea o la preocupación","Decir si tiene sentido seguir y por qué vía"],"excluye":["Análisis de documentos","Propuesta detallada"]},
+      {"id":"diagnostico","nombre":"Diagnóstico NODA","precio":450,"unidad":"proyecto","horas":6,
+       "incluye":["1 sesión de 90 min","Hasta 5 procesos puntuados con Índice NODA","Informe, matriz y hoja de ruta","Sesión de devolución de 45 min"],"excluye":["Desarrollo","Observación presencial"],"descuento":"Se descuenta el 50 % si se contrata un piloto en 60 días"},
+      {"id":"auditoria","nombre":"Auditoría de procesos","precio":1400,"unidad":"desde","horas":20,
+       "incluye":["Hasta 3 departamentos y 15 procesos","Observación y medición de tiempos","Mapas actual y propuesto","Análisis económico por escenarios","Plan de implantación"],"excluye":["Desarrollo","Licencias"]},
+      {"id":"piloto","nombre":"Piloto","precio":1200,"unidad":"desde","horas":18,
+       "incluye":["1 flujo, hasta 2 sistemas","Reglas y excepciones acordadas","Pruebas documentadas","Manual y 1 sesión de formación","30 días de corrección de defectos"],"excluye":["Migración de datos históricos","Licencias","Cambios de alcance"]},
+      {"id":"proyecto","nombre":"Proyecto de automatización","precio":3500,"unidad":"desde","horas":52,
+       "incluye":["Varios flujos o hasta 4 sistemas","Entorno de pruebas separado","Registro y alertas","Documentación, formación y plan de reversión","60 días de corrección de defectos"],"excluye":["Licencias","Desarrollo de software de gestión completo","Guardia 24/7"]}
+    ],
+    "mantenimiento": [
+      {"id":"base","nombre":"Cuidado Base","precio_mes":120,"horas_mes":1.5,"incluye":["Revisión mensual de ejecuciones","Hasta 1,5 h de ajustes","Respuesta en 2 días laborables"],"excluye":["Guardia","Nuevas automatizaciones"]},
+      {"id":"activo","nombre":"Cuidado Activo","precio_mes":290,"horas_mes":4,"incluye":["Monitorización y alertas","Hasta 4 h/mes","Informe mensual","Respuesta en 1 día laborable"],"excluye":["Guardia 24/7"]},
+      {"id":"evolutivo","nombre":"Evolución continua","precio_mes":590,"horas_mes":9,"incluye":["Todo lo de Activo","Hasta 9 h/mes de mejoras","Revisión trimestral de oportunidades"],"excluye":["Guardia 24/7"]}
+    ],
+    "otros": [
+      {"nombre":"Formación práctica (grupo de hasta 10)","precio":450,"unidad":"sesión 3 h"},
+      {"nombre":"Bolsa de 10 horas","precio":600,"unidad":"validez 6 meses"},
+      {"nombre":"Consultoría por hora","precio":65,"unidad":"hora"}
+    ]
+  },
+  "metodo": {
+    "nombre": "Método VECTA",
+    "resumen": "Cinco etapas con un entregable y una decisión al final de cada una.",
+    "rutas": [
+      {"id":"A","nombre":"Ruta A · Descubrimiento","para":"No sabes qué automatizar.","pasos":["Conversación","Diagnóstico o auditoría","Priorización con Índice NODA","Piloto"]},
+      {"id":"B","nombre":"Ruta B · Proceso concreto","para":"Ya sabes qué tarea quieres automatizar.","pasos":["Conversación","Ficha de proceso y excepciones","Viabilidad y presupuesto","Piloto o proyecto"]}
+    ],
+    "etapas": [
+      {"letra":"V","nombre":"Ver","fases":["Captación","Primera reunión","Cualificación","Descubrimiento","Auditoría","Observación del proceso","Medición del tiempo"],"entregable":"Mapa actual y línea base","decision":"¿Merece la pena estudiarlo?"},
+      {"letra":"E","nombre":"Evaluar","fases":["Identificación de excepciones","Viabilidad","Priorización","Presupuesto"],"entregable":"Índice NODA y propuesta","decision":"¿Se construye, se simplifica o se descarta?"},
+      {"letra":"C","nombre":"Construir","fases":["Diseño","Desarrollo"],"entregable":"Flujo en entorno de pruebas","decision":"¿Hace lo acordado?"},
+      {"letra":"T","nombre":"Testar","fases":["Pruebas","Implantación","Formación"],"entregable":"Informe de pruebas y acta de aceptación","decision":"¿Puede usarse con datos reales?"},
+      {"letra":"A","nombre":"Acompañar","fases":["Seguimiento","Mantenimiento","Medición de resultados","Optimización continua"],"entregable":"Informe de resultados","decision":"¿Qué se mejora o se retira?"}
+    ]
+  },
+  "indice_noda": {
+    "nombre": "Índice NODA",
+    "descripcion": "Puntuación 0–100 de una oportunidad de automatización. Cada criterio se valora de 1 a 5. En los criterios inversos (complejidad, riesgo) un 5 significa mucha complejidad o riesgo y resta.",
+    "criterios": [
+      {"id":"frecuencia","nombre":"Frecuencia","peso":10,"inverso":false,"ayuda":"1 = anual · 5 = varias veces al día"},
+      {"id":"tiempo","nombre":"Tiempo por ejecución","peso":10,"inverso":false,"ayuda":"1 = menos de 2 min · 5 = más de 1 h"},
+      {"id":"volumen","nombre":"Volumen mensual","peso":10,"inverso":false,"ayuda":"1 = menos de 20 · 5 = más de 1.000"},
+      {"id":"errores","nombre":"Errores actuales","peso":10,"inverso":false,"ayuda":"1 = casi nunca · 5 = muy frecuentes o caros"},
+      {"id":"estabilidad","nombre":"Estabilidad del proceso","peso":15,"inverso":false,"ayuda":"1 = cambia cada semana · 5 = reglas estables"},
+      {"id":"datos","nombre":"Disponibilidad de datos","peso":10,"inverso":false,"ayuda":"1 = en papel o sin acceso · 5 = digital y con API"},
+      {"id":"retorno","nombre":"Retorno económico","peso":15,"inverso":false,"ayuda":"1 = recuperación > 24 meses · 5 = < 4 meses"},
+      {"id":"complejidad","nombre":"Complejidad técnica","peso":10,"inverso":true,"ayuda":"1 = simple · 5 = muy compleja"},
+      {"id":"riesgo","nombre":"Riesgo si falla","peso":10,"inverso":true,"ayuda":"1 = molestia · 5 = daño legal, económico o a personas"}
+    ],
+    "formula": "Índice = Σ peso × (v−1)/4, usando (6−v) en los criterios inversos. Resultado entre 0 y 100.",
+    "bandas": [
+      {"desde":70,"nombre":"Prioridad alta","accion":"Candidato a piloto"},
+      {"desde":50,"nombre":"Con condiciones","accion":"Simplificar o resolver dependencias primero"},
+      {"desde":0,"nombre":"No todavía","accion":"No automatizar ahora"}
+    ],
+    "regla_veto": "Si riesgo = 5 o datos = 1, no se propone piloto sin un análisis específico, sea cual sea la puntuación."
+  }
+}

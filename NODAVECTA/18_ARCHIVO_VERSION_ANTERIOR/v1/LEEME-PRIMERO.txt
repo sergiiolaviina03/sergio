@@ -1,0 +1,21 @@
+NODAVECTA.  /  KIT DE LANZAMIENTO V1
+==================================
+Marca propuesta de consultoría de automatización para pymes españolas.
+No se ha constituido, registrado, comprado un dominio ni publicado la web.
+
+1. Abre lanzamiento/guia-publicacion.pdf (orden de lanzamiento, alta, DNS, Netlify, SEO).
+2. Para explorar la web: descomprime el ZIP completo y abre web/index.html en un navegador de ordenador. El sitio funciona localmente, salvo el envío real de formularios. En demos hay vistas estáticas PNG.
+3. Antes de publicar: comprueba marca/dominio, identidad fiscal y jurídica, proveedores y textos. Usa lanzamiento/configurar.html y configurar.py para generar web-publicar; instrucciones en la guía. Solo sube esa copia, no este paquete entero. Si utilizas otro hosting, configura un backend para el formulario.
+4. Para vender: comercial/dossier-comercial.pdf, catalogo-soluciones.pdf, presentacion-comercial.pptx y playbook-ventas.pdf. Personaliza contactos y titular. La guía y catálogo públicos también están en web/recursos.
+5. Para ejecutar proyectos: operaciones/manual-operativo.pdf, modelos-editables.docx y panel-gestion.xlsx (ROI, inventario, CRM y panel).
+6. Para enseñar una prueba: web/demo.html; demos/validar_facturas.py (Python 3), resultado-demo.csv y presentación demo. Datos ficticios, no OCR ni ERP conectado.
+7. Para branding: marca contiene logo SVG y PNG en variantes, símbolo y portada social.
+
+QA REALIZADA
+- 31 HTML; 26 URLs en sitemap; títulos/descripciones únicos; un H1 por página, enlaces locales existentes; JSON-LD parseado.
+- JavaScript comprobado con stubs DOM mediante Node, incluida calculadora, resultado de demo y prevención de envío local. Demo Python ejecutada y comprobada, CSV generado.
+- Configurador probado con identidad ficticia, copia de prueba eliminada.
+- Documentos Word exportados a PDF; presentaciones PowerPoint exportadas a PDF; revisión de páginas renderizadas. Hoja ROI inspeccionada: 30 h, 21 h, 446 €, 2,8 meses, 4.102 €; panel vacío correctamente.
+- La política del navegador del entorno impidió prueba end-to-end con Chromium. Las vistas PNG se renderizaron a partir de HTML/CSS con WeasyPrint, no son capturas de navegador. Pendiente probar navegación responsive en un dispositivo real, descarga JS real, formulario Netlify en producción y Lighthouse/Search Console. Los datos legales y dominio propuestos requieren completar y validar antes de publicar.
+
+NO SON RESULTADOS DE CLIENTES. Precios, ROI y objetivos son propuestas o simulaciones. No se garantiza SEO, facturación, disponibilidad de marca ni resultados de automatizaciones. Los proyectos reales requieren alcance, licencias, acceso autorizado y pruebas.

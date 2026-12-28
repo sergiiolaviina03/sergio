@@ -1,0 +1,5 @@
+﻿numero;proveedor;base;iva;total;estado
+F-101;Suministros Delta;100;21;121;Listo para revisar
+F-102;Oficina Norte;200;42;250;Total no cuadra
+F-101;Suministros Delta;100;21;121;Duplicado
+F-103;Servicios Faro;80;16.8;96.8;Listo para revisar
