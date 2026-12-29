@@ -127,8 +127,8 @@
    "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Actas y próximos pasos de reuniones comerciales: decide una persona: El comercial filtra y aprueba antes de guardar o enviar. Asistente sobre documentación interna con citas (RAG): decide una persona: El usuario contrasta la cita; las decisiones no se delegan al asistente. Base de conocimiento alimentada por casos resueltos: decide una persona: Un experto aprueba cada artículo. Panel de rentabilidad por cliente o proyecto: decide una persona: Dirección interpreta antes de actuar con el cliente.",
    "kicker": "Orden propuesto",
    "titulo": "Qué se mira primero y qué después",
-   "eje_x": "Facilidad",
-   "eje_y": "Valor",
+   "eje_x": "Facilidad relativa",
+   "eje_y": "Valor relativo",
    "items": [
     {
      "t": "Generación de presupuestos desde tarifa y plantilla",
@@ -156,7 +156,13 @@
      "y": 0.5454545454545455
     }
    ],
-   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+   "pie": "El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).",
+   "cuadrantes": [
+    "Preparar",
+    "Primero",
+    "Al final",
+    "Si sobra tiempo"
+   ]
   },
   {
    "tipo": "cifras",

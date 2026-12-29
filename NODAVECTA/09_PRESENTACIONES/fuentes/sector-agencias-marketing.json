@@ -146,8 +146,8 @@
    "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Calendario y programación de publicaciones: decide una persona: El responsable aprueba cada pieza y puede detener la cola. Panel de rentabilidad por cliente o proyecto: decide una persona: Dirección interpreta antes de actuar con el cliente. Alta de cliente y expediente al ganar una venta: decide una persona: El responsable de cuenta confirma alcance y envía la bienvenida. Borradores de contenido a partir de material propio: decide una persona: Un experto firma el contenido final.",
    "kicker": "Orden propuesto",
    "titulo": "Qué se mira primero y qué después",
-   "eje_x": "Facilidad",
-   "eje_y": "Valor",
+   "eje_x": "Facilidad relativa",
+   "eje_y": "Valor relativo",
    "items": [
     {
      "t": "Informe de campañas con datos de varias plataformas",
@@ -175,7 +175,13 @@
      "y": 0.36363636363636354
     }
    ],
-   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+   "pie": "El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).",
+   "cuadrantes": [
+    "Preparar",
+    "Primero",
+    "Al final",
+    "Si sobra tiempo"
+   ]
   },
   {
    "tipo": "cifras",

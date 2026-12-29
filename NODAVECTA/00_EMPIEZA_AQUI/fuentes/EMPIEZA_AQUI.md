@@ -2,7 +2,8 @@
 titulo: Empieza aquí
 subtitulo: Qué tienes que hacer para lanzar Nodavecta, en orden
 tipo: Guía de lanzamiento
-version: "2.0"
+version: 2.0
+continuo: si
 fecha: diciembre de 2026
 clasificacion: Uso interno
 ---
@@ -12,7 +13,7 @@ clasificacion: Uso interno
 
 # Antes de gastar dinero
 
-1. **Lee el informe de auditoría** (`17_CONTROL_DE_CALIDAD/auditoria-integral.md`): notas por área y lo que falta.
+1. **Lee el informe de auditoría** (`17_CONTROL_DE_CALIDAD/auditoria-integral.pdf`): notas por área y lo que falta.
 2. **Ensaya la oferta.** Abre tres demos del laboratorio y explícalas en voz alta. Cómo arrancarlas: `06_LABORATORIO/README.md`.
 3. **Habla con cinco pymes antes de fijar precios.** Los precios actuales salen de un modelo de costes, no del mercado. Usa el guion de `13_VENTAS`.
 4. **Decide si el repositorio sigue siendo público.** Contiene tu nombre, tus precios y tus guiones de venta. Recomendado: GitHub, *Settings*, *Change visibility*, *Private*.
@@ -25,7 +26,7 @@ clasificacion: Uso interno
 | Registrar el dominio a tu nombre | Un registrador | Renovación automática y verificación en dos pasos activas |
 | Solicitar la marca (opcional al principio) | OEPM | Tienes justificante |
 
-Si cambias de nombre o de dominio, edítalo en `_sistema/datos/negocio.json` y ejecuta `python3 _sistema/construir.py`.
+El dominio se cambia en `_sistema/datos/negocio.json` (`dominio_provisional`). Cuando lo registres, pon ahí `dominio_registrado` en `true` para que los documentos vuelvan a enlazarlo. Cambiar el **nombre** de la marca no es automático: está escrito también en textos y logotipos.
 
 # Paso 2. Alta y cobertura
 
@@ -39,7 +40,7 @@ Si cambias de nombre o de dominio, edítalo en `_sistema/datos/negocio.json` y e
 1. Crea un correo con tu dominio y activa la verificación en dos pasos.
 2. Configura SPF, DKIM y DMARC (pasos en el manual de publicación de `16_LANZAMIENTO`).
 3. Decide qué teléfono publicas.
-4. Escribe correo y teléfono en `_sistema/datos/negocio.json` y regenera: actualiza documentos, presentaciones, tarjeta y firma.
+4. Escribe correo, teléfono y titular legal en `_sistema/datos/negocio.json` y ejecuta `python3 _sistema/construir.py`: rellena esos huecos en documentos, presentaciones, tarjeta y firma. La web usa `config.json` (paso 4). NIF y domicilio de contratos y plantillas se rellenan a mano en cada documento.
 
 # Paso 4. Web
 
@@ -51,9 +52,6 @@ Si cambias de nombre o de dominio, edítalo en `_sistema/datos/negocio.json` y e
 6. Envía una prueba desde cada formulario y comprueba que llega.
 7. Prueba en un móvil real, en Safari y en Firefox.
 8. Da de alta la web en Google Search Console y envía el sitemap.
-
-> [!AVISO]
-> El manual de publicación describe la subida manual a Cloudflare Pages. Sustituye allí `publicar` por `produccion` al publicar de verdad.
 
 # Paso 5. Antes de enseñar documentos
 

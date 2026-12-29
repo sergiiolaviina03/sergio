@@ -8,7 +8,8 @@ Consultoría de automatización, integración e IA para pymes en España. Proyec
 - El repositorio remoto es público: no hacer push sin autorización expresa.
 - No afirmar disponibilidad legal de marca o dominio. Plantillas legales ≠ asesoramiento jurídico.
 - No inventar volúmenes de búsqueda ni datos de mercado; citar fuente y fecha o declarar que no hay dato.
-- Sin credenciales ni datos personales reales en el repositorio.
+- Sin credenciales ni datos personales reales en el repositorio. Excepción decidida por el titular: la cara visible es Sergio Laviña Pérez (solo nombre y cargo; sin biografía, foto ni contacto que no facilite).
+- Trato de tú en todo lo dirigido al lector.
 - Español de España, frases claras, sin grandilocuencia.
 
 ## Fuentes únicas de verdad

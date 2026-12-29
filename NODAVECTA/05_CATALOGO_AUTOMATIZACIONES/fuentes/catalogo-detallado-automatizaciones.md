@@ -3,7 +3,7 @@ titulo: Catálogo detallado de automatizaciones
 subtitulo: 118 fichas en 10 departamentos, con flujo, límites y estimación
 tipo: Catálogo
 version: 1.0
-fecha: 2026-12-28
+fecha: 2026-12-29
 clasificacion: Cliente
 aviso: Cifras de coste, plazo y ahorro orientativas (HIPÓTESIS). Los ejemplos son ficticios; no hay casos de clientes.
 ---

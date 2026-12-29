@@ -146,8 +146,8 @@
    "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Avisos de renovación y venta recurrente: decide una persona: El gestor decide condiciones y habla con el cliente. Agente acotado para preparar expedientes: decide una persona: Una persona revisa la traza y ejecuta o aprueba cualquier envío o cambio. Robot para una aplicación sin API (RPA): decide una persona: Una persona resuelve excepciones y decide cuándo relanzar. Transcripción y resumen de llamadas en la ficha: decide una persona: El agente aprueba el resumen antes de que forme parte del expediente.",
    "kicker": "Orden propuesto",
    "titulo": "Qué se mira primero y qué después",
-   "eje_x": "Facilidad",
-   "eje_y": "Valor",
+   "eje_x": "Facilidad relativa",
+   "eje_y": "Valor relativo",
    "items": [
     {
      "t": "Recogida programada de ficheros y descargas de portales autorizados",
@@ -175,7 +175,13 @@
      "y": 0.6363636363636362
     }
    ],
-   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+   "pie": "El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).",
+   "cuadrantes": [
+    "Preparar",
+    "Primero",
+    "Al final",
+    "Si sobra tiempo"
+   ]
   },
   {
    "tipo": "cifras",

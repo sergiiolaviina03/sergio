@@ -374,10 +374,11 @@ def sectores():
         primero = flujo(f'Primer flujo candidato · {lead}', TITULO_CORTO.get(lead, a['nombre']), [(f['tipo'], CORTO_PASO.get(f['texto'], f['texto'])) for f in a['flujo']],
                         'Decide una persona: ' + a['humano'],
                         f"Excepciones que hay que preguntar: {'; '.join(a['excepciones'])}. Necesitaremos: {'; '.join(a['requisitos'])}. Plazo orientativo: {a['plazo_dias'][0]} a {a['plazo_dias'][1]} días laborables.")
-        prio = matriz('Orden propuesto', 'Qué se mira primero y qué después', 'Facilidad', 'Valor', [], 'El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis).',
+        prio = matriz('Orden propuesto', 'Qué se mira primero y qué después', 'Facilidad', 'Valor', [], 'El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).',
                       'El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. '
                       + ' '.join(f"{CAT[i]['nombre']}: decide una persona: {CAT[i]['humano']}" for i in resto))
         prio['items'] = prioridad([lead] + resto)
+        prio.update(eje_x='Facilidad relativa', eje_y='Valor relativo', cuadrantes=['Preparar', 'Primero', 'Al final', 'Si sobra tiempo'])
         demo_ = img(f'Demo {demo[:2]} · datos ficticios', DEMO_TIT.get(demo, d['nombre']), imagen,
                     [puente] + ([] if demo == '07-asistente-documental' else [f"{d['cifras'][-1]['n']} {d['cifras'][-1]['t']}"]),
                     'Datos ficticios. Límite: ' + d['limitaciones'][0],

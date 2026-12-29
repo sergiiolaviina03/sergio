@@ -117,8 +117,8 @@
    "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Recordatorio y confirmación de citas: decide una persona: Recepción decide a quién llamar y cómo cubrir el hueco. Generación de presupuestos desde tarifa y plantilla: decide una persona: El comercial revisa alcance y precio antes de enviar. Control de stock con alertas de reposición: decide una persona: Compras aprueba cada pedido y corrige por contexto. Lectura de imágenes de daños o estado con revisión: decide una persona: El profesional determina daño, causa e importe.",
    "kicker": "Orden propuesto",
    "titulo": "Qué se mira primero y qué después",
-   "eje_x": "Facilidad",
-   "eje_y": "Valor",
+   "eje_x": "Facilidad relativa",
+   "eje_y": "Valor relativo",
    "items": [
     {
      "t": "Gestión de citas y reservas solicitadas por correo",
@@ -146,7 +146,13 @@
      "y": 0.36363636363636354
     }
    ],
-   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+   "pie": "El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).",
+   "cuadrantes": [
+    "Preparar",
+    "Primero",
+    "Al final",
+    "Si sobra tiempo"
+   ]
   },
   {
    "tipo": "cifras",

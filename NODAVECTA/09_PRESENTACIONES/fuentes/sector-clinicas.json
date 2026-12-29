@@ -137,8 +137,8 @@
    "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Gestión de citas y reservas solicitadas por correo: decide una persona: Recepción atiende urgencias, cambios complejos y cualquier dato sensible. Extracción de datos de formularios manuscritos: decide una persona: Toda cifra o dato crítico dudoso lo confirma una persona. Vencimientos de formación, certificados y reconocimientos: decide una persona: El responsable decide la asignación; la herramienta solo advierte. Gestión de reclamaciones formales con expediente: decide una persona: El responsable decide el fondo y firma; no hay respuestas automáticas a reclamaciones.",
    "kicker": "Orden propuesto",
    "titulo": "Qué se mira primero y qué después",
-   "eje_x": "Facilidad",
-   "eje_y": "Valor",
+   "eje_x": "Facilidad relativa",
+   "eje_y": "Valor relativo",
    "items": [
     {
      "t": "Recordatorio y confirmación de citas",
@@ -166,7 +166,13 @@
      "y": 0.36363636363636354
     }
    ],
-   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+   "pie": "El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).",
+   "cuadrantes": [
+    "Preparar",
+    "Primero",
+    "Al final",
+    "Si sobra tiempo"
+   ]
   },
   {
    "tipo": "cifras",

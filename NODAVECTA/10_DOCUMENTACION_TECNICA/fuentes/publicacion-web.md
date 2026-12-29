@@ -19,10 +19,10 @@ Publicar, comprar o contratar requiere autorización expresa del titular.
 ## 2. Actualización habitual
 
 1. Editar la fuente, nunca el HTML generado.
-2. `python3 03_WEB/src/build.py`.
-3. Vista previa: `python3 -m http.server -d 03_WEB/publicar 8000`.
+2. `python3 03_WEB/configurar.py` (usa `16_LANZAMIENTO/config/config.json`; genera `03_WEB/produccion/`).
+3. Vista previa: `python3 03_WEB/servir.py --dir 03_WEB/produccion`.
 4. Revisar portada, contacto y una página interior, en móvil y escritorio.
-5. Publicar la carpeta y comprobar; si falla, volver a la versión anterior desde el panel.
+5. Publicar `produccion/` (nunca `publicar/`, que es la versión de prueba) y comprobar; si falla, volver a la versión anterior desde el panel.
 
 ## 3. Antes de cada publicación
 

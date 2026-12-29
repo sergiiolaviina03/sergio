@@ -26,6 +26,8 @@ fin: Registro en ERP
 """
 import re, sys, html, json, hashlib, tempfile
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+from datos_empresa import rellenar, enlazable
 
 ROOT = Path(__file__).resolve().parents[2]
 C = json.loads((ROOT/'_sistema/datos/marca.json').read_text())['colores']
@@ -36,12 +38,12 @@ CALLOUTS = {'NOTA':('Nota',C['cobalto']),'AVISO':('Atención',C['senal']),'EJEMP
 
 # ---------- análisis ----------
 def parse(path):
-    text = Path(path).read_text(encoding='utf-8')
+    text = rellenar(Path(path).read_text(encoding='utf-8'))
     meta = {}
     m = re.match(r'---\n(.*?)\n---\n', text, re.S)
     if m:
         for l in m.group(1).splitlines():
-            if ':' in l: k,v = l.split(':',1); meta[k.strip()] = v.strip()
+            if ':' in l: k,v = l.split(':',1); meta[k.strip()] = v.strip().strip('"')
         text = text[m.end():]
     lines = text.split('\n'); blocks = []; i = 0
     while i < len(lines):
@@ -137,7 +139,7 @@ def h_inline(t):
     for k,v,u in spans(t):
         v = html.escape(v)
         out.append({'b':f'<strong>{v}</strong>','i':f'<em>{v}</em>','c':f'<code>{v}</code>','t':v}.get(k) if k!='a'
-                   else f'<a href="{html.escape(u)}">{v}</a>')
+                   else f'<a href="{html.escape(u)}">{v}</a>' if enlazable(u) else v)
     return ''.join(out)
 
 # niveles de compactación: se usan para que no quede una última página casi vacía
@@ -187,7 +189,7 @@ th code{{background:transparent;color:inherit}} li.casilla{{list-style:none;marg
 figure{{margin:4mm 0 5mm;break-inside:avoid;text-align:center}} figure img{{max-width:100%;max-height:190mm}} figure.shot img{{border:.6pt solid {C['linea']};max-height:135mm}} figure.flow img{{max-width:74%;max-height:105mm}}
 figcaption{{font:400 7.5pt NVM;color:{C['grafito']};margin-top:2mm;text-align:left}}
 .callout{{border-left:3pt solid;background:{C['papel']};padding:3.5mm 4.5mm;margin:3mm 0 5mm;break-inside:avoid}} .callout b{{display:block;font:500 7.5pt NVM;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.5mm}} .callout p:last-child{{margin:0}}
-''' + COMPACTO[nivel]
+''' + COMPACTO[nivel] + ('h1{break-before:auto;margin-top:8mm} .cover h1{margin-top:0}' if meta.get('continuo')=='si' else '')
 
 def to_html(meta, blocks, nivel=0, indice=True):
     toc=[]; body=[]; n=0; fig=0; first=True
@@ -247,6 +249,7 @@ def maquetar(meta, blocks, base):
     d = r(nivel0, False); indice = len(d.pages)-1 >= 8
     if indice: d = r(nivel0, True)
     nivel = nivel0
+    if meta.get('continuo')=='si': indice = False; d = r(nivel0, False)
     if len(d.pages) > 2 and _llenado(d.pages[-1]) < .4:
         for n in range(nivel0+1, len(COMPACTO)):
             e = r(n, indice)
@@ -291,7 +294,7 @@ def to_docx(meta, blocks, out, indice=True, nivel=0):
             else: e=OxmlElement('w:instrText'); e.set(qn('xml:space'),'preserve'); e.text=val; r.append(e)
     def inline(par,text,size=None,color=None,bold=False):
         for k,v,u in spans(text):
-            if k=='a' and u.startswith(('http','mailto:')):
+            if k=='a' and u.startswith(('http','mailto:')) and enlazable(u):
                 rid=par.part.relate_to(u,'http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink',is_external=True)
                 h=OxmlElement('w:hyperlink'); h.set(qn('r:id'),rid); r=par.add_run(v); r.font.color.rgb=rgb(C['cobalto']); r.underline=True; h.append(r._r); par._p.append(h)
             else: r=par.add_run(v)
@@ -410,7 +413,7 @@ def build(src, outdir=None, formats=('pdf','docx')):
     out.mkdir(parents=True,exist_ok=True); made=[]
     doc,indice,nivel = maquetar(meta,blocks,str(src.parent))
     if 'pdf' in formats: doc.write_pdf(out/f'{src.stem}.pdf'); made.append(out/f'{src.stem}.pdf')
-    if 'docx' in formats: to_docx(meta,blocks,out/f'{src.stem}.docx',indice,max(nivel,int(meta.get('docx_nivel',0)))); made.append(out/f'{src.stem}.docx')
+    if 'docx' in formats: to_docx(meta,blocks,out/f'{src.stem}.docx',indice or (meta.get('continuo')!='si' and len(doc.pages)>=6),max(nivel,int(meta.get('docx_nivel',0)))); made.append(out/f'{src.stem}.docx')
     return made
 
 if __name__=='__main__':

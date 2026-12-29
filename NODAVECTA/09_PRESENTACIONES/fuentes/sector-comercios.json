@@ -132,8 +132,8 @@
    "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Cruce de albaranes, pedidos y facturas de compra: decide una persona: Compras decide si reclama al proveedor o acepta el cambio de precio. Cuadre de caja y cobros por canal: decide una persona: El encargado justifica y firma el cierre. Calendario y programación de publicaciones: decide una persona: El responsable aprueba cada pieza y puede detener la cola. Reactivación de clientes inactivos con revisión: decide una persona: Una persona aprueba la lista y puede quitar a quien no proceda.",
    "kicker": "Orden propuesto",
    "titulo": "Qué se mira primero y qué después",
-   "eje_x": "Facilidad",
-   "eje_y": "Valor",
+   "eje_x": "Facilidad relativa",
+   "eje_y": "Valor relativo",
    "items": [
     {
      "t": "Control de stock con alertas de reposición",
@@ -161,7 +161,13 @@
      "y": 0.18181818181818177
     }
    ],
-   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+   "pie": "El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).",
+   "cuadrantes": [
+    "Preparar",
+    "Primero",
+    "Al final",
+    "Si sobra tiempo"
+   ]
   },
   {
    "tipo": "cifras",

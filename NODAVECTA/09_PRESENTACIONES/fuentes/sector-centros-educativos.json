@@ -188,8 +188,8 @@
    "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Comunicaciones segmentadas de servicio a clientes: decide una persona: El responsable aprueba cada envío masivo. Inscripciones y asistencia a eventos o jornadas: decide una persona: El organizador admite excepciones y acredita. Generación de remesas SEPA con control previo: decide una persona: Gerencia aprueba los totales y sube el fichero al banco con sus credenciales; el sistema no las guarda. Emisión periódica de facturas de cuotas: decide una persona: Una persona revisa el resumen de variaciones y lanza la emisión.",
    "kicker": "Orden propuesto",
    "titulo": "Qué se mira primero y qué después",
-   "eje_x": "Facilidad",
-   "eje_y": "Valor",
+   "eje_x": "Facilidad relativa",
+   "eje_y": "Valor relativo",
    "items": [
     {
      "t": "Generación masiva de documentos personalizados",
@@ -217,7 +217,13 @@
      "y": 0.27272727272727276
     }
    ],
-   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+   "pie": "El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).",
+   "cuadrantes": [
+    "Preparar",
+    "Primero",
+    "Al final",
+    "Si sobra tiempo"
+   ]
   },
   {
    "tipo": "cifras",

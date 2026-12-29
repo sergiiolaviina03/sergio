@@ -34,6 +34,7 @@ from pptx.enum.text import PP_ALIGN, MSO_ANCHOR, MSO_AUTO_SIZE
 from PIL import Image, ImageFont
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).parent))
 C = {k: RGBColor.from_string(v[1:]) for k,v in json.loads((ROOT/'_sistema/datos/marca.json').read_text())['colores'].items()}
 LOGO = ROOT/'02_IDENTIDAD_CORPORATIVA/logo/png'
 EMPRESA = json.loads((ROOT/'_sistema/datos/negocio.json').read_text(encoding='utf-8'))['empresa']
@@ -224,9 +225,12 @@ def render(sl,d,base,n):
         header(sl,d); x0,y0,w,h=.7,2.15,7.0,3.85; items=d['items'][:6]
         for i in range(2):
             for j in range(2): box(sl,x0+i*w/2,y0+j*h/2,w/2-.04,h/2-.04,'blanco')
+        for q,nom in enumerate(d.get('cuadrantes',[])):
+            col,fila=q%2,q//2
+            text(sl,x0+col*w/2+.08,y0+(.04 if not fila else h-.36),w/2-.2,.3,nom,13,'grafito',font='JetBrains Mono',align=PP_ALIGN.RIGHT if col else PP_ALIGN.LEFT)
         puestos=[]
         for k,it in enumerate(items,1):
-            x=x0+.1+it['x']*(w-.65); y=y0+.1+(1-it['y'])*(h-.65)
+            x=x0+.1+it['x']*(w-.65); y=y0+.36+(1-it['y'])*(h-1.18)
             while any(abs(x-a)<.5 and abs(y-b)<.5 for a,b in puestos):
                 x+=.52
                 if x>x0+w-.5: x=x0+.1; y+=.52
@@ -303,7 +307,7 @@ def render(sl,d,base,n):
     footer(sl,n,dark)
 
 def build(spec, outdir=None, pdf=False):
-    spec=Path(spec).resolve(); d=json.loads(spec.read_text(encoding='utf-8'))
+    spec=Path(spec).resolve(); d=json.loads(__import__('datos_empresa').rellenar(spec.read_text(encoding='utf-8')))
     out=Path(outdir) if outdir else (spec.parent.parent if spec.parent.name=='fuentes' else spec.parent); out.mkdir(parents=True,exist_ok=True)
     pr=Presentation(); pr.slide_width,pr.slide_height=In(13.333),In(7.5)
     pr.core_properties.title=d.get('titulo',''); pr.core_properties.author=f"{EMPRESA['responsable']} · Nodavecta"

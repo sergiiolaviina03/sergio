@@ -128,8 +128,8 @@
    "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Sugerencia de cuenta contable para revisión: decide una persona: El contable decide el criterio y responde de él. Captura de facturas de proveedor con OCR: decide una persona: Administración revisa los campos dudosos y contabiliza; nada se contabiliza en firme sin su aceptación. Preparación de datos para modelos fiscales: decide una persona: El asesor revisa, decide el criterio fiscal y presenta; la automatización no presenta modelos. Registro de notificaciones y plazos administrativos: decide una persona: El profesional calcula o confirma cada plazo; la herramienta solo recuerda y escala.",
    "kicker": "Orden propuesto",
    "titulo": "Qué se mira primero y qué después",
-   "eje_x": "Facilidad",
-   "eje_y": "Valor",
+   "eje_x": "Facilidad relativa",
+   "eje_y": "Valor relativo",
    "items": [
     {
      "t": "Recopilación mensual de documentación contable del cliente",
@@ -157,7 +157,13 @@
      "y": 0.6363636363636362
     }
    ],
-   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+   "pie": "El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).",
+   "cuadrantes": [
+    "Preparar",
+    "Primero",
+    "Al final",
+    "Si sobra tiempo"
+   ]
   },
   {
    "tipo": "cifras",

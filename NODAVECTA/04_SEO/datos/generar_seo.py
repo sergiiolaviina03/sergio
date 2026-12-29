@@ -331,5 +331,9 @@ for k, v in [('Artículos', f"=COUNTA('Artículos'!A2:A{m})"), ('Palabras en art
     res.insert_rows(res.max_row); r = res.max_row - 1
     res.cell(r, 1, k); res.cell(r, 2, v)
     for c in res[r]: c.font = Font(name='Inter', size=10); c.alignment = Alignment(vertical='top', wrap_text=True, horizontal='left')
+for _ws in wb.worksheets:  # impresión: apaisado, a lo ancho de una página, cabecera repetida
+    _ws.page_setup.orientation = 'landscape'; _ws.page_setup.paperSize = 8 if _ws.max_column > 12 else 9
+    _ws.sheet_properties.pageSetUpPr.fitToPage = True; _ws.page_setup.fitToWidth = 1; _ws.page_setup.fitToHeight = 0
+    _ws.print_title_rows = _ws.print_title_rows or '1:1'
 wb.save(ROOT/'04_SEO/plan-seo.xlsx')
 print(len(rows), 'palabras;', len(cal), 'filas de calendario;', len({r['url'] for r in rows}), 'URL')

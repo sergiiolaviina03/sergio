@@ -135,6 +135,10 @@ def excel(ruta):
     for s in wb.worksheets:
         s.page_setup.orientation = 'landscape'; s.page_setup.paperSize = 9; s.sheet_properties.pageSetUpPr.fitToPage = True
         s.page_setup.fitToWidth = 1; s.page_setup.fitToHeight = 0
+    for _ws in wb.worksheets:  # impresión: apaisado, a lo ancho de una página, cabecera repetida
+        _ws.page_setup.orientation = 'landscape'; _ws.page_setup.paperSize = 8 if _ws.max_column > 12 else 9
+        _ws.sheet_properties.pageSetUpPr.fitToPage = True; _ws.page_setup.fitToWidth = 1; _ws.page_setup.fitToHeight = 0
+        _ws.print_title_rows = _ws.print_title_rows or '1:1'
     wb.save(ruta)
 
 # ---------------------------------------------------------------- Markdown

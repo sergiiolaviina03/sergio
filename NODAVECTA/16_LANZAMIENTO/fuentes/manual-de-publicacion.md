@@ -29,20 +29,23 @@ Si el dominio final no es `nodavecta.es`, hay que cambiarlo en `_sistema/datos/n
 
 En el ordenador con el proyecto (necesita Python 3):
 
-1. Abrir un terminal en la carpeta del proyecto.
-2. Ejecutar `python3 03_WEB/src/build.py`.
-3. Comprobar que `03_WEB/publicar/` contiene `index.html`.
-4. Vista previa: `python3 -m http.server -d 03_WEB/publicar 8000` y abrir `http://localhost:8000`.
+> [!AVISO]
+> `03_WEB/publicar/` es la versión de **prueba**: pide a los buscadores que no la indexen y sus formularios no envían nada. **No la publiques.** Se publica `03_WEB/produccion/`.
+
+1. Abre un terminal en la carpeta del proyecto.
+2. Copia `16_LANZAMIENTO/config/config.ejemplo.json` como `config.json` en la misma carpeta y rellena dominio, titular, NIF, domicilio, correo, teléfono, estado y formularios (apartado 7). Pon `revisado` en `true` solo cuando un profesional haya revisado los textos legales.
+3. Ejecuta `python3 03_WEB/configurar.py`. Si falta algún dato, no genera nada y te dice cuál.
+4. Vista previa: `python3 03_WEB/servir.py --dir 03_WEB/produccion` y abre la dirección que muestre.
 
 ## 3. Publicar en Cloudflare Pages
 
 1. Crear una cuenta en cloudflare.com y activar la verificación en dos pasos.
 2. En **Workers & Pages**, **Create application**, **Get started**, **Drag and drop your files**.
-3. Poner el nombre `nodavecta` y arrastrar la carpeta `publicar` (máximo 1.000 archivos).
+3. Poner el nombre `nodavecta` y arrastrar la carpeta `produccion` (máximo 1.000 archivos).
 4. **Deploy site**. Cloudflare da una dirección `*.pages.dev`: revisar ahí la web completa.
 
 > [!NOTA]
-> Si la carpeta supera 1.000 archivos, una persona técnica puede publicar con `npx wrangler pages deploy 03_WEB/publicar` (requiere Node.js).
+> Si la carpeta supera 1.000 archivos, una persona técnica puede publicar con `npx wrangler pages deploy 03_WEB/produccion` (requiere Node.js).
 
 ## 4. Conectar el dominio
 
@@ -121,7 +124,7 @@ Si se quiere medir visitas:
 ## 10. Actualizar la web
 
 1. Editar la fuente (nunca el HTML generado).
-2. `python3 03_WEB/src/build.py` y revisar en local.
+2. `python3 03_WEB/configurar.py` y revisar `03_WEB/produccion/` en local.
 3. En el proyecto de Cloudflare, **Create deployment** y arrastrar de nuevo la carpeta completa.
 4. Revisar la portada, contacto y una página interior.
 5. Guardar los cambios en el control de versiones (repositorio privado; subirlo a uno público requiere decisión expresa).

@@ -136,8 +136,8 @@
    "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Coordinación de entrevistas: decide una persona: Quién se convoca y qué ocurre después lo decide el equipo. Firma electrónica y archivo del documento firmado: decide una persona: Una persona autorizada revisa antes de enviar y decide la validez del procedimiento. Generación masiva de documentos personalizados: decide una persona: Quien firma revisa la muestra y autoriza el lote. Borradores de respuesta para consultas repetidas: decide una persona: El agente revisa y envía; puede descartar el borrador y contestar a su manera.",
    "kicker": "Orden propuesto",
    "titulo": "Qué se mira primero y qué después",
-   "eje_x": "Facilidad",
-   "eje_y": "Valor",
+   "eje_x": "Facilidad relativa",
+   "eje_y": "Valor relativo",
    "items": [
     {
      "t": "Organización de candidaturas sin filtrado automático",
@@ -165,7 +165,13 @@
      "y": 0.6363636363636362
     }
    ],
-   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+   "pie": "El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).",
+   "cuadrantes": [
+    "Preparar",
+    "Primero",
+    "Al final",
+    "Si sobra tiempo"
+   ]
   },
   {
    "tipo": "cifras",

@@ -127,8 +127,8 @@
    "notas": "El número 1 es el primer candidato por encaje con el sector, aunque otro puntúe más alto. No se abre el segundo hasta medir el primero. Importación validada de ficheros de terceros: decide una persona: El responsable decide sobre rechazos y altas. Seguimiento de envíos y prueba de entrega: decide una persona: Tráfico resuelve rechazos y reclamaciones. Priorización y escalado por plazos de servicio: decide una persona: El responsable de servicio decide reasignaciones y excepciones de plazo. Consulta automática del estado de pedidos y envíos: decide una persona: Atención al cliente actúa en retrasos y extravíos.",
    "kicker": "Orden propuesto",
    "titulo": "Qué se mira primero y qué después",
-   "eje_x": "Facilidad",
-   "eje_y": "Valor",
+   "eje_x": "Facilidad relativa",
+   "eje_y": "Valor relativo",
    "items": [
     {
      "t": "Recepción de mercancía con comprobación contra pedido",
@@ -156,7 +156,13 @@
      "y": 0.6363636363636362
     }
    ],
-   "pie": "El 1 es el primer candidato por encaje con el sector. Posiciones: puntuaciones del catálogo (hipótesis)."
+   "pie": "El número es el orden propuesto por encaje, no la nota. Posiciones relativas entre estas opciones (hipótesis del catálogo).",
+   "cuadrantes": [
+    "Preparar",
+    "Primero",
+    "Al final",
+    "Si sobra tiempo"
+   ]
   },
   {
    "tipo": "cifras",
