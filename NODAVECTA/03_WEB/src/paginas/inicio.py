@@ -73,12 +73,22 @@ def paginas(ctx):
                ''.join(f'<li>{x}</li>' for x in ['Leer la factura', 'Comprobar las sumas', 'Archivar el documento', 'Recordar un cobro', 'Montar el informe']) +
                '</ul></div><div class="r-h"><p class="r-t"><span class="k k-h"></span>Decides tú</p><ul>' +
                ''.join(f'<li>{x}</li>' for x in ['Aprobar un pago', 'Dar de alta un proveedor', 'Contestar una queja', 'Cambiar una condición']) + '</ul></div></div>')
-    hero = f'''<div class="hero"><div class="wrap">
-<div class="hero-top"><div><p class="kicker">Automatización, integración e IA para pymes · España</p>
-<h1>Que el trabajo avance solo. <em>Y que decidas tú.</em></h1></div>{reparto}</div>
-<div class="hero-sub"><div><p class="lead">Convertimos las tareas que tu equipo repite cada semana (facturas, correos, presupuestos, hojas de cálculo) en procesos que se ejecutan solos, con controles, registro y una persona al mando de lo que importa.</p>
-<div class="actions">{btn("Pedir diagnóstico", "/diagnostico/")}{btn("Ver demostraciones", "/demos/", "linea")}</div></div>
-<p class="hero-nota">{e(EMP["estado"].split(":")[0])}. No te enseñaremos logotipos de clientes que no tenemos: te enseñamos cómo funciona, para que lo compruebes.</p></div></div></div>
+    palabras = ['facturas', 'correos', 'presupuestos', 'informes', 'hojas de cálculo']
+    rot = ''.join(f'<span class="rot-w">{w}</span>' for w in palabras)
+    cinta_t = ''.join(f'<li>{w}</li>' for w in ['Facturas de proveedor', 'Correo de clientes', 'Presupuestos sin seguimiento', 'Cobros pendientes', 'Informes del lunes',
+                                                'Stock en varias hojas', 'Citas y recordatorios', 'Altas de cliente', 'Aprobaciones', 'Documentos sin archivar'])
+    hero = f'''<div class="x-hero">
+<canvas class="x-red" aria-hidden="true"></canvas><div class="x-aura" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="wrap x-in">
+<p class="x-kicker">Automatización, integración e IA para pymes · España</p>
+<h1 class="x-h1"><span class="x-l"><span>Que el trabajo</span></span> <span class="x-l"><span>avance solo.</span></span> <span class="x-l"><span><em>Y que decidas tú.</em></span></span></h1>
+<p class="x-rot" aria-hidden="true"><span class="x-rot-f">Menos horas en</span> <span class="x-rot-v">{rot}</span></p>
+<p class="x-lead">Convertimos las tareas que tu equipo repite cada semana (facturas, correos, presupuestos, hojas de cálculo) en procesos que se ejecutan solos, con controles, registro y una persona al mando de lo que importa.</p>
+<div class="actions">{btn("Pedir diagnóstico", "/diagnostico/", "naranja")}{btn("Ver demostraciones", "/demos/", "linea-clara")}</div>
+<p class="x-nota">{e(EMP["estado"].split(":")[0])}. No te enseñaremos logotipos de clientes que no tenemos: te enseñamos cómo funciona, para que lo compruebes.</p>
+</div></div>
+<div class="x-cinta" aria-hidden="true"><ul>{cinta_t}{cinta_t}</ul></div>
+<section class="x-man"><div class="wrap"><p class="x-frase">Una máquina puede <em>leer, comparar y archivar.</em> Lo que no debe hacer es decidir por ti.</p>{reparto}</div></section>
 {tablero()}'''
 
     servicios = [(s['nombre'], f'/servicios/{s["slug"]}/', s['corto']) for s in ctx['servicios']]

@@ -127,6 +127,8 @@ def fuentes(dest):
             f.save(c)
         shutil.copy(c, dest / c.name)
     shutil.copy(ROOT / '02_IDENTIDAD_CORPORATIVA/fuentes/LICENCIA-Inter.txt', dest / 'LICENCIA-Inter.txt')
+    for f in (SRC / 'estatico/fuentes-web').iterdir():  # tipografías de la web (OFL)
+        shutil.copy(f, dest / f.name)
 
 
 def construir(cfg, salida, borrador=False):
