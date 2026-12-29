@@ -85,8 +85,9 @@ def paginas(ctx):
 <p class="x-rot" aria-hidden="true"><span class="x-rot-f">Menos horas en</span> <span class="x-rot-v">{rot}</span></p>
 <p class="x-lead">Convertimos las tareas que tu equipo repite cada semana (facturas, correos, presupuestos, hojas de cálculo) en procesos que se ejecutan solos, con controles, registro y una persona al mando de lo que importa.</p>
 <div class="actions">{btn("Pedir diagnóstico", "/diagnostico/", "naranja")}{btn("Ver demostraciones", "/demos/", "linea-clara")}</div>
+<p class="x-precio">Primera conversación de 20 minutos sin coste · Diagnóstico NODA {precio_txt(paquete("diagnostico"))} + IVA · <a href="/precios/">Precios publicados</a></p>
 <p class="x-nota">{e(EMP["estado"].split(":")[0])}. No te enseñaremos logotipos de clientes que no tenemos: te enseñamos cómo funciona, para que lo compruebes.</p>
-</div></div>
+</div><button type="button" class="x-pausa" aria-pressed="false" hidden><span>Pausar movimiento</span></button></div>
 <div class="x-cinta" aria-hidden="true"><ul>{cinta_t}{cinta_t}</ul></div>
 <section class="x-man"><div class="wrap"><p class="x-frase">Una máquina puede <em>leer, comparar y archivar.</em> Lo que no debe hacer es decidir por ti.</p>{reparto}</div></section>
 {tablero()}'''

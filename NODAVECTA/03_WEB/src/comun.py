@@ -1,5 +1,5 @@
 """Utilidades compartidas: datos, cálculos (réplica de estatico/js/calculo.js), plantilla y componentes."""
-import html, json, math, os, re, statistics, sys, unicodedata
+import hashlib, html, json, math, os, re, statistics, sys, unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -215,18 +215,43 @@ def crumbs_html(c):
     return f'<nav class="crumbs" aria-label="Migas de pan"><div class="wrap"><ol>{lis}</ol></div></nav>'
 
 
+def acento(t):
+    """Pone en cursiva de acento las últimas palabras de un titular (el texto no cambia)."""
+    w = str(t).split(' ')
+    if '<' in str(t) or len(w) < 3:
+        return t
+    n = 2 if len(w) >= 4 else 1
+    return ' '.join(w[:-n]) + ' <em>' + ' '.join(w[-n:]) + '</em>'
+
+
+def arte_cabecera(semilla):
+    """Recorrido de nodos, distinto en cada página y siempre igual entre compilaciones: cobalto avanza, naranja decide."""
+    h = hashlib.sha1(semilla.encode('utf-8')).digest()
+    xs = [30 + i * 108 for i in range(6)]
+    ys = [50 + h[i] % 220 for i in range(6)]
+    camino = f'M{xs[0]} {ys[0]}' + ''.join(f'C{xs[i] - 54} {ys[i - 1]} {xs[i] - 54} {ys[i]} {xs[i]} {ys[i]}' for i in range(1, 6))
+    humano = 2 + h[7] % 3
+    nodos = ''.join(f'<rect class="a-h" x="{x - 13}" y="{y - 13}" width="26" height="26" rx="5"/>' if i == humano
+                    else f'<circle class="a-n" cx="{x}" cy="{y}" r="{7 + h[8 + i] % 6}"/>' for i, (x, y) in enumerate(zip(xs, ys)))
+    ecos = ''.join(f'<path class="a-e" d="M{xs[i]} {ys[i]}L{xs[i + 2]} {ys[i + 2]}"/>' for i in range(0, 4, 1 + h[15] % 2))
+    return (f'<svg class="ph-art" viewBox="0 0 600 320" aria-hidden="true" focusable="false">{ecos}<path class="a-c" d="{camino}"/>'
+            f'<path class="a-p" pathLength="100" d="{camino}"/>{nodos}</svg>')
+
+
 def cabecera_pagina(etiqueta, h1, entradilla, acciones='', lateral='', cls=''):
     lat = f'<div class="ph-side">{lateral}</div>' if lateral else ''
     acc = f'<div class="actions">{acciones}</div>' if acciones else ''
-    return (f'<header class="ph {cls}"><div class="wrap ph-grid{" ph-two" if lateral else ""}"><div>'
-            f'<p class="kicker">{etiqueta}</p><h1>{h1}</h1><p class="lead">{entradilla}</p>{acc}</div>{lat}</div></header>')
+    if len(re.sub(r'<[^>]+>', '', h1)) > 38:
+        cls += ' ph-largo'
+    return (f'<header class="ph {cls}">{arte_cabecera(h1)}<div class="wrap ph-grid{" ph-two" if lateral else ""}"><div>'
+            f'<p class="kicker">{etiqueta}</p><h1>{acento(h1)}</h1><p class="lead">{entradilla}</p>{acc}</div>{lat}</div></header>')
 
 
 def seccion(contenido, cls='', titulo='', etiqueta='', intro='', ident=''):
     head = ''
     if titulo:
         head = (f'<div class="sh">' + (f'<p class="kicker">{etiqueta}</p>' if etiqueta else '') +
-                f'<h2>{titulo}</h2>' + (f'<p class="sh-intro">{intro}</p>' if intro else '') + '</div>')
+                f'<h2>{acento(titulo)}</h2>' + (f'<p class="sh-intro">{intro}</p>' if intro else '') + '</div>')
     i = f' id="{ident}"' if ident else ''
     return f'<section class="sec {cls}"{i}><div class="wrap">{head}{contenido}</div></section>'
 
