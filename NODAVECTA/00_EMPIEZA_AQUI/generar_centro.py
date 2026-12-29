@@ -51,3 +51,24 @@ li{{margin:3px 0}}a{{color:{C['cobalto']}}}small a{{color:{C['grafito']}}}code{{
 <body><header>{logo}<p>Centro de control · todo el proyecto desde un archivo</p><input id="q" placeholder="Filtrar archivos…" aria-label="Filtrar archivos"></header><nav>{nav}</nav><main>{body}</main>
 <script>q.oninput=()=>{{const v=q.value.toLowerCase();document.querySelectorAll('li').forEach(l=>l.hidden=!l.textContent.toLowerCase().includes(v))}}</script></body></html>''')
 print('centro-de-control.html generado')
+
+# Índice para el móvil: se abre en GitHub y cada enlace lleva a un PDF u hoja del repositorio.
+def indice_movil():
+    from pathlib import Path
+    from urllib.parse import quote
+    raiz = Path(__file__).resolve().parents[1]
+    def titulo(p): return p.stem.replace('-', ' ').replace('_', ' ').capitalize()
+    def lin(rel, t=None): return f'- [{t or titulo(Path(rel))}]({quote(rel)})'
+    out = ['# Nodavecta en el móvil', '', 'Toca un enlace. Toca una sección para desplegarla.', '', '## Empieza por aquí', '',
+           lin('00_EMPIEZA_AQUI/EMPIEZA_AQUI.pdf', 'Qué hacer para lanzar'), lin('17_CONTROL_DE_CALIDAD/auditoria-integral.pdf', 'Auditoría y notas'),
+           lin('00_EMPIEZA_AQUI/INFORME_EJECUTIVO.pdf', 'Informe ejecutivo'), lin('PENDING_EXTERNAL_ACTIONS.md', 'Acciones pendientes'), '']
+    for d in sorted(p for p in raiz.iterdir() if p.is_dir() and p.name[:2].isdigit() and p.name[:2] not in ('00', '18')):
+        fs = sorted(f for f in d.rglob('*') if f.suffix in ('.pdf', '.xlsx', '.mp4') and 'fuentes' not in f.parts and 'datos' not in f.parts and '06_LABORATORIO' != d.name)
+        if not fs: continue
+        out += ['<details>', f'<summary><b>{d.name[3:].replace("_", " ").capitalize()}</b> ({len(fs)})</summary>', '']
+        out += [lin(f.relative_to(raiz).as_posix()) for f in fs] + ['', '</details>', '']
+    (raiz / 'INDICE_MOVIL.md').write_text('\n'.join(out), encoding='utf-8')
+    print('INDICE_MOVIL.md generado')
+
+
+indice_movil()
