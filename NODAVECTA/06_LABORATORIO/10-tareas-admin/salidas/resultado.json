@@ -86,29 +86,29 @@
      "2026-11-30",
      "contrato",
      "Locales Inventados",
-     -28,
+     -29,
      "VENCIDO"
     ],
     [
      "2027-01-15",
      "contrato",
      "Comunidad Supuesta",
-     18,
+     17,
      "Vence en 30 días o menos"
     ],
     [
      "2027-03-01",
      "poliza",
      "Aseguradora de Muestra",
-     63,
+     62,
      "Vence en 90 días o menos"
     ]
    ]
   }
  ],
  "ok": true,
- "run": "60173f6a",
- "ms": 446,
+ "run": "47a88cc5",
+ "ms": 412,
  "pendientes": 2,
  "errores": 1
 }
